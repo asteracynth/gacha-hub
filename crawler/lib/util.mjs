@@ -28,6 +28,7 @@ export function htmlToText(html) {
     .replace(/<(br|\/p|\/tr|\/li|\/div|\/h\d)\b[^>]*>/gi, '\n')
     .replace(/<[^>]+>/g, '')
     .replace(/&(#\d+|#x[0-9a-f]+|\w+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(e[1] === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : (ENT[e] ?? m))
+    .replace(/<\/?(t|span|font|b|i|u|strong|em)\b[^>]*>/gi, '') // time and style tags that were HTML-escaped in the source
     .replace(/[ \t]+/g, ' ')
     .replace(/ *\n */g, '\n')
     .replace(/\n{3,}/g, '\n\n')

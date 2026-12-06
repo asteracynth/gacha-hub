@@ -17,6 +17,12 @@ function rewardOf(text) {
   return uniq(hits).slice(0, 3).join(', ');
 }
 const clean = s => htmlToText(s).replace(/\s+/g, ' ').trim();
+// '"Frames of Fierce Splendor" Event: Photography Challenge' -> 'Frames of Fierce Splendor'
+function shortTitle(t) {
+  const q = t.match(/^[“"]([^”"]+)[”"]/) || t.match(/^The [“"]([^”"]+)[”"]/) || t.match(/^Participate in [“"]([^”"]+)[”"]/i) || t.match(/^Take Part in [“"]([^”"]+)[”"]/i);
+  if (q) return q[1];
+  return t.replace(/\s*Event Details$/i, '').replace(/\s+(Event)?\s*[:–-].*$/, '').replace(/ Is Now Live.*$/i, '').trim() || t;
+}
 
 function featuredGI(text, title) {
   const five = [...text.matchAll(new RegExp(`5-star (?:character|characters)[^"]*?"[^"]+" ([A-Z][\\w' .:-]+?) \\((?:${ELEM})\\)`, 'g'))].map(m => m[1].trim());
@@ -41,18 +47,21 @@ export async function crawlAnn(game) {
     ...(list.data?.list || []).flatMap(g => (g.list || []).map(a => ({ ...a, group: g.type_label }))),
     ...(list.data?.pic_list || []).flatMap(p => (p.type_list || []).flatMap(t => (t.list || []).map(a => ({ ...a, group: 'pic' }))))
   ];
+  const tz = Number.isFinite(+list.data?.timezone) ? +list.data.timezone : 8;
+  const listTime = v => parseServer(v, tz);
   const now = Date.now(), items = [], articles = [];
   let patch = null;
 
   // version first: every "after the update" start depends on it
   for (const a of anns) {
     const title = clean(a.title), text = htmlToText(body[a.ann_id]?.content);
-    const v = title.match(/Version (\d+\.\d+)(?: "([^"]+)")? Update (?:Details|Announcement)/i) || title.match(/"([^"]+)" Version (\d+\.\d+) Update Details/i);
+    const v = title.match(/"([^"]+)" Version (\d+\.\d+) Update Details/i) || title.match(/Version (\d+\.\d+)(?: "([^"]+)")? Update (?:Details|Announcement)/i);
     if (!v) continue;
     const ver = /^\d/.test(v[1]) ? v[1] : v[2], name = /^\d/.test(v[1]) ? v[2] : v[1];
-    const end = parseServer(a.end_time);
-    const startTxt = text.match(/Update Start Time\]?\s*\n?\s*(\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/);
+    const startTxt = text.match(/Update Start Time\]?\s*\n?\s*(\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/), endTxt = text.match(/ending on (\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/);
+    let end = endTxt ? parseServer(endTxt[1]) : listTime(a.end_time);
     const start = startTxt ? parseServer(startTxt[1]) : new Date(+end - PATCH_DAYS * 864e5);
+    if (startTxt && !endTxt) end = new Date(+start + PATCH_DAYS * 864e5);
     patch = { ver, start, end };
     items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${name ? ` "${name}"` : ''}`, start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || body[a.ann_id]?.banner || '', version: ver });
   }
@@ -64,13 +73,14 @@ export async function crawlAnn(game) {
     if (!title) continue;
     articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, img: a.banner || '' });
     if (/Update (Details|Announcement)/i.test(title) || SKIP.test(title)) continue;
-    const listEnd = parseServer(a.end_time);
+    if (a.group === 'Miliastra Wonderland' || /permanently (?:join|available)|Limited-Time Channels|Outstanding Partner|Creator Contest|Submission/i.test(title + ' ' + text.slice(0, 400))) continue;
+    const listEnd = listTime(a.end_time);
     if (!listEnd || listEnd < now - 2 * 864e5 || listEnd - now > 150 * 864e5) continue; // gone, or permanent/new-player content
     const r = findRange(text);
     let start = r?.start || (r?.afterVersion ? afterUpdate(r.afterVersion) : null);
     const end = r?.end && Math.abs(r.end - listEnd) < 3 * 864e5 ? r.end : listEnd;
     let approx = false;
-    if (!start) { start = /throughout the entirety|after the version/i.test(text) ? afterUpdate() : parseServer(a.start_time); approx = true; }
+    if (!start) { start = /throughout the entirety|after the version/i.test(text) ? afterUpdate() : listTime(a.start_time); approx = true; }
     if (!start || !(start < end)) continue;
     const isWish = game === 'gi' ? /^Event Wish/i.test(title) : /Signal Search|Exclusive Channel|W-Engine Channel|Bangboo Channel|An Outstanding Partner|Channels?\b/i.test(title);
     const base = { id: `${game}-ann-${a.ann_id}`, game, start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || body[a.ann_id]?.banner || '' };
@@ -82,7 +92,7 @@ export async function crawlAnn(game) {
       items.push({ ...base, kind: 'banner', bannerType, title: name, featured: f.featured, fourStar: f.fourStar, weapon: f.weapon || undefined });
     } else {
       const reward = rewardOf(text);
-      const ev = { ...base, kind: 'event', title: title.replace(/\s*Event Details$/i, '').replace(/^"([^"]+)"\s*$/, '$1'), free: !!reward && !/purchase|bundle|top-up/i.test(title) };
+      const ev = { ...base, kind: 'event', title: shortTitle(title), fullTitle: title, free: !!reward && !/purchase|bundle|top-up/i.test(title) };
       if (reward) ev.reward = reward;
       items.push(ev);
     }

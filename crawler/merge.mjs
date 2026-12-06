@@ -37,7 +37,9 @@ export function mergeItems(oldItems, results, now = new Date()) {
       if (ids.has(o.id)) { const n = fresh.find(i => i.id === o.id); carry(n, o); continue; }
       const n = fresh.find(i => covers(i, o));
       if (n) { carry(n, o); continue; }
-      out.push(o); // not covered: future info, predictions, endgame, livestream, or crawler items seen earlier
+      // a crawler item the source no longer returns was filtered or withdrawn: drop it
+      if (CRAWLER_ID.test(o.id) && !o.predicted) continue;
+      out.push(o); // not covered: future info, predictions, endgame, livestream
     }
     out.push(...fresh);
   }

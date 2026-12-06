@@ -15,7 +15,9 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
     for (const x of r.data?.list || []) posts.push({ type, id: String(x.post.post_id), title: x.post.subject, created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' });
   }
   // full text only for posts not processed before, newest first
-  const fresh = posts.filter(p => !seen.has(p.id)).sort((a, b) => b.created - a.created).slice(0, max);
+  // Petit Planet schedule posts are read on every run; other posts only once
+  const sched = p => game === 'pp' && /Starsea Call|Event Details|Seasonal Creation Event/i.test(p.title);
+  const fresh = posts.filter(p => sched(p) || !seen.has(p.id)).sort((a, b) => b.created - a.created).slice(0, max + posts.filter(sched).length);
   for (const p of fresh) {
     try { const f = await http(`${API}getPostFull?post_id=${p.id}`, { headers: H }); p.text = htmlToText(f.data?.post?.post?.content); }
     catch (e) { p.error = e.message; }
@@ -26,7 +28,7 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
       const isCall = /Starsea Call/i.test(p.title), isEvent = /Event Details|Seasonal Creation Event/i.test(p.title);
       if (!isCall && !isEvent) continue;
       const r = findRange(p.text);
-      if (!r || !r.start || !r.end || !(r.start < r.end)) continue;
+      if (!r || !r.start || !r.end || !(r.start < r.end)) { console.log(`[pp] không đọc được thời gian: ${p.title}\n  ${(p.text.match(/[^\n]*(?:Duration|Time|until|20\d\d)[^\n]*/gi) || []).slice(0, 3).join('\n  ').slice(0, 500)}`); continue; }
       const base = { id: `pp-post-${p.id}`, game: 'pp', start: isoVN(r.start), end: isoVN(r.end), src: 'official', url: `https://www.hoyolab.com/article/${p.id}`, img: p.cover };
       if (isCall) {
         // "Limited-Time Starsea Call: The Cloud Waltz and Unfallen Rain outfits are now available…"
