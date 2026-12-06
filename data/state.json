@@ -147,6 +147,84 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-06T15:31:37.762Z",
- "articles": 61
+ "lastRun": "2026-12-06T15:33:06.587Z",
+ "articles": 61,
+ "portraits": {
+  "gi:Anastasya (Tsaritsa)": {
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest/scale-to-width-down/200?cb=20261106040227",
+   "page": "https://genshin-impact.fandom.com/wiki/Anastasya",
+   "referer": "https://genshin-impact.fandom.com/"
+  },
+  "gi:Danica": {
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest/scale-to-width-down/200?cb=20261107040144",
+   "page": "https://genshin-impact.fandom.com/wiki/Danica",
+   "referer": "https://genshin-impact.fandom.com/"
+  },
+  "gi:Nicole": {
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/1/11/Nicole_Card.png/revision/latest/scale-to-width-down/200?cb=20260413040349",
+   "page": "https://genshin-impact.fandom.com/wiki/Nicole",
+   "referer": "https://genshin-impact.fandom.com/"
+  },
+  "gi:Varka": {
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/e/e5/Varka_Card.png/revision/latest/scale-to-width-down/200?cb=20260123040343",
+   "page": "https://genshin-impact.fandom.com/wiki/Varka",
+   "referer": "https://genshin-impact.fandom.com/"
+  },
+  "idv:Poet Laureate": {
+   "src": "https://static.wikia.nocookie.net/id5/images/2/2a/PoetLaureate.png/revision/latest?cb=20261203214608",
+   "page": "https://id5.fandom.com/wiki/Poet_Laureate",
+   "referer": "https://id5.fandom.com/"
+  },
+  "idv:Chief Editor (survivor mới)": {
+   "src": "https://static.wikia.nocookie.net/id5/images/8/8c/ChiefEditor.png/revision/latest/scale-to-width-down/148?cb=20261202215109",
+   "page": "https://id5.fandom.com/wiki/Chief_Editor",
+   "referer": "https://id5.fandom.com/"
+  },
+  "ww:Hiyuki": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/d/dc/Hiyuki_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260327233031",
+   "page": "https://wutheringwaves.fandom.com/wiki/Hiyuki",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Yangyang: Xuanling": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/4/4d/Yangyang_Xuanling_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260625110024",
+   "page": "https://wutheringwaves.fandom.com/wiki/Yangyang%3A_Xuanling",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Suisui": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/8/83/Suisui_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260625110904",
+   "page": "https://wutheringwaves.fandom.com/wiki/Suisui",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Frostburn, Azure Oath, Firstlight's Herald": null,
+  "ww:Anna": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118032924",
+   "page": "https://wutheringwaves.fandom.com/wiki/Anna",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Lucielle": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118033501",
+   "page": "https://wutheringwaves.fandom.com/wiki/Lucielle",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "zzz:Sunbringer": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/eb/Agent_Sunbringer_Portrait.png/revision/latest/scale-to-width-down/480?cb=20261023040516",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Sunbringer",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Dragonfire Mirage": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1a/W-Engine_Dragonfire_Mirage.png/revision/latest?cb=20261206023443",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Dragonfire_Mirage",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Robin": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/25/Agent_Robin_Portrait.png/revision/latest/scale-to-width-down/325?cb=20261202063719",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Robin",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Iridescent Starsong": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/44/W-Engine_Iridescent_Starsong_Icon.png/revision/latest?cb=20261202054223",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Iridescent_Starsong",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  }
+ }
 }

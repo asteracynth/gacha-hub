@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:31:00+07:00",
+ "updatedAt": "2026-12-06T22:33:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -316,7 +316,10 @@
    "phase": 1,
    "src": "community",
    "start": "2026-12-16T11:00:00+07:00",
-   "title": "Banner 7.3 phase 1"
+   "title": "Banner 7.3 phase 1",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest/scale-to-width-down/200?cb=20261106040227",
+   "referer": "https://genshin-impact.fandom.com/",
+   "img": "img/gi/1f0dd285488f77.webp"
   },
   {
    "bannerType": "character",
@@ -331,7 +334,10 @@
    "phase": 1,
    "src": "community",
    "start": "2026-12-16T11:00:00+07:00",
-   "title": "In the Pale Star's Service"
+   "title": "In the Pale Star's Service",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest/scale-to-width-down/200?cb=20261107040144",
+   "referer": "https://genshin-impact.fandom.com/",
+   "img": "img/gi/8dde018741830d.webp"
   },
   {
    "bannerType": "character",
@@ -347,7 +353,10 @@
    "predicted": true,
    "src": "community",
    "start": "2027-01-05T17:00:00+07:00",
-   "title": "Banner 7.3 phase 2 (chạy lại)"
+   "title": "Banner 7.3 phase 2 (chạy lại)",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/1/11/Nicole_Card.png/revision/latest/scale-to-width-down/200?cb=20260413040349",
+   "referer": "https://genshin-impact.fandom.com/",
+   "img": "img/gi/a7b224866ee0e4.webp"
   },
   {
    "bannerType": "character",
@@ -363,7 +372,10 @@
    "predicted": true,
    "src": "community",
    "start": "2027-01-05T17:00:00+07:00",
-   "title": "Banner 7.3 phase 2 (chạy lại)"
+   "title": "Banner 7.3 phase 2 (chạy lại)",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e5/Varka_Card.png/revision/latest/scale-to-width-down/200?cb=20260123040343",
+   "referer": "https://genshin-impact.fandom.com/",
+   "img": "img/gi/52575b6f3ad230.webp"
   },
   {
    "id": "gi-live-7.4",
@@ -441,7 +453,10 @@
    "title": "Shop ONCE (giảm giá 988 Echoes)",
    "url": "https://idv.163.com/en/news/announcement/20261203/35288_1321915.html",
    "weapon": "",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/id5/images/2/2a/PoetLaureate.png/revision/latest?cb=20261203214608",
+   "referer": "https://id5.fandom.com/",
+   "img": "img/idv/752533c2661be0.webp"
   },
   {
    "end": "2026-12-08T00:00:00+07:00",
@@ -469,7 +484,10 @@
    "start": "2026-12-10T07:00:00+07:00",
    "title": "Season 45 Essence 2",
    "url": "https://idv.163.com/en/news/announcement/20261203/35288_1321915.html",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/id5/images/8/8c/ChiefEditor.png/revision/latest/scale-to-width-down/148?cb=20261202215109",
+   "referer": "https://id5.fandom.com/",
+   "img": "img/idv/7ab9b1f7290128.webp"
   },
   {
    "id": "pp-post-47653349",
@@ -678,7 +696,10 @@
    "title": "Thousand Futures Mirrored in Snow",
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
    "weapon": "Frostburn",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/d/dc/Hiyuki_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260327233031",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "img": ""
   },
   {
    "bannerType": "character",
@@ -700,7 +721,10 @@
    "title": "Voices on Azure Feathers",
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
    "weapon": "Azure Oath",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/4d/Yangyang_Xuanling_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260625110024",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "img": "img/ww/65f2043301a392.webp"
   },
   {
    "bannerType": "character",
@@ -722,7 +746,10 @@
    "title": "Blessings From Dewy Winds",
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
    "weapon": "Firstlight's Herald",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/8/83/Suisui_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260625110904",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "img": "img/ww/2f8813d6037670.webp"
   },
   {
    "bannerType": "weapon",
@@ -818,7 +845,10 @@
    "predicted": false,
    "src": "community",
    "start": "2026-12-22T10:00:00+07:00",
-   "title": "Convene 4.0 phase 1"
+   "title": "Convene 4.0 phase 1",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118032924",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "img": "img/ww/be06b116f7f022.webp"
   },
   {
    "bannerType": "character",
@@ -834,7 +864,10 @@
    "predicted": true,
    "src": "community",
    "start": "2027-01-12T10:00:00+07:00",
-   "title": "Convene 4.0 phase 2"
+   "title": "Convene 4.0 phase 2",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118033501",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "img": "img/ww/9129a57c1cac2b.webp"
   },
   {
    "id": "zzz-endgame-shiyu",
@@ -928,7 +961,9 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
-   "img": ""
+   "img": "img/zzz/246c7bb0e4656e.webp",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/eb/Agent_Sunbringer_Portrait.png/revision/latest/scale-to-width-down/480?cb=20261023040516",
+   "referer": "https://zenless-zone-zero.fandom.com/"
   },
   {
    "id": "zzz-ann-266-dragonfire-mirage",
@@ -941,7 +976,9 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
-   "img": ""
+   "img": "img/zzz/191051a883a16a.webp",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1a/W-Engine_Dragonfire_Mirage.png/revision/latest?cb=20261206023443",
+   "referer": "https://zenless-zone-zero.fandom.com/"
   },
   {
    "id": "zzz-ann-266-radiant-timbre",
@@ -955,7 +992,9 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
-   "img": ""
+   "img": "img/zzz/e3fcce1e27a52c.webp",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/25/Agent_Robin_Portrait.png/revision/latest/scale-to-width-down/325?cb=20261202063719",
+   "referer": "https://zenless-zone-zero.fandom.com/"
   },
   {
    "id": "zzz-ann-266-iridescent-starsong",
@@ -968,7 +1007,9 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
-   "img": ""
+   "img": "img/zzz/f19b05976005ee.webp",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/44/W-Engine_Iridescent_Starsong_Icon.png/revision/latest?cb=20261202054223",
+   "referer": "https://zenless-zone-zero.fandom.com/"
   },
   {
    "id": "zzz-ann-267",
