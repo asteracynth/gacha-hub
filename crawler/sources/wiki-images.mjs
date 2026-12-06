@@ -3,14 +3,16 @@
 import { http } from '../lib/util.mjs';
 
 export const WIKI = { gi: 'genshin-impact.fandom.com', zzz: 'zenless-zone-zero.fandom.com', ww: 'wutheringwaves.fandom.com', pp: 'petit-planet.fandom.com' };
-export const PORTRAIT_VERSION = 2;
+export const PORTRAIT_VERSION = 3;
 
 // "Anastasya (Tsaritsa)" -> "Anastasya"; "Nicole (bản SP)" -> "Nicole"; leaks without a name -> null
 export const wikiName = n => /\d|★|nhân vật/i.test(n) ? null : n.replace(/\(.*?\)/g, '').replace(/\bSP\b/, '').trim() || null;
 
+// thumbnails need a clear face: full-body sprites and portraits first, drip cards next, scenic splash art last
 const GOOD = [
-  [/Full[ _]Wish|Wish\.(png|webp|jpg)$|Splash|Full[ _]Art|Full[ _]Sprite|Portrait|Character[ _]Art|Full[ _]Body/i, 60],
-  [/Card/i, 15]
+  [/Full[ _]Wish|Wish\.(png|webp|jpg)$|Full[ _]Sprite|Portrait|Full[ _]Body|Character[ _]Art/i, 60],
+  [/Card/i, 40],
+  [/Splash|Full[ _]Art/i, 30]
 ];
 const BAD = /Icon|Side|Namecard|Sticker|Emoji|Emote|Chibi|Profile|Item|Ascension|Constellation|Talent|Birthday|Shop|Avatar|Teaser|Story|Event|Wallpaper|Banner|Weapon|Skill|Gacha_Splash_Weapon|Mini|Thumb|Map|Quest|Achievement|Signature|Voice|Sign|Card_Back/i;
 

@@ -55,9 +55,11 @@ export async function crawlAnn(game) {
   const qvi = cfg.q.replace('lang=en', 'lang=vi');
   const [viList, viContent] = await Promise.all([http(`${cfg.base}getAnnList?${qvi}`).catch(() => null), http(`${cfg.base}getAnnContent?${qvi}`).catch(() => null)]);
   const VI = {};
-  for (const a of [...(viList?.data?.list || []).flatMap(g => g.list || []), ...(viList?.data?.pic_list || []).flatMap(p => (p.type_list || []).flatMap(t => t.list || []))]) VI[a.ann_id] = { title: clean(a.title) };
-  for (const c of [...(viContent?.data?.list || []), ...(viContent?.data?.pic_list || [])]) VI[c.ann_id] = { ...(VI[c.ann_id] || {}), text: htmlToText(c.content) };
+  for (const a of [...(viList?.data?.list || []).flatMap(g => g.list || []), ...(viList?.data?.pic_list || []).flatMap(p => (p.type_list || []).flatMap(t => t.list || []))]) VI[a.ann_id] = { title: clean(a.title), banner: a.banner || '' };
+  for (const c of [...(viContent?.data?.list || []), ...(viContent?.data?.pic_list || [])]) VI[c.ann_id] = { ...(VI[c.ann_id] || {}), text: htmlToText(c.content), banner: VI[c.ann_id]?.banner || c.banner || '' };
   const viTitle = id => VI[id]?.title || '';
+  // Vietnamese art first (text on the banner is in Vietnamese), English art otherwise
+  const art = a => VI[a.ann_id]?.banner || a.banner || body[a.ann_id]?.banner || '';
   if (list.retcode !== 0 || content.retcode !== 0) throw new Error(`retcode ${list.retcode}/${content.retcode}`);
   const body = Object.fromEntries([...(content.data?.list || []), ...(content.data?.pic_list || [])].map(c => [c.ann_id, c]));
   const anns = [
@@ -81,7 +83,7 @@ export async function crawlAnn(game) {
     if (startTxt && !endTxt) end = new Date(+start + PATCH_DAYS * 864e5);
     patch = { ver, start, end };
     const viName = (viTitle(a.ann_id).match(/["“]([^"”]+)["”]/) || [])[1];
-    items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${viName || name ? ` "${viName || name}"` : ''}`, titleEn: name || undefined, start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || body[a.ann_id]?.banner || '', version: ver });
+    items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${viName || name ? ` "${viName || name}"` : ''}`, titleEn: name || undefined, start: isoVN(start), end: isoVN(end), src: 'official', img: art(a), version: ver });
   }
   // ZZZ: one notice lists every Signal Search channel of the version with a shared period
   const zzzChannels = (a, text, title) => {
@@ -97,7 +99,7 @@ export async function crawlAnn(game) {
       if (!m) continue;
       const agent = m[1] === 'Agent';
       const vn = viNames.length === (parts.length - 1) / 2 ? viNames[(k - 1) / 2] : '';
-      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: vn || name, titleEn: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || '' });
+      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: vn || name, titleEn: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: art(a) });
     }
     return out;
   };
@@ -108,7 +110,7 @@ export async function crawlAnn(game) {
     const title = clean(a.title) || clean(a.subtitle) || clean(body[a.ann_id]?.title) || (text.split('\n')[0] || '').slice(0, 120);
     if (!title) continue;
     if (game === 'zzz' && /Limited-Time Channels/i.test(title)) { items.push(...zzzChannels(a, text, title)); continue; }
-    articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, img: a.banner || '' });
+    articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, img: art(a) });
     if (/Update (Details|Announcement)/i.test(title) || SKIP.test(title)) continue;
     if (a.group === 'Miliastra Wonderland' || /permanently (?:join|available)|Limited-Time Channels|Outstanding Partner|Creator Contest|Submission/i.test(title + ' ' + text.slice(0, 400))) continue;
     const listEnd = listTime(a.end_time);
@@ -120,7 +122,7 @@ export async function crawlAnn(game) {
     if (!start) { start = /throughout the entirety|after the version/i.test(text) ? afterUpdate() : listTime(a.start_time); approx = true; }
     if (!start || !(start < end)) continue;
     const isWish = game === 'gi' ? /^Event Wish/i.test(title) : /Signal Search|Exclusive Channel|W-Engine Channel|Bangboo Channel|An Outstanding Partner|Channels?\b/i.test(title);
-    const base = { id: `${game}-ann-${a.ann_id}`, game, start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || body[a.ann_id]?.banner || '' };
+    const base = { id: `${game}-ann-${a.ann_id}`, game, start: isoVN(start), end: isoVN(end), src: 'official', img: art(a) };
     if (approx) base.approxStart = true;
     if (isWish) {
       const f = game === 'gi' ? featuredGI(text, title) : featuredZZZ(text);

@@ -101,7 +101,7 @@ for (const b of items.filter(i => i.kind === 'banner')) {
     if (!(key in state.portraits) || /Card/i.test(state.portraits[key]?.file || '')) state.portraits[key] = await findPortrait(b.game, name);
     const f = state.portraits[key];
     if (!f) continue;
-    const rec = { game: b.game, imgSrc: f.src, referer: f.referer, imgW: 640 };
+    const rec = { game: b.game, imgSrc: f.src, referer: f.referer, faceCrop: true };
     portraitRecs.push([b, rec]);
     if ((!b.img && !b.imgSrc) || /nocookie/.test(b.imgSrc || '')) { b.imgSrc = f.src; b.referer = f.referer; }
   } catch (e) { log('ảnh banner lỗi', name, e.message); }
@@ -123,10 +123,12 @@ try {
 // images: official art and Steam headers, stored once
 for (const i of items) i.imgW = i.kind === 'patch' || i.kind === 'banner' || i.kind === 'event' ? 1280 : 720;
 for (const u of feed.upcoming || []) u.imgW = 640;
-const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...portraitRecs.map(([, r]) => r)]);
+const faceRecs = (feed.upcoming || []).filter(u => u.imgSrc).map(u => [u, { game: u.game, imgSrc: u.imgSrc, referer: u.referer, faceCrop: true }]);
+const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)]);
+for (const [u, r] of faceRecs) u.face = r.img || undefined;
 for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
 for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
-const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(offline.prices || [])]);
+const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || [])]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
 feed.items = items.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));

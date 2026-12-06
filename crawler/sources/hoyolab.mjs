@@ -32,10 +32,8 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   }
   // official Vietnamese twin of each post (posted at the same moment), used for names
   const vi = [];
-  if (game === 'pp') {
-    for (const type of [1, 2, 3]) {
-      try { const r = await http(`${API}getNewsList?gids=${GID[game]}&page_size=15&type=${type}`, { headers: hdr('vi-vn') }); for (const x of r.data?.list || []) vi.push({ type, title: x.post.subject, created: new Date(x.post.created_at * 1000) }); } catch {}
-    }
+  for (const type of [1, 2, 3]) {
+    try { const r = await http(`${API}getNewsList?gids=${GID[game]}&page_size=15&type=${type}`, { headers: hdr('vi-vn') }); for (const x of r.data?.list || []) vi.push({ type, title: x.post.subject, created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' }); } catch {}
   }
   const twin = p => vi.filter(v => v.type === p.type && Math.abs(v.created - p.created) < 180e3).sort((a, b) => Math.abs(a.created - p.created) - Math.abs(b.created - p.created))[0];
   const items = [];
@@ -60,6 +58,7 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
     }
   }
   const articles = posts.filter(p => p.text).map(p => ({ id: `${game}-post-${p.id}`, title: p.title, text: p.text, img: p.cover, url: `https://www.hoyolab.com/article/${p.id}`, date: p.created.toISOString() }));
-  const covers = posts.filter(p => p.cover).map(p => ({ title: p.title, cover: p.cover, created: p.created.toISOString() }));
+  // Vietnamese covers first: art for versions that have no update notice yet
+  const covers = [...posts.filter(p => p.cover).map(p => { const t = twin(p); return { title: p.title, cover: t?.cover || p.cover, created: p.created.toISOString() }; })];
   return { items, articles, covers, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
 }

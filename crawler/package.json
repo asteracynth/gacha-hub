@@ -6,6 +6,7 @@
     "crawl": "node run.mjs"
   },
   "dependencies": {
-    "sharp": "0.33.5"
+    "sharp": "0.33.5",
+    "@techstark/opencv-js": "4.12.0-release.1"
   }
 }
