@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:40:00+07:00",
+ "updatedAt": "2026-12-06T22:41:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -513,10 +513,29 @@
    "end": "2027-01-03T04:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47653349",
-   "img": "img/pp/3d224a3208f919.webp",
+   "img": "img/pp/ae452c449d1c12.webp",
    "kind": "event",
+   "titleEn": "\"A Letter to Planet Tenders\" Event Details",
    "title": "Thư Gửi Nhà Ươm Sao",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/b9496e077b850267dec57da01356025d_6079861976729437333.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/60eece3903e7c55188e674dd2f22ea14_2588508548820208866.jpg"
+  },
+  {
+   "id": "pp-post-47645566",
+   "game": "pp",
+   "start": "2026-12-03T23:00:00+07:00",
+   "end": "2027-01-13T04:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47645566",
+   "img": "img/pp/4bd29555c7f570.webp",
+   "kind": "banner",
+   "bannerType": "outfit",
+   "title": "Gọi Thuyền Biển Sao: Ngôi Sao Tìm Mộng & Ngân Hà Tìm Mộng",
+   "titleEn": "Limited-Time Starsea Call: The Astral Dreamseeker and Galactic Dreamseeker outfits are now available for a limited time!",
+   "featured": [
+    "Ngôi Sao Tìm Mộng",
+    "Ngân Hà Tìm Mộng"
+   ],
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/8ddf65a2439d880f36af297212f01d4c_8747819346762798501.jpg"
   },
   {
    "id": "pp-post-47645561",
@@ -525,14 +544,15 @@
    "end": "2027-02-24T04:29:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47645561",
-   "img": "img/pp/01986ed043bdca.webp",
+   "img": "img/pp/56cb3743c07667.webp",
    "kind": "banner",
    "bannerType": "furniture",
    "title": "Gọi Thuyền Biển Sao: Miền Hoa Nở",
+   "titleEn": "Limited-Time Starsea Call: Floradise furniture set now available for a limited time!",
    "featured": [
     "Miền Hoa Nở"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/6900b65c7cc320f5177c220b2913bcb6_1913555539797934264.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ecb3240203f452a62666611127a8d101_4909832799808337006.png"
   },
   {
    "id": "pp-post-47645549",
@@ -541,15 +561,16 @@
    "end": "2027-01-05T04:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47645549",
-   "img": "img/pp/5e9289cc6a88f8.webp",
+   "img": "img/pp/982a0cd767cab3.webp",
    "kind": "banner",
    "bannerType": "outfit",
    "title": "Gọi Thuyền Biển Sao: Đung Đưa Trời Mây & Cơn Mưa Hư Vô",
+   "titleEn": "Limited-Time Starsea Call: The Cloud Waltz and Unfallen Rain outfits are now available for a limited time!",
    "featured": [
     "Đung Đưa Trời Mây",
     "Cơn Mưa Hư Vô"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/3882988021683f31dde8cbfe56cb4bb7_2676324098811113207.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/44d99e13d150555e01d832b7d382df9a_8143995155969474628.png"
   },
   {
    "id": "pp-post-47645542",
@@ -558,14 +579,15 @@
    "end": "2027-01-05T04:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47645542",
-   "img": "img/pp/653b0cf7da25c5.webp",
+   "img": "img/pp/dde6a227e8d8a2.webp",
    "kind": "banner",
    "bannerType": "furniture",
    "title": "Gọi Thuyền Biển Sao: Sao Nảy Mầm",
+   "titleEn": "Limited-Time Starsea Call: Sprouting Star furniture set now available for a limited time!",
    "featured": [
     "Sao Nảy Mầm"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/edfb80eb47dde9c8037a1c8111e2ecc7_7024710088367864590.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/873b7bc4a1451a26d63e7fd327cf71b9_698557093909687765.jpg"
   },
   {
    "id": "pp-post-47654979",
@@ -574,12 +596,13 @@
    "end": "2027-01-31T22:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47654979",
-   "img": "img/pp/5f3b77d35d7a29.webp",
+   "img": "img/pp/e5bb4a0137e9cc.webp",
    "kind": "event",
+   "titleEn": "Petit Planet Seasonal Creation Event | S1: Season of Snowfall Is Now Live!",
    "title": "Sự Kiện Sáng Tạo Bốn Mùa Petit Planet",
    "reward": "10 Curio Sea Whistles (đăng nhập 7 ngày)",
    "free": true,
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f87fe7383018ff9a79c0d2ab88d4e9d5_795071315924082881.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg"
   },
   {
    "end": "2027-01-05T00:00:00+07:00",
@@ -699,7 +722,7 @@
    "src": "official",
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/d/dc/Hiyuki_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260327233031",
    "referer": "https://wutheringwaves.fandom.com/",
-   "img": ""
+   "img": "img/ww/f21d9477bf2007.webp"
   },
   {
    "bannerType": "character",
