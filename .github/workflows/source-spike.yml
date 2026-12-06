@@ -24,6 +24,8 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Thử từng nguồn
         run: node crawler/spike/probe.mjs
+      - name: Lấy mẫu dữ liệu thô để thiết kế parser
+        run: node crawler/spike/dump.mjs
       - name: Tóm tắt
         if: always()
         run: test -f reports/source-spike/report.md && cat reports/source-spike/report.md >> "$GITHUB_STEP_SUMMARY" || true
