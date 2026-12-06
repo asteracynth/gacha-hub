@@ -130,6 +130,8 @@ Mới trong v2:
 - Astera duyệt plan v2 và bản xem trước giao diện (`design/preview-v2/`). 5 tab ở thanh dưới là ổn.
 - Kế hoạch tích lượt: app tự tính từ nhiệm vụ hằng ngày, quà event miễn phí chưa nhận và endgame (thưởng tối đa mỗi chu kỳ). Có công tắc thẻ tháng và battle pass cho từng game. Số liệu thu nhập lưu trong `data/rules/income.json` và xác minh ở bước 0.
 - Không có bước nhập tay: mọi dữ liệu phải tự động từ nguồn. Không dùng `manual.json`. Nguồn nào thiếu thì báo trong trạng thái dữ liệu của game, không yêu cầu Astera bổ sung.
+- Identity V: chỉ theo dõi mùa (phiên bản) và event. Không có banner (tinh hoa chạy cả mùa) và không theo dõi nhân vật.
+- Ảnh: art phiên bản và banner giữ độ rộng 1280px, hiển thị đúng tỉ lệ gốc, không cắt. Ảnh nhân vật dùng splash art hoặc ảnh toàn thân trên wiki, không dùng ảnh drip có chữ.
 - Văn phong: trung tính, không xưng hô ("Nhân vật đang chờ", không dùng "chị").
 - Lịch Gantt luôn hiển thị 2 tháng (3 ngày trước hôm nay + 60 ngày tới), cuộn ngang, không có nút chọn khoảng thời gian.
 

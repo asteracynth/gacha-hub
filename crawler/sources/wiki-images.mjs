@@ -1,18 +1,47 @@
-// Character portraits from the game wikis (pageimages thumbnail). Used for "Nhân vật sắp ra".
+// Character art from the game wikis. Prefers splash / full-body art (often a transparent PNG)
+// over drip-marketing cards, which carry text and a busy background.
 import { http } from '../lib/util.mjs';
 
-export const WIKI = { gi: 'genshin-impact.fandom.com', zzz: 'zenless-zone-zero.fandom.com', ww: 'wutheringwaves.fandom.com', idv: 'id5.fandom.com', pp: 'petit-planet.fandom.com' };
+export const WIKI = { gi: 'genshin-impact.fandom.com', zzz: 'zenless-zone-zero.fandom.com', ww: 'wutheringwaves.fandom.com', pp: 'petit-planet.fandom.com' };
+export const PORTRAIT_VERSION = 2;
 
 // "Anastasya (Tsaritsa)" -> "Anastasya"; "Nicole (bản SP)" -> "Nicole"; leaks without a name -> null
 export const wikiName = n => /\d|★|nhân vật/i.test(n) ? null : n.replace(/\(.*?\)/g, '').replace(/\bSP\b/, '').trim() || null;
 
-export async function findPortrait(game, name) {
+const GOOD = [
+  [/Full[ _]Wish|Wish\.(png|webp|jpg)$|Splash|Full[ _]Art|Full[ _]Sprite|Portrait|Character[ _]Art|Full[ _]Body/i, 60],
+  [/Card/i, 15]
+];
+const BAD = /Icon|Side|Namecard|Sticker|Emoji|Emote|Chibi|Profile|Item|Ascension|Constellation|Talent|Birthday|Shop|Avatar|Teaser|Story|Event|Wallpaper|Banner|Weapon|Skill|Gacha_Splash_Weapon|Mini|Thumb|Map|Quest|Achievement|Signature|Voice|Sign|Card_Back/i;
+
+async function bestImage(host, title, nameToken) {
+  const r = await http(`https://${host}/api.php?action=query&titles=${encodeURIComponent(title)}&prop=images&imlimit=200&format=json`);
+  const files = (Object.values(r.query?.pages || {})[0]?.images || []).map(i => i.title);
+  const scored = files
+    .filter(f => f.toLowerCase().includes(nameToken.toLowerCase()) && !BAD.test(f) && /\.(png|webp|jpe?g)$/i.test(f))
+    .map(f => ({ f, s: GOOD.reduce((a, [re, w]) => a + (re.test(f) ? w : 0), 0) + (/\.png$/i.test(f) ? 5 : 0) }))
+    .filter(x => x.s > 0)
+    .sort((a, b) => b.s - a.s);
+  return scored[0]?.f || null;
+}
+
+async function fileUrl(host, file, width) {
+  const r = await http(`https://${host}/api.php?action=query&titles=${encodeURIComponent(file)}&prop=imageinfo&iiprop=url|size&iiurlwidth=${width}&format=json`);
+  const ii = Object.values(r.query?.pages || {})[0]?.imageinfo?.[0];
+  return ii ? (ii.thumburl || ii.url) : null;
+}
+
+export async function findPortrait(game, name, { width = 900 } = {}) {
   const host = WIKI[game], q = wikiName(name);
   if (!host || !q) return null;
   const os = await http(`https://${host}/api.php?action=opensearch&search=${encodeURIComponent(q)}&limit=3&namespace=0&format=json`);
   const title = (os[1] || []).find(t => t.toLowerCase() === q.toLowerCase()) || (os[1] || [])[0];
   if (!title) return null;
-  const r = await http(`https://${host}/api.php?action=query&titles=${encodeURIComponent(title)}&prop=pageimages&piprop=thumbnail&pithumbsize=480&format=json`);
-  const src = Object.values(r.query?.pages || {})[0]?.thumbnail?.source;
-  return src ? { src, page: `https://${host}/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`, referer: `https://${host}/` } : null;
+  const file = await bestImage(host, title, q.split(/[\s:]/)[0]);
+  let src = file ? await fileUrl(host, file, width) : null;
+  if (!src) { // fall back to the page's lead image
+    const r = await http(`https://${host}/api.php?action=query&titles=${encodeURIComponent(title)}&prop=pageimages&piprop=thumbnail&pithumbsize=${width}&format=json`);
+    src = Object.values(r.query?.pages || {})[0]?.thumbnail?.source || null;
+  }
+  return src ? { src, file, page: `https://${host}/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`, referer: `https://${host}/` } : null;
 }

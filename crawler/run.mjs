@@ -5,7 +5,7 @@ import { crawlAnn } from './sources/hoyo-ann.mjs';
 import { crawlHoyolab } from './sources/hoyolab.mjs';
 import { crawlWikiCodes } from './sources/wiki-codes.mjs';
 import { crawlSteam } from './sources/steam.mjs';
-import { findPortrait } from './sources/wiki-images.mjs';
+import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN } from './lib/util.mjs';
@@ -66,6 +66,9 @@ for (const [game, list] of Object.entries(SOURCES)) {
 for (const g of ['ww', 'idv', 'tft']) health.games[g] = { ...(health.games[g] || {}), status: 'migrated', note: 'Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ' };
 
 let items = mergeItems(feed.items, itemRes, now);
+// Identity V: only seasons and events are tracked (essence banners run all season)
+items = items.filter(i => !(i.game === 'idv' && i.kind === 'banner'));
+feed.upcoming = (feed.upcoming || []).filter(u => u.game !== 'idv');
 items = predictVersions(items, { gi: 42, zzz: 42 }, now);
 const codes = mergeCodes(feed.codes, codeRes, now);
 
@@ -81,20 +84,25 @@ for (const p of items.filter(i => i.kind === 'patch' && !i.img && !i.imgSrc)) {
 // character portraits from the wikis for upcoming characters
 let portraits = 0;
 for (const u of feed.upcoming || []) {
-  if (u.imgSrc) continue;
-  try { const f = await findPortrait(u.game, u.name); if (f) { u.imgSrc = f.src; u.referer = f.referer; u.wiki = f.page; portraits++; } }
+  if (u.imgSrc && u.portraitV === PORTRAIT_VERSION) continue;
+  u.portraitV = PORTRAIT_VERSION;
+  try { const f = await findPortrait(u.game, u.name); if (f) { u.imgSrc = f.src; u.referer = f.referer; u.wiki = f.page; u.imgFile = f.file; portraits++; log('ảnh', u.name, '→', f.file || 'ảnh chính của trang'); } }
   catch (e) { log('ảnh nhân vật lỗi', u.name, e.message); }
 }
-// banners without art (ZZZ channel notices): portrait of the featured character or weapon, cached by name
-state.portraits = state.portraits || {};
-for (const b of items.filter(i => i.kind === 'banner' && !i.img && !i.imgSrc)) {
-  const name = (b.featured || [])[0] || b.weapon;
+// banners: portrait of the featured character (thumbnail), and as art when the notice has none. Cached by name.
+if (state.portraitsV !== PORTRAIT_VERSION) { state.portraits = {}; state.portraitsV = PORTRAIT_VERSION; }
+const portraitRecs = [];
+for (const b of items.filter(i => i.kind === 'banner')) {
+  const name = (b.featured || [])[0] || (/[à-ỹđ]/i.test(b.weapon || '') ? '' : b.weapon);
   if (!name) continue;
   const key = `${b.game}:${name}`;
   try {
     if (!(key in state.portraits)) state.portraits[key] = await findPortrait(b.game, name);
     const f = state.portraits[key];
-    if (f) { b.imgSrc = f.src; b.referer = f.referer; portraits++; }
+    if (!f) continue;
+    const rec = { game: b.game, imgSrc: f.src, referer: f.referer, imgW: 640 };
+    portraitRecs.push([b, rec]);
+    if (!b.img && !b.imgSrc) { b.imgSrc = f.src; b.referer = f.referer; }
   } catch (e) { log('ảnh banner lỗi', name, e.message); }
 }
 log('ảnh nhân vật tìm thấy', portraits);
@@ -112,8 +120,12 @@ try {
 } catch (e) { health.steam = { status: 'error', lastRun: now.toISOString(), note: e.message }; log('LỖI  steam', e.message); }
 
 // images: official art and Steam headers, stored once
-const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || [])]);
-const removed = await pruneImages([...items, ...(feed.upcoming || []), ...(offline.prices || [])]);
+for (const i of items) i.imgW = i.kind === 'patch' || i.kind === 'banner' || i.kind === 'event' ? 1280 : 720;
+for (const u of feed.upcoming || []) u.imgW = 640;
+const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...portraitRecs.map(([, r]) => r)]);
+for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
+for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
+const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(offline.prices || [])]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
 feed.items = items.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));
