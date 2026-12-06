@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:41:00+07:00",
+ "updatedAt": "2026-12-06T22:42:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -982,7 +982,7 @@
    "game": "zzz",
    "kind": "banner",
    "bannerType": "character",
-   "title": "Burning Night Into Day",
+   "title": "Thiêu Đêm Thành Ngày",
    "titleEn": "Burning Night Into Day",
    "featured": [
     "Sunbringer"
@@ -997,7 +997,7 @@
    "game": "zzz",
    "kind": "banner",
    "bannerType": "weapon",
-   "title": "Dragonfire Mirage",
+   "title": "Ảo Diệm Mộng Hỏa",
    "titleEn": "Dragonfire Mirage",
    "featured": [],
    "weapon": "Dragonfire Mirage",
@@ -1011,7 +1011,7 @@
    "game": "zzz",
    "kind": "banner",
    "bannerType": "character",
-   "title": "Radiant Timbre",
+   "title": "Thanh Âm Rực Rỡ",
    "titleEn": "Radiant Timbre",
    "featured": [
     "Robin"
@@ -1026,7 +1026,7 @@
    "game": "zzz",
    "kind": "banner",
    "bannerType": "weapon",
-   "title": "Iridescent Starsong",
+   "title": "Tinh Vận Lưu Quang",
    "titleEn": "Iridescent Starsong",
    "featured": [],
    "weapon": "Iridescent Starsong",
