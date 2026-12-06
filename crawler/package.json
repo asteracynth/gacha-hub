@@ -1,0 +1,11 @@
+{
+  "name": "gacha-radar-crawler",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "crawl": "node run.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.33.5"
+  }
+}

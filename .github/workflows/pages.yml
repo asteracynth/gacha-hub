@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths: ['web/**', 'data/**', 'scripts/check-data.mjs', '.github/workflows/pages.yml']
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
@@ -20,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}   # bản mới nhất, kể cả commit dữ liệu vừa tạo
       - uses: actions/setup-node@v4
         with:
           node-version: 22

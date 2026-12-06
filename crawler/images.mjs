@@ -1,0 +1,45 @@
+// Downloads official art once, resizes it to WebP and serves it from data/img/.
+// Items keep the original address in imgSrc; img becomes the local path the app reads.
+import { createHash } from 'node:crypto';
+import { mkdir, writeFile, readdir, unlink, access } from 'node:fs/promises';
+import { http, log } from './lib/util.mjs';
+
+const ROOT = new URL('../data/img/', import.meta.url);
+let sharp = null;
+try { sharp = (await import('sharp')).default; } catch { log('sharp không có, lưu ảnh gốc'); }
+
+const exists = p => access(p).then(() => true, () => false);
+
+export async function localizeImages(records, { width = 720, referer = {} } = {}) {
+  let fetched = 0, failed = 0;
+  for (const r of records) {
+    const src = r.imgSrc || (typeof r.img === 'string' && r.img.startsWith('https://') ? r.img : '');
+    if (!src) continue;
+    const name = createHash('sha1').update(src).digest('hex').slice(0, 14) + (sharp ? '.webp' : '');
+    const dir = new URL(`${r.game || 'misc'}/`, ROOT), file = new URL(name, dir);
+    r.imgSrc = src;
+    if (await exists(file)) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
+    try {
+      const host = new URL(src).hostname;
+      const { buf } = await http(src, { as: 'buf', headers: referer[host] ? { Referer: referer[host] } : {}, timeout: 30000 });
+      await mkdir(dir, { recursive: true });
+      const out = sharp ? await sharp(buf).resize({ width, withoutEnlargement: true }).webp({ quality: 78 }).toBuffer() : buf;
+      await writeFile(file, out);
+      r.img = `img/${r.game || 'misc'}/${name}`;
+      fetched++;
+    } catch (e) { failed++; log('ảnh lỗi', src, e.message); r.img = ''; }
+  }
+  return { fetched, failed };
+}
+
+// Removes image files no record points to any more.
+export async function pruneImages(records) {
+  const used = new Set(records.map(r => r.img).filter(p => typeof p === 'string' && p.startsWith('img/')));
+  let removed = 0;
+  for (const g of await readdir(ROOT).catch(() => [])) {
+    for (const f of await readdir(new URL(`${g}/`, ROOT)).catch(() => [])) {
+      if (!used.has(`img/${g}/${f}`)) { await unlink(new URL(`${g}/${f}`, ROOT)); removed++; }
+    }
+  }
+  return removed;
+}

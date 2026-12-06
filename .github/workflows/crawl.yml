@@ -1,0 +1,48 @@
+name: Cập nhật dữ liệu hằng ngày
+
+on:
+  schedule:
+    - cron: '17 22 * * *'   # 05:17 giờ VN
+  workflow_dispatch:
+  push:
+    branches: [ccr-deae9afa-v1b5nh]   # chạy thử trên nhánh làm việc, không deploy
+    paths: ['crawler/**', '.github/workflows/crawl.yml']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: crawl-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Cài thư viện crawler
+        working-directory: crawler
+        run: npm install --no-audit --no-fund
+      - name: Lấy dữ liệu từ nguồn
+        run: node crawler/run.mjs
+      - name: Kiểm tra dữ liệu
+        run: node scripts/check-data.mjs
+      - name: Lưu dữ liệu
+        run: |
+          git config user.name "gacha-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && { echo "Không có thay đổi"; exit 0; }
+          git commit -m "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M') [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+
+  deploy:
+    needs: crawl
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/pages.yml

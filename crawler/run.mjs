@@ -1,0 +1,98 @@
+// Daily crawl: official sources → data/*.json. No AI yet (step 3).
+// A source that fails leaves that game's previous data untouched and is reported in health.json.
+import { readFile, writeFile } from 'node:fs/promises';
+import { crawlAnn } from './sources/hoyo-ann.mjs';
+import { crawlHoyolab } from './sources/hoyolab.mjs';
+import { crawlWikiCodes } from './sources/wiki-codes.mjs';
+import { crawlSteam } from './sources/steam.mjs';
+import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
+import { localizeImages, pruneImages } from './images.mjs';
+import { log, isoVN } from './lib/util.mjs';
+
+const D = p => new URL(`../data/${p}`, import.meta.url);
+const read = async (p, fb) => { try { return JSON.parse(await readFile(D(p), 'utf8')); } catch { return fb; } };
+const write = (p, v) => writeFile(D(p), JSON.stringify(v, null, 1) + '\n');
+const now = new Date();
+
+const feed = await read('feed.json', { items: [], codes: [], upcoming: [] });
+const offline = await read('offline.json', { prices: [], news: [], suggestions: [] });
+const prefs = await read('prefs.json', { wishlist: [], newsGames: [] });
+const health = await read('health.json', { games: {} });
+const state = await read('state.json', { hoyolabSeen: {}, steamIds: {} });
+
+const SOURCES = {
+  gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)]],
+  zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)]],
+  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })]]
+};
+
+const itemRes = {}, codeRes = {}, articles = [];
+for (const [game, list] of Object.entries(SOURCES)) {
+  const ok = [], bad = [], notes = [];
+  let items = [], codes = null;
+  for (const [name, fn] of list) {
+    try {
+      const r = await fn(game);
+      ok.push(name);
+      if (r.items) items.push(...r.items);
+      if (r.codes) codes = r.codes;
+      if (r.articles) articles.push(...r.articles);
+      if (r.seenIds) state.hoyolabSeen[game] = r.seenIds.slice(-300);
+      notes.push(`${name}: ${r.note}`);
+      log('OK  ', game, name, r.note);
+    } catch (e) {
+      bad.push(name);
+      notes.push(`${name} lỗi: ${e.message}`);
+      log('LỖI ', game, name, e.message);
+    }
+  }
+  // schedule data counts as fresh only when the main source worked
+  const mainOk = ok.includes(list[0][0]);
+  itemRes[game] = { ok: mainOk && items.length > 0, items };
+  if (codes) codeRes[game] = { ok: true, codes };
+  const prev = health.games[game] || {};
+  health.games[game] = {
+    source: list.map(([n]) => n).join(' + '),
+    status: !ok.length ? 'error' : bad.length ? 'warn' : 'ok',
+    lastOk: ok.length ? now.toISOString() : prev.lastOk || null,
+    lastRun: now.toISOString(),
+    note: bad.length ? `Không lấy được: ${bad.join(', ')}. Giữ dữ liệu cũ cho phần này.` : '',
+    detail: notes
+  };
+}
+// games without a crawler yet keep the migrated data, marked as such
+for (const g of ['ww', 'idv', 'tft']) health.games[g] = { ...(health.games[g] || {}), status: 'migrated', note: 'Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ' };
+
+let items = mergeItems(feed.items, itemRes, now);
+items = predictVersions(items, { gi: 42, zzz: 42 }, now);
+const codes = mergeCodes(feed.codes, codeRes, now);
+
+// Steam
+try {
+  const s = await crawlSteam(prefs, state.steamIds);
+  state.steamIds = s.ids;
+  if (s.prices.length) offline.prices = s.prices.map(p => ({ ...p, game: 'steam' }));
+  const keep = (offline.news || []).filter(n => !String(n.id || '').startsWith('steam-') && (now - new Date(n.date)) < 45 * 864e5);
+  offline.news = [...s.news, ...keep].sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 20);
+  offline.updatedAt = isoVN(now);
+  health.steam = { status: s.errors.length ? 'warn' : 'ok', lastRun: now.toISOString(), note: s.errors.join('; ') };
+  log('OK   steam', s.prices.length, 'giá,', s.news.length, 'tin', s.errors.length ? 'lỗi: ' + s.errors.join('; ') : '');
+} catch (e) { health.steam = { status: 'error', lastRun: now.toISOString(), note: e.message }; log('LỖI  steam', e.message); }
+
+// images: official art and Steam headers, stored once
+const imgs = await localizeImages([...items, ...(offline.prices || [])], { referer: { 'static.wikia.nocookie.net': 'https://genshin-impact.fandom.com/' } });
+const removed = await pruneImages([...items, ...(feed.upcoming || []), ...(offline.prices || [])]);
+log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
+
+feed.items = items.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));
+feed.codes = codes;
+feed.updatedAt = isoVN(now);
+health.updatedAt = now.toISOString();
+state.lastRun = now.toISOString();
+state.articles = articles.length;
+
+await write('feed.json', feed);
+await write('offline.json', offline);
+await write('health.json', health);
+await write('state.json', state);
+log(`xong: ${feed.items.length} mục lịch, ${feed.codes.length} code, ${articles.length} bài đã đọc`);
