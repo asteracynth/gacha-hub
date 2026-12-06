@@ -158,4 +158,9 @@ Mới trong v2:
   - Ảnh chính thức được tải một lần, nén WebP 720px vào `data/img/` (~1 MB).
   - Bỏ qua: Miliastra Wonderland, creator contest, kênh cố định, thông báo tổng "Limited-Time Channels" của ZZZ.
   - Còn thiếu (để bước 3 lo bằng AI): phần thưởng của nhiều event (nằm trong bảng/ảnh), banner ZZZ, tiêu đề tiếng Việt, event chỉ có ngày bắt đầu.
+- **Sửa sau góp ý 06/12:**
+  - Lịch: nhãn được đo độ rộng và nằm gọn trong thanh, dài quá thì có "…"; vạch hôm nay nằm sau thanh; dấu livestream nằm đè lên thanh phiên bản.
+  - Banner ZZZ đọc từ thông báo "Limited-Time Channels" (bản 3.4: Sunbringer, Robin, 2 kênh vũ khí chạy cả phiên bản). Danh sách banner chính thức thay mọi banner cũ trùng thời gian.
+  - Ảnh nhân vật sắp ra và ảnh banner không kèm art lấy từ wiki (có Referer).
+  - Art phiên bản lấy từ banner thông báo cập nhật hoặc ảnh bìa bài HoYoLAB của phiên bản đó, hiện ở đầu trang Game.
 - **Tiếp theo:** bước 3, eval Haiku/Sonnet trên bài thật, Astera chốt model.
