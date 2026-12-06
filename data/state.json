@@ -147,7 +147,7 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-06T15:53:25.976Z",
+ "lastRun": "2026-12-06T16:38:26.564Z",
  "articles": 61,
  "portraits": {
   "gi:Anastasya (Tsaritsa)": {
@@ -216,14 +216,14 @@
   },
   "ww:Frostburn, Azure Oath, Firstlight's Herald": null,
   "ww:Anna": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Anna_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120222310",
-   "file": "File:Anna Splash Art.png",
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
+   "file": "File:Anna Card.jpg",
    "page": "https://wutheringwaves.fandom.com/wiki/Anna",
    "referer": "https://wutheringwaves.fandom.com/"
   },
   "ww:Lucielle": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/a/a3/Lucielle_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120225022",
-   "file": "File:Lucielle Splash Art.png",
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118033501",
+   "file": "File:Lucielle Card.jpg",
    "page": "https://wutheringwaves.fandom.com/wiki/Lucielle",
    "referer": "https://wutheringwaves.fandom.com/"
   },
@@ -252,5 +252,5 @@
    "referer": "https://zenless-zone-zero.fandom.com/"
   }
  },
- "portraitsV": 2
+ "portraitsV": 3
 }
