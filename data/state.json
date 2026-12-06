@@ -147,84 +147,110 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-06T15:42:20.713Z",
+ "lastRun": "2026-12-06T15:51:33.443Z",
  "articles": 61,
  "portraits": {
   "gi:Anastasya (Tsaritsa)": {
-   "src": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest/scale-to-width-down/200?cb=20261106040227",
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
+   "file": "File:Anastasya Card.png",
    "page": "https://genshin-impact.fandom.com/wiki/Anastasya",
    "referer": "https://genshin-impact.fandom.com/"
   },
   "gi:Danica": {
-   "src": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest/scale-to-width-down/200?cb=20261107040144",
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest?cb=20261107040144",
+   "file": "File:Danica Card.png",
    "page": "https://genshin-impact.fandom.com/wiki/Danica",
    "referer": "https://genshin-impact.fandom.com/"
   },
   "gi:Nicole": {
-   "src": "https://static.wikia.nocookie.net/gensin-impact/images/1/11/Nicole_Card.png/revision/latest/scale-to-width-down/200?cb=20260413040349",
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Character_Nicole_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260520033047",
+   "file": "File:Character Nicole Full Wish.png",
    "page": "https://genshin-impact.fandom.com/wiki/Nicole",
    "referer": "https://genshin-impact.fandom.com/"
   },
   "gi:Varka": {
-   "src": "https://static.wikia.nocookie.net/gensin-impact/images/e/e5/Varka_Card.png/revision/latest/scale-to-width-down/200?cb=20260123040343",
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/3/3e/Character_Varka_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260923150148",
+   "file": "File:Character Varka Full Wish.png",
    "page": "https://genshin-impact.fandom.com/wiki/Varka",
    "referer": "https://genshin-impact.fandom.com/"
   },
-  "idv:Poet Laureate": {
-   "src": "https://static.wikia.nocookie.net/id5/images/2/2a/PoetLaureate.png/revision/latest?cb=20261203214608",
-   "page": "https://id5.fandom.com/wiki/Poet_Laureate",
-   "referer": "https://id5.fandom.com/"
+  "gi:Zibai": {
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/8/84/Character_Zibai_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260204054047",
+   "file": "File:Character Zibai Full Wish.png",
+   "page": "https://genshin-impact.fandom.com/wiki/Zibai",
+   "referer": "https://genshin-impact.fandom.com/"
   },
-  "idv:Chief Editor (survivor mới)": {
-   "src": "https://static.wikia.nocookie.net/id5/images/8/8c/ChiefEditor.png/revision/latest/scale-to-width-down/148?cb=20261202215109",
-   "page": "https://id5.fandom.com/wiki/Chief_Editor",
-   "referer": "https://id5.fandom.com/"
+  "gi:Linnea": {
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/1/15/Character_Linnea_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260408022449",
+   "file": "File:Character Linnea Full Wish.png",
+   "page": "https://genshin-impact.fandom.com/wiki/Linnea",
+   "referer": "https://genshin-impact.fandom.com/"
   },
+  "gi:Varesa": {
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/5/54/Character_Varesa_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20250327042849",
+   "file": "File:Character Varesa Full Wish.png",
+   "page": "https://genshin-impact.fandom.com/wiki/Varesa",
+   "referer": "https://genshin-impact.fandom.com/"
+  },
+  "pp:Ngôi Sao Tìm Mộng": null,
+  "pp:Miền Hoa Nở": null,
+  "pp:Đung Đưa Trời Mây": null,
+  "pp:Sao Nảy Mầm": null,
   "ww:Hiyuki": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/d/dc/Hiyuki_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260327233031",
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/7/72/Hiyuki_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260430155021",
+   "file": "File:Hiyuki Full Sprite.png",
    "page": "https://wutheringwaves.fandom.com/wiki/Hiyuki",
    "referer": "https://wutheringwaves.fandom.com/"
   },
   "ww:Yangyang: Xuanling": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/4/4d/Yangyang_Xuanling_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260625110024",
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/0/01/Yangyang_Xuanling_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260725151912",
+   "file": "File:Yangyang Xuanling Full Sprite.png",
    "page": "https://wutheringwaves.fandom.com/wiki/Yangyang%3A_Xuanling",
    "referer": "https://wutheringwaves.fandom.com/"
   },
   "ww:Suisui": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/8/83/Suisui_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260625110904",
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/8/84/Suisui_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260711114717",
+   "file": "File:Suisui Full Sprite.png",
    "page": "https://wutheringwaves.fandom.com/wiki/Suisui",
    "referer": "https://wutheringwaves.fandom.com/"
   },
   "ww:Frostburn, Azure Oath, Firstlight's Herald": null,
   "ww:Anna": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118032924",
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Anna_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120222310",
+   "file": "File:Anna Splash Art.png",
    "page": "https://wutheringwaves.fandom.com/wiki/Anna",
    "referer": "https://wutheringwaves.fandom.com/"
   },
   "ww:Lucielle": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118033501",
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/a/a3/Lucielle_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120225022",
+   "file": "File:Lucielle Splash Art.png",
    "page": "https://wutheringwaves.fandom.com/wiki/Lucielle",
    "referer": "https://wutheringwaves.fandom.com/"
   },
   "zzz:Sunbringer": {
-   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/eb/Agent_Sunbringer_Portrait.png/revision/latest/scale-to-width-down/480?cb=20261023040516",
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/5b/Agent_Sunbringer_%28Dracaene%29_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202062708",
+   "file": "File:Agent Sunbringer (Dracaene) Portrait.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Sunbringer",
    "referer": "https://zenless-zone-zero.fandom.com/"
   },
   "zzz:Dragonfire Mirage": {
    "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1a/W-Engine_Dragonfire_Mirage.png/revision/latest?cb=20261206023443",
+   "file": "File:W-Engine Dragonfire Mirage.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Dragonfire_Mirage",
    "referer": "https://zenless-zone-zero.fandom.com/"
   },
   "zzz:Robin": {
-   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/25/Agent_Robin_Portrait.png/revision/latest/scale-to-width-down/325?cb=20261202063719",
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/25/Agent_Robin_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063719",
+   "file": "File:Agent Robin Portrait.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Robin",
    "referer": "https://zenless-zone-zero.fandom.com/"
   },
   "zzz:Iridescent Starsong": {
    "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/44/W-Engine_Iridescent_Starsong_Icon.png/revision/latest?cb=20261202054223",
+   "file": "File:W-Engine Iridescent Starsong.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Iridescent_Starsong",
    "referer": "https://zenless-zone-zero.fandom.com/"
   }
- }
+ },
+ "portraitsV": 2
 }
