@@ -163,4 +163,7 @@ Mới trong v2:
   - Banner ZZZ đọc từ thông báo "Limited-Time Channels" (bản 3.4: Sunbringer, Robin, 2 kênh vũ khí chạy cả phiên bản). Danh sách banner chính thức thay mọi banner cũ trùng thời gian.
   - Ảnh nhân vật sắp ra và ảnh banner không kèm art lấy từ wiki (có Referer).
   - Art phiên bản lấy từ banner thông báo cập nhật hoặc ảnh bìa bài HoYoLAB của phiên bản đó, hiện ở đầu trang Game.
+- **Tên tiếng Việt chính thức (06/12):** gi/zzz lấy tên từ API thông báo `lang=vi` (cùng `ann_id` với bản tiếng Anh; cấu trúc vẫn đọc từ bản tiếng Anh). pp ghép bài tiếng Anh (lấy ngày) với bài tiếng Việt cùng giờ đăng (lấy tên). Tên tiếng Anh giữ trong `titleEn`.
+- **Lịch:** hàng ngày tháng dính ở đầu màn hình khi kéo xuống; tên thanh dài trượt theo khi kéo ngang.
+- **Token AI:** `CLAUDE_CODE_OAUTH_TOKEN` đã có và gọi được Haiku 5.5 trong Actions (workflow `check.yml`).
 - **Tiếp theo:** bước 3, eval Haiku/Sonnet trên bài thật, Astera chốt model.
