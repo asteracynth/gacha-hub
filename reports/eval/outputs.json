@@ -1,0 +1,1016 @@
+{
+ "gi-ann-21980|Haiku 5.5": {
+  "events": [
+   {
+    "title": "Event Wish \"Harmonious Abundance\" - Boosted Drop Rate for \"White Horse's Fleeting Spring\" Zibai (Geo)!",
+    "start": "2026/11/24 18:00",
+    "end": "2026/12/15 14:59",
+    "rewards": [],
+    "free": true
+   }
+  ],
+  "banners": [
+   {
+    "name": "Harmonious Abundance",
+    "featured": [
+     "Zibai"
+    ],
+    "fourStar": [
+     "Illuga",
+     "Aino",
+     "Ningguang"
+    ],
+    "start": "2026/11/24 18:00",
+    "end": "2026/12/15 14:59"
+   }
+  ],
+  "codes": []
+ },
+ "gi-ann-21980|Sonnet 5.5": {
+  "events": [],
+  "banners": [
+   {
+    "name": "Harmonious Abundance",
+    "featured": [
+     "Zibai"
+    ],
+    "fourStar": [
+     "Illuga",
+     "Aino",
+     "Ningguang"
+    ],
+    "start": "2026/11/24 18:00",
+    "end": "2026/12/15 14:59"
+   }
+  ],
+  "codes": []
+ },
+ "gi-ann-21168|Haiku 5.5": {
+  "events": [
+   {
+    "title": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
+    "start": "2026/11/11 10:00",
+    "end": "2026/12/15 03:59",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": null
+     },
+     {
+      "name": "Hero's Wit",
+      "qty": null
+     },
+     {
+      "name": "Teachings of Freedom",
+      "qty": null
+     },
+     {
+      "name": "Mora",
+      "qty": null
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "gi-ann-21168|Sonnet 5.5": {
+  "events": [
+   {
+    "title": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
+    "start": "2026/11/11 10:00",
+    "end": "2026/12/15 03:59",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 0
+     },
+     {
+      "name": "Mora",
+      "qty": 0
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "gi-ann-21979|Haiku 5.5": {
+  "events": [
+   {
+    "title": "Photography Challenge",
+    "start": "2026/11/27 10:00",
+    "end": "2026/12/07 03:59",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": null
+     },
+     {
+      "name": "Mora",
+      "qty": null
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "gi-ann-21979|Sonnet 5.5": {
+  "events": [
+   {
+    "title": "Frames of Fierce Splendor",
+    "start": "2026/11/27 10:00",
+    "end": "2026/12/07 03:59",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 0
+     },
+     {
+      "name": "Hero's Wit",
+      "qty": 0
+     },
+     {
+      "name": "Mora",
+      "qty": 0
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "zzz-ann-1361|Haiku 5.5": {
+  "events": [
+   {
+    "title": "Special Visitor",
+    "start": "After the Version 3.4 update",
+    "end": "2027/02/24 05:59 (UTC+8)",
+    "rewards": [
+     {
+      "name": "Robin",
+      "qty": 1
+     },
+     {
+      "name": "Yunkui Tales 2-piece Drive Disc set",
+      "qty": 1
+     },
+     {
+      "name": "Bunny in Wonderland 4-piece Drive Disc set",
+      "qty": 1
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "zzz-ann-1361|Sonnet 5.5": {
+  "events": [
+   {
+    "title": "Special Visitor",
+    "start": "After the Version 3.4 update",
+    "end": "2027/02/24 05:59 (UTC+8)",
+    "rewards": [
+     {
+      "name": "Robin",
+      "qty": 1
+     },
+     {
+      "name": "Yunkui Tales 2-piece Drive Disc set",
+      "qty": 1
+     },
+     {
+      "name": "Bunny in Wonderland 4-piece Drive Disc set",
+      "qty": 1
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "zzz-ann-267|Haiku 5.5": {
+  "events": [
+   {
+    "title": "Lost in a Theatrical Dream",
+    "start": "After the Version 3.4 update",
+    "end": "2027/01/12 03:59",
+    "rewards": [
+     {
+      "name": "Bangboo Pom-Pom",
+      "qty": null
+     },
+     {
+      "name": "Hamster Cage Pass",
+      "qty": null
+     },
+     {
+      "name": "The Hunt Begins",
+      "qty": null
+     },
+     {
+      "name": "Polychrome",
+      "qty": null
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "zzz-ann-267|Sonnet 5.5": {
+  "events": [
+   {
+    "title": "Lost in a Theatrical Dream",
+    "start": "After the Version 3.4 update",
+    "end": "2027/01/12 03:59",
+    "rewards": [
+     {
+      "name": "Bangboo Pom-Pom",
+      "qty": 0
+     },
+     {
+      "name": "Hamster Cage Pass",
+      "qty": 0
+     },
+     {
+      "name": "The Hunt Begins (title)",
+      "qty": 0
+     },
+     {
+      "name": "Polychrome",
+      "qty": 0
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "gi-post-47665080|Haiku 5.5": {
+  "events": [
+   {
+    "title": "Winter Nears Its End",
+    "start": "12/16",
+    "end": "12/29",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "Strategic Planning: Insightful Inquiry",
+    "start": "01/08",
+    "end": "01/18",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 420
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "The Wind's Refrain, the Flower's Name",
+    "start": "12/31",
+    "end": "01/18",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 920
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "A Study in Divergence",
+    "start": "12/18",
+    "end": "12/28",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 420
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "New Year's Blessings From the Land of Snow",
+    "start": "12/28",
+    "end": "01/04",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "Overflowing Favor",
+    "start": "01/18",
+    "end": "01/25",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "Tsaritsa's Call to Arms",
+    "start": "12/16",
+    "end": "12/21",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 40
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Stygian Onslaught",
+    "start": "12/23",
+    "end": "01/26",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 450
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Sixth Cycle of \"To Temper Thyself and Journey Far\"",
+    "start": "11/02",
+    "end": "01/25",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "Spiral Abyss",
+    "start": null,
+    "end": null,
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "Imaginarium Theater",
+    "start": null,
+    "end": null,
+    "rewards": [],
+    "free": true
+   }
+  ],
+  "banners": [
+   {
+    "name": "Darkest Night Turns to Dawn",
+    "featured": [],
+    "fourStar": [],
+    "start": null,
+    "end": null
+   },
+   {
+    "name": "In the Pale Star's Service",
+    "featured": [],
+    "fourStar": [],
+    "start": null,
+    "end": null
+   }
+  ],
+  "codes": []
+ },
+ "gi-post-47665080|Sonnet 5.5": {
+  "events": [
+   {
+    "title": "Winter Nears Its End",
+    "start": "12/16",
+    "end": "12/29",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "A Study in Divergence",
+    "start": "12/18",
+    "end": "12/28",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 420
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Tsaritsa's Call to Arms",
+    "start": "12/16",
+    "end": "12/21",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 40
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Stygian Onslaught",
+    "start": "12/23",
+    "end": "01/26",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 450
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "The Wind's Refrain, the Flower's Name",
+    "start": "12/31",
+    "end": "01/18",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 920
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Strategic Planning: Insightful Inquiry",
+    "start": "01/08",
+    "end": "01/18",
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 420
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "New Year's Blessings From the Land of Snow",
+    "start": "12/28",
+    "end": "01/04",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "Overflowing Favor",
+    "start": "01/18",
+    "end": "01/25",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "Sixth Cycle of \"To Temper Thyself and Journey Far\"",
+    "start": "11/02",
+    "end": "01/25",
+    "rewards": [],
+    "free": true
+   }
+  ],
+  "banners": [
+   {
+    "name": "Darkest Night Turns to Dawn",
+    "featured": [],
+    "fourStar": [],
+    "start": "12/16",
+    "end": null
+   },
+   {
+    "name": "In the Pale Star's Service",
+    "featured": [],
+    "fourStar": [],
+    "start": "12/18",
+    "end": null
+   }
+  ],
+  "codes": []
+ },
+ "pp-post-47653349|Haiku 5.5": {
+  "events": [
+   {
+    "title": "A Letter to Planet Tenders",
+    "start": "After launch on 2026/12/04",
+    "end": "2027/01/03 05:59:59 (UTC+8)",
+    "rewards": [
+     {
+      "name": "Sproutling Outfit",
+      "qty": 1
+     },
+     {
+      "name": "Bazaar Jellies",
+      "qty": 100
+     },
+     {
+      "name": "Bestie Star-Light",
+      "qty": 1
+     },
+     {
+      "name": "Red Star Firework",
+      "qty": 2
+     },
+     {
+      "name": "Sweet Special",
+      "qty": 2
+     },
+     {
+      "name": "Blissful Floral & Fruit Tea",
+      "qty": 2
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "pp-post-47653349|Sonnet 5.5": {
+  "events": [
+   {
+    "title": "A Letter to Planet Tenders",
+    "start": "After launch on 2026/12/04",
+    "end": "2027/01/03 05:59:59 (UTC+8)",
+    "rewards": [
+     {
+      "name": "Sproutling Outfit",
+      "qty": 1
+     },
+     {
+      "name": "Bazaar Jellies",
+      "qty": 100
+     },
+     {
+      "name": "Bestie Star-Light",
+      "qty": 1
+     },
+     {
+      "name": "Red Star Firework",
+      "qty": 2
+     },
+     {
+      "name": "Sweet Special",
+      "qty": 2
+     },
+     {
+      "name": "Blissful Floral & Fruit Tea",
+      "qty": 2
+     }
+    ],
+    "free": true
+   }
+  ],
+  "banners": [],
+  "codes": []
+ },
+ "ww-article-5813|Haiku 5.5": {
+  "events": [
+   {
+    "title": "Dreamfield Odyssey",
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 03:59",
+    "rewards": [
+     {
+      "name": "Astrite",
+      "qty": 300
+     },
+     {
+      "name": "Beyond the Dreamfield (Title)",
+      "qty": 1
+     },
+     {
+      "name": "Premium Tuner",
+      "qty": 1
+     },
+     {
+      "name": "Premium Sealed Tube",
+      "qty": 1
+     },
+     {
+      "name": "Forgery Premium Supply - Lahai-Roi",
+      "qty": 1
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Whither the Wind",
+    "start": "2026-12-07 04:00",
+    "end": "2026-12-21 03:59",
+    "rewards": [
+     {
+      "name": "Astrite",
+      "qty": 300
+     },
+     {
+      "name": "Premium Tuner",
+      "qty": 1
+     },
+     {
+      "name": "Premium Sealed Tube",
+      "qty": 1
+     },
+     {
+      "name": "Modifier",
+      "qty": 1
+     },
+     {
+      "name": "Shell Credit",
+      "qty": 1
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Lollo Campaign: Groundwork",
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-17 03:59",
+    "rewards": [
+     {
+      "name": "Astrite",
+      "qty": 400
+     },
+     {
+      "name": "Lustrous Tide",
+      "qty": 5
+     },
+     {
+      "name": "Premium Tuner",
+      "qty": 1
+     },
+     {
+      "name": "Premium Enclosure Tank - Land of Xuanfang",
+      "qty": 1
+     },
+     {
+      "name": "Forgery Premium Supply - Lahai-Roi",
+      "qty": 1
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Chord Cleansing",
+    "start": "2026-12-14 04:00",
+    "end": "2026-12-21 03:59",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "[Jade Steed's Radiant Chest] Bundle",
+    "start": null,
+    "end": null,
+    "rewards": [
+     {
+      "name": "Radiant Tide",
+      "qty": 5
+     },
+     {
+      "name": "Astrite",
+      "qty": 400
+     }
+    ],
+    "free": false
+   },
+   {
+    "title": "[Shaftpost Yard's Radiant Chest] Bundle",
+    "start": null,
+    "end": null,
+    "rewards": [
+     {
+      "name": "Radiant Tide",
+      "qty": 15
+     },
+     {
+      "name": "Astrite",
+      "qty": 500
+     }
+    ],
+    "free": false
+   },
+   {
+    "title": "[Jade Steed's Forging Chest] Bundle",
+    "start": null,
+    "end": null,
+    "rewards": [
+     {
+      "name": "Forging Tide",
+      "qty": 5
+     },
+     {
+      "name": "Astrite",
+      "qty": 400
+     }
+    ],
+    "free": false
+   }
+  ],
+  "banners": [
+   {
+    "name": "Voices on Azure Feathers",
+    "featured": [
+     "Yangyang"
+    ],
+    "fourStar": [
+     "Danjin",
+     "Baizhi",
+     "Yuanwu"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Blessings From Dewy Winds",
+    "featured": [
+     "Suisui"
+    ],
+    "fourStar": [
+     "Danjin",
+     "Baizhi",
+     "Yuanwu"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Thousand Futures Mirrored in Snow",
+    "featured": [
+     "Hiyuki"
+    ],
+    "fourStar": [
+     "Danjin",
+     "Baizhi",
+     "Yuanwu"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Azure Oath",
+    "featured": [
+     "Azure Oath"
+    ],
+    "fourStar": [
+     "Commando of Conviction",
+     "Variation",
+     "Hollow Mirage"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Firstlight's Herald",
+    "featured": [
+     "Firstlight's Herald"
+    ],
+    "fourStar": [
+     "Commando of Conviction",
+     "Variation",
+     "Hollow Mirage"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Frostburn",
+    "featured": [
+     "Frostburn"
+    ],
+    "fourStar": [
+     "Commando of Conviction",
+     "Variation",
+     "Hollow Mirage"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   }
+  ],
+  "codes": []
+ },
+ "ww-article-5813|Sonnet 5.5": {
+  "events": [
+   {
+    "title": "Dreamfield Odyssey",
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 03:59",
+    "rewards": [
+     {
+      "name": "Astrite",
+      "qty": 300
+     },
+     {
+      "name": "Beyond the Dreamfield (Title)",
+      "qty": 1
+     },
+     {
+      "name": "Premium Tuner",
+      "qty": 1
+     },
+     {
+      "name": "Premium Sealed Tube",
+      "qty": 1
+     },
+     {
+      "name": "Forgery Premium Supply - Lahai-Roi",
+      "qty": 1
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Whither the Wind",
+    "start": "2026-12-07 04:00",
+    "end": "2026-12-21 03:59",
+    "rewards": [
+     {
+      "name": "Astrite",
+      "qty": 300
+     },
+     {
+      "name": "Premium Tuner",
+      "qty": 1
+     },
+     {
+      "name": "Premium Sealed Tube",
+      "qty": 1
+     },
+     {
+      "name": "Modifier",
+      "qty": 1
+     },
+     {
+      "name": "Shell Credit",
+      "qty": 1
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Lollo Campaign: Groundwork",
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-17 03:59",
+    "rewards": [
+     {
+      "name": "Astrite",
+      "qty": 400
+     },
+     {
+      "name": "Lustrous Tide",
+      "qty": 5
+     },
+     {
+      "name": "Premium Tuner",
+      "qty": 1
+     },
+     {
+      "name": "Premium Enclosure Tank - Land of Xuanfang",
+      "qty": 1
+     },
+     {
+      "name": "Forgery Premium Supply - Lahai-Roi",
+      "qty": 1
+     }
+    ],
+    "free": true
+   },
+   {
+    "title": "Chord Cleansing",
+    "start": "2026-12-14 04:00",
+    "end": "2026-12-21 03:59",
+    "rewards": [],
+    "free": true
+   },
+   {
+    "title": "[Jade Steed's Radiant Chest] Bundle",
+    "start": null,
+    "end": null,
+    "rewards": [
+     {
+      "name": "Radiant Tide",
+      "qty": 5
+     },
+     {
+      "name": "Astrite",
+      "qty": 400
+     }
+    ],
+    "free": false
+   },
+   {
+    "title": "[Shaftpost Yard's Radiant Chest] Bundle",
+    "start": null,
+    "end": null,
+    "rewards": [
+     {
+      "name": "Radiant Tide",
+      "qty": 15
+     },
+     {
+      "name": "Astrite",
+      "qty": 500
+     }
+    ],
+    "free": false
+   },
+   {
+    "title": "[Jade Steed's Forging Chest] Bundle",
+    "start": null,
+    "end": null,
+    "rewards": [
+     {
+      "name": "Forging Tide",
+      "qty": 5
+     },
+     {
+      "name": "Astrite",
+      "qty": 400
+     }
+    ],
+    "free": false
+   }
+  ],
+  "banners": [
+   {
+    "name": "Voices on Azure Feathers",
+    "featured": [
+     "Yangyang: Xuanling"
+    ],
+    "fourStar": [
+     "Danjin",
+     "Baizhi",
+     "Yuanwu"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Blessings From Dewy Winds",
+    "featured": [
+     "Suisui"
+    ],
+    "fourStar": [
+     "Danjin",
+     "Baizhi",
+     "Yuanwu"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Thousand Futures Mirrored in Snow",
+    "featured": [
+     "Hiyuki"
+    ],
+    "fourStar": [
+     "Danjin",
+     "Baizhi",
+     "Yuanwu"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Azure Oath",
+    "featured": [
+     "Azure Oath"
+    ],
+    "fourStar": [
+     "Commando of Conviction",
+     "Variation",
+     "Hollow Mirage"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Firstlight's Herald",
+    "featured": [
+     "Firstlight's Herald"
+    ],
+    "fourStar": [
+     "Commando of Conviction",
+     "Variation",
+     "Hollow Mirage"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   },
+   {
+    "name": "Frostburn",
+    "featured": [
+     "Frostburn"
+    ],
+    "fourStar": [
+     "Commando of Conviction",
+     "Variation",
+     "Hollow Mirage"
+    ],
+    "start": "2026-12-03 10:00",
+    "end": "2026-12-21 11:59"
+   }
+  ],
+  "codes": []
+ }
+}
