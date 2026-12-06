@@ -1,0 +1,44 @@
+{
+ "_note": "Đáp án viết tay từ chữ và ảnh của từng bài (reports/eval/articles). qty null: ảnh không ghi số lượng, chỉ chấm có nhận ra món quà. partial: chỉ liệt kê những món chắc chắn, không chấm lỗi 'bịa quà'.",
+ "gi-ann-21980": {
+  "events": [],
+  "banners": [{"name": "Harmonious Abundance", "featured": ["Zibai"], "fourStar": ["Illuga", "Aino", "Ningguang"], "start": "2026/11/24 18:00", "end": "2026/12/15 14:59"}]
+ },
+ "gi-ann-21168": {
+  "events": [{"title": "Stygian Onslaught", "start": "2026/11/11 10:00", "end": "2026/12/15 03:59", "partial": true, "rewards": [{"name": "Primogem", "qty": null}, {"name": "Mora", "qty": null}], "free": true}]
+ },
+ "gi-ann-21979": {
+  "events": [{"title": "Frames of Fierce Splendor", "start": "2026/11/27 10:00", "end": "2026/12/07 03:59", "partial": true, "rewards": [{"name": "Primogem", "qty": null}, {"name": "Mora", "qty": null}], "free": true}]
+ },
+ "zzz-ann-1361": {
+  "events": [{"title": "Special Visitor", "start": "After the Version 3.4 update", "end": "2027/02/24 05:59", "partial": true, "rewards": [{"name": "Robin", "qty": null}], "free": true}]
+ },
+ "zzz-ann-267": {
+  "events": [{"title": "Lost in a Theatrical Dream", "start": "After the Version 3.4 update", "end": "2027/01/12 03:59", "partial": true, "rewards": [{"name": "Pom-Pom", "qty": null}, {"name": "Polychrome", "qty": null}], "free": true}]
+ },
+ "gi-post-47665080": {
+  "events": [
+   {"title": "Winter Nears Its End", "start": "12/16", "end": "12/29", "partial": true, "rewards": [{"name": "Primogem", "qty": null}]},
+   {"title": "A Study in Divergence", "start": "12/18", "end": "12/28", "partial": true, "rewards": [{"name": "Primogem", "qty": 420}]},
+   {"title": "Tsaritsa's Call to Arms", "start": "12/16", "end": "12/21", "partial": true, "rewards": [{"name": "Primogem", "qty": 40}]},
+   {"title": "Stygian Onslaught", "start": "12/23", "end": "01/26", "partial": true, "rewards": [{"name": "Primogem", "qty": 450}]},
+   {"title": "The Wind's Refrain, the Flower's Name", "start": "12/31", "end": "01/18", "partial": true, "rewards": [{"name": "Primogem", "qty": 920}]},
+   {"title": "Strategic Planning: Insightful Inquiry", "start": "01/08", "end": "01/18", "partial": true, "rewards": [{"name": "Primogem", "qty": 420}]},
+   {"title": "New Year's Blessings From the Land of Snow", "start": "12/28", "end": "01/04"},
+   {"title": "Overflowing Favor", "start": "01/18", "end": "01/25"}
+  ],
+  "banners": [{"name": "Darkest Night Turns to Dawn"}, {"name": "In the Pale Star's Service"}]
+ },
+ "pp-post-47653349": {
+  "events": [{"title": "A Letter to Planet Tenders", "start": "2026/12/04", "end": "2027/01/03 05:59:59", "free": true, "rewards": [
+   {"name": "Sproutling Outfit", "qty": null}, {"name": "Bazaar Jellies", "qty": 100}, {"name": "Bestie Star-Light", "qty": null},
+   {"name": "Red Star Firework", "qty": 2}, {"name": "Sweet Special", "qty": 2}, {"name": "Blissful Floral & Fruit Tea", "qty": 2}]}]
+ },
+ "ww-article-5813": {
+  "events": [
+   {"title": "Dreamfield Odyssey", "start": "2026-12-03 10:00", "end": "2026-12-21 03:59", "partial": true, "rewards": [{"name": "Astrite", "qty": 300}, {"name": "Premium Tuner", "qty": null}], "free": true},
+   {"title": "Whither the Wind", "start": "2026-12-07 04:00", "end": "2026-12-21 03:59", "partial": true, "rewards": [{"name": "Astrite", "qty": 300}, {"name": "Shell Credit", "qty": null}], "free": true},
+   {"title": "Lollo Campaign: Groundwork", "start": "2026-12-03 10:00", "end": "2026-12-17 03:59"}
+  ]
+ }
+}

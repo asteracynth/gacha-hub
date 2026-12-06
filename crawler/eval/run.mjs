@@ -32,7 +32,14 @@ Rules:
 - Leave a list empty when the article has nothing of that kind.`;
 
 const norm = s => String(s ?? '').toLowerCase().normalize('NFD').replace(/[^a-z0-9/:.]+/g, '');
-const ndate = s => s == null ? null : norm(String(s).replace(/(\d{4})\/(\d{1,2})\/(\d{1,2})/, (m, y, mo, d) => `${y}/${mo.padStart(2, '0')}/${d.padStart(2, '0')}`).replace(/:00(?=$|\D)/, ''));
+// dates compared on month/day (+ time when given); 'after the version X.Y update' compared on the version
+const ndate = s => {
+  if (s == null) return null;
+  const t = String(s), v = t.match(/version (\d+\.\d+)/i);
+  if (/after/i.test(t) && v) return `after-${v[1]}`;
+  const m = t.match(/(?:(\d{4})[\/-])?(\d{1,2})[\/-](\d{1,2})(?:[ T](\d{1,2}):(\d{2}))?/);
+  return m ? `${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}${m[4] ? ` ${m[4].padStart(2, '0')}:${m[5]}` : ''}` : norm(t);
+};
 const sameTitle = (a, b) => { const x = norm(a), y = norm(b); return x && y && (x.includes(y.slice(0, 12)) || y.includes(x.slice(0, 12))); };
 
 function score(out, g) {
@@ -46,17 +53,17 @@ function score(out, g) {
     if ('end' in ge) add(`  kết thúc`, ndate(e.end) === ndate(ge.end), ge.end, e.end);
     for (const r of ge.rewards || []) {
       const hit = (e.rewards || []).find(x => sameTitle(x.name, r.name));
-      add(`  quà ${r.name} ×${r.qty}`, !!hit && Number(hit.qty) === Number(r.qty), r.qty, hit ? hit.qty : 'thiếu');
+      add(`  quà ${r.name}${r.qty != null ? ' ×' + r.qty : ''}`, !!hit && (r.qty == null || Number(hit.qty) === Number(r.qty)), r.qty ?? 'có', hit ? (hit.qty ?? 'có') : 'thiếu');
     }
     const extra = (e.rewards || []).filter(x => !(ge.rewards || []).some(r => sameTitle(x.name, r.name)));
-    if ((ge.rewards || []).length) add(`  không bịa quà`, extra.length === 0, 'không', extra.map(x => `${x.name}×${x.qty}`).join(', ') || 'không');
+    if ((ge.rewards || []).length && !ge.partial) add(`  không bịa quà`, extra.length === 0, 'không', extra.map(x => `${x.name}×${x.qty}`).join(', ') || 'không');
     if ('free' in ge) add(`  miễn phí`, e.free === ge.free, ge.free, e.free);
   }
   for (const gb of g.banners || []) {
-    const b = (out.banners || []).find(x => (x.featured || []).some(f => (gb.featured || []).some(y => sameTitle(f, y))) || sameTitle(x.name, gb.name));
+    const b = (out.banners || []).find(x => sameTitle(x.name, gb.name) || (x.featured || []).some(f => (gb.featured || []).some(y => sameTitle(f, y))));
     add(`banner "${gb.name}"`, !!b, 'có', b ? 'có' : 'thiếu');
     if (!b) continue;
-    add(`  nhân vật chính`, JSON.stringify((b.featured || []).map(norm).sort()) === JSON.stringify(gb.featured.map(norm).sort()), gb.featured.join(', '), (b.featured || []).join(', '));
+    if (gb.featured) add(`  nhân vật chính`, JSON.stringify((b.featured || []).map(norm).sort()) === JSON.stringify(gb.featured.map(norm).sort()), gb.featured.join(', '), (b.featured || []).join(', '));
     if (gb.fourStar) add(`  4★`, JSON.stringify((b.fourStar || []).map(norm).sort()) === JSON.stringify(gb.fourStar.map(norm).sort()), gb.fourStar.join(', '), (b.fourStar || []).join(', '));
     if ('start' in gb) add(`  bắt đầu`, ndate(b.start) === ndate(gb.start), gb.start, b.start);
     if ('end' in gb) add(`  kết thúc`, ndate(b.end) === ndate(gb.end), gb.end, b.end);

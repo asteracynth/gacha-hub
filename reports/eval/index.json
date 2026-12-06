@@ -1,14 +1,14 @@
 [
  {
   "id": "gi-ann-21980",
-  "source": "thông báo trong game",
+  "source": "th\u00f4ng b\u00e1o trong game",
   "title": "Event Wish \"Harmonious Abundance\" - Boosted Drop Rate for \"White Horse's Fleeting Spring\" Zibai (Geo)!",
   "chars": 1555,
   "images": []
  },
  {
   "id": "gi-ann-21168",
-  "source": "thông báo trong game",
+  "source": "th\u00f4ng b\u00e1o trong game",
   "title": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
   "chars": 2530,
   "images": [
@@ -17,7 +17,7 @@
  },
  {
   "id": "gi-ann-21979",
-  "source": "thông báo trong game",
+  "source": "th\u00f4ng b\u00e1o trong game",
   "title": "\"Frames of Fierce Splendor\" Event: Photography Challenge",
   "chars": 870,
   "images": [
@@ -26,7 +26,7 @@
  },
  {
   "id": "zzz-ann-1361",
-  "source": "thông báo trong game",
+  "source": "th\u00f4ng b\u00e1o trong game",
   "title": "\"Special Visitor\" Event Details",
   "chars": 642,
   "images": [
@@ -35,7 +35,7 @@
  },
  {
   "id": "zzz-ann-267",
-  "source": "thông báo trong game",
+  "source": "th\u00f4ng b\u00e1o trong game",
   "title": "\"Lost in a Theatrical Dream\" Event Details",
   "chars": 966,
   "images": [
@@ -66,8 +66,18 @@
   "title": "Upcoming Events in Wuthering Waves Version 3.8",
   "chars": 76,
   "images": [
-   "ww-article-5813-1.jpg",
-   "ww-article-5813-2.jpg"
+   "ww-article-5813-1-1.jpg",
+   "ww-article-5813-1-2.jpg",
+   "ww-article-5813-1-3.jpg",
+   "ww-article-5813-1-4.jpg",
+   "ww-article-5813-1-5.jpg",
+   "ww-article-5813-2-1.jpg",
+   "ww-article-5813-2-2.jpg",
+   "ww-article-5813-2-3.jpg",
+   "ww-article-5813-2-4.jpg",
+   "ww-article-5813-2-5.jpg",
+   "ww-article-5813-2-6.jpg",
+   "ww-article-5813-2-7.jpg"
   ]
  }
 ]
