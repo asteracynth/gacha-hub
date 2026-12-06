@@ -163,7 +163,7 @@ function viewCalendar() {
         else {
           const st = i.kind === 'banner' ? `background:${g.c};border-color:${g.c}` : i.kind === 'event' ? `background:var(--card);border-color:${g.c}` : i.kind === 'endgame' ? `background:repeating-linear-gradient(90deg,${g.t} 0 10px,var(--card) 10px 14px);border-color:${g.c};border-style:dotted` : `background:repeating-linear-gradient(135deg,${g.c} 0 5px,${g.t} 5px 10px);border-color:${g.c}`;
           const cls = i.kind === 'event' ? ' ev' : i.kind === 'patch' ? ' pt' : '';
-          el = `<button class="gbar${cls}" data-item="${id}" aria-label="${esc(lab)}" style="left:${a0}px;width:${w}px;${st}${pred}">${inside ? `<span class="gl">${esc(lab)}</span>` : ''}</button>`;
+          el = `<button class="gbar${cls}" data-item="${id}" data-x="${a0}" data-w="${w}" aria-label="${esc(lab)}" style="left:${a0}px;width:${w}px;${st}${pred}">${inside ? `<span class="gl">${esc(lab)}</span>` : ''}</button>`;
           if (i.kind === 'endgame') el += `<i class="dia" style="left:${b0-8}px;background:${g.c}"></i>`;
           if (!inside) el += `<button class="glab" data-item="${id}" style="left:${b0+6}px">${esc(lab)}</button>`;
         }
@@ -174,7 +174,7 @@ function viewCalendar() {
     return `<div class="gname" style="width:${W}px"><span><span class="dot" style="background:${g.c}"></span>${esc(g.n)}</span></div>${html || '<div class="lane small" style="padding-left:10px">Chưa có dữ liệu</div>'}`;
   }).join('');
   return `<div class="top"><h1>Lịch game</h1></div>${chips()}
-  <div class="gwrap" id="gw"><div class="gin" style="width:${W}px"><div class="thead">${head}</div><div class="gbody">${grid}<i class="nowl" style="left:${x(NOW)}px"></i>${rows}</div></div></div>
+  <div class="thwrap" aria-hidden="true"><div class="thead" id="th" style="width:${W}px">${head}</div></div><div class="gwrap" id="gw"><div class="gin" style="width:${W}px"><div class="gbody">${grid}<i class="nowl" style="left:${x(NOW)}px"></i>${rows}</div></div></div>
   <div class="legend"><span><i style="width:18px;height:12px;border-radius:4px;background:#9C88F0"></i>Banner</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px solid #9C88F0"></i>Sự kiện</span><span><i style="width:18px;height:12px;border-radius:4px;background:repeating-linear-gradient(135deg,#9C88F0 0 3px,#E2DCFA 3px 6px)"></i>Phiên bản</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 10-9 10-9-10z" fill="#9C88F0"/></svg>Endgame reset</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#9C88F0"/></svg>Livestream</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px dashed #9C88F0"></i>Dự kiến</span></div>`;
 }
 
@@ -251,7 +251,18 @@ function render() {
   if (!S.D) { app.innerHTML = S.err ? `<div class="top"><h1>Gacha Radar</h1></div><div class="empty">${esc(S.err)} Kiểm tra kết nối mạng rồi thử lại.</div><button class="btn ink" data-reload>Thử lại</button>` : app.innerHTML; return; }
   const gw = document.getElementById('gw'), sx = gw ? gw.scrollLeft : null;
   app.innerHTML = ({today:viewToday, calendar:viewCalendar, chars:viewChars, games:viewGames, offline:viewOffline})[v]() + status();
-  const ng = document.getElementById('gw'); if (ng) ng.scrollLeft = sx ?? 0;
+  const ng = document.getElementById('gw'), th = document.getElementById('th');
+  if (ng) {
+    const bars = [...ng.querySelectorAll('.gbar[data-x]')].filter(el => el.firstElementChild);
+    const sync = () => {
+      const sl = ng.scrollLeft;
+      if (th) th.style.transform = `translateX(${-sl}px)`;
+      // long bars: keep their name in view while scrolling sideways
+      for (const el of bars) { const gl = el.firstElementChild, shift = Math.max(0, Math.min(sl - +el.dataset.x, +el.dataset.w - gl.offsetWidth - 10)); gl.style.transform = shift ? `translateX(${shift}px)` : ''; }
+    };
+    ng.addEventListener('scroll', sync, {passive:true});
+    ng.scrollLeft = sx ?? 0; sync();
+  }
 }
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return; const ds = t.dataset;

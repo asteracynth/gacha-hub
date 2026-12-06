@@ -89,7 +89,8 @@ nav.tabs a[aria-current=page] span{display:inline}
 /* gantt */
 .gwrap{overflow-x:auto;margin:0 -16px;padding:0 16px 6px;-webkit-overflow-scrolling:touch}
 .gin{position:relative}
-.thead{position:relative;height:42px}
+.thwrap{position:sticky;top:0;z-index:6;overflow:hidden;margin:0 -16px;padding:calc(4px + env(safe-area-inset-top)) 16px 2px;background:var(--bg);box-shadow:0 6px 8px -8px rgba(30,27,58,.35)}
+.thead{position:relative;height:42px;will-change:transform}
 .tday{position:absolute;top:0;height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--mut);line-height:1.1}
 .tday b{font-size:14px;color:var(--ink)}
 .tday.today b{background:var(--pill);color:var(--pilltx);border-radius:10px;padding:0 6px}
@@ -101,7 +102,7 @@ nav.tabs a[aria-current=page] span{display:inline}
 .gname>span{position:sticky;left:0;display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px;padding:0 10px;background:var(--card);border-radius:10px;z-index:3}
 .lane{position:relative;height:32px}
 .gbar{position:absolute;top:4px;height:24px;border-radius:8px;border:2px solid;padding:0;z-index:1;display:flex;align-items:center;overflow:hidden;font-size:12px;font-weight:600;color:#1E1B3A;text-align:left}
-.gbar .gl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px;line-height:1.2}
+.gbar .gl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px;line-height:1.2;flex:none;max-width:100%}
 .gbar.ev{color:var(--ink)}
 .gbar.pt .gl{background:color-mix(in srgb,var(--card) 82%,transparent);border-radius:5px;margin-left:3px;padding:1px 6px}
 .dia{position:absolute;top:8px;width:16px;height:16px;transform:rotate(45deg);border:1.5px solid #1E1B3A;border-radius:3px;z-index:2;pointer-events:none}
