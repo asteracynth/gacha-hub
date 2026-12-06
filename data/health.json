@@ -1,41 +1,62 @@
 {
- "updatedAt": "2026-12-06T15:20:00+07:00",
+ "updatedAt": "2026-12-06T15:05:39.750Z",
  "games": {
   "gi": {
-   "source": "HoYoLAB",
-   "status": "migrated",
-   "lastOk": "2026-12-06T15:20:00+07:00",
-   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+   "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
+   "status": "ok",
+   "lastOk": "2026-12-06T15:05:39.750Z",
+   "lastRun": "2026-12-06T15:05:39.750Z",
+   "note": "",
+   "detail": [
+    "Thông báo trong game: 36 thông báo, 25 mục lịch",
+    "HoYoLAB: 45 bài, đọc mới 20",
+    "Wiki (code): 11 code còn hiệu lực trên wiki"
+   ]
   },
   "zzz": {
-   "source": "HoYoLAB",
-   "status": "migrated",
-   "lastOk": "2026-12-06T15:20:00+07:00",
-   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+   "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
+   "status": "ok",
+   "lastOk": "2026-12-06T15:05:39.750Z",
+   "lastRun": "2026-12-06T15:05:39.750Z",
+   "note": "",
+   "detail": [
+    "Thông báo trong game: 19 thông báo, 10 mục lịch",
+    "HoYoLAB: 45 bài, đọc mới 20",
+    "Wiki (code): 0 code còn hiệu lực trên wiki"
+   ]
   },
   "pp": {
    "source": "HoYoLAB",
-   "status": "migrated",
-   "lastOk": "2026-12-06T15:20:00+07:00",
-   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+   "status": "ok",
+   "lastOk": "2026-12-06T15:05:39.750Z",
+   "lastRun": "2026-12-06T15:05:39.750Z",
+   "note": "",
+   "detail": [
+    "HoYoLAB: 45 bài, đọc mới 20"
+   ]
   },
   "ww": {
    "source": "Kuro Games",
    "status": "migrated",
    "lastOk": "2026-12-06T15:20:00+07:00",
-   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+   "note": "Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ"
   },
   "idv": {
    "source": "idv.163.com",
    "status": "migrated",
    "lastOk": "2026-12-06T15:20:00+07:00",
-   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+   "note": "Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ"
   },
   "tft": {
    "source": "Riot Games",
    "status": "migrated",
    "lastOk": "2026-12-06T15:20:00+07:00",
-   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+   "note": "Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ"
   }
+ },
+ "steam": {
+  "status": "ok",
+  "lastRun": "2026-12-06T15:05:39.750Z",
+  "note": ""
  }
 }

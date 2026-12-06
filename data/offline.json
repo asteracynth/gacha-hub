@@ -1,6 +1,61 @@
 {
  "news": [
   {
+   "id": "steam-1851095567578632",
+   "game": "inZOI",
+   "title": "Back to Work",
+   "summary": "Hello, everyone.This is Kjun.I've read through all the feedback you've shared over the past week since the Spotlight update. Thank you for both your warm encouragement and your honest criticism.DevKit and City CreationMany of you expressed ",
+   "date": "2026-12-04",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578632",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
+   "id": "steam-1851095567576566",
+   "game": "inZOI",
+   "title": "[v0.12.1] Hotfix Patch Notice",
+   "summary": "Hello, Creators.We would like to inform you that a hotfix patch has been applied. Please check the information below for more details. ◆ Hotfix Details◽️ Patch Date: December 4, 2026 ◽️ Build Version: Windows PC Steam: 20261203.17797.WMac S",
+   "date": "2026-12-04",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576566",
+   "source": "Steam",
+   "tag": "update",
+   "big": false
+  },
+  {
+   "id": "steam-1851095567572469",
+   "game": "inZOI",
+   "title": "Notice Regarding Mac Mod Download and Application Issue",
+   "summary": "\\ The Mac mod download and application issue has been resolved. We apologize for any inconvenience this may have caused.Hello, Creators. This is the inZOI Team. We have identified an issue in the Mac environment (Mac App Store and Steam) wh",
+   "date": "2026-12-03",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572469",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
+   "id": "steam-1851095567569122",
+   "game": "Graveyard Keeper 2",
+   "title": "Update 1.013.4 is live",
+   "summary": "Greetings, Keepers! Update 1.013.4 for Graveyard Keeper 2 is now live. There are a couple of exciting additions to this update, so let's take a closer look, shall we?Recipe Pinning 🍳Yes, that's right: you can now pin recipes! All currently",
+   "date": "2026-12-02",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569122",
+   "source": "Steam",
+   "tag": "update",
+   "big": true
+  },
+  {
+   "id": "steam-1851095567568482",
+   "game": "inZOI",
+   "title": "Meet THE SQUAD feat. IVE in inZOI!",
+   "summary": "Hello, Creators! You can now experience THE SQUAD feat. IVE, presented by PUBG: BATTLEGROUNDS & PUBG MOBILE, in inZOI! ✨ From idol trainee auditions and weekly evaluations to award ceremonies, concert performances, and THE SQUAD outfits, di",
+   "date": "2026-12-02",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568482",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
    "big": true,
    "date": "2026-12-02",
    "game": "inZOI",
@@ -19,17 +74,64 @@
    "tag": "update",
    "title": "Bản vá v0.12.0: mạng xã hội Bubbly và danh tiếng",
    "url": "https://playinzoi.com/en/news/11409"
+  },
+  {
+   "id": "steam-1850460852989947",
+   "game": "Graveyard Keeper 2",
+   "title": "2026 Steam Awards nominations are open: Vote for us!",
+   "summary": "This year's Steam Awards has an award that fits Graveyard Keeper 2 perfectly: the 'This Is My Job Now Award'. As Keepers and Inquisitors, you've worked day and night to rebuild the town, and if you're running a little graveyard of your own,",
+   "date": "2026-11-27",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989947",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
+   "id": "steam-1849827110433709",
+   "game": "Stardew Valley",
+   "title": "Stardew Valley Merchandise Spotlight",
+   "summary": "Hi everyone, I hope you are all doing well. My team and I are hard at work on the 1.7 update, and I am also making good progress on Haunted Chocolatier. I think you will be very happy with the results, when they are both ready!In the meanti",
+   "date": "2026-11-20",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433709",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
+   "id": "steam-1849192144186801",
+   "game": "Graveyard Keeper 2",
+   "title": "Update 1.012",
+   "summary": "Update 1.012 is now out on Steam, keepers.Among the various bug fixes, QoL features and performance improvements, we’d like to highlight just a few that we think are pretty big and cool! PR Machine reworkPreviously, the PR Machine was a cho",
+   "date": "2026-11-13",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144186801",
+   "source": "Steam",
+   "tag": "update",
+   "big": true
+  },
+  {
+   "id": "steam-1847920302238123",
+   "game": "Graveyard Keeper 2",
+   "title": "Update 1.011 is live",
+   "summary": "This is not a drill, Keepers. WAKE UP! Update 1.011 is here, and we have some exciting changes to share...starting with one of our highest-requested additions. Ready? Moveable Work Stations ⚒️Your eyes do not decieve you. You asked, and we ",
+   "date": "2026-10-30",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302238123",
+   "source": "Steam",
+   "tag": "update",
+   "big": true
   }
  ],
  "prices": [
   {
-   "currency": "USD",
-   "discount": 0,
    "name": "inZOI",
+   "appid": 2456740,
+   "currency": "VND",
+   "price": "790.000₫",
    "original": "",
-   "price": "$39.99",
-   "saleEnd": "",
-   "url": "https://store.steampowered.com/app/2456740"
+   "discount": 0,
+   "url": "https://store.steampowered.com/app/2456740",
+   "img": "img/steam/85a017812d8cd3.webp",
+   "game": "steam",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/89acee5c3d965af802002617d6c130e5e03bd240/header.jpg?t=1796200258"
   }
  ],
  "suggestions": [
@@ -52,5 +154,5 @@
    "why": "Nông trại cozy mang màu sắc dân gian huyền bí."
   }
  ],
- "updatedAt": "2026-12-06T15:20:00+07:00"
+ "updatedAt": "2026-12-06T22:05:00+07:00"
 }
