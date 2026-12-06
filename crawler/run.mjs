@@ -84,7 +84,8 @@ for (const p of items.filter(i => i.kind === 'patch' && !i.img && !i.imgSrc)) {
 // character portraits from the wikis for upcoming characters
 let portraits = 0;
 for (const u of feed.upcoming || []) {
-  if (u.imgSrc && u.portraitV === PORTRAIT_VERSION) continue;
+  // drip-marketing cards are replaced by splash art once the wiki has it
+  if (u.imgSrc && u.portraitV === PORTRAIT_VERSION && !/Card/i.test(u.imgFile || '')) continue;
   u.portraitV = PORTRAIT_VERSION;
   try { const f = await findPortrait(u.game, u.name); if (f) { u.imgSrc = f.src; u.referer = f.referer; u.wiki = f.page; u.imgFile = f.file; portraits++; log('ảnh', u.name, '→', f.file || 'ảnh chính của trang'); } }
   catch (e) { log('ảnh nhân vật lỗi', u.name, e.message); }
@@ -97,12 +98,12 @@ for (const b of items.filter(i => i.kind === 'banner')) {
   if (!name) continue;
   const key = `${b.game}:${name}`;
   try {
-    if (!(key in state.portraits)) state.portraits[key] = await findPortrait(b.game, name);
+    if (!(key in state.portraits) || /Card/i.test(state.portraits[key]?.file || '')) state.portraits[key] = await findPortrait(b.game, name);
     const f = state.portraits[key];
     if (!f) continue;
     const rec = { game: b.game, imgSrc: f.src, referer: f.referer, imgW: 640 };
     portraitRecs.push([b, rec]);
-    if (!b.img && !b.imgSrc) { b.imgSrc = f.src; b.referer = f.referer; }
+    if ((!b.img && !b.imgSrc) || /nocookie/.test(b.imgSrc || '')) { b.imgSrc = f.src; b.referer = f.referer; }
   } catch (e) { log('ảnh banner lỗi', name, e.message); }
 }
 log('ảnh nhân vật tìm thấy', portraits);
