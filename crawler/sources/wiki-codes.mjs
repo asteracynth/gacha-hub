@@ -25,5 +25,9 @@ export async function crawlWikiCodes(game) {
       codes.push({ game, code: c.toUpperCase(), reward: rw, expires: exp, expiresNote: exp ? 'Hạn theo wiki (giờ UTC)' : 'Chưa rõ hạn', found: found || null, src: 'wiki', url: `https://${host}/wiki/${page}` });
     }
   }
+  if (!codes.length) {
+    const at = wt.search(/code/i);
+    console.log(`[wiki ${game}] không đọc được dòng code nào. Mẫu trang:\n` + wt.slice(Math.max(0, at - 200), at + 1500));
+  }
   return { codes, note: `${codes.length} code còn hiệu lực trên wiki` };
 }

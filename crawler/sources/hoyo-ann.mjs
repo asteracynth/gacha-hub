@@ -59,7 +59,9 @@ export async function crawlAnn(game) {
   const afterUpdate = ver => patch && (!ver || ver === patch.ver) ? new Date(+patch.start + cfg.maint * 36e5) : null;
 
   for (const a of anns) {
-    const title = clean(a.title), html = body[a.ann_id]?.content || '', text = htmlToText(html);
+    const html = body[a.ann_id]?.content || '', text = htmlToText(html);
+    const title = clean(a.title) || clean(a.subtitle) || clean(body[a.ann_id]?.title) || (text.split('\n')[0] || '').slice(0, 120);
+    if (!title) continue;
     articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, img: a.banner || '' });
     if (/Update (Details|Announcement)/i.test(title) || SKIP.test(title)) continue;
     const listEnd = parseServer(a.end_time);
