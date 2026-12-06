@@ -1,0 +1,38 @@
+name: Kiểm tra nguồn dữ liệu (bước 0b)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ccr-deae9afa-v1b5nh]
+    paths: ['crawler/spike/**', '.github/workflows/source-spike.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Cài Playwright (Chromium) cho trang dựng bằng JS
+        run: |
+          npm i --no-save --no-package-lock playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Thử từng nguồn
+        run: node crawler/spike/probe.mjs
+      - name: Tóm tắt
+        if: always()
+        run: test -f reports/source-spike/report.md && cat reports/source-spike/report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Lưu báo cáo vào nhánh
+        if: always()
+        run: |
+          test -d reports/source-spike || exit 0
+          git config user.name "gacha-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/source-spike
+          git commit -m "Source spike report [skip ci]" || exit 0
+          git push origin HEAD:${GITHUB_REF_NAME}
