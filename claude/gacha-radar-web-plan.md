@@ -48,7 +48,6 @@ asteracynth/gacha-hub (public)
 ├─ data/
 │   ├─ feed.json  upcoming.json  offline.json  health.json  state.json
 │   ├─ prefs.json       starred, wishlist, newsGames (giai đoạn đầu sửa thẳng file)
-│   ├─ manual.json      thêm hoặc sửa tay, luôn được ưu tiên hơn crawler
 │   ├─ rules/recurring.json   chu kỳ endgame, điểm danh, boss tuần của từng game
 │   └─ img/             ảnh đã tối ưu
 └─ web/                 PWA tĩnh (HTML/CSS/JS thuần, không cần bước build), service worker cache offline
@@ -130,6 +129,7 @@ Mới trong v2:
 
 - Astera duyệt plan v2 và bản xem trước giao diện (`design/preview-v2/`). 5 tab ở thanh dưới là ổn.
 - Kế hoạch tích lượt: app tự tính từ nhiệm vụ hằng ngày, quà event miễn phí chưa nhận và endgame (thưởng tối đa mỗi chu kỳ). Có công tắc thẻ tháng và battle pass cho từng game. Số liệu thu nhập lưu trong `data/rules/income.json` và xác minh ở bước 0.
+- Không có bước nhập tay: mọi dữ liệu phải tự động từ nguồn. Không dùng `manual.json`. Nguồn nào thiếu thì báo trong trạng thái dữ liệu của game, không yêu cầu Astera bổ sung.
 - Văn phong: trung tính, không xưng hô ("Nhân vật đang chờ", không dùng "chị").
 - Lịch Gantt luôn hiển thị 2 tháng (3 ngày trước hôm nay + 60 ngày tới), cuộn ngang, không có nút chọn khoảng thời gian.
 
@@ -142,4 +142,12 @@ Mới trong v2:
   - `scripts/check-data.mjs` kiểm tra dữ liệu trước mỗi lần deploy.
   - `pages.yml` tự deploy lên GitHub Pages.
   - Trạng thái riêng của máy (đã nhận, đã nhập code, điểm danh, sao, lượt quay, thẻ tháng/battle pass) lưu trong localStorage.
-- **Tiếp theo:** bước 0b, workflow kiểm tra nguồn trên Actions. Sau đó là bước 2, crawler HoYoLAB.
+- **Bước 0b xong (06/12/2026):** 31/35 nguồn truy cập được, báo cáo ở `reports/source-spike/report.md`. Nguồn đã chốt:
+  - gi, zzz: API thông báo trong game (có giờ bắt đầu/kết thúc, ảnh banner; giờ theo server UTC+8) + bài HoYoLAB.
+  - pp: bài HoYoLAB (ngày event nằm trong nội dung, cần AI ở bước 3).
+  - ww: JSON chính thức của Kuro (nội dung đầy đủ, chưa thấy trường ảnh).
+  - tft: trang tin game-updates của Riot (trang patch schedule cũ đã 404).
+  - idv: wiki Identity V; thử thêm trang chính thức ở bước 5. Không nhập tay.
+  - Nhân vật sắp ra: wiki (tầng 2), tải ảnh kèm Referer. hakush.in không kết nối được, Reddit chặn Actions.
+  - Steam: appdetails `cc=vn` trả giá VND.
+- **Tiếp theo:** bước 2, crawler gi, zzz, pp và Steam, 1 lần/ngày, tải ảnh, chưa dùng AI.

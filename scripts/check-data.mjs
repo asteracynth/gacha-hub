@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 const GAMES = ['gi', 'zzz', 'ww', 'idv', 'pp', 'tft'];
 const KINDS = ['patch', 'banner', 'event', 'endgame', 'livestream'];
 const STATUS = ['official', 'beta', 'leak'];
-const SRC = ['official', 'wiki', 'community', 'manual', 'sample'];
+const SRC = ['official', 'wiki', 'community', 'sample'];
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(\.\d+)?([+-]\d{2}:\d{2}|Z)$/;
 
 const errors = [];

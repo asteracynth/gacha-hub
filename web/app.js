@@ -11,7 +11,7 @@ const G = {
 };
 const BT = {character:'Nhân vật', weapon:'Vũ khí', chronicled:'Chronicled', outfit:'Trang phục', furniture:'Nội thất', costume:'Trang phục', essence:'Essence', bangboo:'Bangboo'};
 const STATUS = {official:['Chính thức','st-official'], beta:['Có trong beta','st-beta'], leak:['Leak, chưa xác nhận','st-leak']};
-const SRC = {official:'nguồn chính thức', wiki:'wiki cộng đồng', community:'nguồn cộng đồng, chưa có bài chính thức', manual:'nhập tay', sample:'dữ liệu mẫu, chưa xác minh'};
+const SRC = {official:'nguồn chính thức', wiki:'wiki cộng đồng', community:'nguồn cộng đồng, chưa có bài chính thức', sample:'dữ liệu mẫu, chưa xác minh'};
 const TAGS = {update:['Bản cập nhật','#E2DCFA','#2E2370'], release:['Ra mắt','#FDE0D3','#7A2A08'], sale:['Giảm giá','#DDF2E4','#1F6B3E'], news:['Tin tức','#F4D5DE','#6B1530']};
 const WD = ['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'];
 const KIND = {patch:'phiên bản', banner:'banner', event:'sự kiện', endgame:'endgame', livestream:'livestream'};
