@@ -17,6 +17,16 @@ function rewardOf(text) {
   return uniq(hits).slice(0, 3).join(', ');
 }
 const clean = s => htmlToText(s).replace(/\s+/g, ' ').trim();
+// 'Sự Kiện "Khung Hình Uy Thế": Khiêu Chiến Chụp Ảnh' -> 'Khung Hình Uy Thế'; 'Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết: Kế Sách' -> part before ':'
+function shortTitleVi(t) {
+  const q = t.match(/Sự Kiện(?: Web)? ["“]([^"”]+)["”]/i) || t.match(/^Giới Thiệu (?:Sự Kiện )?["“]([^"”]+)["”]/i) || t.match(/^["“]([^"”]+)["”]/);
+  if (q) return q[1];
+  const segs = t.replace(/^Sự kiện\s+/i, '').split(/:\s|,\s/).map(x => x.replace(/[!.]+$/, '').trim()).filter(Boolean);
+  const vi = x => /[à-ỹđ]/i.test(x);
+  // 'Encounter: Interlude…: Cập Nhật Thiên Âm Nhã Tập' -> the Vietnamese part
+  if (!vi(segs[0]) && segs.some(vi)) return segs.filter(vi).pop().replace(/^Cập Nhật\s+/i, '');
+  return segs[0] || t;
+}
 // '"Frames of Fierce Splendor" Event: Photography Challenge' -> 'Frames of Fierce Splendor'
 function shortTitle(t) {
   const q = t.match(/^[“"]([^”"]+)[”"]/) || t.match(/^The [“"]([^”"]+)[”"]/) || t.match(/^Participate in [“"]([^”"]+)[”"]/i) || t.match(/^Take Part in [“"]([^”"]+)[”"]/i);
@@ -41,6 +51,13 @@ function featuredZZZ(text) {
 export async function crawlAnn(game) {
   const cfg = API[game];
   const [list, content] = await Promise.all([http(`${cfg.base}getAnnList?${cfg.q}`), http(`${cfg.base}getAnnContent?${cfg.q}`)]);
+  // official Vietnamese text, same ann_id as English. Structure is parsed from English, names shown in Vietnamese.
+  const qvi = cfg.q.replace('lang=en', 'lang=vi');
+  const [viList, viContent] = await Promise.all([http(`${cfg.base}getAnnList?${qvi}`).catch(() => null), http(`${cfg.base}getAnnContent?${qvi}`).catch(() => null)]);
+  const VI = {};
+  for (const a of [...(viList?.data?.list || []).flatMap(g => g.list || []), ...(viList?.data?.pic_list || []).flatMap(p => (p.type_list || []).flatMap(t => t.list || []))]) VI[a.ann_id] = { title: clean(a.title) };
+  for (const c of [...(viContent?.data?.list || []), ...(viContent?.data?.pic_list || [])]) VI[c.ann_id] = { ...(VI[c.ann_id] || {}), text: htmlToText(c.content) };
+  const viTitle = id => VI[id]?.title || '';
   if (list.retcode !== 0 || content.retcode !== 0) throw new Error(`retcode ${list.retcode}/${content.retcode}`);
   const body = Object.fromEntries([...(content.data?.list || []), ...(content.data?.pic_list || [])].map(c => [c.ann_id, c]));
   const anns = [
@@ -63,7 +80,8 @@ export async function crawlAnn(game) {
     const start = startTxt ? parseServer(startTxt[1]) : new Date(+end - PATCH_DAYS * 864e5);
     if (startTxt && !endTxt) end = new Date(+start + PATCH_DAYS * 864e5);
     patch = { ver, start, end };
-    items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${name ? ` "${name}"` : ''}`, start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || body[a.ann_id]?.banner || '', version: ver });
+    const viName = (viTitle(a.ann_id).match(/["“]([^"”]+)["”]/) || [])[1];
+    items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${viName || name ? ` "${viName || name}"` : ''}`, titleEn: name || undefined, start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || body[a.ann_id]?.banner || '', version: ver });
   }
   // ZZZ: one notice lists every Signal Search channel of the version with a shared period
   const zzzChannels = (a, text, title) => {
@@ -71,12 +89,15 @@ export async function crawlAnn(game) {
     const end = r?.end || listTime(a.end_time), start = r?.start || afterUpdate(r?.afterVersion) || listTime(a.start_time);
     if (!start || !end || !(start < end)) return [];
     const out = [], parts = text.split(/"([^"]+)" Signal Search Details/);
+    // Vietnamese channel names appear in the same order in the Vietnamese notice
+    const viNames = [...(VI[a.ann_id]?.text || '').matchAll(/["“]([^"”]+)["”]\s*(?:-\s*)?Chi Tiết/g)].map(m => m[1]);
     for (let k = 1; k < parts.length; k += 2) {
       const name = parts[k], body = parts[k + 1] || '';
       const m = body.match(/S-Rank (Agent|W-Engine) ([A-Z][\w' .:-]+?) \(/);
       if (!m) continue;
       const agent = m[1] === 'Agent';
-      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || '' });
+      const vn = viNames.length === (parts.length - 1) / 2 ? viNames[(k - 1) / 2] : '';
+      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: vn || name, titleEn: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || '' });
     }
     return out;
   };
@@ -105,10 +126,14 @@ export async function crawlAnn(game) {
       const f = game === 'gi' ? featuredGI(text, title) : featuredZZZ(text);
       const name = (title.match(/"([^"]+)"/) || [])[1] || title;
       const bannerType = /Chronicled/i.test(title) ? 'chronicled' : /Epitome|W-Engine|weapon/i.test(title) && !f.featured.length ? 'weapon' : /Bangboo|Outstanding Partner/i.test(title) ? 'bangboo' : 'character';
-      items.push({ ...base, kind: 'banner', bannerType, title: name, featured: f.featured, fourStar: f.fourStar, weapon: f.weapon || undefined });
+      const vt = viTitle(a.ann_id), viBanner = (vt.match(/["“]([^"”]+)["”]/) || [])[1];
+      // 'UP Xác Suất Kiếm Đơn - Mảnh Trăng Ánh Sáng, Cung - Lời Thề Vàng Sương Giá!' -> weapon names in Vietnamese
+      const viWeapon = bannerType === 'weapon' ? (vt.split(/UP Xác Suất/i)[1] || '').split(',').map(x => x.split(' - ').pop().replace(/[!.]+$/, '').trim()).filter(Boolean).join(' & ') : '';
+      items.push({ ...base, kind: 'banner', bannerType, title: viBanner || name, titleEn: name, featured: f.featured, fourStar: f.fourStar, weapon: viWeapon || f.weapon || undefined });
     } else {
       const reward = rewardOf(text);
-      const ev = { ...base, kind: 'event', title: shortTitle(title), fullTitle: title, free: !!reward && !/purchase|bundle|top-up/i.test(title) };
+      const vt = viTitle(a.ann_id);
+      const ev = { ...base, kind: 'event', title: (vt && shortTitleVi(vt)) || shortTitle(title), fullTitle: vt || title, titleEn: shortTitle(title), free: !!reward && !/purchase|bundle|top-up/i.test(title) };
       if (reward) ev.reward = reward;
       items.push(ev);
     }
