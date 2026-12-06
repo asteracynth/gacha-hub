@@ -1,0 +1,541 @@
+[
+ {
+  "type": 1,
+  "id": "47694070",
+  "subject": "[New Tool] Starmigo Market: Your Go-To Tool for Comparing Crop Prices Across the Starsea!",
+  "created_at": "2026-12-06T02:05:33.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/06/ed7c5fa3b9b20f1e1e0a6ce548973897_3887539792234512347.jpg",
+  "images": [],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Compare prices, sell smarter, and earn more! \\n\\nStarmigo Market, Petit Planet's community tool, is now available!\\n🌟 Key Features:\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"Your Greenmarket at a Glance: Check which crops your Greenmarket is buying, along with real-time pri"
+ },
+ {
+  "type": 1,
+  "id": "47663555",
+  "subject": "Known Issues & Optimizations [December 6 Update Details]",
+  "created_at": "2026-12-04T12:40:55.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/2c3b3129875e271932c41fdf4862338e_6866915634086659163.jpg",
+  "images": [],
+  "text": "Dear Planet Tenders,\nWhile the journey to uncover the mysteries of the Starsea continues, we'll keep working hard on improvements, listening to your feedback, and promptly addressing known issues to bring you a better life among the stars!\n\n▌Fixes & Optimizations\n[December 6 Update Details]\n- Fixed an issue where the filtering feature on MiniCorner did not work properly.\n- Adjusted, improved, and corrected in-game text in some languages. These changes do not affect gameplay or system functionality.\n- Optimized tracking for certain Memo tasks that did not work properly under certain circumstances.\n- Fixed an issue where the load values of some furniture were displayed incorrectly.\n- Fixed an issue where Planet Tenders could not enter their homes under certain circumstances.\n- Fixed an issue where the Orchard Islet puzzle could not be completed under certain circumstances.\n- Fixed an issue where text was displayed incorrectly in certain scenes.\n- Fixed an issue where the Fence Islet puzzle could not be completed under certain circumstances.\n- Fixed an issue where some Memo tasks could not be completed under certain circumstances.\n- Improved the description and related guidance for the \"Neighbor Relations\" task in Life Memo.\n- Fixed an issue where the weather system malfunctioned under certain circumstances.\n\n[December 5 Update Details]\n- Fixed an issue where certain areas of the Omni-Gallery were displayed incorrectly under certain circumstances.\n- Fixed an issue where price change icons and crop price text in the Today's Greenmarket > Purchase interface were displayed incorrectly under certain circumstances.\n- Fixed an issue where text for crops from previous harvests in the Today's Greenmarket > Sell Crops interface was displayed incorrectly under certain circumstances.\n- Fixed an issue where the search function in the Omnidex did not work properly under certain circumstances.\n- Fixed an issue where players were unable to participate in Aleo's \"Pitch & Profit\" under certain circumstances.\n- Fixed an issue where certain Neighbors behaved abnormally during conversations under certain circumstances.\n- Fixed an issue where certain Memo tasks could not progress properly under certain circumstances.\n- Fixed an issue where Planet Tenders could not take photos under certain circumstances.\n- Adjusted, improved, and corrected in-game text in some languages. These changes do not affect gameplay or system functionality.\n- Fixed an issue where Neighbor storylines could not be completed normally under certain circumstances.\n- Fixed an issue where Planet Tenders could not move under certain circumstances.\n- Fixed an issue where the Memo failed to display the limited-time reminder on a Planet Tender's birthday.\n- Fixed an issue where some furniture displayed incorrectly under certain circumstances.\n- Fixed an issue where Planet Tenders could not take photos under certain circumstances.\n- Optimized the time limit rules for birthday cake-related items.\n\n[December 4 Update Details]\n- Fixed an issue where Planet Tenders could not fish properly under certain circumstances.\n-Fixed an issue where some Planet Tenders were unable to change their nicknames.\n-Fixed an issue where some Planet Tenders were unable to enable certain features.",
+  "structured": "[{\"insert\":\"Dear Planet Tenders,\\nWhile the journey to uncover the mysteries of the Starsea continues, we'll keep working hard on improvements, listening to your feedback, and promptly addressing known issues to bring you a better life among the stars!\\n\\n▌Fixes \\u0026 Optimizations\\n[December 6 Upd"
+ },
+ {
+  "type": 1,
+  "id": "47658310",
+  "subject": "Notice Regarding Temporary Inaccessibility of Our Official English Instagram Account",
+  "created_at": "2026-12-04T07:28:14.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/bdc928db2e64001b7cc2bf96b4a18893_7619723270670891339.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/bdc928db2e64001b7cc2bf96b4a18893_7619723270670891339.jpg"
+  ],
+  "text": "Dear Planet Tenders,\n \nOur official English Instagram account is temporarily unavailable. We sincerely apologize for any inconvenience this may cause!\n \nWe are actively working with the platform to resolve the issue and restore normal access as quickly as possible. In the meantime, if you'd like to keep up with the latest Petit Planet news on Instagram, please visit our official Japanese account:\nhttps://www.instagram.com/petitplanet.jp/\n \nWe will share an update as soon as access is restored. Thank you for your understanding and support!",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/04/bdc928db2e64001b7cc2bf96b4a18893_7619723270670891339.jpg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"122827\"}},{\"insert\":\"Dear Planet Tenders,\\n \\nOur official English Instagram accoun"
+ },
+ {
+  "type": 1,
+  "id": "47653621",
+  "subject": "Starsea Hotline | Version 1.0 Feedback Thread",
+  "created_at": "2026-12-04T01:10:08.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/c4054be4be9214ea5d9a6a61761bf53e_2173472730316622331.jpeg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/8cfc6601dc9f21362967a58fa53de814_1599880269083892212.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Hello, Planet Tenders! Welcome to Petit Planet!\",\"attributes\":{\"color\":\"#181a23\"}},{\"insert\":\"\\n\"},{\"insert\":\"To better understand every Planet Tender's thoughts and suggestions and provide an even better gaming experience, we've created this special Starsea Hotline thread.\",\"attributes\""
+ },
+ {
+  "type": 1,
+  "id": "47653349",
+  "subject": "\"A Letter to Planet Tenders\" Event Details",
+  "created_at": "2026-12-04T00:30:26.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/60eece3903e7c55188e674dd2f22ea14_2588508548820208866.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/60eece3903e7c55188e674dd2f22ea14_6567705042880965624.jpg"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"⭐Event Period⭐\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"After launch on 2026/12/04 – 2027/01/03 05:59:59 (UTC+8)\\n\\n⭐Requirements⭐\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"Complete the \\\"Miracle Parade Station\\\" story memo to unlock the Event Center and partic"
+ },
+ {
+  "type": 1,
+  "id": "47653344",
+  "subject": "Petit Planet Community Guidelines",
+  "created_at": "2026-12-04T00:30:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/176575a914fbab3bf1cf74218fa27140_4961596869660908019.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/176575a914fbab3bf1cf74218fa27140_2371756372424948961.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Welcome to the Starsea, Planet Tenders!\\nEvery encounter is a gentle greeting between planets. We hope every Planet Tender can feel at home here, whether chatting, leaving messages, traveling together, or simply sharing moments from everyday life, while finding friendship and joy along t"
+ },
+ {
+  "type": 1,
+  "id": "47647182",
+  "subject": "Petit Planet Statement on Actions Against Unauthorized Leaks and Related Violations",
+  "created_at": "2026-12-03T12:00:02.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/e7ea2a0619c9c1f471f42bfbf37b7834_3498272710396116024.png",
+  "images": [],
+  "text": "Dear Planet Tenders,\nOn December 4, Petit Planet will officially open its doors to all Planet Tenders. Welcome to life in the Starsea!\n\nRecently, we discovered that certain individuals used technical means to illegally obtain unreleased content from Petit Planet and subsequently produced and distributed unauthorized private server videos on social media. These actions involve copyright infringement and the unlawful disclosure of confidential information, among other legal violations, and the fabricated information they contain has misled some Planet Tenders. We have initiated legal proceedings to thoroughly investigate these violations, secure relevant evidence, and take all necessary legal action against those responsible for the leaks and private server infringements.\n\nPreviously, an individual surnamed Dong (online alias \"LinXX\"), founder of the well-known leak group \"TC,\" illegally obtained unreleased content from Petit Planet through technical means over an extended period and distributed it in online groups for profit. Following a report filed by HoYoverse, the relevant authorities conducted an investigation and determined that Dong's actions constituted an infringement of the company's trade secrets. Dong was ordered to cease the unlawful activities, had his illegal gains confiscated, and was fined in accordance with the law. HoYoverse has long faced serious challenges in protecting its trade secrets. Certain individuals across different regions have infringed upon these secrets by means such as illegally obtaining and maliciously distributing leaked content. These activities have had an extremely detrimental impact on HoYoverse's normal business operations, the game's content ecosystem, and the user experience.\n\nHoYoverse has consistently intensified its legal measures against all forms of infringement to safeguard users' legitimate rights and interests, and the Petit Planet team is firmly committed to carrying this forward. Across all regions and platforms, we will firmly oppose and strictly combat any acts of infringement targeting Petit Planet, including unauthorized leaks, leaker activities, and the malicious fabrication or spread of false information. We sincerely call on all Planet Tenders to join us in rejecting unauthorized leaks and distribution, and in maintaining a fair gaming environment.\n\nWe look forward to meeting all Planet Tenders soon. As you enjoy life in the Starsea, let's work together to create and maintain a fair, healthy, and orderly gaming environment. For the latest news and updates about Petit Planet, please stay tuned to our official channels and announcements. Thank you once again for your understanding and support!\n\nThe Petit Planet Operations Team",
+  "structured": "[{\"insert\":\"Dear Planet Tenders,\\nOn December 4, Petit Planet will officially open its doors to all Planet Tenders. Welcome to life in the Starsea!\\n\\nRecently, we discovered that certain individuals used technical means to illegally obtain unreleased content from Petit Planet and subsequently produ"
+ },
+ {
+  "type": 1,
+  "id": "47645566",
+  "subject": "Limited-Time Starsea Call: The Astral Dreamseeker and Galactic Dreamseeker outfits are now available for a limited time!",
+  "created_at": "2026-12-03T09:10:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/8ddf65a2439d880f36af297212f01d4c_8747819346762798501.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/8ddf65a2439d880f36af297212f01d4c_3999926743657869024.jpg"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"As the river of stars wheels across the sky, close your eyes beneath the twinkling light. Open them again, and you will step into a starlit rendezvous where dreams take flight.\\nStardust cascades down, and drawn by the glow, the lantern-bearer reaches out, as if to scoop up a star to cal"
+ },
+ {
+  "type": 1,
+  "id": "47645561",
+  "subject": "Limited-Time Starsea Call: Floradise furniture set now available for a limited time!",
+  "created_at": "2026-12-03T09:09:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ecb3240203f452a62666611127a8d101_4909832799808337006.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ecb3240203f452a62666611127a8d101_3143958551026683648.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Legend has it that Oumuamua's colorful tail guides people to carefully nurture a planet from a little sprout until it's fully grown.\\nWhen each planet finally takes firm root in the boundless Starsea and finds a place to call home...\\nAll living beings rejoice on Anchor Day.\\n\\nNew arriv"
+ },
+ {
+  "type": 1,
+  "id": "47645549",
+  "subject": "Limited-Time Starsea Call: The Cloud Waltz and Unfallen Rain outfits are now available for a limited time!",
+  "created_at": "2026-12-03T09:08:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/44d99e13d150555e01d832b7d382df9a_8143995155969474628.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/44d99e13d150555e01d832b7d382df9a_366516418376410326.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Drip, drop, pitter-patter... An unfallen rain washes the world into crystal-clear hues. Rinsed clean by the shower, the sky stretches out its arms in a deep, clear blue. Let's set off! Come leave a trail of squishy footprints across the fluffy sea of clouds.\\n\\nNew arrivals are here for "
+ },
+ {
+  "type": 1,
+  "id": "47645542",
+  "subject": "Limited-Time Starsea Call: Sprouting Star furniture set now available for a limited time!",
+  "created_at": "2026-12-03T09:07:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/873b7bc4a1451a26d63e7fd327cf71b9_698557093909687765.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/873b7bc4a1451a26d63e7fd327cf71b9_230426247317217152.jpg"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Scooped from the Starsea, a tiny sprout begins to grow. As days drift by and the Starsea ebbs and flows, it breathes alongside the Planet Tenders, putting forth branches... until, at last, a true planet is born.\\n\\nNew arrivals are here for a limited time in Starsea Call! Head over to re"
+ },
+ {
+  "type": 1,
+  "id": "47645537",
+  "subject": "New Arrivals at the Curio Emporium",
+  "created_at": "2026-12-03T09:06:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/7b50f2e3674574132aaece8edaea566c_2316532367754620656.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/7b50f2e3674574132aaece8edaea566c_7906443130934662706.jpg"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Dear Planet Tenders,\\nWith the launch, the Curio Emporium is now stocked with brand-new goodies. Come take a look!\\n\\n(1) First Top-Up Bonus\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"Thank you for your support! Please accept this gift from the Starsea!\\nTop up any amount for"
+ },
+ {
+  "type": 1,
+  "id": "47645530",
+  "subject": "\"Seven Cups of Tea Beneath the Boughs\" Event Details",
+  "created_at": "2026-12-03T09:05:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/b3ca46b2dee496c1f41c8b7ae281159f_7602137143979853137.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/b3ca46b2dee496c1f41c8b7ae281159f_6763471805651923273.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"⭐Event Period⭐\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"Available after launch on December 4, 2026\\n\\n⭐Requirements⭐\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"Complete the \\\"Miracle Parade Station\\\" story memo to unlock the Event Center and participate in the e"
+ },
+ {
+  "type": 1,
+  "id": "47645520",
+  "subject": "\"Planet Growth Rewards\" Event Details",
+  "created_at": "2026-12-03T09:04:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/b046317dd7b0b88c414506ee2776a334_3774294292079720584.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/b046317dd7b0b88c414506ee2776a334_5365107875911340497.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"⭐Event Period⭐\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"Available after launch on December 4, 2026\\n\\n⭐Requirements⭐\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"Complete the \\\"Miracle Parade Station\\\" story memo to unlock the Event Center and participate in the e"
+ },
+ {
+  "type": 1,
+  "id": "47616781",
+  "subject": "Recommended Devices",
+  "created_at": "2026-12-01T01:10:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/c6ff04f46d373f2063688d447761eb5f_3929459229435704469.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/1aca8dc7b2b8cda3ac2201d01c1e1bbe_6581042910231681755.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/c84203e3ee9f2012d14d12e88dad16fd_2248853523905484861.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/3c9be22d1c0cd63892be0fa5b09aa192_8255620731732917294.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Recommended Devices\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/11/30/1aca8dc7b2b8cda3ac2201d01c1e1bbe_6581042910231681755.png\"},\"attributes\":{\"align\":\"img-center\",\"height\":1440,\"width\":1080,\"size\":\"858317\""
+ },
+ {
+  "type": 2,
+  "id": "47654979",
+  "subject": "Petit Planet Seasonal Creation Event | S1: Season of Snowfall Is Now Live!",
+  "created_at": "2026-12-04T04:01:11.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/1ee7314c5d60b881c8bd1efff0bca5ff_3304586882915535267.jpg"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Petit Planet Seasonal Creation Event | S1: Season of Snowfall Is Now Live!\\n\\nCreate a one-of-a-kind winter planet or fan art for the \\\"Themed Creation Challenge,\\\" or let your creativity run wild and share what you love about Petit Planet through the \\\"Creator Incentive Program\\\"!\\n\\nSu"
+ },
+ {
+  "type": 2,
+  "id": "47654556",
+  "subject": "[Prize Event] Planet Nurturing Journey, Begin! Join the Interactive Event to Win Lucasprouts!",
+  "created_at": "2026-12-04T03:13:29.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/020e8f2c66332387f6cf06a3faf3e54d_4307407113322051784.jpg",
+  "images": [],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Life in the Starsea begins with a planet of your very own.\\n\\nPlant a flower, tidy up a corner of your planet, then wander over to the Galactic Bazaar to see what's going on. Little by little, a planet that starts out a bit empty will fill with your footprints and your care each day, unt"
+ },
+ {
+  "type": 2,
+  "id": "47653562",
+  "subject": "[Prize Event] HoYoLAB Content Submission Event Is Here! Win a Share of 300,000 Lucasprouts!",
+  "created_at": "2026-12-04T01:00:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/b8aaa104d9541c898b0cb3187811744a_4398693839387320691.png",
+  "images": [],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"The Starsea Voyage has begun, and every planet has moments worth capturing.\\nIt could be inspiration for home design, a friendly guide for new Planet Tenders, or a piece of fan creation featuring your Neighbors.\\nThe HoYoLAB Content Submission Event is now live!\\nPlanet Tenders are welco"
+ },
+ {
+  "type": 2,
+  "id": "47617483",
+  "subject": "Reward Event: 3-Day Countdown to the Planet Nurturing Journey",
+  "created_at": "2026-12-01T03:00:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/a8bbc5a91e97d3ab5fdb46a53342fcbb_7003554643176027653.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/d9eb95cc9aa2316dd0c4dbaac1667bd0_8596611275848058274.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/9cf73a85d00038df0d84ab78e8e49bff_3553396788528206472.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Mimo's circled the departure date.\\nOnly 3 days left until the Planet Nurturing Journey officially begins on December 4!\\nWhat's the first thing you want to do on your first day on the planet?\\nWill you plant your first seed in the fields, decorate your home just the way you like, or cas"
+ },
+ {
+  "type": 2,
+  "id": "47307208",
+  "subject": "[Prize Event] Beep! A Star Note to Yourself Is Waiting to Be Sent!",
+  "created_at": "2026-11-04T02:00:14.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/03/e19fc2f085a67cce48c8cc07e62e3ee4_9004177911993143792.jpeg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/03/7e5df8a52ecb4e8f979bc3125282e11a_7395568537764713852.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/03/9cf73a85d00038df0d84ab78e8e49bff_4441226920082166427.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/03/d9eb95cc9aa2316dd0c4dbaac1667bd0_7356893523558905574.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"\\\"Dear me, if you're reading this...\\\"\\n\\nIt seems a special Star Note has arrived from across the Starsea?\\nThe fascinating creatures of the Omni-Gallery, cozy chats around the tables at the Galactic Bazaar, and maybe even a few clothing pieces on your Loomix Mart wishlist...\\nBefore yo"
+ },
+ {
+  "type": 2,
+  "id": "47275651",
+  "subject": "🎁 Pre-Launch Special Program Giveaway Coming Soon!",
+  "created_at": "2026-11-01T11:00:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/10/30/ceb0644ce4d3e52be43025060f1f795e_6155544134949100735.png",
+  "images": [],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"The Pre-Launch Special Program is almost here! Join the livestream conversation for a chance to win amazing prizes!\\n\\n▼ How to Participate\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":4}},{\"insert\":\"1. Follow Petit Planet's official X account. Post with #PTPLSpecialProgram to share what you'"
+ },
+ {
+  "type": 2,
+  "id": "47065884",
+  "subject": "Reward Event: Share Your Planet Memories",
+  "created_at": "2026-10-13T03:00:07.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/10/08/cd202b3573630c81b72bd19c53ee83d0_4453427692552691338.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/10/08/8386cff5e72a03a0f63c825e79417528_4514727279447070431.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/10/08/34c75ac312858c273a98e5b82a963bbf_7249895939928850243.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"During our time here in the Starsea, everyone has left their own unique footprints on their planet.\",\"attributes\":{\"color\":\"#111111\"}},{\"insert\":\"\\nSome lead back to the first beach you ever walked on, some to the lively Galactic Bazaar, and some to the people you met along the way.\\nThe"
+ },
+ {
+  "type": 2,
+  "id": "46758355",
+  "subject": "Prize Event: Share Your Planet Life Moments",
+  "created_at": "2026-09-20T03:00:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/09/16/2f8fc3b311d4e3ba5872b3eb1898e734_4047402735551482537.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/09/03/932c41d1f4a0d6ca53fdde47044ed71e_3027169848445925270.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/09/03/af634921e30ecaba6951663745691390_8882319840224285481.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Through the faint glow of the Starsea, a new life on the planet is finally beginning to shine.\\nThis time, Mimo wants to see the moments from your planet life that felt worth lingering over!\\n\\nCheck your album every now and then, and you might find you've already saved quite a few memor"
+ },
+ {
+  "type": 2,
+  "id": "46494511",
+  "subject": "Prize Event: Share Your Starsea Life Guide and Join the HoYoLAB Content Contributor Program!",
+  "created_at": "2026-08-29T03:00:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/08/27/a4d85cbd8df5b29ba5f3788e9012bbc6_875428463302209790.jpg",
+  "images": [],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"We believe every Planet Tender has their own everyday wisdom worth sharing.\\nWhether it's a clever way to save up, a home setup that's uniquely yours, or a thoughtful beginner's guide, every tip and insight you pick up along the way could become just the guidepost another Planet Tender n"
+ },
+ {
+  "type": 2,
+  "id": "46450622",
+  "subject": "Join the discussion on our latest trailer for a chance to win Final Beta Test access!",
+  "created_at": "2026-08-26T02:30:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/08/22/2cfadb00809c2b029684890c8d37ea3c_6777926000934012449.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/09/11/60c9956790001a50c196081788776f55_6153674881185767895.png"
+  ],
+  "text": "A single planet may shine with only the faintest light. But when countless sparks of warmth answer one another, they chart a path through the Starsea that brings us together.\n\nPetit Planet's brand-new trailer is here!\nPetit Planet Connection Trailer: Final Beta Test Sign-Ups Now Open | Launching Winter 2026\n\nAt this very moment, those little dreams of companionship, exploration, decorating your world, and everyday life are arriving with the starlight.\nDear Planet Tender, what kind of journey would you like to embark on this time?\nWill you make a planet your own, share laid-back days with your Neighbors, or set sail into the depths of the Starsea and see who you'll meet next?\n\nDuring the event, share your thoughts on the Connection Trailer in the comments below to participate.\nWe'll randomly select lucky participants from the comments to receive access to the Petit Planet: Final Beta Test.\nThe Starsea has lit the way for our next journey.\nThis time, we can't wait to meet you among the stars.\n\n[A Quick Tip Before You Set Off] 🌟 Make sure to pre-register for Petit Planet on the official website and complete the Final Beta Test sign-up survey. Otherwise, we may not be able to grant you test access even if you win!\n\n[Event Period]Event Period: Now – 2026/09/08 23:59 (UTC+8)\nWinner Announcement: By September 17, 2026 (The winner list will be updated in this event post. Please keep an eye on your notifications!)\n\n[Event Rewards]Final Beta Test Access ×110\n\nWinners List:\n\n[Notes]1. Please enable reward notifications in advance. Winners will be notified via system messages. If notifications are disabled and this affects reward delivery, the rewards will not be reissued.\nNotification settings: https://www.hoyolab.com/setting/notification\n2. Each player is eligible for one reward only. Replies to comments (threaded replies) and separate posts will not be considered valid entries.\n3. Test access will be granted to the HoYoverse Account used to participate in this event.\nParticipants must use the same HoYoverse Account to complete the Final Beta Test sign-up survey, or they will not be eligible to receive test access.\nEach HoYoverse Account may receive access to the Petit Planet Final Beta Test only once across all related test access events.\nWinners should check the official website and their email for further test information once the access check page becomes available.\n4. The following will be considered invalid participation:\na. Posts that violate our Community Rules, or involve plagiarism or unauthorized use of others' content.\nb. Posts unrelated to the event theme, containing any form of advertising or promotion, or involving malicious rumors or defamatory content about the game.",
+  "structured": "[{\"insert\":\"A single planet may shine with only the faintest light. But when countless sparks of warmth answer one another, they chart a path through the Starsea that brings us together.\\n\\n\"},{\"insert\":\"Petit Planet's brand-new trailer is here!\",\"attributes\":{\"bold\":true}},{\"insert\":\"\\n\",\"attribute"
+ },
+ {
+  "type": 2,
+  "id": "45086714",
+  "subject": "Share Your Planet Memories",
+  "created_at": "2026-05-19T02:00:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/05/19/11483f538c051f56be38ba7414bef3b6_5204036006712462807.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/05/19/8159f31fab623f6f17ac62ab291f6353_651367478148922617.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/05/19/21e380880e35d77fcf7985b62e320c39_3554784597258950637.jpg"
+  ],
+  "text": "The Stardrift Test has not yet reached its final stop, but memories from our own little planets already seem to be filling our packs to the brim.\n\nDo you remember the curiosity of first setting foot here? Since then, every departure and return, every meeting and moment captured, has turned those small, ordinary days in the Starsea into precious shining snapshots, simply because you were here.\n\nMimo invites everyone to join the \"Stardrift Memory Check-In\"! Share your unforgettable planet memories, and let's relive those heartwarming moments together.\n\n[Event Period]Now – 2026/05/25 00:00 (UTC+8)\n\n[How to Participate]During the event, post in the Petit Planet channel with the hashtag #Stardrift Test Check-In. Whether it's a photo with friends or Neighbors, or a heartwarming reflection from your journey, any memory from your own Stardrift adventures that you share counts as a valid entry and earns you the \"Oumuamua\" profile background.\n\n[Notes]1. Please enable reward notifications in advance. Winners will be notified via system messages. If notifications are disabled and this affects reward delivery, the rewards will not be reissued.Notification settings: \nhttps://www.hoyolab.com/setting/notification\n2. Each player is eligible for one reward only. Replies to comments (threaded replies) and separate posts will not be considered valid entries.\n3. The Oumuamua profile background will be distributed by July 1, 2026.\n4. The following will be considered invalid participation:\na. Posts that violate our Community Rules, or involve plagiarism or unauthorized use of others' content.\nb. Posts unrelated to the event theme, containing any form of advertising or promotion, or involving malicious rumors or defamatory content about the game.",
+  "structured": "[{\"insert\":\"The Stardrift Test has not yet reached its final stop, but memories from our own little planets already seem to be filling our packs to the brim.\\n\\nDo you remember the curiosity of first setting foot here? Since then, every departure and return, every meeting and moment captured, has tu"
+ },
+ {
+  "type": 2,
+  "id": "44731727",
+  "subject": "The Petit Planet: Stardrift Test is live! Come share your \"Stardrift\" diary!",
+  "created_at": "2026-04-21T01:10:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/04/20/c1ff197801ee93f2a81f03d0afaf705e_838811663033700853.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/04/20/8159f31fab623f6f17ac62ab291f6353_5940933838600555489.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/04/20/21e380880e35d77fcf7985b62e320c39_2408806611338739591.jpg"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Across the Starsea, we meet again. Welcome to your Stardrift Test journey!\\nWhether you're a returning friend or new to the Starsea, your little story has already begun.\\n\\nMaybe it's your first hello with a Neighbor,\\na cozy corner you made your own,\\nor a surprise encounter in the Baza"
+ },
+ {
+  "type": 2,
+  "id": "44455764",
+  "subject": "Stardrift Test: Join the trailer discussion to win test access",
+  "created_at": "2026-04-02T02:30:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/03/31/0e82160170269d9ba5854a3d7cc34f04_8850440488869546256.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/04/14/bf883b612476f9bf483189b506089013_8284756301228915764.png"
+  ],
+  "text": "Hey there, it's been a while!\nWhen you look up at the night sky, have you ever wondered... what if there's a planet in that vast sea of stars you could call your own?\n\nHere's an invitation from the Starsea—\n\nNew intel on the Petit Planet: Stardrift Test is here! Check it out below 👇\n\nPetit Planet: Stardrift Test Trailer: The Starsea Woven Together Through You\n\nAfter watching this brand-new trailer, as that connection with everything around you settles in...\nDo you feel the pull to drift into the Starsea? and begin a journey of your own?\n\nShare your thoughts on the \"Stardrift Trailer\" in the comments below to enter the giveaway!\nWe'll pick a few lucky winners from the comments to get access to the Petit Planet: Stardrift Test~!\n\n(🌟 Quick Tip: Make sure to pre-register for Petit Planet on HoYoLab or the official website, and complete the sign-up survey for the Petit Planet: Stardrift Test! Otherwise, even if you win, we won't be able to grant you test access!)\n\n[Event Period]Now – 2026/04/08 23:59 (UTC+8)\nWinner Announcement: Before April 15, 2026 (The winner list will be updated in this post, so please keep an eye on your notifications!)\n\n[Event Rewards]Petit Planet: Stardrift Test access ×50\n\n[Notes]1. Please enable reward notifications in advance.Winners will be notified via system messages. If notifications are disabled and this affects reward delivery, rewards will not be reissued. Notification settings: \nhttps://www.hoyolab.com/setting/notification\n2. Each player is eligible for one reward only. Replies to comments (threaded replies) and separate posts will not be considered valid entries.\n3. This sign-up is open to users aged 18 and above only. Users under 18 are not eligible for test access. Test access will be granted to the HoYoverse Account used to participate in this event. Please ensure you complete the sign-up survey using the same account. Each HoYoverse Account may receive access to Petit Planet: Stardrift Test only once across all related events. Please check the official website and your email for further updates once the access check becomes available.\n4. The following will be considered invalid participation:\na. Posting content that violates our Community Rules, plagiarizes, or misappropriates the content of other creators.\nb. Posting content that is unrelated to the event, contains advertisements or promotional material, or spreads malicious rumors or defamatory content about the game.",
+  "structured": "[{\"insert\":\"Hey there, it's been a while!\\nWhen you look up at the night sky, have you ever wondered... what if there's a planet in that vast sea of stars you could call your own?\\n\\nHere's an invitation from the Starsea—\\n\\n\"},{\"insert\":\"New intel on the Petit Planet: Stardrift Test is here! Check "
+ },
+ {
+  "type": 2,
+  "id": "42494974",
+  "subject": "Prize Giveaway: Share Your Planet Memories",
+  "created_at": "2025-11-26T02:30:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2025/11/25/f5351f27023052c4ea5b8d56e96afad6_3692176314647920987.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2025/11/25/0d6af07139c8e9cab1aed48badd9615e_2037922853438709545.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2025/11/25/4e53db1ab62813e4e64138a6ccdb99f3_5957707459125609542.png"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"On day X of your Starsea journey, you must have made quite a few friends on your lovely little planet!\\n\\nRelaxing in cozy solitude as time flows, sharing memorable moments with Neighbors, or chatting with new friends late into the night at the Galactic Bazaar... These treasured moments "
+ },
+ {
+  "type": 2,
+  "id": "42212627",
+  "subject": "Share Your Days on Your Planet!",
+  "created_at": "2025-11-07T03:39:00.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2025/11/07/85ee7a80929ba69bf2cbb8e98684bb83_6844478486753445608.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2025/11/20/0d6af07139c8e9cab1aed48badd9615e_2804118131451031251.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2025/11/20/4e53db1ab62813e4e64138a6ccdb99f3_3638975605767546292.png"
+  ],
+  "text": "Finally, you've found a planet to call your own across the vast Starsea.\n\nIt's a place where you can create a personal world, meet unique and charming Neighbors, and form beautiful bonds through chatting and interacting with new friends at the bustling bazaar.\nSomeday, it will connect with countless other planets, weaving together the boundless galaxies.\nAnd your story begins here, at the very start of that journey.\n\nWhat interesting stories does your planet hold? What kind of life do you envision for yourself there?\nShare your planet story through words or pictures!\n\n[Event Period]2025/11/07 – 2025/11/17 23:59 (UTC+8)\n\n[How to Participate]During the event, head to the Petit Planet section and share Petit Planet-related images or text under the topic #A Day on the Planet# to participate.\nWinners Announcement: 2025/11/30 (updated in this event post)\n\n[Event Rewards]Participate in any event during the Coziness Test for a chance to receive the \"Setting Out\" Personal Homepage Background.\n\nThe \"Setting Out\" Personal Homepage Background will be distributed before December 15, 2025.\n\n[Important Notes]1. Please make sure to enable Reward Notifications prior to the announcement, as we will notify you of the results via system messages. If notifications are not enabled and this causes issues with prize distribution, the prize cannot be reissued. Notification settings link:\nhttps://www.hoyolab.com/setting/notification\n2. Players cannot receive rewards more than once. Replying to a comment in the post or creating a new post will be considered invalid responses.\n3. The \"Setting Out\" Personal Homepage Background will be distributed before December 15, 2025.\n4. The following will be considered invalid participation:\na. Posting content that violates our Community Rules, plagiarizes, or misappropriates the content of other creators.\nb. Posting content that is unrelated to the event, contains advertising or promotions, or spreads malicious rumors or defamation of the game.",
+  "structured": "[{\"insert\":\"Finally, you've found a planet to call your own across the vast Starsea.\\n\\nIt's a place where you can create a personal world, meet unique and charming Neighbors, and form beautiful bonds through chatting and interacting with new friends at the bustling bazaar.\\nSomeday, it will connect"
+ },
+ {
+  "type": 3,
+  "id": "47699460",
+  "subject": "PLANET CATALOG | Crafting My Cozy Winter Haven",
+  "created_at": "2026-12-06T10:00:01.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/7f68ed1f88e15d5e261d2700878a8c1f_8672862664071737521.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/ec4197abf537bf90480891ecedf31400_8697894069278545317.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/3db33bde5031f681659da5d917007beb_1847953272191516808.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/f234bed74e5e9f63884b43463e823d2f_5425571983637215225.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/980a54f409aec92169be00dcb11d9488_2464939332985439008.jpg"
+  ],
+  "text": "Build your very own snowman, or have a thrilling snowball fight with friends.\nEnjoy the swirling snow on this planet!\n\n▼Petit Planet is available now! Download the game here:\nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":\"Build your very own snowman, or have a thrilling snowball fight with friends.\"},{\"insert\":\"\\n\"},{\"insert\":\"Enjoy the swirling snow on this planet!\"},{\"insert\":\"\\n\"},{\"insert\":\"\\n\"},{\"insert\":\"▼Petit Planet is available now! Download the game here:\"},{\"insert\":\"\\n\"},{\"insert\":\"https://hoy"
+ },
+ {
+  "type": 3,
+  "id": "47698802",
+  "subject": "A Social Guide for Planet Tenders:\n Meeting New Friends in the Starsea",
+  "created_at": "2026-12-06T09:00:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/6829d95c309d0eeaf63d262082c953d7_6619797102541243535.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/512f30f5cfa71a20bbdab60d6aedb117_1741449653185445668.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/a9b3dc99b673cad147c7097a187428a3_7740204716015982454.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/29a1935a9e3641bc2f1bba04f3f046db_88360904960773439.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/107989194f1aa4cbb9a1d49436ccdb29_4136671323955437373.jpg"
+  ],
+  "text": "Welcome to Petit Planet, Planet Tenders!\nMany connections in the Starsea begin with a small gesture.\nSome encounters happen in the bustling Galactic Bazaar, while some greetings are tucked inside a Star Note.\nWondering where to start if you want to make new friends?\nCheck out this social guide, and may you be met with warmth and kindness throughout the Starsea.\n\n▼Petit Planet is available now! Download the game here:\nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":\"Welcome to Petit Planet, Planet Tenders!\"},{\"insert\":\"\\n\"},{\"insert\":\"Many connections in the Starsea begin with a small gesture.\"},{\"insert\":\"\\n\"},{\"insert\":\"Some encounters happen in the bustling Galactic Bazaar, while some greetings are tucked inside a Star Note.\"},{\"insert\":\"\\n\"},{\"i"
+ },
+ {
+  "type": 3,
+  "id": "47681819",
+  "subject": "Starsea Voyage Guide: \nSet Off and Explore the Wider Starsea",
+  "created_at": "2026-12-05T09:00:01.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/59dbf9b6969b6d3ee31943678abe4ba2_2820983865106368372.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/0459ae9c516c8879b852b46c1ba90b3d_2434318301684982406.png",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/214397ed405450b8540768651087718d_4697887966337686207.png",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/96c8891d9e638a28444213b71e6aa9d8_6985010940177954040.png",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/24e5ffaa4ccb2679e53e2120ff04ccba_8481541459401181754.png"
+  ],
+  "text": "Welcome to Petit Planet, Planet Tenders!\nThe vast, boundless Starsea is home to countless mysterious Islets and wonderful new companions.\nOpen up this travel guide, drop your Star Anchor, and let's explore even more of the Starsea together!\n\n▼Petit Planet is available now! Download the game here:\nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":\"Welcome to Petit Planet, Planet Tenders!\"},{\"insert\":\"\\n\"},{\"insert\":\"The vast, boundless Starsea is home to countless mysterious Islets and wonderful new companions.\"},{\"insert\":\"\\n\"},{\"insert\":\"Open up this travel guide, drop your Star Anchor, and let's explore even more of the Starsea"
+ },
+ {
+  "type": 3,
+  "id": "47676815",
+  "subject": "Petit Planet Version 1.0 Discord Quest Now Live!",
+  "created_at": "2026-12-05T03:00:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/5f53a0c404a72808767d8f9ea3ecc21c_4159140641697355630.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/5f53a0c404a72808767d8f9ea3ecc21c_4159140641697355630.jpg"
+  ],
+  "text": "Petit Planet is available now! Play the game and complete the Discord Quest to claim exclusive rewards!\nFrom December 4 to December 31, 2026, complete the Discord Quest to earn Discord Orbs or an Avatar Decoration! Join Now: https://discord.com/quests/1570625271126818867\n\n▼Download the game here:\nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/5f53a0c404a72808767d8f9ea3ecc21c_4159140641697355630.jpg\"},\"attributes\":{\"height\":675,\"width\":1200,\"size\":\"140476\"}},{\"insert\":\"\\n\"},{\"insert\":\"Petit Planet is available now! Play the game and complete the Discord Que"
+ },
+ {
+  "type": 3,
+  "id": "47658758",
+  "subject": "Planet Nurturing 101\nStart Nurturing Your Planet Today",
+  "created_at": "2026-12-04T08:00:07.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/dd6ea0c8c55593a3cd8a94ca47b2be7a_280406390073395003.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f06122c0a9fd5f070979a43313f0aa5e_6926802573161656670.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/308eb1fb6b6af35bc8e6b3db779c86c9_8587743090704664901.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3c8a8ca16ab033b6596f9881e7795309_8861007533906249983.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/1ca0b6193eacdee6c0f6a19a2f2c4a8f_4961770084036175553.jpg"
+  ],
+  "text": "Welcome to Petit Planet, Planet Tenders!\nFrom today on, you'll have a planet of your very own.\nHow do you get your day off to a good start in a brand-new environment?\nCheck out the images and get ready to begin your life as a Planet Tender!\n\n▼Petit Planet is available now! Download the game here:\nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":\"Welcome to Petit Planet, Planet Tenders!\\nFrom today on, you'll have a planet of your very own.\\nHow do you get your day off to a good start in a brand-new environment?\\nCheck out the images and get ready to begin your life as a Planet Tender!\\n\\n▼Petit Planet is available now! Download "
+ },
+ {
+  "type": 3,
+  "id": "47654261",
+  "subject": "Come claim your rewards, Planet Tenders! Petit Planet's Daily Check-In is now available on HoYoLAB!",
+  "created_at": "2026-12-04T02:36:21.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/05d2c4c05c891517c488b6dd919f7253_6417736569766252814.jpg",
+  "images": [],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"Hey, Planet Tenders! Want to earn more in-game rewards like Lucasprouts and Dough?\\n\\nHead over to the Petit Planet channel on HoYoLAB and click \\\"Check In\\\" to claim plenty of in-game rewards just by checking in daily!\\n\\n※ Newcomer Bonus: New players can claim a total of 50 extra Lucas"
+ },
+ {
+  "type": 3,
+  "id": "47653563",
+  "subject": "Petit Planet Launch Trailer | Welcome, Planet Tenders!",
+  "created_at": "2026-12-04T01:00:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/95a82d8e3a33f37264b1ddc36812262c_5056092801265457023.jpg",
+  "images": [],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"When the bustle of preparations gives way to the joy of everything finally in place,\\nWhen a bright shooting star trails its tail your way,\\nQuick, make a wish!\\nMay you nurture a planet and discover how lovely life truly is.\\nMay wondrous journeys yet to sprout unfold at just the right "
+ },
+ {
+  "type": 3,
+  "id": "47645471",
+  "subject": "Here's your roundup of launch rewards and events! ✉️",
+  "created_at": "2026-12-03T09:00:00.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/03/c87ca1246c8147a21f1f8c5a11a2416d_4984555159986560544.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/03/c87ca1246c8147a21f1f8c5a11a2416d_4984555159986560544.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/b234cfe68f857c7a7e3fc4fdb7543f1f_5987869131728176966.jpg"
+  ],
+  "text": "Welcome to Petit Planet, Planet Tenders!\nYour little planet. Your own universe. We've rounded up all the launch rewards and events for you. Come take a look~\n\n▼Pre-Download Now: \nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/community/2026/12/03/c87ca1246c8147a21f1f8c5a11a2416d_4984555159986560544.jpg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"157284\"}},{\"insert\":\"\\nWelcome to Petit Planet, Planet Tenders!\\nYour little planet. Your"
+ },
+ {
+  "type": 3,
+  "id": "47643325",
+  "subject": "Petit Planet Outfit Showcase | Astral Dreamseeker & Galactic Dreamseeker",
+  "created_at": "2026-12-03T04:30:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/7a98d8b117d90d19c3f03cce64a263cc_5097757809337084000.png",
+  "images": [],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"What would it feel like to dress yourself in starlight?\"},{\"insert\":\"\\n\"},{\"insert\":\"From the hat on your head to the ankle boots on your feet, every detail sparkles with a touch of romance. Slip into your new outfit and catch the breeze in the Starsea, with gentle starlight keeping you "
+ },
+ {
+  "type": 3,
+  "id": "47643020",
+  "subject": "Petit Planet Outfit Trailer | Astral Dreamseeker & Galactic Dreamseeker",
+  "created_at": "2026-12-03T04:00:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/02/b51497fc0f08899b6a1f4c56207bfe80_5140164642590172913.jpg",
+  "images": [],
+  "text": "The evening breeze gently sweeps by. Lights upon the sea sway with the rolling waves, slowly blending into the scattered starlight reflected from the night sky.\nAs the river of stars wheels across the sky, close your eyes beneath the twinkling light. Open them again, and you will step into a starlit rendezvous where dreams take flight.\n\nFrom the official launch on December 4, 2026, until January 13, 2027, at 05:59 (Server Time), new outfits will be available for a limited time in Starsea Call! Head over to obtain the Galactic Dreamseeker and Astral Dreamseeker outfit sets!\n\n▼Pre-Download Now: \nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":\"The evening breeze gently sweeps by. Lights upon the sea sway with the rolling waves, slowly blending into the scattered starlight reflected from the night sky.\"},{\"insert\":\"\\n\"},{\"insert\":\"As the river of stars wheels across the sky, close your eyes beneath the twinkling light. Open the"
+ },
+ {
+  "type": 3,
+  "id": "47632239",
+  "subject": "Petit Planet Seasonal Picks Trailer | First Sprouts, Changing Skies",
+  "created_at": "2026-12-02T08:00:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/01/829cc892ce3219e3413c1cf1b51a3138_1282966347087275841.png",
+  "images": [],
+  "text": "Scoop up a sprout from the Starsea, let it grow alongside the Planet Tenders, and on a summer afternoon, go roll around in a kingdom in the clouds, or search for the traces of rain in a place known to no one...\n\n⭐Seasonal Picks⭐\n✦Outfit: Cloud Waltz\n✦Outfit: Unfallen Rain\n✦Themed Furniture: Sprouting Star\n\nFrom the official launch on December 4, 2026 until January 5, 2027 at 05:59:59 (Server Time), the new Cloud Waltz and Unfallen Rain outfit sets, as well as the Sprouting Star themed furniture set, will be available for redemption in Starsea Call for a limited time!\n\n▼Pre-Download Now: \nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":\"Scoop up a sprout from the Starsea, let it grow alongside the Planet Tenders, and on a summer afternoon, go roll around in a kingdom in the clouds, or search for the traces of rain in a place known to no one...\\n\\n⭐Seasonal Picks⭐\\n✦Outfit: Cloud Waltz\\n✦Outfit: Unfallen Rain\\n✦Themed Fu"
+ },
+ {
+  "type": 3,
+  "id": "47629503",
+  "subject": "Petit Planet Themed Furniture Trailer | Floradise",
+  "created_at": "2026-12-02T04:00:00.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/01/a215bbf6b782befc44c1f507ab742df3_106955243849410793.jpg",
+  "images": [],
+  "text": "Legend has it that Oumuamua's colorful tail guides people to carefully nurture a planet from a little sprout until it's fully grown...\nFrom the official launch on December 4, 2026, until February 24, 2027, at 05:29:59 (UTC+8), the all-new Floradise themed furniture set will be available for a limited time in Starsea Call. Head over to obtain the set!\n\n▼Pre-Download Now: \nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":\"Legend has it that Oumuamua's colorful tail guides people to carefully nurture a planet from a little sprout until it's fully grown...\\nFrom the official launch on December 4, 2026, until February 24, 2027, at 05:29:59 (UTC+8), the all-new Floradise themed furniture set will be available"
+ },
+ {
+  "type": 3,
+  "id": "47617123",
+  "subject": "The Making of Petit Planet | A Planet Woven from Dreams",
+  "created_at": "2026-12-01T02:00:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/32d2baf8ceb1d8e51246710407f7770d_6459238663982872540.jpg",
+  "images": [],
+  "text": "In the very beginning, the Starsea had yet to shine, the world had yet to be named, and the story was still taking shape. The only thing we knew for certain was that someday, we would meet you.\n\n📺YouTube: \n\n▼Pre-Download Now: \nhttps://hoyo.link/GaIvqWjZG",
+  "structured": "[{\"insert\":\"In the very beginning, the Starsea had yet to shine, the world had yet to be named, and the story was still taking shape. The only thing we knew for certain was that someday, we would meet you.\\n\\n📺YouTube: \\n\"},{\"insert\":{\"video\":\"https://www.youtube.com/embed/cL54dU9s-so?enablejsapi=1"
+ },
+ {
+  "type": 3,
+  "id": "47586862",
+  "subject": "Petit Planet Launch Update Overview",
+  "created_at": "2026-11-28T04:00:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/30/17e4edf4cfea56a4ded42880836a00a7_5609060910317533879.jpeg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/28/1fbf6140d15a473a650ba79ca77c118c_6614134899440991800.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/28/dccda337ecff541c0ee0942228c81626_2433552422238778094.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/28/5b692582285505dd9dbeaab24661f79b_859336232293762583.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/28/29b416c51a84ca210dd5a023b4358c98_3002845434904881848.jpg"
+  ],
+  "text": "Dear Planet Tenders, welcome home!\nPetit Planet is about to launch! Our long wait has finally led us to a place where the stars bloom. Thank you to every Planet Tender who shared such valuable feedback during our past tests, and a warm welcome to every new Planet Tender making their home here.\nBefore you plant your very own planet, why not open these travel notes and see how the Starsea has changed while we've been away?\n\n▼ Petit Planet officially launches on December 4, 2026! Pre-register now\nhttps://hoyo.link/REyaDBG2X",
+  "structured": "[{\"insert\":\"Dear Planet Tenders, welcome home!\\nPetit Planet is about to launch! Our long wait has finally led us to a place where the stars bloom. Thank you to every Planet Tender who shared such valuable feedback during our past tests, and a warm welcome to every new Planet Tender making their hom"
+ },
+ {
+  "type": 3,
+  "id": "47412532",
+  "subject": "Neighbor Snapshot Studio | Tika",
+  "created_at": "2026-11-12T02:00:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/11/27868b7fb0b759ca7a98d55c6b825777_2704326844773068510.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/11/27868b7fb0b759ca7a98d55c6b825777_2704326844773068510.png"
+  ],
+  "text": "\"Of course! I'm totally a sophisticated grown-up, hmm-hmm!\"\nTika, on camera!\nWild imagination, relentless experimentation,\nand the process of bringing fantasies to life little by little...\nThat's how paltas were grown, and how Tika has grown, too.\n\"A little more grown-up today!\"\n\n▼ Petit Planet officially launches on December 4, 2026! Pre-register now: https://hoyo.link/REyaDBG2X",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/11/11/27868b7fb0b759ca7a98d55c6b825777_2704326844773068510.png\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"1193275\"}},{\"insert\":\"\\\"Of course! I'm totally a sophisticated grown-up, hmm-hmm!\\\""
+ }
+]

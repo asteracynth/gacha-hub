@@ -167,21 +167,21 @@
     ],
     "future_post_id": "25321",
     "lang_subject": {
-     "vi-vn": "Sự Kiện Sáng Tạo Bốn Mùa Petit Planet | S1 Mùa Tuyết Phủ Chính Thức Khởi Động!\r\n",
      "zh-tw": "《星布谷地》四季創作活動｜S1沐雪季正式開啟！",
-     "ja-jp": "『プチプラネット』四季を彩るクリエイティブフェス | 雪見シーズン 開催！",
-     "ru-ru": "Сезонный творческий конкурс Petit Planet | С1: Снежный сезон официально начался!",
-     "de-de": "Saisonale Kreativaktion von Petit Planet | S1 – Schneefall-Saison beginnt bald!",
-     "id-id": "Event Kreasi Musiman Petit Planet | S1 Musim Turunnya Salju Resmi Dimulai!",
-     "tr-tr": "Petit Planet İçerik Üreticisi Teşvik Programı | S1: Kar Sezonu Resmen Başladı!",
-     "ko-kr": "쁘띠플래닛 사계절 창작 이벤트 | S1 눈맞이 시즌 정식 오픈!",
      "es-es": "Evento de creación estacional de Petit Planet | ¡Comienza oficialmente la T1: Temporada Nevada!",
-     "pt-pt": "Evento de criação das quatro estações de Petit Planet | S1 Aventura Invernal começa oficialmente!",
+     "ja-jp": "『プチプラネット』四季を彩るクリエイティブフェス | 雪見シーズン 開催！",
+     "de-de": "Saisonale Kreativaktion von Petit Planet | S1 – Schneefall-Saison beginnt bald!",
+     "vi-vn": "Sự Kiện Sáng Tạo Bốn Mùa Petit Planet | S1 Mùa Tuyết Phủ Chính Thức Khởi Động!\r\n",
      "it-it": "Evento di creazione stagionale di Petit Planet | Al via la S1: Stagione della neve!",
-     "fr-fr": "Le concours de création saisonnier de P'tite Planète | S1 : Saison des neiges a officiellement commencé !",
-     "en-us": "Petit Planet Seasonal Creation Event | S1: Season of Snowfall Is Now Live!",
+     "ru-ru": "Сезонный творческий конкурс Petit Planet | С1: Снежный сезон официально начался!",
      "zh-cn": "星布谷地四季创作活动 | S1 沐雪季正式开启！",
-     "th-th": "Petit Planet กิจกรรมสร้างสรรค์คอนเทนต์สี่ฤดู | S1 ฤดูหิมะโปรย เริ่มขึ้นแล้ว!"
+     "fr-fr": "Le concours de création saisonnier de P'tite Planète | S1 : Saison des neiges a officiellement commencé !",
+     "ko-kr": "쁘띠플래닛 사계절 창작 이벤트 | S1 눈맞이 시즌 정식 오픈!",
+     "th-th": "Petit Planet กิจกรรมสร้างสรรค์คอนเทนต์สี่ฤดู | S1 ฤดูหิมะโปรย เริ่มขึ้นแล้ว!",
+     "en-us": "Petit Planet Seasonal Creation Event | S1: Season of Snowfall Is Now Live!",
+     "id-id": "Event Kreasi Musiman Petit Planet | S1 Musim Turunnya Salju Resmi Dimulai!",
+     "pt-pt": "Evento de criação das quatro estações de Petit Planet | S1 Aventura Invernal começa oficialmente!",
+     "tr-tr": "Petit Planet İçerik Üreticisi Teşvik Programı | S1: Kar Sezonu Resmen Başladı!"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -247,9 +247,9 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 10805,
+   "view_num": 10823,
    "reply_num": 79,
-   "like_num": 305,
+   "like_num": 306,
    "bookmark_num": 45,
    "share_num": 1,
    "view_num_unit": "",
@@ -263,7 +263,7 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 283
+     "upvote_num": 284
     },
     {
      "upvote_id": "2",
@@ -306,17 +306,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 3,
-      "lt_point": {
-       "x": 420,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1500,
-       "y": 1080
-      }
-     },
-     {
       "ratio": 4,
       "lt_point": {
        "x": 0,
@@ -346,6 +335,17 @@
       },
       "rb_point": {
        "x": 1680,
+       "y": 1080
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 420,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1500,
        "y": 1080
       }
      }

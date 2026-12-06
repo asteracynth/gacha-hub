@@ -2,71 +2,71 @@
  "entries": [
   {
    "title": "<p style=\"white-space: pre-wrap;\">Version 3.4 \"The Finality of the Day\" Update Announcement</p>",
-   "start": "2026-12-01 17:00:00",
-   "end": "2027-01-12 17:00:00",
+   "start": "2026-12-02 06:00:00",
+   "end": "2027-01-13 06:00:00",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/25ce45378c299ac701eebfa62a257958_4265696304662937276_transformed.jpg",
    "kind": "Announcements",
    "id": 1373
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">Known Issues & Game Optimizations</p>",
-   "start": "2026-12-01 17:00:00",
-   "end": "2027-01-12 17:00:00",
+   "start": "2026-12-02 06:00:00",
+   "end": "2027-01-13 06:00:00",
    "img": "https://sdk.hoyoverse.com/upload/ann/2025/12/30/5ec8bdc39053abce65b4afc95899149a_457255027549651735_transformed.png",
    "kind": "Announcements",
    "id": 1379
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">Notice &amp; Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit</p>",
-   "start": "2026-12-01 11:00:00",
-   "end": "2027-01-12 17:00:00",
+   "start": "2026-12-02 00:00:00",
+   "end": "2027-01-13 06:00:00",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/3e6444562860797ca4b0d82c239dd8fc_8825071695037094143_transformed.png",
    "kind": "Announcements",
    "id": 1383
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"</p>",
-   "start": "2026-12-02 11:00:00",
-   "end": "2026-12-24 10:59:00",
+   "start": "2026-12-03 00:00:00",
+   "end": "2026-12-24 23:59:00",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/3e6444562860797ca4b0d82c239dd8fc_3332466310042551308_transformed.png",
    "kind": "Announcements",
    "id": 1385
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">\"Special Visitor\" Event Details</p>",
-   "start": "2026-12-01 03:00:00",
-   "end": "2027-02-23 16:59:59",
+   "start": "2026-12-01 16:00:00",
+   "end": "2027-02-24 05:59:59",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/674aed3df9fc9c466c9a8baa3be9455c_597198781358841457_transformed.png",
    "kind": "Announcements",
    "id": 1361
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">\"Return to Ridu: Dreams Reborn\" Event Details</p>",
-   "start": "2026-12-01 21:00:00",
-   "end": "2027-01-12 16:59:59",
+   "start": "2026-12-02 10:00:00",
+   "end": "2027-01-13 05:59:59",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/c5379f6d0f979879db530de11dc7a730_3117536736188217334_transformed.png",
    "kind": "Announcements",
    "id": 1367
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">\"Potential Hypothesis: Thundering Feather\" Event Details</p>",
-   "start": "2026-12-01 03:40:00",
-   "end": "2027-01-12 16:59:59",
+   "start": "2026-12-01 16:40:00",
+   "end": "2027-01-13 05:59:59",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/53adccd05c1da02160db893be3f93d6d_4812463505610998868_transformed.png",
    "kind": "Announcements",
    "id": 1366
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">New Arrival in \"An Outstanding Partner\"</p>",
-   "start": "2026-12-01 03:30:00",
-   "end": "2027-01-12 16:59:59",
+   "start": "2026-12-01 16:30:00",
+   "end": "2027-01-13 05:59:59",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/98f750b10e4074018972aae1361c62a3_8112184875228765057_transformed.png",
    "kind": "Announcements",
    "id": 1357
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">Version 3.4 New Eridu City Fund Details</p>",
-   "start": "2026-12-01 03:20:00",
+   "start": "2026-12-01 16:20:00",
    "end": "2027-01-11 03:59:59",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/84b3a3ae3b052ea9fb8dd52e5ae5b281_6310567911645396160_transformed.png",
    "kind": "Announcements",
@@ -74,7 +74,7 @@
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">\"All-New Program\" Event Details</p>",
-   "start": "2026-12-01 03:10:00",
+   "start": "2026-12-01 16:10:00",
    "end": "2027-01-12 03:59:59",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/f696170a5ab563ed57e9959cda7e1d07_3849937435876506443_transformed.png",
    "kind": "Announcements",
@@ -82,32 +82,32 @@
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">Version 3.4 New Stock in the Store</p>",
-   "start": "2026-11-30 06:00:00",
-   "end": "2027-01-12 16:59:59",
+   "start": "2026-11-30 19:00:00",
+   "end": "2027-01-13 05:59:59",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/f539f6911f22b1454f9cded49aa282d7_8033570937316167877_transformed.jpg",
    "kind": "Announcements",
    "id": 1359
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">Zenless Zone Zero PC Visual Experience Upgrade FAQ (Updated July 29)</p>",
-   "start": "2026-07-28 19:00:00",
-   "end": "2033-12-30 11:00:00",
+   "start": "2026-07-29 08:00:00",
+   "end": "2033-12-31 00:00:00",
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/07/15/69b9fd6a7fd732e9cedb53ea0b703d17_5846180609759448797_transformed.png",
    "kind": "Announcements",
    "id": 1245
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">Zenless Zone Zero Official Social Media</p>",
-   "start": "2024-07-02 11:00:00",
-   "end": "2035-07-02 11:00:00",
+   "start": "2024-07-03 00:00:00",
+   "end": "2035-07-03 00:00:00",
    "img": "https://sdk.hoyoverse.com/upload/ann/2025/04/22/09bb0465c9a5a810f8813ebb68905d45_1754801063987319711.png",
    "kind": "Announcements",
    "id": 298
   },
   {
    "title": "<p style=\"white-space: pre-wrap;\">Fair Use Statement</p>",
-   "start": "2024-07-02 11:00:00",
-   "end": "2034-07-02 11:00:00",
+   "start": "2024-07-03 00:00:00",
+   "end": "2034-07-03 00:00:00",
    "img": "https://sdk.hoyoverse.com/upload/ann/2025/04/22/ba17dc0f2a0ca5fb7008306a74b76416_2094763500734259746.png",
    "kind": "Announcements",
    "id": 241
@@ -124,8 +124,8 @@
   "tag_icon": "https://sdk.hoyoverse.com/upload/ann/2023/11/21/63c217c89eda1fb6d3faf65b9ba08860_388463241024076102.png",
   "login_alert": 1,
   "lang": "en-us",
-  "start_time": "2026-12-01 17:00:00",
-  "end_time": "2027-01-12 17:00:00",
+  "start_time": "2026-12-02 06:00:00",
+  "end_time": "2027-01-13 06:00:00",
   "type": 3,
   "remind": 1,
   "alert": 0,

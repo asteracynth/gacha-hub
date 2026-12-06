@@ -170,14 +170,14 @@
     ],
     "future_post_id": "25283",
     "lang_subject": {
+     "zh-tw": "🎁虛狩&結使代理人「挽晝」實裝紀念活動 ",
+     "en-us": "🎁Void Hunter & Enchainer Agent Sunbringer Release Celebration",
+     "id-id": "🎁 Event Perilisan Void Hunter & Agen \"Sunbringer\"",
      "th-th": "🎁 กิจกรรมฉลองการเปิดตัว Void Hunter & Agent ต้นตอแห่งพันธนาการ \"Sunbringer\"",
      "es-es": "🎁 Evento conmemorativo por la llegada de la Agonista de la Vacuidad y agente encadenadora, la Dama del Albor",
      "ko-kr": "🎁공허 사냥꾼&결사 에이전트 「태양을 가져온 자」 출시 기념 이벤트",
      "vi-vn": "🎁Sự Kiện Kỷ Niệm Ra Mắt Thợ Săn Lỗ Hổng & Người Đại Diện Kết Sứ - Sunbringer",
-     "ja-jp": "🎁虚狩り＆結使エージェント「サンブリンガー」実装記念キャンペーン",
-     "zh-tw": "🎁虛狩&結使代理人「挽晝」實裝紀念活動 ",
-     "en-us": "🎁Void Hunter & Enchainer Agent Sunbringer Release Celebration",
-     "id-id": "🎁 Event Perilisan Void Hunter & Agen \"Sunbringer\""
+     "ja-jp": "🎁虚狩り＆結使エージェント「サンブリンガー」実装記念キャンペーン"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -272,7 +272,7 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 23668,
+   "view_num": 23712,
    "reply_num": 1190,
    "like_num": 736,
    "bookmark_num": 89,
@@ -335,17 +335,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 3,
-      "lt_point": {
-       "x": 262,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 937,
-       "y": 675
-      }
-     },
-     {
       "ratio": 4,
       "lt_point": {
        "x": 0,
@@ -375,6 +364,17 @@
       },
       "rb_point": {
        "x": 1050,
+       "y": 675
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 262,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 937,
        "y": 675
       }
      }
@@ -420,6 +420,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 4,
+      "lt_point": {
+       "x": 0,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1200,
+       "y": 674
+      }
+     },
+     {
       "ratio": 1,
       "lt_point": {
        "x": 346,
@@ -450,17 +461,6 @@
       "rb_point": {
        "x": 937,
        "y": 675
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1200,
-       "y": 674
       }
      }
     ],

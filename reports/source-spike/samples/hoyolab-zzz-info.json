@@ -131,10 +131,10 @@
     25010
    ],
    "view_status": 1,
-   "max_floor": 30,
+   "max_floor": 31,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-06 14:21:39",
+   "reply_time": "2026-12-06 14:53:00",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -169,21 +169,21 @@
     ],
     "future_post_id": "25348",
     "lang_subject": {
-     "fr-fr": "Renseignements exclusifs de Fairy | Celle qui apporte le soleil ",
+     "zh-tw": "Fairy獨家情報｜「帶來太陽的人」 ",
+     "ru-ru": "Эксклюзивная инфосводка от Феи | «Те, кто принёс солнце» ",
+     "es-es": "Exclusiva de información de Hada | Aquella que trae el sol ",
+     "tr-tr": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
+     "ko-kr": "Fairy 독점 정보 | 「태양을 가져온 자」 ",
+     "it-it": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
+     "pt-pt": "Informações exclusivas da Fada | \"Aquela que traz o sol\" ",
+     "th-th": "ข่าวกรองพิเศษจาก Fairy | \"ผู้นำพาดวงอาทิตย์\" ",
      "zh-cn": "Fairy独家情报丨「带来太阳的人」 ",
+     "en-us": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
+     "id-id": "Intel Eksklusif Fairy | \"Sang Pembawa Matahari\" ",
+     "ja-jp": "Fairy独占情報｜「太陽をもたらす者」 ",
      "de-de": "Exklusive Informationen von Fairy | Jene, die die Sonne mit sich bringt ",
      "vi-vn": "Tin Độc Quyền Từ Fairy | Người Mang Mặt Trời Đến ",
-     "it-it": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "tr-tr": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "ru-ru": "Эксклюзивная инфосводка от Феи | «Те, кто принёс солнце» ",
-     "id-id": "Intel Eksklusif Fairy | \"Sang Pembawa Matahari\" ",
-     "en-us": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "pt-pt": "Informações exclusivas da Fada | \"Aquela que traz o sol\" ",
-     "es-es": "Exclusiva de información de Hada | Aquella que trae el sol ",
-     "ko-kr": "Fairy 독점 정보 | 「태양을 가져온 자」 ",
-     "th-th": "ข่าวกรองพิเศษจาก Fairy | \"ผู้นำพาดวงอาทิตย์\" ",
-     "ja-jp": "Fairy独占情報｜「太陽をもたらす者」 ",
-     "zh-tw": "Fairy獨家情報｜「帶來太陽的人」 "
+     "fr-fr": "Renseignements exclusifs de Fairy | Celle qui apporte le soleil "
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -264,10 +264,10 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 29544,
-   "reply_num": 32,
-   "like_num": 656,
-   "bookmark_num": 109,
+   "view_num": 29741,
+   "reply_num": 33,
+   "like_num": 665,
+   "bookmark_num": 111,
    "share_num": 2,
    "view_num_unit": "",
    "reply_num_unit": "",
@@ -280,7 +280,7 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 603
+     "upvote_num": 612
     },
     {
      "upvote_id": "2",
@@ -386,28 +386,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 1,
-      "lt_point": {
-       "x": 60,
-       "y": 55
-      },
-      "rb_point": {
-       "x": 670,
-       "y": 869
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 60,
-       "y": 55
-      },
-      "rb_point": {
-       "x": 874,
-       "y": 665
-      }
-     },
-     {
       "ratio": 3,
       "lt_point": {
        "x": 60,
@@ -427,6 +405,28 @@
       "rb_point": {
        "x": 874,
        "y": 512
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 60,
+       "y": 55
+      },
+      "rb_point": {
+       "x": 670,
+       "y": 869
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 60,
+       "y": 55
+      },
+      "rb_point": {
+       "x": 874,
+       "y": 665
       }
      }
     ],
@@ -504,6 +504,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 1,
+      "lt_point": {
+       "x": 65,
+       "y": 56
+      },
+      "rb_point": {
+       "x": 659,
+       "y": 848
+      }
+     },
+     {
       "ratio": 2,
       "lt_point": {
        "x": 65,
@@ -534,17 +545,6 @@
       "rb_point": {
        "x": 857,
        "y": 501
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 65,
-       "y": 56
-      },
-      "rb_point": {
-       "x": 659,
-       "y": 848
       }
      }
     ],

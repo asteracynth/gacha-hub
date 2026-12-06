@@ -1,0 +1,120 @@
+{{CustomTabs
+|tab1 = Overview
+|tab2 = History
+}}
+'''Promotional codes''' are occasionally released by [[HoYoverse]] as part of social media events, live streams, celebratory milestones, or similar activities.
+
+Codes can be claimed in two ways:
+* '''Online:''' Through the official ''Genshin Impact'' [https://genshin.hoyoverse.com/gift Code Redemption] page. (Global Server only)
+* '''In-Game:''' Through the Settings Menu ➤ Account ➤ Redeem Code.
+
+Additionally, please be aware of the following conditions:
+* The player must be at least [[Adventure Rank]] 10 to redeem most of the codes.
+** Previous exceptions were ''GENSHINGIFT'' and codes claimed from the ''Prime Gaming'' offer, which were redeemable as early as Adventure Rank 1. The player must have been at least Adventure Rank 2 to be able to claim the rewards from their in-game mailbox.
+* Attempting to reuse an already claimed code will either elicit a response saying that the code is already in use, or will still confirm it as valid, but an in-game mail will be sent telling the player that they have already claimed the code.
+* Inputting any space characters at the beginning or end of a code will cause the code to become invalid.
+
+==Active Codes==
+All times listed below are according to UTC. Also note that "indefinite" does not mean "infinite"; a code can become nonredeemable if it hits its max usage limit or if HoYoverse decides to revoke it.
+{{Code Row/Header}}<!--
+To add to this list:
+0. Firstly, pay attention whether the new code isn't a part of an existing code group!
+   Those codes usually start off with the same 4 characters at the beginning, and that means that you cannot redeem another one after already activating one.
+   In such case add such code to an existing group with semicolon delimiter (;) and note "Using any of the codes will render the other(s) unusable."
+   Otherwise, if it's a new promotional code:
+1. Copy the following code:
+   {{Code Row
+   |code|server|notacode=no
+   |reward
+   |discovery date|expiry
+   |notes|ref=<ref>[references]</ref>
+   }}
+2. Replace "code" with the Genshin code (or the link to where you can get the codes). If what is provided is not a code, add the parameter "notacode=yes" before this. Add references to the |ref= parameter.
+3. Replace "server" with NA (America), EU (Europe), SEA (Asia), CN (China), or SAR (TW/HK/Macao). Use 'A' for all servers. Use 'G' for Global servers (America, Europe, Asia, TW/HK/Macao, if the code is not available in CN server).
+4. Replace "reward" with the appropriate reward templates
+5. Replace "discovery date" with the date of discovery
+6. Replace "expiry" with the UTC date that the code expires. You can convert to UTC by searching Bing or Google.
+7. You can add
+ optional notes by adding to the sixth unnamed parameter.
+
+-->
+{{Code Row<!--
+   -->|ANASTASYA|G<!--
+   -->|Mora*20000;Hero's Wit*2;Mystic Enhancement Ore*2<!--
+   -->|2026-12-04|unknown<!--
+-->}}
+{{Code Row<!--
+    -->|BDDXLL2RKD9S|G<!--
+    -->|Primogem*60;Adventurer's Experience*5<!--
+    -->|2026-12-04|unknown<!--
+-->}}
+{{Code Row<!--
+    -->|THEWORLDSHELOVES|G<!--
+    -->|Primogem*100;Mystic Enhancement Ore*10<!--
+    -->|2026-12-04|2026-12-07<!--
+-->}}
+{{Code Row<!--
+    -->|CRYOARCHONAFS|G<!--
+    -->|Primogem*100;Hero's Wit*5<!--
+    -->|2026-12-04|2026-12-07<!--
+-->}}
+{{Code Row<!--
+    -->|THEHEADMAID|G<!--
+    -->|Primogem*100;Mora*50000<!--
+    -->|2026-12-04|2026-12-07<!--
+-->}}
+{{Code Row<!--
+    -->|AZHGG7H2ZQZS|G<!--
+    -->|Mora*10000;Adventurer's Experience*10;Fine Enhancement Ore*5;Stir-Fried Fish Noodles*5;Jueyun Chili Chicken*5<!--
+    -->|2026-11-25|unknown<!--
+-->}}
+{{Code Row<!--
+    -->|POYMANSXF877|G<!--
+    -->|Primogem*20;Geode of Replication*160<!--
+    -->|2026-11-20|unknown<!--
+-->}}
+{{Code Row<!--
+    -->|QYJWFB784MFL|G<!--
+    -->|Primogem*60;Adventurer's Experience*5<!--
+    -->|2026-11-08|unknown
+       |ref=<ref>X: [https://x.com/pun_rii/status/2119522166664466850]</ref><!--
+-->}}
+{{Code Row<!--
+    -->|CDOF4X83H7X2|G<!--
+    -->|Mora*10000;Adventurer's Experience*10;Fine Enhancement Ore*5;Stir-Fried Fish Noodles*5;Jueyun Chili Chicken*5<!--
+    -->|2026-11-04|unknown<!--
+-->}}
+{{Code Row<!--
+    -->|PJ2KEBRAYSRM|G<!--
+    -->|Primogem*60;Adventurer's Experience*5<!--
+    -->|2026-10-23|unknown<!--
+-->}}
+{{Code Row<!--
+    -->|2BJ64QRZ7RT8|G<!--
+    -->|Primogem*60;Adventurer's Experience*5<!--
+    -->|2026-07-31|unknown<!--
+-->}}
+{{Code Row<!--
+   -->|YuanShen|CN<!--
+   -->|Primogem*50;Hero's Wit*3<!--
+   -->|2020-11-10|indef<!--
+-->}}
+{{Code Row/Footer}}
+
+==Mail==
+[[Mail/Reward - Code Redeemed|Reward - Code Redeemed]] is the standard [[mail]] delivery for redeemed codes. The following codes came with unique mail:
+<!--
+==Notes==
+{{Reflist|note=1}}
+-->
+==References==
+{{Reflist}}
+
+[[Category:Events]]
+
+[[es:Códigos promocionales]]
+[[fr:Codes promotionnels]]
+[[ja:交換コード]]
+[[tr:Etkinleştirme kodu]]
+[[vi:Mã Quà]]
+[[zh:兑换码]]

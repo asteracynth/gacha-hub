@@ -1,6 +1,6 @@
 # Báo cáo kiểm tra nguồn (bước 0b)
 
-Chạy lúc 2026-12-06T14:43:31.204Z trên GitHub Actions. 31/35 nguồn truy cập được.
+Chạy lúc 2026-12-06T14:56:55.140Z trên GitHub Actions. 31/35 nguồn truy cập được.
 
 ## Genshin
 
@@ -169,14 +169,14 @@ Chạy lúc 2026-12-06T14:43:31.204Z trên GitHub Actions. 31/35 nguồn truy c�
 
 <details><summary>ann-zzz: ví dụ</summary>
 
-- <p style="white-space: pre-wrap;">Version 3.4 "The Finality of the Day" Update Announcement</p> | 2026-12-01 17:00:00 | 2027-01-12 17:00:00
-- <p style="white-space: pre-wrap;">Known Issues & Game Optimizations</p> | 2026-12-01 17:00:00 | 2027-01-12 17:00:00
-- <p style="white-space: pre-wrap;">Notice &amp; Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit</p> | 2026-12-01 11:00:00 | 2027-01-12 17:00:00
-- <p style="white-space: pre-wrap;">Note on Renaming a Certain Bond in "Opening Act: Enter the Knight"</p> | 2026-12-02 11:00:00 | 2026-12-24 10:59:00
-- <p style="white-space: pre-wrap;">"Special Visitor" Event Details</p> | 2026-12-01 03:00:00 | 2027-02-23 16:59:59
-- <p style="white-space: pre-wrap;">"Return to Ridu: Dreams Reborn" Event Details</p> | 2026-12-01 21:00:00 | 2027-01-12 16:59:59
-- <p style="white-space: pre-wrap;">"Potential Hypothesis: Thundering Feather" Event Details</p> | 2026-12-01 03:40:00 | 2027-01-12 16:59:59
-- <p style="white-space: pre-wrap;">New Arrival in "An Outstanding Partner"</p> | 2026-12-01 03:30:00 | 2027-01-12 16:59:59
+- <p style="white-space: pre-wrap;">Version 3.4 "The Finality of the Day" Update Announcement</p> | 2026-12-02 06:00:00 | 2027-01-13 06:00:00
+- <p style="white-space: pre-wrap;">Known Issues & Game Optimizations</p> | 2026-12-02 06:00:00 | 2027-01-13 06:00:00
+- <p style="white-space: pre-wrap;">Notice &amp; Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit</p> | 2026-12-02 00:00:00 | 2027-01-13 06:00:00
+- <p style="white-space: pre-wrap;">Note on Renaming a Certain Bond in "Opening Act: Enter the Knight"</p> | 2026-12-03 00:00:00 | 2026-12-24 23:59:00
+- <p style="white-space: pre-wrap;">"Special Visitor" Event Details</p> | 2026-12-01 16:00:00 | 2027-02-24 05:59:59
+- <p style="white-space: pre-wrap;">"Return to Ridu: Dreams Reborn" Event Details</p> | 2026-12-02 10:00:00 | 2027-01-13 05:59:59
+- <p style="white-space: pre-wrap;">"Potential Hypothesis: Thundering Feather" Event Details</p> | 2026-12-01 16:40:00 | 2027-01-13 05:59:59
+- <p style="white-space: pre-wrap;">New Arrival in "An Outstanding Partner"</p> | 2026-12-01 16:30:00 | 2027-01-13 05:59:59
 
 </details>
 

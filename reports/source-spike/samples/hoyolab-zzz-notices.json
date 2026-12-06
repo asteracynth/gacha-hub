@@ -169,21 +169,21 @@
     ],
     "future_post_id": "25281",
     "lang_subject": {
-     "ko-kr": "태양을 가져온 자 코스튬 「맑은 밤의 여유」 구매 관련 문제 안내 및 해결 방안",
-     "tr-tr": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-     "zh-tw": "購買挽晝時裝「晴夜閒遊」相關問題說明&處理方案",
-     "ja-jp": "サンブリンガーのコスチューム「星月夜の散策」の購入に関する不具合のお詫び&対応について",
-     "de-de": "Erklärung & Lösung zum Problem beim Kauf von Morgenrots Outfit „Wandeln im Mondlicht“",
-     "es-es": "Aclaración y solución de los problemas relacionados con la compra del aspecto «Paseo por el claro de luna» de la Dama del Albor",
-     "ru-ru": "Проблема с покупкой костюма «Прогулка на закате» для Рассвет: разъяснения и способы решения",
      "th-th": "คำอธิบายปัญหา & แนวทางการแก้ไขเกี่ยวกับการซื้อคอสตูม \"เดินเล่นในคืนฟ้าโปร่ง\" ของ Sunbringer",
-     "vi-vn": "Chi Tiết Lỗi & Phương Án Xử Lý Vấn Đề Liên Quan Đến Việc Mua Trang Phục \"Dạo Bước Đêm Quang\" Của Sunbringer",
-     "id-id": "Penjelasan & Solusi Terkait Masalah Pembelian Outfit Sunbringer \"Kelana Malam Berseri\"",
-     "pt-pt": "Comunicado e solução sobre problemas relacionados à compra do figurino de Alvorada \"Passeio sob o Luar\"",
+     "tr-tr": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
+     "ru-ru": "Проблема с покупкой костюма «Прогулка на закате» для Рассвет: разъяснения и способы решения",
      "it-it": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-     "en-us": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
+     "ja-jp": "サンブリンガーのコスチューム「星月夜の散策」の購入に関する不具合のお詫び&対応について",
+     "es-es": "Aclaración y solución de los problemas relacionados con la compra del aspecto «Paseo por el claro de luna» de la Dama del Albor",
      "zh-cn": "购买挽昼时装「晴夜闲游」相关问题说明&处理方案",
-     "fr-fr": "Problème et solution concernant l'achat de la tenue de Dame de l'Aurore « Promenade au clair de lune »."
+     "fr-fr": "Problème et solution concernant l'achat de la tenue de Dame de l'Aurore « Promenade au clair de lune ».",
+     "vi-vn": "Chi Tiết Lỗi & Phương Án Xử Lý Vấn Đề Liên Quan Đến Việc Mua Trang Phục \"Dạo Bước Đêm Quang\" Của Sunbringer",
+     "en-us": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
+     "id-id": "Penjelasan & Solusi Terkait Masalah Pembelian Outfit Sunbringer \"Kelana Malam Berseri\"",
+     "ko-kr": "태양을 가져온 자 코스튬 「맑은 밤의 여유」 구매 관련 문제 안내 및 해결 방안",
+     "zh-tw": "購買挽晝時裝「晴夜閒遊」相關問題說明&處理方案",
+     "pt-pt": "Comunicado e solução sobre problemas relacionados à compra do figurino de Alvorada \"Passeio sob o Luar\"",
+     "de-de": "Erklärung & Lösung zum Problem beim Kauf von Morgenrots Outfit „Wandeln im Mondlicht“"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -264,7 +264,7 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 11198,
+   "view_num": 11203,
    "reply_num": 32,
    "like_num": 513,
    "bookmark_num": 9,
@@ -352,28 +352,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 2,
-      "lt_point": {
-       "x": 38,
-       "y": 56
-      },
-      "rb_point": {
-       "x": 726,
-       "y": 572
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 38,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 713,
-       "y": 674
-      }
-     },
-     {
       "ratio": 4,
       "lt_point": {
        "x": 38,
@@ -392,6 +370,28 @@
       },
       "rb_point": {
        "x": 544,
+       "y": 674
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 38,
+       "y": 56
+      },
+      "rb_point": {
+       "x": 726,
+       "y": 572
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 38,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 713,
        "y": 674
       }
      }

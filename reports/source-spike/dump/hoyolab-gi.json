@@ -1,0 +1,227 @@
+[
+ {
+  "type": 1,
+  "id": "47312224",
+  "subject": "V7.2 Known Issues & Update",
+  "created_at": "2026-11-04T07:16:27.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/4f1a3f167c3d0da42fbef4ec84f17a54_6696428006059291001.webp",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/4f1a3f167c3d0da42fbef4ec84f17a54_6696428006059291001.webp"
+  ],
+  "text": "Dear Travelers:\nTo ensure that all Travelers have the best-possible Genshin Impact experience, our developers continually make optimizations and bug fixes to the game based on Travelers' feedback.\n\n〓Known Issues〓1.After the Version 7.2 update, the collision volume of the character \"Sandrone\" would be abnormal when entering high-speed hover mode after using her Elemental Skill. Additionally, Fagio would clip through the environment when performing a Charged Attack under certain circumstances. These issues will be fixed in a future update.\n2.After the Version 7.2 update, the following issues exist with the character \"Mitya.\" These issues will be fixed after the Version 7.3 update:\na. When the character performs a special Charged Attack, there is a chance that it will fail to deal DMG to enemies that only move in the vertical direction.\nb. In Trounce Domains, after an enemy enters a new combat phase, there is a chance that Gradient Beacons carried by the character will fail to transform the nearby area into a Polestar Field.\nc. At certain camera angles, there is a chance that the \"Detection Core: Steady State\" created by Mitya's Elemental Skill will fail to clear some destructible rocks.\nd. The character's appearance will display incorrectly in certain scenes.\n\nAdditionally, while the character performs special Charged Attacks consecutively, there is a chance that the attacks will hit enemies behind the character when adjusting the attacking direction automatically.\nThe developm",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/4f1a3f167c3d0da42fbef4ec84f17a54_6696428006059291001.webp\"},\"attributes\":{\"align\":\"img-center\",\"height\":390,\"width\":1080,\"size\":\"24062\"}},{\"insert\":\"Dear Travelers:\\nTo ensure that all Travelers have the best-"
+ },
+ {
+  "type": 1,
+  "id": "47306125",
+  "subject": "\"Hour of Ruin\" Version 7.2 Update Details",
+  "created_at": "2026-11-03T23:00:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/4fb6643771f39afd98e992be24db7c2a_1890517915922016676.jpeg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/4fb6643771f39afd98e992be24db7c2a_1890517915922016676.jpeg"
+  ],
+  "text": "Dear Traveler,\nBelow are the details of the Version 7.2 update \"Hour of Ruin\" and the update compensation.\n\n〓Compensation Details〓\nMaintenance Compensation: Primogems ×300 (60 Primogems per hour the servers are down)\nIssue Fix Compensation: Primogems ×300 (please refer to the relevant compensation mail for more details)\n\n〓Scope of Compensation〓\nMaintenance Compensation: Travelers who have reached Adventure Rank 5 or above by 2026/11/04 06:00 (UTC+8).\nCompensation must be claimed before the end of Version 7.2.\n\nIssue Fix Compensation: Travelers who have reached Adventure Rank 5 or above by 2026/11/04 06:00 (UTC+8).\nPlease log in and claim your compensation before 2026/11/07 06:00 (UTC+8).\n\nOur developers will distribute compensation to Travelers via in-game mail within 5 hours after the update maintenance is finished. The mail will expire after 30 days, so don't forget to claim the attached compensation in time.\n\n〓Update Schedule〓\nUpdate maintenance begins 2026/11/04 06:00 (UTC+8) and is estimated to take 5 hours.\n\n〓How to Update Game Client〓\nPC: Close the game, open the Genshin Impact Launcher, and click Update.\niOS: Open the App Store and tap Update.\nAndroid: Open the game and follow the directions on-screen.\nPlayStation®: Highlight \"Genshin Impact\" from the Home screen, press the OPTIONS button and select \"Check for Update.\"\nXbox Series X|S: Open the system main menu, select \"My games & apps,\" select the \"Manage\" tab, and on the \"Updates\" page, find \"Genshin Impact\" and con",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/4fb6643771f39afd98e992be24db7c2a_1890517915922016676.jpeg\"},\"attributes\":{\"align\":\"img-center\",\"height\":390,\"width\":1080,\"size\":\"69741\"}},{\"insert\":\"\\nDear Traveler,\\nBelow are the details of the Version 7.2 update \\\"Hour of "
+ },
+ {
+  "type": 1,
+  "id": "47283828",
+  "subject": "Version 7.2 Update Maintenance Preview",
+  "created_at": "2026-11-02T03:10:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/8320fa8820ace261f98ca8e2caa97cfc_8201903188242373386.jpeg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/8320fa8820ace261f98ca8e2caa97cfc_8201903188242373386.jpeg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/9698c6cc20b9feb20d5cf3e5c5029f45_878895031697946069.jpeg"
+  ],
+  "text": "Dear Traveler,\nThe development team will begin update maintenance on 2026/11/04 06:00 (UTC+8). Once maintenance is complete, the game will be updated to the all-new Version 7.2: \"Hour of Ruin.\"\nAt the same time, pre-installation for Version 7.2 is now available. Travelers can download part of the update resources in advance to enjoy faster access once the version update goes live.\n\n〓Update Maintenance Information〓Update maintenance begins 2026/11/04 06:00 (UTC+8) and is estimated to take 5 hours.\nMaintenance Compensation: Primogems ×300 (60 Primogems per hour the servers are down)\n\n〓Scope of Maintenance Compensation〓Maintenance Compensation: Travelers who have reached Adventure Rank 5 or above by 2026/11/04 06:00 (UTC+8).\nCompensation must be claimed before the end of Version 7.2.\nOur developers will distribute compensation to Travelers via in-game mail within 5 hours after the update maintenance is finished. The mail will expire after 30 days, so don't forget to claim the attached compensation in time.\n\n〓Pre-Installation Details〓The estimated storage space required for pre-installation is as follows:\nPC: 8 GB\nMobile: 3 GB\n\n*The exact download size may differ depending on which voice-over packs are installed. The estimate above is based on a typical setup with one voice-over pack selected.\n\nFor more update details, including adjustments, optimizations, bug fixes, and other compensation details, please see the Version Update Details notice to be posted at 2026/11/04 07:00 (UTC",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/8320fa8820ace261f98ca8e2caa97cfc_8201903188242373386.jpeg\"},\"attributes\":{\"align\":\"img-center\",\"height\":390,\"width\":1080,\"size\":\"46831\"}},{\"insert\":\"\\nDear Traveler,\\nThe development team will begin update maintenance on 2026"
+ },
+ {
+  "type": 1,
+  "id": "47247786",
+  "subject": "Beware of Phishing Websites: Keep Your Account Secure",
+  "created_at": "2026-10-30T03:30:07.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_1989870331311821863.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_1989870331311821863.png"
+  ],
+  "text": "Dear Traveler,\nWe have recently identified cases of Travelers' accounts being stolen through phishing websites in certain regions.\nTo keep Travelers' accounts secure, we will continue to strengthen our security measures and take further legal action as appropriate. We would also like to remind all Travelers of the following:\nAlways use official channels to log in and manage your account.\n• Please use only the official Genshin Impact client and website to log in, view, or update your account information.\n• Do not click links from unknown sources or enter your login details, password, or verification codes on unofficial pages. Phishing websites often lure visitors with promises of free rewards, prize draws and cashback offers, or warnings of unusual account activity. Please stay alert.\n• Regularly check that you still have control of the email address and phone number linked to your account. Reduce the risk of account theft by changing your password regularly, using a strong password, and strengthening your email account's security.\n• If you discover that the email address linked to your account has been changed to an unfamiliar one, or receive notifications of logins or changes to linked account information that you did not initiate, change your password through official channels or contact official Customer Service immediately for assistance.\nWe are committed to keeping Travelers' accounts secure. We sincerely hope to work together with all Travelers to build and maintain a f",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_1989870331311821863.png\"},\"attributes\":{\"align\":\"img-center\",\"height\":620,\"width\":1200,\"size\":\"74757\"}},{\"insert\":\"\\nDear Traveler,\\nWe have recently identified cases of Travelers' accounts be"
+ },
+ {
+  "type": 1,
+  "id": "46900541",
+  "subject": "PlayStation®Store Payment System Maintenance Notice for the United Arab Emirates and Saudi Arabia",
+  "created_at": "2026-09-30T07:15:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/09/30/05c288b456815fbaf6aeb54f362f4f9f_3170646147861150357.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/09/30/05c288b456815fbaf6aeb54f362f4f9f_3170646147861150357.png"
+  ],
+  "text": "Dear Traveler,\nThe PlayStation®Store payment system in the United Arab Emirates and Saudi Arabia will undergo maintenance from 2026/10/05 21:00 (UTC+8) to 2026/10/08 08:00 (UTC+8).\n\nDuring the maintenance period, Travelers will still be able to log in and play the game as usual. However, Travelers in the affected regions may be temporarily unable to make purchases or add funds to their PlayStation®Store wallets.\nPlease wait until the maintenance is complete before using these services again.\n\nWe sincerely apologize for any inconvenience this may cause and thank you for your understanding and patience.",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/09/30/05c288b456815fbaf6aeb54f362f4f9f_3170646147861150357.png\"},\"attributes\":{\"align\":\"img-center\",\"height\":620,\"width\":1200,\"size\":\"731331\"}},{\"insert\":\"Dear Traveler,\\nThe PlayStation®Store payment system in the Un"
+ },
+ {
+  "type": 1,
+  "id": "46794217",
+  "subject": "V7.1 Known Issues & Update",
+  "created_at": "2026-09-23T03:36:54.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0/270ba92afc6021d49ae27083b89a96b2_5163406159021114653.webp",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0/270ba92afc6021d49ae27083b89a96b2_5163406159021114653.webp"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0/270ba92afc6021d49ae27083b89a96b2_5163406159021114653.webp\"},\"attributes\":{\"align\":\"img-center\",\"height\":390,\"width\":1080,\"size\":\"24180\"}},{\"insert\":\"Dear Travelers:\\nTo ensure that all Travelers have the best-"
+ },
+ {
+  "type": 2,
+  "id": "47663312",
+  "subject": "Genshin Impact · Memories of Teyvat is now live!",
+  "created_at": "2026-12-04T12:30:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/0b70af5e056c99dd84f723ef0af8e514_5262318608122846545.jpeg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/0b70af5e056c99dd84f723ef0af8e514_5262318608122846545.jpeg"
+  ],
+  "text": ">> Click to Take Part in Event <<\n\nTeyvat in a Nutshell is a commemorative album filled with the stories and experiences the development team has gathered along the way. We also hope to keep preserving the moments that make up Teyvat together with every Traveler.\n\n● The Memory Gallery is now open with the \"Traveler\" and \"Paimon\" chapters. More chapters will be added for free over time, so stay tuned.\n\n〓Event Duration〓Starting December 4, 2026 (UTC+8)\n\n〓Eligibility〓Travelers who have reached Adventure Rank 1 or above can participate in this event.\n\n〓Event Notes〓1. Please log in to the event using your HoYoverse Account and select your corresponding character in Genshin Impact to take part.\n2. The content and visuals shown on this site are materials from the development process and may differ from the final in-game content. Please refer to the content officially released in-game.\n3. All content on this site is copyrighted by HoYoverse. Unauthorized modification, adaptation, or use is prohibited.",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/0b70af5e056c99dd84f723ef0af8e514_5262318608122846545.jpeg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"119285\"}},{\"insert\":\"\\u003e\\u003e Click to Take Part in Event \\u003c\\u003c\",\"attributes\":{\"link\""
+ },
+ {
+  "type": 2,
+  "id": "47662629",
+  "subject": "Version 7.3 Preview Discussion Room! Intertwined Fate ×500 Giveaway!",
+  "created_at": "2026-12-04T11:55:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0d389e7e282c50b00f8384fe97056d65_1989457275206915622.jpg",
+  "images": [],
+  "text": "Olah! Hello, Traveler~\nThe new version is coming soon! Let's chat about it!\n\nParticipation Method 1: Version Discussion RoomAfter the Version 7.3 Special Program starts, share the screenshot that left the deepest impression on you and your thoughts in the comments.\n\nEvent Rewards50 Travelers will be randomly selected to receive Intertwined Fate ×10 each\n\nParticipation Method 2: Version Character Easter Egg PollThe new version update is coming soon. What new character easter eggs or surprises are you looking forward to? Participate in the poll now!\n\nEvent Rewards200 Travelers will be randomly selected from those who voted to receive Primogems ×60 each\n\nEvent DurationDecember 4 – December 8, 23:59:59 (UTC+8)\nWinners Notice: The list of winners will be updated in this post after December 10.\n\nNotes1. Please go to My Information > Information Management > Game Information Management > Genshin Impact to fill in your Genshin Impact UID ahead of time. If winning Travelers have not filled in their UID after the results are announced, they will be deemed to have forfeited their Primogems reward.\n2. The following situations will be considered invalid participation:\na. The content posted violates Community Rules, or plagiarized, or misappropriated content from other authors.\nb. Publishing content unrelated to the theme of the event, content that contains any form of advertising, and that which seeks to spread malicious rumors or discredit the game and its characters.",
+  "structured": "[{\"insert\":\"Olah! Hello, Traveler~\\nThe new version is coming soon! Let's chat about it!\\n\"},{\"insert\":{\"video\":\"https://www.youtube.com/embed/Zi0amxcAoqs?start=68\\u0026enablejsapi=1\"}},{\"insert\":\"\\nParticipation Method 1: Version Discussion Room\"},{\"insert\":\"\\n\",\"attributes\":{\"header\":3,\"align\":\"ce"
+ },
+ {
+  "type": 2,
+  "id": "47660807",
+  "subject": "Take part in the event and get a chance to win Intertwined Fate ×10!",
+  "created_at": "2026-12-04T10:07:43.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ed19e3bd96053210041aa5f73d2153c9_118778850821518427.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ed19e3bd96053210041aa5f73d2153c9_118778850821518427.jpg"
+  ],
+  "text": "Dear Traveler, the Version 7.3 Special Program will begin in 2 hours!\n\nAirs on 12/04/2026 at 7:00 AM (UTC-5) >>>\n\nTwitch: https://hoyo.link/36cuL6vzx\n\nYouTube: https://hoyo.link/5MOeFCAL\n\nThis special program will feature juicy details about new game content and developments in the new version. It will also \"drop\" some redemption codes and other goodies! See you then, Travelers! Be there or be square!\n\nSpecial Program Post Sharing Raffle Event\n\nTake part in the event and get a chance to win Intertwined Fate ×10!\nEvent Duration: 12/04/2026 – 12/08/2026 23:59 (UTC+8)\nResults: 12/11/2026\n\n>>> Click Here to Participate <<<\n\n*Only one prize can be won per Traveler. The prizes cannot be stacked. Please refrain from participating repeatedly.",
+  "structured": "[{\"insert\":\"Dear Traveler, the Version 7.3 Special Program will begin in 2 hours!\",\"attributes\":{\"bold\":true,\"color\":\"#ef220c\",\"size\":\"4\"}},{\"insert\":\"\\n\\n\",\"attributes\":{\"align\":\"center\"}},{\"insert\":\"Airs on \",\"attributes\":{\"bold\":true,\"size\":\"4\"}},{\"insert\":\"12/04/2026 at 7:00 AM (UTC-5)\",\"attribu"
+ },
+ {
+  "type": 2,
+  "id": "47654973",
+  "subject": "The new limited-time web event \"Long Night\" is now available",
+  "created_at": "2026-12-04T04:00:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg"
+  ],
+  "text": ">> Click to Take Part in Event <<\n\n〓Event Duration〓December 4, 2026 – December 15, 2026 23:59 (UTC+8)\n*Rewards cannot be claimed after the event ends. Please claim them in time.*\n\n〓Eligibility〓Travelers who have reached Adventure Rank 1 or above can participate in this event.\n\n〓Event Description and Rewards〓1. During the event period, complete the corresponding tasks to obtain random \"Silhouettes of the Long Night.\" Visit the page to learn more.\n2. Consume \"Silhouettes of the Long Night\" to light up the corresponding Silhouettes and earn Primogems. Light up all \"Silhouettes of the Long Night\" to earn additional Primogems.\n*There may be a lag in the data collection process. If the quest progress is not updated, please refresh the page or wait patiently.\n\n〓Event Notes〓Please log in to the event using your HoYoverse Account and select your corresponding character in Genshin Impact to take part. This will ensure that your rewards can be sent and claimed correctly.\nAfter the event ends, you will no longer be able to take part and claim the rewards, so remember to take part in time.\nThe in-game rewards will be distributed via in-game mail. The mail will expire after 30 days, so don't forget to claim the rewards in time.\nThis web event is provided purely for entertainment. The content of the event does not represent any actual story or settings in the game. It is not indicative of any related gameplay features in Genshin Impact.",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"150946\"}},{\"insert\":\"\\u003e\\u003e Click to Take Part in Event \\u003c\\u003c\",\"attributes\":{\"link\""
+ },
+ {
+  "type": 2,
+  "id": "47579095",
+  "subject": "The \"Miliastra Wonderland: Moments to Treasure\" web event is now live for a limited time!",
+  "created_at": "2026-11-27T09:00:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/cd4bce0d30b56abf246c50307d26e2c3_2504396631793008013.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/cd4bce0d30b56abf246c50307d26e2c3_2504396631793008013.png"
+  ],
+  "text": ">> Click to Take Part in Event <<\n\n〓Event Duration〓November 27, 2026 – December 8, 2026 03:59:59 (UTC+8)\n*Rewards cannot be claimed after the event ends. Please claim them in time.\n\n〓Eligibility〓Travelers who have reached Adventure Rank 1 or above can participate in this event.\n\n〓Event Description〓During the event, Travelers can complete web tasks to claim rewards such as Geodes of Replication, \"Miliastra Wonderland\" items, and more. For quest details, please refer to the event page.\n※ There may be a delay of 1 to 2 hours in the data collection process. If the mission progress is not updated, please refresh the page or wait patiently.\n\n〓Event Notes〓1. Please log in to the event using your HoYoverse Account and select your corresponding character in Genshin Impact to take part. This will ensure that your rewards can be sent and claimed correctly.\n2. After the event ends, you will no longer be able to take part and claim the rewards, so remember to take part in time.\n3. The in-game rewards will be distributed via in-game mail. The mail will expire after 30 days, so don't forget to claim the rewards in time.\n4. This web event is provided purely for entertainment. The content of the event does not represent any actual story or settings in the game. It is not indicative of any related gameplay features in Genshin Impact.",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/cd4bce0d30b56abf246c50307d26e2c3_2504396631793008013.png\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"123546\"}},{\"insert\":\"\\n\"},{\"insert\":\"\\u003e\\u003e Click to Take Part in Event \\u003c\\u003c\",\"attr"
+ },
+ {
+  "type": 2,
+  "id": "47546927",
+  "subject": "Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2",
+  "created_at": "2026-11-24T04:00:06.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/21fc46e614744d5e749e7f2011a683db_8752472757314805695.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/48ecd577401ef62370fc54ff5e32e147_625809123837115234.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/bfd3a3f675edb862875402cceaeba7ae_1858236839845799699.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/11/23/7b33fe391329912860a585609055bc56_1595828127845319742.png"
+  ],
+  "text": "Olah! Hello, Traveler~\nBonus Rewards Are Here for the Version 7.2 HoYoverse Top-Up Center Sharing Event!\nMake a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Luna VI\"! And, there's also an extra 8% Primogem bonus waiting for you! Don't forget to share this good news with your fellow Travelers!\nThe second phase for Version 7.2 sharing event is here! Share the \"Promotional Image + Link\" from the HoYoverse Top-Up Center in the current phase with others to help spread the word about the HoYoverse Top-Up Center or invite more Travelers to join this event for a chance to win an additional 120 Primogems!\n\nHow to ParticipateTo ensure a valid entry:\n1. Only posts shared on platforms outside HoYoLAB will count.\n2. Your shared post must be visible to someone other than yourself to count as a valid entry.\n3. Do not reuse screenshots from successful entries in previous events.\n4. Your screenshot must clearly show the time of sharing, which must fall within the event period.\n\nParticipation Method 1:Share the promotional image and link from the Top-Up Center in the current phase on platforms such as X, Facebook, WhatsApp, Discord, etc., keep the post public for the duration of the event, and leave a comment with a screenshot of your post in the comments section. Please note that the promotional image and link must be shared together!\nPromotional Image (Save image to local storage):\n\nTop-Up Center link:\nhttps://hoyo",
+  "structured": "[{\"insert\":\"Olah! Hello, Traveler~\\nBonus Rewards Are Here for the Version 7.2 HoYoverse Top-Up Center Sharing Event!\\nMake a top-up at the Top-Up Center and you'll receive \"},{\"insert\":\"Primogems ×300\",\"attributes\":{\"bold\":true,\"size\":\"4\"}},{\"insert\":\" if this is your first purchase since the relea"
+ },
+ {
+  "type": 3,
+  "id": "47695382",
+  "subject": "Character Skill Showcase — \"Frostcrown Revival\" Anastasya",
+  "created_at": "2026-12-06T04:00:09.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/55713da1551e9d01042e56db19f81600_7942628010987015555.jpeg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/55713da1551e9d01042e56db19f81600_7942628010987015555.jpeg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/dc54cdb0c0c81bd50a51ea7f7f1729c4_5500709679559524062.jpeg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/4329120b490a1ef7f938574a579960ad_1240073432589774129.jpeg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/41906e9e8b66af4ba6f9051d2e53fa6c_7239038452801154254.gif"
+  ],
+  "text": "\"My liege, my cold and austere Tsaritsa...\"\nAll who have braved the bitter cold by your side now follow your lead toward the end of the long night... And dawn itself shall bow before you.\nThe \"Darkest Night Turns to Dawn\" Event Wish will be available after the Version 7.3 update on December 16. During this event, \"Frostcrown Revival\" Anastasya (Cryo) will receive a huge drop rate boost!",
+  "structured": "[{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/55713da1551e9d01042e56db19f81600_7942628010987015555.jpeg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"119960\"}},{\"insert\":\"\\\"My liege, my cold and austere Tsaritsa...\\\"\",\"attributes\":{\"bold\":true,\"c"
+ },
+ {
+  "type": 3,
+  "id": "47683514",
+  "subject": "\"Team Cryo Archon\" Offline Event is coming soon! ❄️",
+  "created_at": "2026-12-05T11:00:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/fa9bfe19f837f9eac8125b1500152100_7658235823939681328.png",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/fa9bfe19f837f9eac8125b1500152100_7658235823939681328.png"
+  ],
+  "text": "Dear Travelers,\n\nAn invitation from Snezhnaya has arrived! ❄️\n\nThe #TeamCryoArchon Offline Event is coming soon! We can't wait to meet you all at the event~\n\n〓Event Details〓Klang Valley \n📆 December 18—20, 2026, 10:00—22:00 \n📍Sunway Pyramid, LG1 Oasis Foyer \n\nPerak\n📆 December 18—20, 2026, 10:00—22:00 \n📍 AEON Mall Kinta City, 1F Interaction Hub\n\nJohor\n📆 December 25—27, 2026, 10:00—22:00 \n 📍Sutera Mall, GF Atrium D\n\nSabah\n📆 December 25—27, 2026, 10:00—22:00 \n📍 Suria Sabah, 2F Jesselton Wing\n\nPenang\n📆 January 1—3, 2027, 10:00—22:00 \n📍 Gurney Plaza Penang, GF Extension Wing\n\nSarawak\n📆 January 1—3, 2027, 10:00—22:00 \n📍 AEON Mall Kuching Central, GF South Court\n\nJoin us for a special winter gathering, Travelers! ✨",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/04/fa9bfe19f837f9eac8125b1500152100_7658235823939681328.png\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"1580161\"}},{\"insert\":\"Dear Travelers,\\n\\nAn invitation from Snezhnaya has arrived! "
+ },
+ {
+  "type": 3,
+  "id": "47682678",
+  "subject": "Her Chains, Her Love — Anecdotes of Anastasya",
+  "created_at": "2026-12-05T10:00:04.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/c77c0879575bee9ee9fc9abc5dd3cb50_7326687234576840222.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/4544a2ae52e8bda78bfade624f571a53_3749126585801675086.jpg"
+  ],
+  "text": "en-us",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"157478\"}},{\"insert\":\"Some say every bitter, frozen corner of Snezhnaya is reflected"
+ },
+ {
+  "type": 3,
+  "id": "47677688",
+  "subject": "Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades",
+  "created_at": "2026-12-05T04:00:05.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/1ae21341c05c1ffb06a579631d9b5263_8118542734535178866.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/1ae21341c05c1ffb06a579631d9b5263_8118542734535178866.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/91431d5bc6863ac76ae069497b0af6d1_6392867307200233168.png",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e4d346ccf02487adab6ec215d38573f3_3990220738096924102.gif",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/217cc79548df70a904fc36b3ca6a2bdb_6623446034982381144.png"
+  ],
+  "text": "Genshin Impact Version 7.3 Coming Soon ✨\nLet's take a look at the new creation features and optimizations the latest version brings to our talented Craftspeople!",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/04/1ae21341c05c1ffb06a579631d9b5263_8118542734535178866.jpg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"136674\"}},{\"insert\":\"Genshin Impact Version 7.3 Coming Soon ✨\\nLet's take a look at"
+ },
+ {
+  "type": 3,
+  "id": "47665232",
+  "subject": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Is Coming Soon",
+  "created_at": "2026-12-04T13:35:01.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a725d53003289fbf349ae22a3bf41904_8107160004632057445.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a725d53003289fbf349ae22a3bf41904_8107160004632057445.jpg"
+  ],
+  "text": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Will Officially Begin on December 16~\nThe theme of this creation contest is \"Journey Together,\" with the following requirements:\n*\"Journey Together\" Theme Requirements: Wonderland stages must offer opportunities for social interaction, whether through playing together or asynchronous social features in single-player or multiplayer gameplay. Key criteria include how integral social interaction is to the gameplay and how creatively the social mechanics are designed. Wonderlands that make use of the \"Asynchronous Interaction\" feature will receive bonus points.\nPlease refer to the official event page for the detailed event rules.",
+  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a725d53003289fbf349ae22a3bf41904_8107160004632057445.jpg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"171249\"}},{\"insert\":\"The \\\"Miliastra Wonderland Creator Contest: Where Stars Meet\\\""
+ },
+ {
+  "type": 3,
+  "id": "47665080",
+  "subject": "Version 7.3 Event Calendar",
+  "created_at": "2026-12-04T13:30:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/990d014ffc73d0ac2e206070ab37bfc3_5453680942087247774.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/990d014ffc73d0ac2e206070ab37bfc3_5453680942087247774.jpg"
+  ],
+  "text": "Click the image to check out version benefits in real time",
+  "structured": "[{\"insert\":\"Click the image to check out version benefits in real time\",\"attributes\":{\"bold\":true,\"color\":\"#0a83ed\",\"size\":\"3\"}},{\"insert\":\"\\n\",\"attributes\":{\"align\":\"center\"}},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/04/990d014ffc73d0ac2e206070ab37bfc3_545368094208724777"
+ }
+]
