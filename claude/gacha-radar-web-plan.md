@@ -115,7 +115,7 @@ Mới trong v2:
 2. **Crawler HoYoLAB** (gi, zzz, pp): bài viết, ảnh, code, lịch livestream. Có log và `health.json`.
 3. **Eval Haiku/Sonnet**, Astera chốt model. Sau đó làm phần bóc tách, kiểm tra, gộp dữ liệu.
 4. **WuWa, TFT, IDV**, endgame lặp lại, danh sách nhân vật sắp ra (tầng 2–3).
-5. **Tính năng mới:** kế hoạch tích lượt quay, nhắc việc hằng ngày/tuần, Dọn quà, trang game.
+5. **Tính năng mới:** kế hoạch tích lượt quay (nhiệm vụ ngày, quà event, endgame; tuỳ chọn thẻ tháng và battle pass), nhắc việc hằng ngày/tuần, Dọn quà, trang game.
 6. **Offline:** Steam (giá VND), tin game offline, gợi ý game.
 7. Giai đoạn sau: sửa prefs ngay trên app, Web Push.
 8. Bản web chạy ổn 1 tuần thì tắt scheduled task trên claude.ai.
