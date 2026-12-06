@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:38:00+07:00",
+ "updatedAt": "2026-12-06T22:40:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -9,8 +9,9 @@
    "src": "official",
    "img": "img/gi/b60b8004147f9a.webp",
    "kind": "event",
-   "title": "To Temper Thyself and Journey Far",
-   "fullTitle": "\"To Temper Thyself and Journey Far\": Rewards of Dedication",
+   "title": "Rèn Luyện Tiến Bước",
+   "fullTitle": "Rèn Luyện Tiến Bước: Phần Thưởng Chăm Chỉ",
+   "titleEn": "To Temper Thyself and Journey Far",
    "free": false,
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/08/21/f77abe8a6f4104f1229db987e2c4280a_177291918664626977_transformed.png"
   },
@@ -18,7 +19,8 @@
    "id": "gi-v7.2",
    "game": "gi",
    "kind": "patch",
-   "title": "Phiên bản 7.2 \"Hour of Ruin\"",
+   "title": "Phiên bản 7.2 \"Thời Khắc Hủy Diệt\"",
+   "titleEn": "Hour of Ruin",
    "start": "2026-11-04T05:00:00+07:00",
    "end": "2026-12-16T05:00:00+07:00",
    "src": "official",
@@ -35,8 +37,9 @@
    "img": "img/gi/11c60e48e011f1.webp",
    "approxStart": true,
    "kind": "event",
-   "title": "The Grand Defense: Defy the Unjust Judgment",
-   "fullTitle": "\"The Grand Defense: Defy the Unjust Judgment\" Event: Participate to Invite a 4-Star Character of Your Choice",
+   "title": "Toàn Cõi Trấn Thủ",
+   "fullTitle": "Sự Kiện Toàn Cõi Trấn Thủ: Phản Kháng Bất Công: Tham Gia Tùy Chọn Mời Nhân Vật 4 Sao",
+   "titleEn": "The Grand Defense: Defy the Unjust Judgment",
    "free": true,
    "reward": "920 Primogem",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/24d48be1e7998ca6e5f43f6771aedff5_2455336246588177925_transformed.png"
@@ -49,8 +52,9 @@
    "src": "official",
    "img": "img/gi/9bec4d034afe01.webp",
    "kind": "event",
-   "title": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
-   "fullTitle": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
+   "title": "Nơi Tinh Thạch Mọc Lên Như Rừng",
+   "fullTitle": "Nơi Tinh Thạch Mọc Lên Như Rừng: Hoàn thành nhiệm vụ thám hiểm trong thời gian quy định để nhận thêm phần thưởng Nguyên Thạch ×400",
+   "titleEn": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
    "free": true,
    "reward": "Primogem ×400",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1848aa6ab1abbbfd8d5635f931dd8076_3177586817696557418_transformed.png"
@@ -63,8 +67,9 @@
    "src": "official",
    "img": "img/gi/b527e0ae6fdabe.webp",
    "kind": "event",
-   "title": "Repertoire of Myriad Melodies Update",
-   "fullTitle": "Repertoire of Myriad Melodies Update - Encounter: Interlude of the Long Journey",
+   "title": "Thiên Âm Nhã Tập",
+   "fullTitle": "Encounter: Interlude of the Long Journey: Cập Nhật Thiên Âm Nhã Tập",
+   "titleEn": "Repertoire of Myriad Melodies Update",
    "free": true,
    "reward": "Primogem ×60",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/537714f9a2caf9483166a9145e1998fe_2394825375141082324_transformed.png"
@@ -77,8 +82,9 @@
    "src": "official",
    "img": "img/gi/9952d2396f9d95.webp",
    "kind": "event",
-   "title": "Sacred Spirit Chronicle",
-   "fullTitle": "\"Sacred Spirit Chronicle\" Event Details",
+   "title": "Nhật Ký Hành Trình Linh Thánh",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Nhật Ký Hành Trình Linh Thánh\"",
+   "titleEn": "Sacred Spirit Chronicle",
    "free": false,
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/f386a39d6c016a8e9713fefde65263e0_7946567089703729544_transformed.png"
   },
@@ -91,8 +97,9 @@
    "img": "img/gi/54a6a2db1d275f.webp",
    "approxStart": true,
    "kind": "event",
-   "title": "Genius Invokation TCG",
-   "fullTitle": "\"Genius Invokation TCG\" The Forge Realm's Temper: Endless Swarm",
+   "title": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện",
+   "fullTitle": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Kịch Chiến Vô Hạn",
+   "titleEn": "Genius Invokation TCG",
    "free": false,
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/11/05/cf324597e5d687e26d86f297e59c9ebd_2179973999643752178.jpg"
   },
@@ -104,8 +111,9 @@
    "src": "official",
    "img": "img/gi/dd2380da5dfb0c.webp",
    "kind": "event",
-   "title": "Stygian Onslaught",
-   "fullTitle": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
+   "title": "Ảo Cảnh Hiểm Ác",
+   "fullTitle": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
+   "titleEn": "Stygian Onslaught",
    "free": true,
    "reward": "450 Primogem",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/40da7ab1ce17afd008e7a10c6ee6e67b_3372052251159312794_transformed.jpg"
@@ -131,8 +139,9 @@
    "src": "official",
    "img": "img/gi/88afb6e3fbdf7c.webp",
    "kind": "event",
-   "title": "Genius Invokation TCG",
-   "fullTitle": "\"Genius Invokation TCG\" Heated Battle Mode: Sprinting Stratagems",
+   "title": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết",
+   "fullTitle": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết: Kế Sách Chạy Đua",
+   "titleEn": "Genius Invokation TCG",
    "free": false,
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/84e7290fb24b81ac89b7e1809c4b26ed_1559196153906586455.jpg"
   },
@@ -157,7 +166,8 @@
    "img": "img/gi/7be826bdf4f0fc.webp",
    "kind": "banner",
    "bannerType": "character",
-   "title": "Harmonious Abundance",
+   "title": "Sung Túc Hài Hòa",
+   "titleEn": "Harmonious Abundance",
    "featured": [
     "Zibai"
    ],
@@ -177,7 +187,8 @@
    "img": "img/gi/3cfdd145c02ced.webp",
    "kind": "banner",
    "bannerType": "character",
-   "title": "Ya-hoho! Compendium",
+   "title": "Cẩm Nang Ya-hoho!",
+   "titleEn": "Ya-hoho! Compendium",
    "featured": [
     "Linnea"
    ],
@@ -197,10 +208,11 @@
    "img": "img/gi/570003fa047ef4.webp",
    "kind": "banner",
    "bannerType": "weapon",
-   "title": "Epitome Invocation",
+   "title": "Thân Hình Thần Đúc",
+   "titleEn": "Epitome Invocation",
    "featured": [],
    "fourStar": [],
-   "weapon": "Lightbearing Moonshard & Golden Frostbound Oath",
+   "weapon": "Mảnh Trăng Ánh Sáng & Lời Thề Vàng Sương Giá",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/15fb09b86109a9517beb9183e89e1906_4296343326285390127_transformed.png"
   },
   {
@@ -212,7 +224,8 @@
    "img": "img/gi/7045a7e5d85c70.webp",
    "kind": "banner",
    "bannerType": "chronicled",
-   "title": "Names Forged Beneath Blazing Skies",
+   "title": "Lửa Trời Đúc Tên",
+   "titleEn": "Names Forged Beneath Blazing Skies",
    "featured": [
     "Varesa",
     "Chasca",
@@ -231,8 +244,9 @@
    "src": "official",
    "img": "img/gi/ef5594bf966f71.webp",
    "kind": "event",
-   "title": "Frames of Fierce Splendor",
-   "fullTitle": "\"Frames of Fierce Splendor\" Event: Photography Challenge",
+   "title": "Khung Hình Uy Thế",
+   "fullTitle": "Sự Kiện \"Khung Hình Uy Thế\": Khiêu Chiến Chụp Ảnh",
+   "titleEn": "Frames of Fierce Splendor",
    "free": true,
    "reward": "420 Primogem",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/bd067e18ac1d6203eba38a07fc477863_6235007342202945544_transformed.png"
@@ -258,8 +272,9 @@
    "src": "official",
    "img": "img/gi/62e5d156cf9f80.webp",
    "kind": "event",
-   "title": "Long Night",
-   "fullTitle": "The “Long Night” Web Event Is Now Live! Pre-Register for the New Version and Collect “Silhouettes of the Long Night” From All Seven Nations to Obtain Primogems ×120!",
+   "title": "Đêm Dài",
+   "fullTitle": "Ra Mắt Sự Kiện Web \"Đêm Dài\", Đăng Ký Trước Phiên Bản Mới Và Thu Thập Đủ \"Hình Bóng Đêm Dài\" Của Bảy Đất Nước Để Nhận 120 Nguyên Thạch!",
+   "titleEn": "Long Night",
    "free": true,
    "reward": "120 Primogem",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/1cfbf849463e6454c765d4a8976774d4_5731592269549850896_transformed.jpg"
@@ -273,8 +288,9 @@
    "img": "img/gi/e3b06bfc8692bd.webp",
    "approxStart": true,
    "kind": "event",
-   "title": "Genshin Impact · Memories of Teyvat",
-   "fullTitle": "Genshin Impact · Memories of Teyvat is now live. Come flip through the pages of Teyvat's little moments with us.",
+   "title": "Genshin Impact - Trạm Kỷ Niệm Teyvat Ra Mắt",
+   "fullTitle": "Genshin Impact - Trạm Kỷ Niệm Teyvat Ra Mắt, Cùng Xem Mảnh Ghép Teyvat.",
+   "titleEn": "Genshin Impact · Memories of Teyvat",
    "free": false,
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/04e8d5c6bd9de1b0cf8f354b7971f47e_4173116993263531104_transformed.jpg"
   },
@@ -286,8 +302,9 @@
    "src": "official",
    "img": "img/gi/afed5113ff53d8.webp",
    "kind": "event",
-   "title": "Ley Line Overflow",
-   "fullTitle": "\"Ley Line Overflow\" Event - Double Drops From Blossoms of Wealth and Blossoms of Revelation!",
+   "title": "Dòng Chảy Địa Mạch",
+   "fullTitle": "Sự kiện Dòng Chảy Địa Mạch: \"Hoa Tàng Kim\", \"Hoa Chỉ Thị\" rơi gấp đôi!",
+   "titleEn": "Ley Line Overflow",
    "free": false,
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/d76cdab75f5f952a213e564f6b0a5a51_4833124728348338813.jpg"
   },
@@ -496,27 +513,10 @@
    "end": "2027-01-03T04:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47653349",
-   "img": "img/pp/ae452c449d1c12.webp",
+   "img": "img/pp/3d224a3208f919.webp",
    "kind": "event",
-   "title": "A Letter to Planet Tenders",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/60eece3903e7c55188e674dd2f22ea14_2588508548820208866.jpg"
-  },
-  {
-   "id": "pp-post-47645566",
-   "game": "pp",
-   "start": "2026-12-03T23:00:00+07:00",
-   "end": "2027-01-13T04:59:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47645566",
-   "img": "img/pp/4bd29555c7f570.webp",
-   "kind": "banner",
-   "bannerType": "outfit",
-   "title": "Starsea Call: Astral Dreamseeker & Galactic Dreamseeker",
-   "featured": [
-    "Astral Dreamseeker",
-    "Galactic Dreamseeker"
-   ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/8ddf65a2439d880f36af297212f01d4c_8747819346762798501.jpg"
+   "title": "Thư Gửi Nhà Ươm Sao",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/b9496e077b850267dec57da01356025d_6079861976729437333.jpg"
   },
   {
    "id": "pp-post-47645561",
@@ -525,14 +525,14 @@
    "end": "2027-02-24T04:29:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47645561",
-   "img": "img/pp/56cb3743c07667.webp",
+   "img": "img/pp/01986ed043bdca.webp",
    "kind": "banner",
    "bannerType": "furniture",
-   "title": "Starsea Call: Floradise",
+   "title": "Gọi Thuyền Biển Sao: Miền Hoa Nở",
    "featured": [
-    "Floradise"
+    "Miền Hoa Nở"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ecb3240203f452a62666611127a8d101_4909832799808337006.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/6900b65c7cc320f5177c220b2913bcb6_1913555539797934264.png"
   },
   {
    "id": "pp-post-47645549",
@@ -541,15 +541,15 @@
    "end": "2027-01-05T04:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47645549",
-   "img": "img/pp/982a0cd767cab3.webp",
+   "img": "img/pp/5e9289cc6a88f8.webp",
    "kind": "banner",
    "bannerType": "outfit",
-   "title": "Starsea Call: Cloud Waltz & Unfallen Rain",
+   "title": "Gọi Thuyền Biển Sao: Đung Đưa Trời Mây & Cơn Mưa Hư Vô",
    "featured": [
-    "Cloud Waltz",
-    "Unfallen Rain"
+    "Đung Đưa Trời Mây",
+    "Cơn Mưa Hư Vô"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/44d99e13d150555e01d832b7d382df9a_8143995155969474628.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/3882988021683f31dde8cbfe56cb4bb7_2676324098811113207.png"
   },
   {
    "id": "pp-post-47645542",
@@ -558,14 +558,14 @@
    "end": "2027-01-05T04:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47645542",
-   "img": "img/pp/dde6a227e8d8a2.webp",
+   "img": "img/pp/653b0cf7da25c5.webp",
    "kind": "banner",
    "bannerType": "furniture",
-   "title": "Starsea Call: Sprouting Star",
+   "title": "Gọi Thuyền Biển Sao: Sao Nảy Mầm",
    "featured": [
-    "Sprouting Star"
+    "Sao Nảy Mầm"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/873b7bc4a1451a26d63e7fd327cf71b9_698557093909687765.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/edfb80eb47dde9c8037a1c8111e2ecc7_7024710088367864590.jpg"
   },
   {
    "id": "pp-post-47654979",
@@ -574,12 +574,12 @@
    "end": "2027-01-31T22:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47654979",
-   "img": "img/pp/e5bb4a0137e9cc.webp",
+   "img": "img/pp/5f3b77d35d7a29.webp",
    "kind": "event",
-   "title": "Petit Planet Seasonal Creation Event | S1: Season of Snowfall Is Now Live!",
+   "title": "Sự Kiện Sáng Tạo Bốn Mùa Petit Planet",
    "reward": "10 Curio Sea Whistles (đăng nhập 7 ngày)",
    "free": true,
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f87fe7383018ff9a79c0d2ab88d4e9d5_795071315924082881.jpg"
   },
   {
    "end": "2027-01-05T00:00:00+07:00",
@@ -886,7 +886,8 @@
    "id": "zzz-v3.4",
    "game": "zzz",
    "kind": "patch",
-   "title": "Phiên bản 3.4 \"The Finality of the Day\"",
+   "title": "Phiên bản 3.4 \"Ngày Dài Khép Lại\"",
+   "titleEn": "The Finality of the Day",
    "start": "2026-12-02T05:00:00+07:00",
    "end": "2027-01-13T05:00:00+07:00",
    "src": "official",
@@ -902,8 +903,9 @@
    "src": "official",
    "img": "img/zzz/4615a0932bb60a.webp",
    "kind": "event",
-   "title": "Special Visitor",
-   "fullTitle": "\"Special Visitor\" Event Details",
+   "title": "Vị Khách Đặc Biệt",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Vị Khách Đặc Biệt\"",
+   "titleEn": "Special Visitor",
    "free": true,
    "reward": "Robin + nguyên liệu + 6 Drive Disc",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/674aed3df9fc9c466c9a8baa3be9455c_597198781358841457_transformed.png"
@@ -916,8 +918,9 @@
    "src": "official",
    "img": "img/zzz/e6eab3a47f06f6.webp",
    "kind": "event",
-   "title": "Return to Ridu: Dreams Reborn",
-   "fullTitle": "\"Return to Ridu: Dreams Reborn\" Event Details",
+   "title": "Trở Về Ridu: Giấc Mộng Tái Sinh",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Trở Về Ridu: Giấc Mộng Tái Sinh\"",
+   "titleEn": "Return to Ridu: Dreams Reborn",
    "free": true,
    "reward": "Polychrome ×340, Polychrome ×60",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/c5379f6d0f979879db530de11dc7a730_3117536736188217334_transformed.png"
@@ -930,8 +933,9 @@
    "src": "official",
    "img": "img/zzz/2c655ed3085400.webp",
    "kind": "event",
-   "title": "Potential Hypothesis: Thundering Feather",
-   "fullTitle": "\"Potential Hypothesis: Thundering Feather\" Event Details",
+   "title": "Diễn Tập Tiềm Năng - Kinh Lôi Phi Vũ",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Diễn Tập Tiềm Năng - Kinh Lôi Phi Vũ\"",
+   "titleEn": "Potential Hypothesis: Thundering Feather",
    "free": false,
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/53adccd05c1da02160db893be3f93d6d_4812463505610998868_transformed.png"
   },
@@ -943,8 +947,9 @@
    "src": "official",
    "img": "img/zzz/60829eb99c9011.webp",
    "kind": "event",
-   "title": "All-New Program",
-   "fullTitle": "\"All-New Program\" Event Details",
+   "title": "Quà Tặng Mới Mẻ",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Quà Tặng Mới Mẻ\"",
+   "titleEn": "All-New Program",
    "free": true,
    "reward": "Encrypted Master Tape ×10",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/f696170a5ab563ed57e9959cda7e1d07_3849937435876506443_transformed.png"
@@ -955,6 +960,7 @@
    "kind": "banner",
    "bannerType": "character",
    "title": "Burning Night Into Day",
+   "titleEn": "Burning Night Into Day",
    "featured": [
     "Sunbringer"
    ],
@@ -969,6 +975,7 @@
    "kind": "banner",
    "bannerType": "weapon",
    "title": "Dragonfire Mirage",
+   "titleEn": "Dragonfire Mirage",
    "featured": [],
    "weapon": "Dragonfire Mirage",
    "start": "2026-12-02T10:00:00+07:00",
@@ -982,6 +989,7 @@
    "kind": "banner",
    "bannerType": "character",
    "title": "Radiant Timbre",
+   "titleEn": "Radiant Timbre",
    "featured": [
     "Robin"
    ],
@@ -996,6 +1004,7 @@
    "kind": "banner",
    "bannerType": "weapon",
    "title": "Iridescent Starsong",
+   "titleEn": "Iridescent Starsong",
    "featured": [],
    "weapon": "Iridescent Starsong",
    "start": "2026-12-02T10:00:00+07:00",
@@ -1011,8 +1020,9 @@
    "src": "official",
    "img": "img/zzz/cb357ef0281781.webp",
    "kind": "event",
-   "title": "Lost in a Theatrical Dream",
-   "fullTitle": "\"Lost in a Theatrical Dream\" Event Details",
+   "title": "Lạc Lối Trong Mộng Kịch",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Lạc Lối Trong Mộng Kịch\"",
+   "titleEn": "Lost in a Theatrical Dream",
    "free": true,
    "reward": "Polychrome, Pom-Pom, Hamster Cage Pass",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/c9b4864f6d4ae40f61bdfc51fd0aa411_7602539382273520861.jpg"
@@ -1025,8 +1035,9 @@
    "src": "official",
    "img": "img/zzz/d331c212d5e6b8.webp",
    "kind": "event",
-   "title": "Filmgoer Thank-You Gift",
-   "fullTitle": "\"Filmgoer Thank-You Gift\" Event Details",
+   "title": "Quà Đáp Lễ Điện Ảnh",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Quà Đáp Lễ Điện Ảnh\"",
+   "titleEn": "Filmgoer Thank-You Gift",
    "free": false,
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/bb1dca047e9f626ea43c5d7e56958afc_3408615630793676910_transformed.png"
   },
