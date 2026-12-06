@@ -152,7 +152,7 @@ function viewCalendar() {
       const grp = list.filter(i => kinds.includes(i.kind)).sort((a,b) => a.s - b.s), lanes = [];
       for (const i of grp) {
         const a0 = x(i.s), point = i.kind === 'livestream', b0 = point ? a0 : Math.max(a0 + 18, x(i.e)), w = b0 - a0;
-        const lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : (BT[i.bannerType] || '') + ' ' + i.title) : i.kind === 'endgame' ? i.title + ' reset' : i.title) + (i.predicted ? ' (dự kiến)' : '');
+        const lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? 'Vũ khí ' + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.kind === 'endgame' ? i.title + ' reset' : i.title) + (i.predicted ? ' (dự kiến)' : '');
         const tw = textW(lab) + 18, inside = !point && w >= Math.min(tw, 120);
         const occ = point ? a0 + tw + 14 : inside ? b0 : b0 + 6 + tw;
         // livestreams sit on the version bar itself instead of taking a row
