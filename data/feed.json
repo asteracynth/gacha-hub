@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:08:00+07:00",
+ "updatedAt": "2026-12-06T22:09:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -470,6 +470,101 @@
    "src": "official"
   },
   {
+   "id": "pp-post-47653349",
+   "game": "pp",
+   "start": "2026-12-03T23:00:00+07:00",
+   "end": "2027-01-03T04:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47653349",
+   "img": "img/pp/ae452c449d1c12.webp",
+   "kind": "event",
+   "title": "A Letter to Planet Tenders",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/60eece3903e7c55188e674dd2f22ea14_2588508548820208866.jpg"
+  },
+  {
+   "id": "pp-post-47645566",
+   "game": "pp",
+   "start": "2026-12-03T23:00:00+07:00",
+   "end": "2027-01-13T04:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47645566",
+   "img": "img/pp/4bd29555c7f570.webp",
+   "kind": "banner",
+   "bannerType": "outfit",
+   "title": "Starsea Call: Astral Dreamseeker & Galactic Dreamseeker",
+   "featured": [
+    "Astral Dreamseeker",
+    "Galactic Dreamseeker"
+   ],
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/8ddf65a2439d880f36af297212f01d4c_8747819346762798501.jpg"
+  },
+  {
+   "id": "pp-post-47645561",
+   "game": "pp",
+   "start": "2026-12-03T23:00:00+07:00",
+   "end": "2027-02-24T04:29:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47645561",
+   "img": "img/pp/56cb3743c07667.webp",
+   "kind": "banner",
+   "bannerType": "furniture",
+   "title": "Starsea Call: Floradise",
+   "featured": [
+    "Floradise"
+   ],
+   "note": "Giờ chưa rõ",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ecb3240203f452a62666611127a8d101_4909832799808337006.png"
+  },
+  {
+   "id": "pp-post-47645549",
+   "game": "pp",
+   "start": "2026-12-03T23:00:00+07:00",
+   "end": "2027-01-05T04:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47645549",
+   "img": "img/pp/982a0cd767cab3.webp",
+   "kind": "banner",
+   "bannerType": "outfit",
+   "title": "Starsea Call: Cloud Waltz & Unfallen Rain",
+   "featured": [
+    "Cloud Waltz",
+    "Unfallen Rain"
+   ],
+   "note": "Giờ chưa rõ",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/44d99e13d150555e01d832b7d382df9a_8143995155969474628.png"
+  },
+  {
+   "id": "pp-post-47645542",
+   "game": "pp",
+   "start": "2026-12-03T23:00:00+07:00",
+   "end": "2027-01-05T04:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47645542",
+   "img": "img/pp/dde6a227e8d8a2.webp",
+   "kind": "banner",
+   "bannerType": "furniture",
+   "title": "Starsea Call: Sprouting Star",
+   "featured": [
+    "Sprouting Star"
+   ],
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/873b7bc4a1451a26d63e7fd327cf71b9_698557093909687765.jpg"
+  },
+  {
+   "id": "pp-post-47654979",
+   "game": "pp",
+   "start": "2026-12-03T23:00:00+07:00",
+   "end": "2027-01-31T22:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47654979",
+   "img": "img/pp/e5bb4a0137e9cc.webp",
+   "kind": "event",
+   "title": "Petit Planet Seasonal Creation Event | S1: Season of Snowfall Is Now Live!",
+   "reward": "10 Curio Sea Whistles (đăng nhập 7 ngày)",
+   "free": true,
+   "note": "Đã mở; ngày kết thúc chưa công bố nên là ước tính",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg"
+  },
+  {
    "end": "2027-01-05T00:00:00+07:00",
    "game": "pp",
    "id": "pp-launch",
@@ -478,48 +573,6 @@
    "start": "2026-12-04T00:00:00+07:00",
    "title": "Ra mắt toàn cầu – Mùa 1 Season of Snowfall",
    "url": "https://planet.hoyoverse.com/en-us/news?detail=167464",
-   "src": "official"
-  },
-  {
-   "bannerType": "outfit",
-   "end": "2027-01-05T00:00:00+07:00",
-   "featured": [
-    "Cloud Waltz",
-    "Unfallen Rain"
-   ],
-   "game": "pp",
-   "id": "pp-starsea-outfit",
-   "kind": "banner",
-   "note": "Giờ chưa rõ",
-   "src": "community",
-   "start": "2026-12-04T00:00:00+07:00",
-   "title": "Starsea Call trang phục (kèm nội thất Sprouting Star)"
-  },
-  {
-   "bannerType": "furniture",
-   "end": "2027-02-24T00:00:00+07:00",
-   "featured": [
-    "Floradise"
-   ],
-   "game": "pp",
-   "id": "pp-starsea-floradise",
-   "kind": "banner",
-   "note": "Giờ chưa rõ",
-   "src": "community",
-   "start": "2026-12-04T00:00:00+07:00",
-   "title": "Starsea Call nội thất"
-  },
-  {
-   "end": "2027-01-04T00:00:00+07:00",
-   "game": "pp",
-   "id": "pp-s1-seasonal",
-   "kind": "event",
-   "note": "Đã mở; ngày kết thúc chưa công bố nên là ước tính",
-   "reward": "10 Curio Sea Whistles (đăng nhập 7 ngày)",
-   "start": "2026-12-04T00:00:00+07:00",
-   "title": "Seasonal Creation Event S1: Season of Snowfall",
-   "url": "https://planet.hoyoverse.com/en-us/news?detail=167464",
-   "free": true,
    "src": "official"
   },
   {
@@ -997,8 +1050,8 @@
    "game": "zzz",
    "kind": "patch",
    "title": "Phiên bản 3.5",
-   "start": "2027-01-12T16:00:00+07:00",
-   "end": "2027-02-23T16:00:00+07:00",
+   "start": "2027-01-13T05:00:00+07:00",
+   "end": "2027-02-24T05:00:00+07:00",
    "predicted": true,
    "src": "rule",
    "note": "Dự đoán theo chu kỳ 42 ngày"
