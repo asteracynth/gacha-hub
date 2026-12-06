@@ -247,8 +247,8 @@ const STATUS = {official:['Chính thức','st-official'],beta:['Có trong beta',
 // ---------- state (localStorage only, preview) ----------
 const store = (() => { try { const k='gr2-preview'; return {get:()=>JSON.parse(localStorage.getItem(k)||'{}'),set:v=>localStorage.setItem(k,JSON.stringify(v))}; } catch(e) { return {get:()=>({}),set:()=>{}}; } })();
 let saved = {}; try { saved = store.get(); } catch(e) {}
-const S = Object.assign({game:'all',range:30,charTab:'soon',gamePage:'gi',claimed:[],used:[],daily:[],starred:['u1','u3'],pulls:{u1:48,u3:31},spend:{gi:{card:true}}}, saved);
-const save = () => { try { store.set({spend:S.spend,claimed:S.claimed,used:S.used,daily:S.daily,starred:S.starred,pulls:S.pulls,range:S.range,gamePage:S.gamePage}); } catch(e) {} };
+const S = Object.assign({game:'all',charTab:'soon',gamePage:'gi',claimed:[],used:[],daily:[],starred:['u1','u3'],pulls:{u1:48,u3:31},spend:{gi:{card:true}}}, saved);
+const save = () => { try { store.set({spend:S.spend,claimed:S.claimed,used:S.used,daily:S.daily,starred:S.starred,pulls:S.pulls,gamePage:S.gamePage}); } catch(e) {} };
 
 // ---------- helpers ----------
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -320,7 +320,7 @@ function waitCard(u) {
 
 // ---------- Lịch ----------
 function viewCalendar() {
-  const span = S.range, ppd = span === 14 ? 52 : span === 30 ? 34 : 22, back = 3;
+  const span = 60, ppd = 32, back = 3; // always 2 months, scroll sideways
   const vn = V(NOW), t0 = new Date(Date.UTC(vn.getUTCFullYear(), vn.getUTCMonth(), vn.getUTCDate() - back) - 7*36e5), days = span + back, t1 = new Date(+t0 + days*864e5);
   const W = days * ppd, x = d => Math.max(0, Math.min(W, (d - t0) / 864e5 * ppd)), wd = ['CN','T2','T3','T4','T5','T6','T7'];
   let head = '', grid = '';
@@ -348,7 +348,7 @@ function viewCalendar() {
     }
     return `<div class="gname" style="width:${W}px"><span><span class="dot" style="background:${g.c}"></span>${esc(g.n)}</span></div>${html || '<div class="lane small" style="padding-left:10px">Chưa có dữ liệu</div>'}`;
   }).join('');
-  return `<div class="top"><h1>Lịch game</h1></div>${chips()}<div class="seg" role="group" aria-label="Khoảng thời gian">${[[14,'2 tuần'],[30,'1 tháng'],[60,'2 tháng']].map(([v,t]) => `<button data-range="${v}" aria-pressed="${span===v}">${t}</button>`).join('')}</div>
+  return `<div class="top"><h1>Lịch game</h1></div>${chips()}
   <div class="gwrap" id="gw"><div class="gin" style="width:${W}px"><div class="thead">${head}</div><div class="gbody">${grid}<i class="nowl" style="left:${x(NOW)}px"></i>${rows}</div></div></div>
   <div class="legend"><span><i style="width:18px;height:12px;border-radius:4px;background:#9C88F0"></i>Banner</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px solid #9C88F0"></i>Sự kiện</span><span><i style="width:18px;height:12px;border-radius:4px;background:repeating-linear-gradient(135deg,#9C88F0 0 3px,#E2DCFA 3px 6px)"></i>Phiên bản</span><span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 2l9 10-9 10-9-10z" fill="#9C88F0"/></svg>Endgame reset</span><span><svg width="14" height="14" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#9C88F0"/></svg>Livestream</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px dashed #9C88F0"></i>Dự kiến</span></div>`;
 }
@@ -412,7 +412,6 @@ document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return; const ds = t.dataset;
   if (ds.close !== undefined) { document.getElementById('dlg').close(); return; }
   if (ds.game) S.game = ds.game;
-  else if (ds.range) S.range = +ds.range;
   else if (ds.ctab) S.charTab = ds.ctab;
   else if (ds.gp) S.gamePage = ds.gp;
   else if (ds.claim) S.claimed = tog(S.claimed, ds.claim);

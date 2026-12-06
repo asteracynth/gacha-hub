@@ -19,7 +19,7 @@ const KIND = {patch:'phiên bản', banner:'banner', event:'sự kiện', endgam
 // ---------- local state (this device only) ----------
 const LS = 'gacha-radar';
 const load = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { return {}; } };
-const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, spend:{}, seen:null, range:30, gamePage:'gi'}, load());
+const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, spend:{}, seen:null, gamePage:'gi'}, load());
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(L)); } catch (e) {} };
 const S = {game:'all', charTab:'soon', D:null, err:null, fresh:new Set()};
 let NOW = new Date();
@@ -136,7 +136,7 @@ function waitCard(u) {
 
 // ---------- Lịch ----------
 function viewCalendar() {
-  const span = L.range, ppd = span === 14 ? 52 : span === 30 ? 34 : 22, back = 3;
+  const span = 60, ppd = 32, back = 3; // always 2 months, scroll sideways
   const vn = V(NOW), t0 = new Date(Date.UTC(vn.getUTCFullYear(), vn.getUTCMonth(), vn.getUTCDate() - back) - 7*36e5), days = span + back, t1 = new Date(+t0 + days*864e5);
   const W = days * ppd, x = d => Math.max(0, Math.min(W, (d - t0) / 864e5 * ppd)), wd = ['CN','T2','T3','T4','T5','T6','T7'];
   let head = '', grid = '';
@@ -164,7 +164,7 @@ function viewCalendar() {
     }
     return `<div class="gname" style="width:${W}px"><span><span class="dot" style="background:${g.c}"></span>${esc(g.n)}</span></div>${html || '<div class="lane small" style="padding-left:10px">Chưa có dữ liệu</div>'}`;
   }).join('');
-  return `<div class="top"><h1>Lịch game</h1></div>${chips()}<div class="seg" role="group" aria-label="Khoảng thời gian">${[[14,'2 tuần'],[30,'1 tháng'],[60,'2 tháng']].map(([v,t]) => `<button data-range="${v}" aria-pressed="${span === v}">${t}</button>`).join('')}</div>
+  return `<div class="top"><h1>Lịch game</h1></div>${chips()}
   <div class="gwrap" id="gw"><div class="gin" style="width:${W}px"><div class="thead">${head}</div><div class="gbody">${grid}<i class="nowl" style="left:${x(NOW)}px"></i>${rows}</div></div></div>
   <div class="legend"><span><i style="width:18px;height:12px;border-radius:4px;background:#9C88F0"></i>Banner</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px solid #9C88F0"></i>Sự kiện</span><span><i style="width:18px;height:12px;border-radius:4px;background:repeating-linear-gradient(135deg,#9C88F0 0 3px,#E2DCFA 3px 6px)"></i>Phiên bản</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 10-9 10-9-10z" fill="#9C88F0"/></svg>Endgame reset</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#9C88F0"/></svg>Livestream</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px dashed #9C88F0"></i>Dự kiến</span></div>`;
 }
@@ -248,7 +248,6 @@ document.addEventListener('click', e => {
   if (ds.close !== undefined) { document.getElementById('dlg').close(); return; }
   if (ds.reload !== undefined) { S.err = null; loadData(); return; }
   if (ds.game) S.game = ds.game;
-  else if (ds.range) L.range = +ds.range;
   else if (ds.ctab) S.charTab = ds.ctab;
   else if (ds.gp) L.gamePage = ds.gp;
   else if (ds.claim) L.claimed = tog(L.claimed, ds.claim);
