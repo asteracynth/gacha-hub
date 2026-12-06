@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-06T15:05:39.750Z",
+ "updatedAt": "2026-12-06T15:08:14.521Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-06T15:05:39.750Z",
-   "lastRun": "2026-12-06T15:05:39.750Z",
+   "lastOk": "2026-12-06T15:08:14.521Z",
+   "lastRun": "2026-12-06T15:08:14.521Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 36 thông báo, 25 mục lịch",
+    "Thông báo trong game: 36 thông báo, 17 mục lịch",
     "HoYoLAB: 45 bài, đọc mới 20",
-    "Wiki (code): 11 code còn hiệu lực trên wiki"
+    "Wiki (code): 10 code còn hiệu lực trên wiki"
    ]
   },
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-06T15:05:39.750Z",
-   "lastRun": "2026-12-06T15:05:39.750Z",
+   "lastOk": "2026-12-06T15:08:14.521Z",
+   "lastRun": "2026-12-06T15:08:14.521Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 19 thông báo, 10 mục lịch",
+    "Thông báo trong game: 19 thông báo, 7 mục lịch",
     "HoYoLAB: 45 bài, đọc mới 20",
-    "Wiki (code): 0 code còn hiệu lực trên wiki"
+    "Wiki (code): 6 code còn hiệu lực trên wiki"
    ]
   },
   "pp": {
    "source": "HoYoLAB",
    "status": "ok",
-   "lastOk": "2026-12-06T15:05:39.750Z",
-   "lastRun": "2026-12-06T15:05:39.750Z",
+   "lastOk": "2026-12-06T15:08:14.521Z",
+   "lastRun": "2026-12-06T15:08:14.521Z",
    "note": "",
    "detail": [
-    "HoYoLAB: 45 bài, đọc mới 20"
+    "HoYoLAB: 45 bài, đọc mới 28"
    ]
   },
   "ww": {
@@ -56,7 +56,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-06T15:05:39.750Z",
+  "lastRun": "2026-12-06T15:08:14.521Z",
   "note": ""
  }
 }
