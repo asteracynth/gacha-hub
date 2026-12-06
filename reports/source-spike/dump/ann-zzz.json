@@ -23,6 +23,45 @@
      {
       "list": [
        {
+        "ann_id": 277,
+        "title": "",
+        "subtitle": "",
+        "banner": "",
+        "content": "",
+        "type_label": "Ridu Newsletter",
+        "tag_label": "",
+        "tag_icon": "",
+        "login_alert": 1,
+        "lang": "en-us",
+        "start_time": "2026-12-01 18:00:00",
+        "end_time": "2027-01-13 06:00:00",
+        "type": 1,
+        "remind": 1,
+        "alert": 0,
+        "tag_start_time": "2000-01-02 02:04:05",
+        "tag_end_time": "2030-01-02 02:04:05",
+        "remind_ver": 1,
+        "has_content": true,
+        "pic_type": 1,
+        "content_type": 0,
+        "img": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/74ccbdabb7f4ed38e7147f204f33077a_2131580675088204737.jpg",
+        "href_type": 1,
+        "href": "",
+        "pic_list": [],
+        "extra_remind": 1,
+        "need_remind_text": 0,
+        "remind_text": "",
+        "weak_remind": 1,
+        "remind_consumption_type": 0,
+        "logout_remind": 0,
+        "logout_remind_ver": 1
+       }
+      ],
+      "pic_type": 1
+     },
+     {
+      "list": [
+       {
         "ann_id": 266,
         "title": "<p style=\"white-space: pre-wrap;\">V3.4 Limited-Time Channels</p>",
         "subtitle": "V3.4 Limited-Time Channels",
@@ -160,45 +199,6 @@
        }
       ],
       "pic_type": 2
-     },
-     {
-      "list": [
-       {
-        "ann_id": 277,
-        "title": "",
-        "subtitle": "",
-        "banner": "",
-        "content": "",
-        "type_label": "Ridu Newsletter",
-        "tag_label": "",
-        "tag_icon": "",
-        "login_alert": 1,
-        "lang": "en-us",
-        "start_time": "2026-12-01 18:00:00",
-        "end_time": "2027-01-13 06:00:00",
-        "type": 1,
-        "remind": 1,
-        "alert": 0,
-        "tag_start_time": "2000-01-02 02:04:05",
-        "tag_end_time": "2030-01-02 02:04:05",
-        "remind_ver": 1,
-        "has_content": true,
-        "pic_type": 1,
-        "content_type": 0,
-        "img": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/74ccbdabb7f4ed38e7147f204f33077a_2131580675088204737.jpg",
-        "href_type": 1,
-        "href": "",
-        "pic_list": [],
-        "extra_remind": 1,
-        "need_remind_text": 0,
-        "remind_text": "",
-        "weak_remind": 1,
-        "remind_consumption_type": 0,
-        "logout_remind": 0,
-        "logout_remind_ver": 1
-       }
-      ],
-      "pic_type": 1
      }
     ],
     "type_id": 1,

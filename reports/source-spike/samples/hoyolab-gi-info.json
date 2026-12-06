@@ -129,10 +129,10 @@
    },
    "topic_ids": [],
    "view_status": 1,
-   "max_floor": 320,
+   "max_floor": 335,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-06 14:55:43",
+   "reply_time": "2026-12-06 15:35:46",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -167,20 +167,20 @@
     ],
     "future_post_id": "25257",
     "lang_subject": {
-     "pt-pt": "Apresentação das Habilidades de Personagem — \"Renascimento da Coroa Gélida\" - Anastasya",
-     "vi-vn": "Giới Thiệu Kỹ Năng Nhân Vật: Vương Miện Băng Tái Sinh - Anastasya",
-     "id-id": "Demo Skill Karakter - \"Frostcrown Revival\" Anastasya",
-     "ko-kr": "캐릭터 스킬 쇼케이스——「부활한 얼음 왕관」·아나스타샤",
-     "en-us": "Character Skill Showcase — \"Frostcrown Revival\" Anastasya",
      "it-it": "Presentazione abilità personaggio: Anastasya \"Risveglio della corona di ghiaccio\"",
-     "th-th": "ตัวอย่างสกิลตัวละคร: \"มงกุฎเหมันต์คืนประกาย\" - Anastasya",
+     "de-de": "Vorführung der Fähigkeiten der Figuren – „Anastasya: Erweckung der Frostkrone“",
+     "ja-jp": "キャラクター能力紹介——「蘇る霜冠」アナスターシャ",
      "zh-tw": "角色技能展示——「霜冕昭蘇」·安娜絲塔夏",
+     "ru-ru": "Демонстрация навыков персонажа: «Возрождение морозного венца» Анастасия",
+     "fr-fr": "Démo des compétences de personnage – Anastasya · Renaissance de la couronne de givre",
+     "ko-kr": "캐릭터 스킬 쇼케이스——「부활한 얼음 왕관」·아나스타샤",
+     "th-th": "ตัวอย่างสกิลตัวละคร: \"มงกุฎเหมันต์คืนประกาย\" - Anastasya",
      "tr-tr": "Karakter Beceri Tanıtımı - \"Donuk Tacın Uyanışı\" Anastasya",
      "es-es": "Demo de habilidades de personaje: Anastasia, \"la Coronaescarcha Renacida\"",
-     "ja-jp": "キャラクター能力紹介——「蘇る霜冠」アナスターシャ",
-     "fr-fr": "Démo des compétences de personnage – Anastasya · Renaissance de la couronne de givre",
-     "de-de": "Vorführung der Fähigkeiten der Figuren – „Anastasya: Erweckung der Frostkrone“",
-     "ru-ru": "Демонстрация навыков персонажа: «Возрождение морозного венца» Анастасия",
+     "id-id": "Demo Skill Karakter - \"Frostcrown Revival\" Anastasya",
+     "vi-vn": "Giới Thiệu Kỹ Năng Nhân Vật: Vương Miện Băng Tái Sinh - Anastasya",
+     "en-us": "Character Skill Showcase — \"Frostcrown Revival\" Anastasya",
+     "pt-pt": "Apresentação das Habilidades de Personagem — \"Renascimento da Coroa Gélida\" - Anastasya",
      "zh-cn": "角色技能演示——「霜冕昭苏」·安娜丝塔夏"
     },
     "lang_content": {},
@@ -247,11 +247,11 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 42217,
-   "reply_num": 351,
-   "like_num": 1901,
-   "bookmark_num": 386,
-   "share_num": 61,
+   "view_num": 43587,
+   "reply_num": 367,
+   "like_num": 1942,
+   "bookmark_num": 402,
+   "share_num": 63,
    "view_num_unit": "",
    "reply_num_unit": "",
    "like_num_unit": "",
@@ -263,11 +263,11 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 1766
+     "upvote_num": 1806
     },
     {
      "upvote_id": "2",
-     "upvote_num": 93
+     "upvote_num": 94
     },
     {
      "upvote_id": "4",
@@ -310,28 +310,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 3,
-      "lt_point": {
-       "x": 708,
-       "y": 67
-      },
-      "rb_point": {
-       "x": 1196,
-       "y": 556
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 708,
-       "y": 67
-      },
-      "rb_point": {
-       "x": 1196,
-       "y": 342
-      }
-     },
-     {
       "ratio": 1,
       "lt_point": {
        "x": 731,
@@ -352,6 +330,28 @@
        "x": 1196,
        "y": 434
       }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 708,
+       "y": 67
+      },
+      "rb_point": {
+       "x": 1196,
+       "y": 556
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 708,
+       "y": 67
+      },
+      "rb_point": {
+       "x": 1196,
+       "y": 342
+      }
      }
     ],
     "tag_info": {
@@ -368,6 +368,17 @@
     "size": "173198",
     "spoiler": false,
     "cuts": [
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 18,
+       "y": 155
+      },
+      "rb_point": {
+       "x": 699,
+       "y": 1063
+      }
+     },
      {
       "ratio": 2,
       "lt_point": {
@@ -400,17 +411,6 @@
        "x": 699,
        "y": 538
       }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 18,
-       "y": 155
-      },
-      "rb_point": {
-       "x": 699,
-       "y": 1063
-      }
      }
     ],
     "tag_info": {
@@ -427,28 +427,6 @@
     "size": "384109",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 36,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 666,
-       "y": 840
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 699,
-       "y": 525
-      }
-     },
      {
       "ratio": 3,
       "lt_point": {
@@ -469,6 +447,28 @@
       "rb_point": {
        "x": 699,
        "y": 393
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 36,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 666,
+       "y": 840
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 0,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 699,
+       "y": 525
       }
      }
     ],
@@ -546,28 +546,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 1,
-      "lt_point": {
-       "x": 18,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 681,
-       "y": 885
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 180
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 704
-      }
-     },
-     {
       "ratio": 3,
       "lt_point": {
        "x": 0,
@@ -587,6 +565,28 @@
       "rb_point": {
        "x": 700,
        "y": 638
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 18,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 681,
+       "y": 885
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 0,
+       "y": 180
+      },
+      "rb_point": {
+       "x": 700,
+       "y": 704
       }
      }
     ],
@@ -631,28 +631,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 3,
-      "lt_point": {
-       "x": 708,
-       "y": 67
-      },
-      "rb_point": {
-       "x": 1196,
-       "y": 556
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 708,
-       "y": 67
-      },
-      "rb_point": {
-       "x": 1196,
-       "y": 342
-      }
-     },
-     {
       "ratio": 1,
       "lt_point": {
        "x": 731,
@@ -673,6 +651,28 @@
        "x": 1196,
        "y": 434
       }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 708,
+       "y": 67
+      },
+      "rb_point": {
+       "x": 1196,
+       "y": 556
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 708,
+       "y": 67
+      },
+      "rb_point": {
+       "x": 1196,
+       "y": 342
+      }
      }
     ],
     "tag_info": {
@@ -689,6 +689,17 @@
     "size": "173198",
     "spoiler": false,
     "cuts": [
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 18,
+       "y": 155
+      },
+      "rb_point": {
+       "x": 699,
+       "y": 1063
+      }
+     },
      {
       "ratio": 2,
       "lt_point": {
@@ -721,17 +732,6 @@
        "x": 699,
        "y": 538
       }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 18,
-       "y": 155
-      },
-      "rb_point": {
-       "x": 699,
-       "y": 1063
-      }
      }
     ],
     "tag_info": {
@@ -748,28 +748,6 @@
     "size": "384109",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 36,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 666,
-       "y": 840
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 699,
-       "y": 525
-      }
-     },
      {
       "ratio": 3,
       "lt_point": {
@@ -790,6 +768,28 @@
       "rb_point": {
        "x": 699,
        "y": 393
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 36,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 666,
+       "y": 840
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 0,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 699,
+       "y": 525
       }
      }
     ],
@@ -867,28 +867,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 1,
-      "lt_point": {
-       "x": 18,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 681,
-       "y": 885
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 180
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 704
-      }
-     },
-     {
       "ratio": 3,
       "lt_point": {
        "x": 0,
@@ -908,6 +886,28 @@
       "rb_point": {
        "x": 700,
        "y": 638
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 18,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 681,
+       "y": 885
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 0,
+       "y": 180
+      },
+      "rb_point": {
+       "x": 700,
+       "y": 704
       }
      }
     ],

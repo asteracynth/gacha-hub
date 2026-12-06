@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:33:00+07:00",
+ "updatedAt": "2026-12-06T22:38:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -961,9 +961,7 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/246c7bb0e4656e.webp",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/eb/Agent_Sunbringer_Portrait.png/revision/latest/scale-to-width-down/480?cb=20261023040516",
-   "referer": "https://zenless-zone-zero.fandom.com/"
+   "img": "img/zzz/246c7bb0e4656e.webp"
   },
   {
    "id": "zzz-ann-266-dragonfire-mirage",
@@ -976,9 +974,7 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/191051a883a16a.webp",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1a/W-Engine_Dragonfire_Mirage.png/revision/latest?cb=20261206023443",
-   "referer": "https://zenless-zone-zero.fandom.com/"
+   "img": "img/zzz/191051a883a16a.webp"
   },
   {
    "id": "zzz-ann-266-radiant-timbre",
@@ -992,9 +988,7 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/e3fcce1e27a52c.webp",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/25/Agent_Robin_Portrait.png/revision/latest/scale-to-width-down/325?cb=20261202063719",
-   "referer": "https://zenless-zone-zero.fandom.com/"
+   "img": "img/zzz/e3fcce1e27a52c.webp"
   },
   {
    "id": "zzz-ann-266-iridescent-starsong",
@@ -1007,9 +1001,7 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/f19b05976005ee.webp",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/44/W-Engine_Iridescent_Starsong_Icon.png/revision/latest?cb=20261202054223",
-   "referer": "https://zenless-zone-zero.fandom.com/"
+   "img": "img/zzz/f19b05976005ee.webp"
   },
   {
    "id": "zzz-ann-267",
