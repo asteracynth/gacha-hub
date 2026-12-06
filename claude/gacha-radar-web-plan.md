@@ -1,117 +1,127 @@
-# Gacha Radar Web: kế hoạch chuyển từ artifact sang web app (PWA)
+# Gacha Radar Web — kế hoạch v2
 
-Bản giao việc cho phiên Claude Code. Nguồn tham khảo đều nằm trong artifact Gacha Radar hiện tại (slug `298d050f-07eb-4465-bd2f-1f910deaa402`), đọc bằng các tool claude-artifacts:
+> v2 (06/12/2026), viết lại sau buổi brainstorm với Astera. v1 vẫn xem được trong lịch sử git (commit `9e4f4d2`).
+> Repo: `asteracynth/gacha-hub` (public). Artifact cũ: slug `298d050f-07eb-4465-bd2f-1f910deaa402`.
 
-- `read_artifact`: lấy `index.html`, là giao diện hiện tại. Giữ nguyên thiết kế đã duyệt.
-- `db_get` các document `feed/gacha`, `feed/offline`, `prefs/main`: dữ liệu thật, đúng schema. Dùng làm dữ liệu mẫu và để chuyển dữ liệu sang bản web.
-- `list_triggers` → scheduled task "Gacha Radar – cập nhật hằng ngày": prompt của task chứa đầy đủ quy tắc nguồn tin, luật lịch và cách gộp dữ liệu. Đây là "luật nghiệp vụ" của app.
+## 1. Vấn đề cần giải quyết
 
-## Mục tiêu
+Bản artifact hiện tại có giao diện ổn, nhưng **chưa dùng được thật**. Lý do:
 
-App cá nhân cho Astera theo dõi banner, event, phiên bản, code và nhân vật sắp ra của 6 game: Genshin (gi), ZZZ (zzz), Wuthering Waves (ww), Identity V (idv), Petit Planet (pp), TFT (tft). Kèm phần Offline: giá Steam VN theo wishlist (inZOI), bảng tin Stardew Valley và Graveyard Keeper 2, gợi ý game.
+1. **Dữ liệu thiếu và sai.** Scheduled task AI không đọc được trang dựng bằng JS, nên lấy thiếu nội dung, rồi lại đi tổng hợp từ nguồn phụ.
+2. **Không có ảnh.** Không tải và lưu được ảnh banner, nhân vật, event.
+3. **Không có danh sách nhân vật sắp ra đầy đủ**, nên không đánh dấu sao được. Tính năng "Nhân vật chị chờ" chưa bao giờ hoạt động.
 
-Chỉ một người dùng, cài lên điện thoại như PWA. Thông báo qua Telegram. Chi phí: hosting 0đ. Phần AI dùng hạn mức gói Claude qua token OAuth. $5 API credit để dự phòng.
+**Thước đo thành công (North Star):** Astera mở app và tin dữ liệu. Không lỡ quà, code hay banner nào vì app thiếu tin.
 
-## Kiến trúc
+## 2. Việc app phải làm (theo thứ tự ưu tiên)
+
+Khi mở app, Astera muốn biết:
+
+- **A. Hôm nay có gì sắp hết hạn hoặc cần nhận:** event có quà, code, endgame sắp reset, nhắc việc hằng ngày/tuần.
+- **B. Nhân vật mình chờ khi nào ra:** danh sách nhân vật sắp ra có ảnh; ước tính tích được bao nhiêu lượt quay tới lúc đó.
+- **C. Tổng quan lịch cả tháng:** phiên bản, banner, event, endgame lặp lại, livestream.
+- **D. Thông tin game:** mỗi game một trang riêng, gồm phiên bản hiện tại và kế tiếp, lịch livestream, các chế độ endgame và ngày reset, code còn hạn.
+
+**Không làm:**
+- Telegram.
+- Google Calendar/.ics.
+- Cập nhật 2–3 giờ một lần.
+
+Phần Offline (giá Steam theo wishlist, tin game offline, gợi ý game) **vẫn cần**, nhưng làm ở giai đoạn sau.
+
+## 3. Kiến trúc
 
 ```
-GitHub repo (asteracynth/gacha-radar)
-├─ .github/workflows/crawl.yml      cron mỗi 2–3h (UTC), chạy crawler
-├─ crawler/                          Node hoặc Python, gọi nguồn chính thức → data/*.json
-│   ├─ sources/hoyolab.ts            gi (gid 2), zzz (gid 8), pp (gid 10)
-│   ├─ sources/kuro.ts               ww: JSON chính thức của Kuro (xem bên dưới)
-│   ├─ sources/riot.ts               tft: trang lịch patch support.riotgames.com
-│   ├─ sources/idv.ts                idv: identityvgame.com / idv.163.com (HTML)
-│   ├─ sources/steam.ts              store.steampowered.com/api/appdetails?appids=…&cc=vn
-│   ├─ ai/summarize.ts               Claude Haiku: bóc tách banner/event/code từ bài, tóm tắt tiếng Việt
-│   ├─ merge.ts                      luật gộp + luật lịch dự đoán
-│   └─ notify.ts                     Telegram: chỉ gửi khi có thứ mới
-├─ data/feed.json, data/offline.json, data/state.json (đã báo những gì, hash bài đã xử lý)
-├─ data/img/                         ảnh banner/nhân vật đã tải về (tuỳ chọn, giai đoạn 2)
-└─ web/                              PWA tĩnh, đọc data/*.json → GitHub Pages
+asteracynth/gacha-hub (public)
+├─ .github/workflows/
+│   ├─ crawl.yml        1 lần/ngày (sáng sớm giờ VN) + các lần chạy thêm vào ngày có livestream
+│   └─ pages.yml        deploy web/ + data/ lên GitHub Pages
+├─ crawler/             Node + TypeScript
+│   ├─ sources/         mỗi nguồn một file; trả về dữ liệu thô + trạng thái ok/lỗi
+│   ├─ browser.ts       Playwright (Chromium) cho trang dựng bằng JS
+│   ├─ images.ts        tải ảnh, resize/nén sang WebP → data/img/, chỉ tải ảnh mới
+│   ├─ ai/extract.ts    Haiku bóc tách + tóm tắt; Sonnet chạy lại khi Haiku lỗi
+│   ├─ rules/           lịch dự đoán, endgame lặp lại, lịch livestream (code tính, không dùng AI)
+│   ├─ validate.ts      kiểm tra schema, ngày giờ, phase
+│   ├─ merge.ts         gộp dữ liệu, giữ dữ liệu cũ khi nguồn lỗi
+│   └─ health.ts        báo cáo độ phủ cho từng game → data/health.json
+├─ data/
+│   ├─ feed.json  upcoming.json  offline.json  health.json  state.json
+│   ├─ prefs.json       starred, wishlist, newsGames (giai đoạn đầu sửa thẳng file)
+│   ├─ manual.json      thêm hoặc sửa tay, luôn được ưu tiên hơn crawler
+│   ├─ rules/recurring.json   chu kỳ endgame, điểm danh, boss tuần của từng game
+│   └─ img/             ảnh đã tối ưu
+└─ web/                 PWA tĩnh (HTML/CSS/JS thuần, không cần bước build), service worker cache offline
 ```
 
-## Nguồn dữ liệu (chỉ nguồn chính thức, không dùng paimon.moe)
+**Lý do chọn crawler bằng code thay vì để agent AI tự lướt web:** Playwright đọc được trang dựng bằng JS, và code tải được ảnh vào repo. Đây đúng là 2 lỗi của bản artifact. AI chỉ còn làm phần đọc hiểu nội dung bài viết.
 
-- **HoYoLAB** (gi, zzz, pp): tham khảo c3kay/hoyolab-rss-feeds (PyPI `hoyolab-rss-feeds`, hỗ trợ GENSHIN=2, ZENLESS=8, PLANET=10, có nội dung đầy đủ của bài). Lấy cả 3 loại: notices, events, info.
-- **Wuthering Waves**: JSON chính thức tại hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/en, hoặc dùng mirror TheLovinator1/wutheringwaves (articles_latest.xml + articles/<id>.json).
-- **TFT**: support.riotgames.com/tft/events/patch-schedule-teamfighttactics và bài patch notes trên teamfighttactics.leagueoflegends.com.
-- **Identity V**: không có API, phải đọc HTML trang tin. Đây là nguồn yếu nhất, nên cho phép thêm tay qua `data/manual.json`.
-- **Steam**: API appdetails với cc=vn, lấy giá VND và % giảm. Tin tức qua ISteamNews/GetNewsForApp.
-- **Leak và beta**: nguồn cộng đồng, gắn `src:"community"`. Không bao giờ ghi leak thành chính thức. Giai đoạn 2: Sonnet tóm tắt các bài tổng hợp từ r/Genshin_Impact_Leaks, r/ZZZ_Leaks, r/WutheringWavesLeaks.
+## 4. Nguồn dữ liệu, chia theo tầng tin cậy
 
-## Dùng AI ở đâu (Claude Haiku 5.5, `claude-haiku-5-5`)
+| Tầng | Ghi `src` là | Nguồn | Dùng cho |
+|---|---|---|---|
+| 1. Chính thức | `official` | HoYoLAB (gi 2, zzz 8, pp 10), Kuro JSON (ww), Riot (tft), trang tin IDV, Steam API | phiên bản, banner, event, code, ảnh chính thức |
+| 2. Cộng đồng uy tín | `wiki` | wiki Fandom của từng game (MediaWiki API: trang event, banner, code kèm hạn, ảnh), các trang tin game lớn | lấp chỗ trống, hạn code, endgame |
+| 3. Leak/beta | `community` | các trang datamine và subreddit leak lớn | nhân vật sắp ra; luôn gắn nhãn "leak/beta", không bao giờ ghi thành "official" |
 
-- **Xác thực: dùng hạn mức gói Claude của Astera, không dùng API key trả theo lượng.** Chạy `claude setup-token` trên máy để tạo token OAuth có hạn 1 năm, lưu vào GitHub Secrets `CLAUDE_CODE_OAUTH_TOKEN`. Trong Action, cài Claude Code CLI rồi gọi `claude -p "<prompt>" --model claude-haiku-5-5 --output-format json` (hoặc dùng Agent SDK với cùng token). Không đặt đồng thời `ANTHROPIC_API_KEY`. Phương án dự phòng: API key với $5 credit.
-- Lượt chạy trong Action ăn chung hạn mức với lúc Astera chat. Vì vậy chỉ gọi AI khi có bài mới, dùng Haiku, và giới hạn số bài mỗi lần chạy.
-- Chỉ gọi với bài **mới**, so hash trong state.json để không xử lý lại.
-- Việc của Haiku:
-  - Từ nội dung bài, trích xuất JSON có cấu trúc: banner (featured, fourStar, weapon, phase, start, end), event (title, reward, start, end), code.
-  - Viết title và summary tiếng Việt cho bảng tin.
-- Giữ mỗi prompt dưới 100K token: Haiku 5.5 tính giá gấp 5 lần khi prompt vượt mức này.
-- Dùng structured output hoặc tool để ép JSON đúng schema. Validate trước khi gộp.
+- Tầng 1 thắng tầng 2, tầng 2 thắng tầng 3. Mỗi item lưu `url` nguồn để mở "đọc bài gốc".
+- **Bước 0 bắt buộc: kiểm tra nguồn (source spike).** Chạy thử trong Action với từng nguồn, xem có lấy được dữ liệu và ảnh không, rồi ghi lại độ phủ. Chưa chọn nguồn nào trước khi có kết quả này.
 
-### Đảm bảo chất lượng (Astera đã duyệt)
+## 5. AI (giữ như v1, bỏ Telegram)
 
-1. **Ngày giờ và luật lịch dự đoán do code tính, không giao cho AI.** Code đổi múi giờ, tính phase 21 ngày, độ dài version và các mục dự đoán. AI chỉ trả về chuỗi ngày đúng như trong bài.
-2. **Haiku chỉ bóc tách và tóm tắt. Code kiểm tra kết quả trước khi lưu:**
-   - ngày ISO hợp lệ và start < end;
-   - các phase banner không chồng nhau;
-   - đủ các trường bắt buộc (featured với banner, reward với event);
-   - game và kind đúng giá trị cho phép.
-   Haiku trả lỗi thì gọi lại đúng bài đó bằng Sonnet (`claude-sonnet-5-5`). Sonnet vẫn lỗi thì bỏ qua bài, ghi vào log và báo qua Telegram.
-3. **Leak, beta và nhân vật sắp ra dùng Sonnet**, chạy 1–2 lần/tuần trong workflow riêng `leaks.yml`. Gắn `src:"community"`, status là "beta" hoặc "leak". Không bao giờ ghi thành "official".
-4. **Test trước khi chốt model.** Làm script `crawler/eval/` lấy 5–8 bài thật: thông báo banner Genshin 7.3, overview event ZZZ 3.4, thông báo Convene WuWa, bài Starsea Call của Petit Planet, maintenance IDV. Cho Haiku và Sonnet cùng chạy, so với đáp án viết tay. Haiku sai ở trường quan trọng (tên, ngày, phần thưởng) thì dùng Sonnet cho phần bóc tách. Gửi bảng so sánh cho Astera xem trước khi chốt.
+- Xác thực bằng `CLAUDE_CODE_OAUTH_TOKEN` (từ `claude setup-token`), gọi `claude -p … --model claude-haiku-5-5 --output-format json`. Phương án dự phòng: API key với $5 credit.
+- Chỉ xử lý **bài mới** (so hash trong `state.json`). Mỗi prompt dưới 100K token. Giới hạn số bài mỗi lần chạy.
+- AI chỉ bóc tách và tóm tắt tiếng Việt. **Ngày giờ, phase và lịch dự đoán do code tính.**
+- Kiểm tra kết quả: ngày ISO hợp lệ, start < end, các phase không chồng nhau, đủ trường bắt buộc, game và kind hợp lệ. Haiku lỗi thì chạy lại bằng Sonnet. Sonnet vẫn lỗi thì bỏ qua bài và ghi vào `health.json`, hiện trong app.
+- Làm eval Haiku và Sonnet trên 5–8 bài thật trước khi chốt model (giữ như v1). Astera duyệt bảng so sánh.
 
-## Luật nghiệp vụ (giữ nguyên từ bản artifact)
+## 6. Luật nghiệp vụ
 
-- Có đủ schema `items` / `codes` / `upcoming` như feed mẫu.
+Giữ nguyên từ v1:
+- Schema `items` / `codes` / `upcoming`.
 - Mỗi event là một item riêng, có reward. Mỗi game luôn có item patch cho phiên bản hiện tại và phiên bản kế tiếp.
-- Luật lịch dự đoán (đánh dấu `predicted:true` cho tới khi có thông báo chính thức):
-  - Genshin/ZZZ: phiên bản 42 ngày, bắt đầu thứ Tư, 2 phase × 21 ngày.
-  - WuWa: thường thứ Năm, 35–42 ngày. Riêng bản 4.0 ra thứ Ba 22/12/2026.
-  - IDV: mùa kéo dài 60–70 ngày.
-  - TFT: theo lịch patch chính thức.
-  - Beta: HoYoverse bắt đầu beta đúng ngày ra phiên bản trước; Kuro bắt đầu beta khoảng 3–4 tuần trước phiên bản.
-- Múi giờ: lưu ISO +07:00. Giờ server UTC+8 thì trừ 1 tiếng.
-- Gộp dữ liệu: giữ item cũ, cập nhật item xác nhận lại, thay item dự đoán bằng item chính thức khi có. Bỏ item đã kết thúc quá 2 ngày. Nguồn của game nào lỗi thì giữ nguyên dữ liệu cũ của game đó.
+- Luật dự đoán:
+  - gi/zzz: phiên bản 42 ngày, bắt đầu thứ Tư, 2 phase × 21 ngày.
+  - ww: thường thứ Năm, 35–42 ngày; riêng bản 4.0 ra thứ Ba 22/12/2026.
+  - idv: mùa 60–70 ngày.
+  - tft: theo lịch patch chính thức.
+  - Beta: HoYoverse bắt đầu beta đúng ngày ra phiên bản trước; Kuro bắt đầu khoảng 3–4 tuần trước phiên bản.
+- Lưu giờ ISO +07:00.
+- Gộp dữ liệu: giữ item cũ, thay item dự đoán bằng item chính thức khi có, bỏ item kết thúc quá 2 ngày. Nguồn lỗi thì giữ dữ liệu cũ của game đó.
 
-## Thông báo Telegram (chỉ gửi khi có thứ mới)
+Mới trong v2:
+- **Endgame lặp lại** (`kind:"endgame"`): sinh tự động từ `rules/recurring.json`, gồm Spiral Abyss, Imaginarium Theater, Shiyu Defense, Deadly Assault, Tower of Adversity… Chu kỳ thật phải xác minh bằng nguồn trong bước 0. Có nhãn "lặp lại".
+- **Livestream** (`kind:"livestream"`): dự đoán từ ngày ra phiên bản (khoảng cách cụ thể xác minh ở bước 0), sau đó thay bằng ngày chính thức. Vào ngày livestream, crawler chạy thêm để bắt code.
+- **Code:** luôn có `expires` dạng ISO nếu nguồn có. Code livestream không có hạn rõ thì mặc định là 3 ngày, ghi `expiresGuess:true`.
+- **Nhân vật sắp ra** (`upcoming`): có `img`, `element`/`role` nếu có, `status` (official/beta/leak), `version`, `src`. Khi một nhân vật lên banner, `upcoming` tự nối sang `items`.
 
-- Event có quà miễn phí hết hạn trong 48h.
-- Banner có nhân vật trong danh sách starred mở trong 3 ngày tới.
-- Code mới.
-- Game trong wishlist giảm từ ngưỡng trở lên (mặc định 30%). Nếu không game nào đạt ngưỡng nhưng có game đang sale, báo game giảm sâu nhất kèm "và N game khác".
-- Tin offline lớn.
-- Nhân vật mới được xác nhận, có trong beta, bị leak, hoặc có ngày ra phiên bản mới.
-- Khi crawler lỗi: báo game nào lỗi.
+## 7. Thông báo (không dùng Telegram)
 
-Cách lập bot: tạo qua @BotFather để lấy token, rồi lấy chat_id. Lưu vào GitHub Secrets `TELEGRAM_BOT_TOKEN` và `TELEGRAM_CHAT_ID`.
+- **Giai đoạn đầu:** thông báo ngay trong app. Màn "Hôm nay" tự xếp thứ tự ưu tiên, và có huy hiệu "Mới từ lần mở trước".
+- **Giai đoạn sau, tuỳ chọn:** Web Push. Trên iPhone, Web Push chỉ hoạt động khi đã thêm app vào màn hình chính (iOS 16.4 trở lên), và cần một máy chủ nhỏ để gửi push. Quyết định sau.
 
-## Giao diện (PWA)
+## 8. Giao diện
 
-- Port nguyên giao diện Gacha Radar hiện tại:
-  - 4 tab: Hôm nay, Lịch, Banner, Offline.
-  - Lịch Gantt cuộn ngang: hiển thị 14, 30 (mặc định) hoặc 60 ngày, xếp làn, các banner liên tiếp nằm cùng dòng, dòng banner đứng trước dòng event.
-  - Mục "Nhân vật sắp ra" có nhãn trạng thái.
-  - Bảng màu và màu riêng của từng game giữ như cũ.
-- Thay `window.claude.use('db')` bằng `fetch('data/feed.json')`, có cache offline bằng service worker.
-- Mới so với bản artifact: **hiện ảnh banner và nhân vật chính thức**. Đây là thứ artifact không làm được.
-- Lưu cài đặt cá nhân (starred, wishlist, newsGames) trong `data/prefs.json` để crawler cũng đọc được. Sửa trên điện thoại bằng một form gửi qua GitHub API, hoặc sửa thẳng file. Giai đoạn 1 sửa file là đủ.
-- Theo nguyên tắc của Astera: thay đổi thiết kế phải làm bản xem trước để chị duyệt rồi mới đưa lên bản chính.
+- Giữ tinh thần đã duyệt: tông ấm, vui, "vé gacha"; bảng màu và màu riêng của từng game; Baloo 2 + Lexend. **Thiết kế lại UX** theo các việc A–D, có bản xem trước để Astera duyệt trước khi code.
+- Thêm ảnh banner và nhân vật, trang chi tiết từng game, danh sách nhân vật sắp ra kèm ảnh và nút sao, kế hoạch tích lượt quay, "Dọn quà" có nút đánh dấu "đã nhận" (lưu trên máy), và trạng thái dữ liệu theo từng game (lấy từ `health.json`).
+- Nguyên tắc: mọi thay đổi thiết kế đều có bản xem trước để Astera duyệt rồi mới đưa lên bản chính.
 
-## Thứ tự làm
+## 9. Thứ tự làm
 
-1. Tạo repo, copy giao diện hiện tại vào `web/` cùng feed mẫu. Deploy lên GitHub Pages, kiểm tra trên điện thoại.
-2. Viết crawler HoYoLAB (gi, zzz, pp) và Steam. Action chạy được, có ghi log.
-3. Chạy eval Haiku và Sonnet (mục "Đảm bảo chất lượng" ở trên), Astera chốt model. Sau đó thêm phần bóc tách và tóm tắt, kiểm tra kết quả, gọi Sonnet khi Haiku lỗi, rồi gộp vào feed.json.
-4. Gửi thông báo Telegram.
-5. Thêm WuWa, TFT, IDV.
-6. Giai đoạn 2: ảnh, leak và beta, sửa prefs ngay trên app.
-7. Khi bản web chạy ổn định 1 tuần thì tắt scheduled task Gacha Radar trên claude.ai.
+0. **Song song:**
+   - (a) Bản xem trước giao diện mới, Astera duyệt.
+   - (b) Kiểm tra nguồn: workflow chạy thử từng nguồn, lưu dữ liệu thô và báo độ phủ.
+1. **Bộ khung web:** giao diện đã duyệt cùng dữ liệu mẫu (chuyển từ artifact), PWA và service worker, deploy lên GitHub Pages, kiểm tra trên điện thoại.
+2. **Crawler HoYoLAB** (gi, zzz, pp): bài viết, ảnh, code, lịch livestream. Có log và `health.json`.
+3. **Eval Haiku/Sonnet**, Astera chốt model. Sau đó làm phần bóc tách, kiểm tra, gộp dữ liệu.
+4. **WuWa, TFT, IDV**, endgame lặp lại, danh sách nhân vật sắp ra (tầng 2–3).
+5. **Tính năng mới:** kế hoạch tích lượt quay, nhắc việc hằng ngày/tuần, Dọn quà, trang game.
+6. **Offline:** Steam (giá VND), tin game offline, gợi ý game.
+7. Giai đoạn sau: sửa prefs ngay trên app, Web Push.
+8. Bản web chạy ổn 1 tuần thì tắt scheduled task trên claude.ai.
 
-## Việc Astera cần tự làm
+## 10. Việc Astera cần làm
 
-- Tạo bot Telegram qua @BotFather, lấy token và chat_id.
-- Chạy `claude setup-token` trên máy (đăng nhập bằng tài khoản gói Claude), copy token vào GitHub Secrets `CLAUDE_CODE_OAUTH_TOKEN`. Token có hạn 1 năm.
-- Bật GitHub Pages cho repo.
+- Chuyển repo sang public. Bật Pages: Settings → Pages → Source: GitHub Actions.
+- Chạy `claude setup-token`, lưu token vào Secret `CLAUDE_CODE_OAUTH_TOKEN` (cần từ bước 3).
+- Duyệt bản xem trước giao diện và bảng eval model.

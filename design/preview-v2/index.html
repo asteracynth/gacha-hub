@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gacha Radar v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday and playful: a gamer's own pocket radar, nothing corporate
+   IDEA gacha tickets and coupons; every game wears its own colour, tickets tear off when claimed
+   PICTURE today's ticket strip (big countdowns) on Hôm nay; character cards with portraits on Nhân vật; a game-coloured band on each game page
+   COLOUR frost-lilac ground, ink navy, six game colours, teal for codes, green only for "done"
+   TYPE Baloo 2 for numbers and titles, Lexend for text
+   LAYOUT phone column up to 560px, bottom tab bar; at 900px+ the column stays centred with air */
+:root{color-scheme:light dark;--bg:light-dark(#F1EEF8,#17152A);--card:light-dark(#FFFFFF,#221F3B);--ink:light-dark(#1E1B3A,#EEEBFA);--mut:light-dark(#5F5A7A,#A9A4C4);--line:light-dark(#DCD6EC,#38345A);--pill:light-dark(#1E1B3A,#EEEBFA);--pilltx:light-dark(#FFFFFF,#1E1B3A);--ok:light-dark(#1F6B3E,#7FD9A0);--okbg:light-dark(#DDF2E4,#1E3A2A);--warn:light-dark(#9A4A06,#F5B36B);--teal:#0E7C77}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:15px/1.5 'Lexend',system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:'Baloo 2','Lexend',sans-serif;margin:0}
+h1{font-size:32px;line-height:1.05;font-weight:800;letter-spacing:-.01em}
+h2{font-size:20px;font-weight:700;line-height:1.2}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #7B63E0;outline-offset:2px}
+a{color:light-dark(#4A35B0,#B9A9FF)}
+img{max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px 120px;display:flex;flex-direction:column;gap:22px}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.sub{font-size:13px;color:var(--mut)}
+.small{font-size:13px;color:var(--mut)}
+.row{display:flex;gap:12px;align-items:center}
+.grow{flex:1}
+.sechead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
+.card{background:var(--card);border-radius:18px;padding:12px 14px}
+.list{display:flex;flex-direction:column;gap:8px}
+.empty{border:2px dashed var(--line);border-radius:18px;padding:16px;font-size:13px;color:var(--mut);text-align:center}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+.chip{flex:none;height:38px;padding:0 13px;border-radius:19px;border:0;background:var(--card);display:flex;align-items:center;gap:6px;font-size:13px}
+.chip[aria-pressed=true]{background:var(--pill);color:var(--pilltx)}
+.dot{width:9px;height:9px;border-radius:5px;flex:none}
+.new{background:#7B63E0;color:#fff;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;white-space:nowrap}
+.tag{font-size:12px;font-weight:600;border-radius:6px;padding:1px 7px;white-space:nowrap}
+.btn{height:44px;padding:0 16px;border-radius:22px;border:0;font-weight:600;font-size:14px;flex:none}
+.btn.ink{background:var(--pill);color:var(--pilltx)}
+.btn.teal{background:var(--teal);color:#fff}
+.btn.soft{background:var(--bg);color:var(--ink)}
+.seg{display:flex;background:var(--card);border-radius:22px;padding:4px}
+.seg button{flex:1;height:40px;border:0;border-radius:18px;background:transparent;font-weight:600;font-size:13px;color:var(--mut)}
+.seg button[aria-pressed=true]{background:var(--pill);color:var(--pilltx)}
+.sample{font-size:13px;color:var(--mut);text-align:center;margin:0}
+/* tickets */
+.tickets{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}
+.ticket{flex:0 0 min(62%,232px);scroll-snap-align:start;position:relative;border-radius:20px;padding:14px 14px 12px;color:#1E1B3A;display:flex;flex-direction:column;gap:6px;overflow:hidden;transition:opacity .25s,transform .25s}
+.ticket::before,.ticket::after{content:"";position:absolute;top:92px;width:18px;height:18px;border-radius:9px;background:var(--bg)}
+.ticket::before{left:-9px}.ticket::after{right:-9px}
+.ticket .num{font-size:50px;line-height:.9;font-weight:800}
+.ticket .kind{font-size:12px;font-weight:600;display:flex;justify-content:space-between;gap:6px}
+.ticket .tear{border-top:2px dashed rgba(30,27,58,.35);margin-top:10px;padding-top:9px;font-weight:600;font-size:14px;line-height:1.3}
+.ticket .rw{font-size:13px;line-height:1.35}
+.ticket .claim{margin-top:auto;align-self:flex-start;height:36px;border-radius:18px;border:2px solid #1E1B3A;background:rgba(255,255,255,.55);color:#1E1B3A;font-size:13px;font-weight:600;padding:0 12px;display:flex;align-items:center;gap:6px}
+.ticket.done{opacity:.5;transform:rotate(-1.5deg)}
+.ticket.done .claim{background:#1E1B3A;color:#fff}
+/* coupons */
+.coupon{border:2px dashed var(--teal);background:var(--card);border-radius:18px;padding:10px 10px 10px 14px}
+.code{font-family:'Baloo 2',sans-serif;font-size:clamp(18px,5.4vw,22px);font-weight:800;letter-spacing:1.2px;overflow-wrap:anywhere;line-height:1.1}
+.coupon.used{opacity:.55;border-style:solid;border-color:var(--line)}
+.coupon.used .code{text-decoration:line-through}
+/* daily check-in */
+.daily{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.dchk{display:flex;align-items:center;gap:10px;min-height:52px;border-radius:16px;border:0;background:var(--card);padding:6px 12px;text-align:left;font-size:13px}
+.dchk .box{width:24px;height:24px;border-radius:8px;border:2.5px solid;flex:none;display:flex;align-items:center;justify-content:center}
+.dchk[aria-pressed=true]{background:var(--okbg)}
+.dchk[aria-pressed=true] .box{background:var(--ok);border-color:var(--ok);color:var(--card)}
+/* portrait placeholder */
+.por{flex:none;border-radius:14px;overflow:hidden;display:block}
+/* waiting characters */
+.wait{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;border:0;text-align:left}
+.meter{height:10px;border-radius:5px;background:var(--bg);position:relative;overflow:hidden;margin-top:6px}
+.meter span{position:absolute;inset:0 auto 0 0;border-radius:5px}
+.meter i{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);opacity:.5}
+/* agenda */
+.day{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.day:first-child{border-top:0}
+.day .d{font-family:'Baloo 2',sans-serif;line-height:1}
+.day .d b{font-size:26px;display:block}
+.ag{display:flex;gap:8px;align-items:flex-start;border:0;background:none;padding:3px 0;text-align:left;width:100%;font-size:14px}
+.ag .dot{margin-top:7px}
+/* nav */
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-radius:24px 24px 0 0;padding:8px 8px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:2px;box-shadow:0 -4px 20px rgba(30,27,58,.08);z-index:10}
+nav.tabs a{height:48px;display:flex;align-items:center;gap:6px;padding:0 12px;border-radius:24px;color:var(--mut);text-decoration:none;font-size:13px;font-weight:600}
+nav.tabs a span{display:none}
+nav.tabs a[aria-current=page]{background:var(--pill);color:var(--pilltx)}
+nav.tabs a[aria-current=page] span{display:inline}
+/* gantt */
+.gwrap{overflow-x:auto;margin:0 -16px;padding:0 16px 6px;-webkit-overflow-scrolling:touch}
+.gin{position:relative}
+.thead{position:relative;height:42px}
+.tday{position:absolute;top:0;height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--mut);line-height:1.1}
+.tday b{font-size:14px;color:var(--ink)}
+.tday.today b{background:var(--pill);color:var(--pilltx);border-radius:10px;padding:0 6px}
+.gbody{position:relative;background:var(--card);border-radius:18px;padding:4px 0 10px}
+.vl{position:absolute;top:0;bottom:0;border-left:1px solid var(--line)}
+.vl.wk{background:light-dark(rgba(30,27,58,.035),rgba(255,255,255,.035))}
+.nowl{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);z-index:2}
+.gname{position:relative;height:36px;display:flex;align-items:flex-end}
+.gname>span{position:sticky;left:0;display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px;padding:0 10px;background:var(--card);border-radius:10px;z-index:3}
+.lane{position:relative;height:32px}
+.gbar{position:absolute;top:4px;height:24px;border-radius:8px;border:2px solid;padding:0;z-index:1}
+.glab{position:absolute;top:4px;height:24px;display:flex;align-items:center;padding:0 8px;white-space:nowrap;font-size:12px;font-weight:600;color:#1E1B3A;background:none;border:0;z-index:2;max-width:none}
+.glab.out{color:var(--ink)}
+.mk{position:absolute;top:3px;height:26px;display:flex;align-items:center;gap:4px;border:0;background:none;padding:0;font-size:12px;font-weight:600;white-space:nowrap;z-index:2;color:var(--ink)}
+.mk svg{flex:none}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--mut)}
+.legend span{display:flex;align-items:center;gap:6px}
+/* characters */
+.chargrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ch{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.ch .info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px}
+.ch .nm{font-weight:600;line-height:1.25}
+.star{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:22px;border:0;background:rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;color:#5F5A7A}
+.star[aria-pressed=true]{color:#7B63E0;background:#fff}
+.st-official{background:#DDF2E4;color:#1F6B3E}
+.st-beta{background:#E2DCFA;color:#2E2370}
+.st-leak{border:1.5px dashed #C2410C;color:light-dark(#9A3412,#F5B36B)}
+.st-live{background:#1E1B3A;color:#fff}
+/* game page */
+.gtiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.gt{border:0;border-radius:16px;min-height:64px;padding:8px 10px;text-align:left;font-weight:700;font-family:'Baloo 2',sans-serif;font-size:16px;color:#1E1B3A;display:flex;flex-direction:column;justify-content:space-between}
+.gt[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+.gt small{font-family:'Lexend',sans-serif;font-weight:500;font-size:12px}
+.hero{border-radius:22px;padding:16px;color:#1E1B3A;display:flex;flex-direction:column;gap:10px}
+.vbar{height:12px;border-radius:6px;background:rgba(255,255,255,.6);position:relative;overflow:hidden}
+.vbar span{position:absolute;inset:0 auto 0 0;background:#1E1B3A;border-radius:6px}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:14px}
+.kv b{font-family:'Baloo 2',sans-serif;font-size:17px;white-space:nowrap;text-align:right}
+.health{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut)}
+.hdot{width:10px;height:10px;border-radius:5px;flex:none}
+dialog{border:0;border-radius:22px;padding:0;max-width:min(94vw,480px);width:100%;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(20,18,40,.45)}
+.sheet{padding:18px;display:flex;flex-direction:column;gap:10px}
+input[type=number]{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px;width:100%}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mut)}
+</style>
+</head>
+<body>
+<main class="wrap" id="app" aria-live="polite"><div class="top"><div><div class="sub">Gacha Radar</div><h1>Đang tải…</h1></div></div></main>
+<nav class="tabs" aria-label="Màn hình">
+  <a href="#today" data-v="today" aria-label="Hôm nay"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l5-5"/></svg><span>Hôm nay</span></a>
+  <a href="#calendar" data-v="calendar" aria-label="Lịch"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h10M7 12h14M3 18h12"/></svg><span>Lịch</span></a>
+  <a href="#chars" data-v="chars" aria-label="Nhân vật"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Nhân vật</span></a>
+  <a href="#games" data-v="games" aria-label="Game"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span>Game</span></a>
+  <a href="#offline" data-v="offline" aria-label="Offline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15.5 12h.01M18 13.5h.01"/></svg><span>Offline</span></a>
+</nav>
+<dialog id="dlg"><div class="sheet" id="sheet"></div></dialog>
+<script>
+{
+// ---------- sample data: real feed from the artifact, frozen at 06/12/2026 ----------
+const NOW = new Date('2026-12-06T15:30:00+07:00');
+const G = {
+  gi:{n:'Genshin',c:'#F6BE4F',t:'#FBEBD0',cur:'Primogem',src:'HoYoLAB',ok:'06:10'},
+  zzz:{n:'ZZZ',c:'#FF8352',t:'#FDE0D3',cur:'Polychrome',src:'HoYoLAB',ok:'06:10'},
+  ww:{n:'WuWa',c:'#4CC3BC',t:'#CFEFEC',cur:'Astrite',src:'Kuro Games',ok:'06:11'},
+  idv:{n:'Identity V',c:'#E0718F',t:'#F4D5DE',cur:'Echoes',src:'idv.163.com + nhập tay',ok:'06:12',warn:'Trang tin IDV đổi bố cục, đọc được 3/5 bài'},
+  pp:{n:'Petit Planet',c:'#F49AC1',t:'#FBDCEA',cur:'Star',src:'HoYoLAB',ok:'06:10'},
+  tft:{n:'TFT',c:'#9C88F0',t:'#E2DCFA',cur:'',src:'Riot Games',ok:'06:12'}
+};
+const I = (id,game,kind,start,end,title,x={}) => Object.assign({id,game,kind,start,end,title},x);
+const ITEMS = [
+  I('gi72','gi','patch','2026-11-04T05:00','2026-12-16T05:00','Phiên bản 7.2 "Hour of Ruin"'),
+  I('gi73','gi','patch','2026-12-16T05:00','2027-01-27T05:00','Phiên bản 7.3 "The World She Loves"'),
+  I('gib1','gi','banner','2026-11-24T17:00','2026-12-15T13:59','Harmonious Abundance',{featured:['Zibai'],bt:'Nhân vật'}),
+  I('gib2','gi','banner','2026-11-24T17:00','2026-12-15T13:59','Ya-hoho! Compendium',{featured:['Linnea'],bt:'Nhân vật'}),
+  I('gib3','gi','banner','2026-12-16T11:00','2027-01-05T13:59','Banner 7.3 phase 1',{featured:['Anastasya (Tsaritsa)'],bt:'Nhân vật'}),
+  I('gib4','gi','banner','2026-12-16T11:00','2027-01-05T13:59','In the Pale Star\'s Service',{featured:['Danica'],bt:'Nhân vật'}),
+  I('gib5','gi','banner','2027-01-05T17:00','2027-01-26T13:59','Banner 7.3 phase 2',{featured:['Nicole','Varka'],bt:'Chạy lại',predicted:true}),
+  I('gie1','gi','event','2026-11-27T09:00','2026-12-07T02:59','Frames of Fierce Splendor',{reward:'420 Primogem',free:true}),
+  I('gie2','gi','event','2026-11-11T09:00','2026-12-15T02:59','Stygian Onslaught',{reward:'450 Primogem',free:true}),
+  I('gie3','gi','event','2026-12-04T00:00','2026-12-15T23:59','Silhouettes of the Long Night (web)',{reward:'120 Primogem',free:true}),
+  I('gie4','gi','event','2026-11-04T10:00','2026-12-16T04:59','The Grand Defense',{reward:'920 Primogem',free:true}),
+  I('gin','gi','endgame','2026-11-16T04:00','2026-12-16T03:59','Spiral Abyss',{reward:'Tối đa 800 Primogem',recur:'Reset ngày 16 hằng tháng'}),
+  I('git','gi','endgame','2026-12-01T04:00','2027-01-01T03:59','Imaginarium Theater',{reward:'Tối đa 800 Primogem',recur:'Reset ngày 1 hằng tháng'}),
+  I('gil','gi','livestream','2027-01-15T19:00','2027-01-15T21:00','Livestream 7.4',{predicted:true}),
+  I('z34','zzz','patch','2026-12-02T05:00','2027-01-13T04:59','Phiên bản 3.4 (collab Star Rail)'),
+  I('z35','zzz','patch','2027-01-13T05:00','2027-02-24T04:59','Phiên bản 3.5',{predicted:true}),
+  I('zb1','zzz','banner','2026-12-02T11:00','2026-12-23T10:59','Signal Search 3.4 phase 1',{featured:['Sunbringer'],bt:'Nhân vật'}),
+  I('zb2','zzz','banner','2026-12-23T11:00','2027-01-13T04:59','Signal Search 3.4 phase 2',{featured:['Kafka','Alice'],bt:'Nhân vật',predicted:true}),
+  I('ze1','zzz','event','2026-12-02T11:00','2027-02-24T04:59','Special Visitor',{reward:'Robin miễn phí + 6 Drive Disc',free:true}),
+  I('ze2','zzz','event','2026-12-02T11:00','2027-01-12T02:59','Lost in a Theatrical Dream',{reward:'Polychrome, Pom-Pom',free:true}),
+  I('ze3','zzz','event','2026-12-09T09:00','2027-01-04T02:59','Speak Your Mind Tea Party!',{reward:'Polychrome, namecard',free:true}),
+  I('ze4','zzz','event','2026-12-14T03:00','2026-12-19T02:59','Advanced Bounty: Area Patrol',{reward:'Nhân đôi thưởng Area Patrol'}),
+  I('zs','zzz','endgame','2026-11-28T04:00','2026-12-12T03:59','Shiyu Defense',{reward:'Tối đa 720 Polychrome',recur:'Chu kỳ mẫu 2 tuần'}),
+  I('zl','zzz','livestream','2027-01-02T19:00','2027-01-02T21:00','Livestream 3.5',{predicted:true}),
+  I('w38','ww','patch','2026-11-12T10:00','2026-12-22T10:00','Phiên bản 3.8'),
+  I('w40','ww','patch','2026-12-22T10:00','2027-02-02T10:00','Phiên bản 4.0 "Embers of the Everbright"'),
+  I('wb1','ww','banner','2026-12-03T09:00','2026-12-21T10:59','Thousand Futures Mirrored in Snow',{featured:['Hiyuki'],bt:'Nhân vật'}),
+  I('wb2','ww','banner','2026-12-03T09:00','2026-12-21T10:59','Voices on Azure Feathers',{featured:['Yangyang: Xuanling'],bt:'Nhân vật'}),
+  I('wb3','ww','banner','2026-12-22T10:00','2027-01-12T10:59','Convene 4.0 phase 1',{featured:['Anna'],bt:'Nhân vật'}),
+  I('wb4','ww','banner','2027-01-12T10:00','2027-02-02T09:59','Convene 4.0 phase 2',{featured:['Lucielle'],bt:'Nhân vật',predicted:true}),
+  I('we1','ww','event','2026-12-07T03:00','2026-12-21T02:59','Whither the Wind (đăng nhập)',{reward:'Quà đăng nhập hằng ngày',free:true}),
+  I('we2','ww','event','2026-12-03T09:00','2026-12-17T02:59','Lollo Campaign: Groundwork',{reward:'Lollo Stamps đổi quà',free:true}),
+  I('wt','ww','endgame','2026-11-24T04:00','2026-12-08T03:59','Tower of Adversity',{reward:'Tối đa 800 Astrite',recur:'Chu kỳ mẫu 4 tuần'}),
+  I('wl','ww','livestream','2026-12-19T19:00','2026-12-19T21:00','Livestream 4.0',{predicted:true}),
+  I('i45','idv','patch','2026-11-19T07:00','2027-01-28T07:00','Mùa 45'),
+  I('ib1','idv','banner','2026-12-10T07:00','2027-01-28T07:00','Season 45 Essence 2',{featured:['Chief Editor'],bt:'Essence'}),
+  I('ie1','idv','event','2026-11-26T11:00','2026-12-09T22:59','Thanksgiving',{reward:'Thẻ giảm 40% trang phục',free:true}),
+  I('ie2','idv','event','2026-11-26T11:00','2026-12-26T22:59','Crossover Snow Child',{reward:'Trang phục hạng A',free:true}),
+  I('ie3','idv','event','2026-12-07T00:00','2026-12-08T00:00','Ithaqua Character Day',{reward:'Quà nhiệm vụ Character Day',free:true}),
+  I('p1','pp','patch','2026-12-04T00:00','2027-01-05T00:00','Mùa 1 Season of Snowfall'),
+  I('pb1','pp','banner','2026-12-04T00:00','2027-01-05T00:00','Starsea Call trang phục',{featured:['Cloud Waltz','Unfallen Rain'],bt:'Trang phục'}),
+  I('pe1','pp','event','2026-12-04T00:00','2027-01-04T00:00','Seasonal Creation S1',{reward:'10 Curio Sea Whistles',free:true}),
+  I('t191','tft','patch','2026-12-02T02:00','2026-12-16T02:00','Patch 19.1'),
+  I('t192','tft','patch','2026-12-16T02:00','2026-12-30T02:00','Patch 19.2'),
+  I('te1','tft','event','2026-12-02T02:00','2027-03-02T02:00','Prismatic Tour: Player Appreciation',{reward:'Treasure Tokens, Mythic Chibis',free:true})
+].map(i => Object.assign(i,{s:new Date(i.start+'+07:00'),e:new Date(i.end+'+07:00')}));
+const CODES = [
+  {id:'c1',game:'gi',code:'THEWORLDSHELOVES',reward:'100 Primogem, 10 Mystic Enhancement Ore',exp:'2026-12-07T23:59',guess:true,isNew:true},
+  {id:'c2',game:'gi',code:'CRYOARCHONAFS',reward:'100 Primogem, 5 Hero\'s Wit',exp:'2026-12-07T23:59',guess:true,isNew:true},
+  {id:'c3',game:'zzz',code:'ZZZ34SUNBRINGER',reward:'60 Polychrome',exp:'2026-12-23T10:59'},
+  {id:'c4',game:'zzz',code:'ZZZHSRCOLLAB',reward:'50 Polychrome',exp:'2027-01-12T02:59'}
+].map(c => Object.assign(c,{e:new Date(c.exp+'+07:00')}));
+const UP = [
+  {id:'u1',game:'gi',name:'Anastasya',sub:'Tsaritsa',st:'official',when:'7.3 phase 1',date:'2026-12-16T11:00',el:'Cryo'},
+  {id:'u2',game:'gi',name:'Danica',st:'official',when:'7.3 phase 1',date:'2026-12-16T11:00'},
+  {id:'u3',game:'ww',name:'Anna',st:'official',when:'4.0 phase 1',date:'2026-12-22T10:00'},
+  {id:'u4',game:'ww',name:'Lucielle',st:'beta',when:'4.0 phase 2',date:'2027-01-12T10:00',el:'Spectro'},
+  {id:'u5',game:'zzz',name:'Cecilia Lorei',st:'official',when:'3.5',date:'2027-01-13T11:00',el:'Wind'},
+  {id:'u6',game:'zzz',name:'Hugie Hermond',st:'official',when:'3.5',date:'2027-01-13T11:00',el:'Ice'},
+  {id:'u7',game:'idv',name:'Chief Editor',st:'official',when:'Essence 2',date:'2026-12-10T07:00'},
+  {id:'u8',game:'ww',name:'April',st:'official',when:'các bản 4.x'},
+  {id:'u9',game:'ww',name:'Cairn',st:'official',when:'các bản 4.x'},
+  {id:'u10',game:'zzz',name:'Nicole SP',st:'leak',when:'3.6'},
+  {id:'u11',game:'gi',name:'5★ Pyro cung',st:'leak',when:'7.4'}
+].map(u => Object.assign(u,{d:u.date?new Date(u.date+'+07:00'):null}));
+const DAILY = [['gi','Điểm danh HoYoLAB'],['zzz','Điểm danh HoYoLAB'],['ww','Nhiệm vụ ngày'],['pp','Điểm danh HoYoLAB']];
+const RATE = {gi:1.2,zzz:1.1,ww:1.0,pp:1.0,idv:0,tft:0};
+const STATUS = {official:['Chính thức','st-official'],beta:['Có trong beta','st-beta'],leak:['Leak, chưa xác nhận','st-leak']};
+
+// ---------- state (localStorage only, preview) ----------
+const store = (() => { try { const k='gr2-preview'; return {get:()=>JSON.parse(localStorage.getItem(k)||'{}'),set:v=>localStorage.setItem(k,JSON.stringify(v))}; } catch(e) { return {get:()=>({}),set:()=>{}}; } })();
+let saved = {}; try { saved = store.get(); } catch(e) {}
+const S = Object.assign({game:'all',range:30,charTab:'soon',gamePage:'gi',claimed:[],used:[],daily:[],starred:['u1','u3'],pulls:{u1:48,u3:31}}, saved);
+const save = () => { try { store.set({claimed:S.claimed,used:S.used,daily:S.daily,starred:S.starred,pulls:S.pulls,range:S.range,gamePage:S.gamePage}); } catch(e) {} };
+
+// ---------- helpers ----------
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hrs = d => (d - NOW) / 36e5;
+// all display in Vietnam time, whatever the device clock says
+const V = d => new Date(+d + 7*36e5), vd = d => V(d).getUTCDate(), vm = d => V(d).getUTCMonth(), vw = d => V(d).getUTCDay();
+const dd = d => String(vd(d)).padStart(2,'0') + '/' + String(vm(d)+1).padStart(2,'0');
+const hm = d => String(V(d).getUTCHours()).padStart(2,'0') + ':' + String(V(d).getUTCMinutes()).padStart(2,'0');
+const WD = ['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'];
+const left = d => { const h = hrs(d); if (h < 1) return ['<1','giờ']; if (h < 48) return [Math.floor(h),'giờ']; return [Math.floor(h/24),'ngày']; };
+const tog = (arr, v) => arr.includes(v) ? arr.filter(x => x !== v) : [...arr, v];
+const inG = g => S.game === 'all' || g === S.game;
+const live = ITEMS.filter(i => i.e > NOW);
+const starSvg = on => `<svg width="22" height="22" viewBox="0 0 24 24" fill="${on?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>`;
+const tick = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+// placeholder portrait: stands in for the official art the crawler will download
+const por = (game, name, w, h) => { const g = G[game];
+  return `<svg class="por" width="${w}" height="${h}" viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ảnh ${esc(name)} (minh hoạ)"><defs><linearGradient id="pg${game}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${g.t}"/><stop offset="1" stop-color="${g.c}"/></linearGradient></defs><rect width="100" height="120" fill="url(#pg${game})"/><circle cx="82" cy="18" r="30" fill="#fff" opacity=".25"/><path d="M14 120c2-26 16-38 36-38s34 12 36 38z" fill="#1E1B3A" opacity=".85"/><circle cx="50" cy="56" r="21" fill="#1E1B3A" opacity=".85"/><path d="M29 52c4-16 38-20 43 0-8-6-30-7-43 0z" fill="${g.c}"/></svg>`; };
+const chips = () => `<div class="chips" role="group" aria-label="Lọc theo game">${[['all','Tất cả'],...Object.entries(G).map(([k,g])=>[k,g.n])].map(([k,n]) => `<button class="chip" data-game="${k}" aria-pressed="${S.game===k}">${k!=='all'?`<span class="dot" style="background:${G[k].c}"></span>`:''}${esc(n)}</button>`).join('')}</div>`;
+const pullsBy = u => { const p = S.pulls[u.id] ?? 0; if (!u.d) return p; return Math.floor(p + Math.max(0,(u.d-NOW)/864e5) * (RATE[u.game]||0)); };
+
+// ---------- Hôm nay ----------
+function viewToday() {
+  const due = [
+    ...live.filter(i => (i.kind==='event'&&i.free || i.kind==='endgame') && i.s <= NOW && hrs(i.e) <= 72 && inG(i.game)).map(i => ({id:i.id,game:i.game,e:i.e,title:i.title,rw:i.reward,k:i.kind==='endgame'?'Endgame sắp reset':'Quà sắp hết hạn'})),
+  ].sort((a,b) => a.e - b.e);
+  const codes = CODES.filter(c => c.e > NOW && inG(c.game)).sort((a,b) => S.used.includes(a.id) - S.used.includes(b.id) || a.e - b.e);
+  const fresh = CODES.filter(c => c.isNew && !S.used.includes(c.id)).length + 2;
+  const stars = UP.filter(u => S.starred.includes(u.id) && inG(u.game)).sort((a,b) => (a.d||Infinity) - (b.d||Infinity));
+  const days = {};
+  for (const i of live) { if (!inG(i.game) || i.s <= NOW || hrs(i.s) > 7*24) continue; const k = dd(i.s); (days[k] = days[k] || {d:i.s, l:[]}).l.push(i); }
+  let h = `<div class="top"><div><div class="sub">${WD[vw(NOW)]} ${dd(NOW)}</div><h1>Hôm nay có gì?</h1></div><span class="new">${fresh} tin mới</span></div>${chips()}`;
+  h += `<section><div class="sechead"><h2>Nhận trước khi hết hạn</h2><span class="small">${due.filter(d=>!S.claimed.includes(d.id)).length} việc</span></div>` + (due.length ? `<div class="tickets">${due.map(d => { const g = G[d.game], [n,u] = left(d.e), done = S.claimed.includes(d.id); return `<article class="ticket${done?' done':''}" style="background:${g.c}"><div class="kind"><span>${esc(g.n)}</span><span>${esc(d.k)}</span></div><div class="row" style="gap:5px;align-items:baseline"><span class="num">${n}</span><span style="font-weight:600">${u} nữa</span></div><div class="tear">${esc(d.title)}</div>${d.rw?`<div class="rw">${esc(d.rw)}</div>`:''}<button class="claim" data-claim="${esc(d.id)}" aria-pressed="${done}">${done?tick+' Đã nhận':'Đánh dấu đã nhận'}</button></article>`; }).join('')}</div>` : `<div class="empty">Không có quà nào hết hạn trong 3 ngày tới.</div>`) + `</section>`;
+  const dl = DAILY.filter(([g]) => inG(g));
+  if (dl.length) h += `<section><div class="sechead"><h2>Việc hằng ngày</h2><span class="small">Tự làm mới lúc 4:00</span></div><div class="daily">${dl.map(([g,t]) => { const on = S.daily.includes(g); return `<button class="dchk" data-daily="${g}" aria-pressed="${on}"><span class="box" style="border-color:${G[g].c}">${on?tick:''}</span><span><b style="font-weight:600">${esc(G[g].n)}</b><br><span class="small">${esc(t)}</span></span></button>`; }).join('')}</div></section>`;
+  if (codes.length) h += `<section><div class="sechead"><h2>Code đổi quà</h2><span class="small">${codes.filter(c=>!S.used.includes(c.id)).length} chưa nhập</span></div><div class="list">${codes.map(c => { const used = S.used.includes(c.id), [n,u] = left(c.e); return `<div class="coupon${used?' used':''}"><div><div class="row" style="gap:6px;flex-wrap:wrap"><span class="small" style="color:var(--teal);font-weight:600">${esc(G[c.game].n)}</span>${c.isNew&&!used?'<span class="new">Mới</span>':''}</div><div class="code">${esc(c.code)}</div><div class="small">${esc(c.reward)}</div><div class="small" style="color:${hrs(c.e)<48?'var(--warn)':'var(--mut)'}">Còn ${n} ${u}${c.guess?', hạn ước tính theo code livestream':`, hết hạn ${dd(c.e)}`}</div></div><div class="row" style="gap:8px;margin-top:8px"><button class="btn teal" data-copy="${esc(c.code)}">Copy code</button><button class="btn soft" data-used="${esc(c.id)}">${used?'Bỏ đánh dấu':'Đã nhập'}</button></div></div>`; }).join('')}</div></section>`;
+  h += `<section><div class="sechead"><h2>Nhân vật chị chờ</h2><a href="#chars" class="small">Chọn thêm</a></div>` + (stars.length ? `<div class="list">${stars.map(u => waitCard(u)).join('')}</div>` : `<div class="empty">Chưa chờ ai. Vào tab Nhân vật và chạm ngôi sao.</div>`) + `</section>`;
+  const dk = Object.values(days).sort((a,b) => a.d - b.d);
+  if (dk.length) h += `<section><h2 style="margin-bottom:6px">7 ngày tới</h2><div class="card">${dk.map(x => `<div class="day"><div class="d"><b>${vd(x.d)}</b><span class="small">${WD[vw(x.d)].replace('Thứ ','T').replace('Chủ nhật','CN')}</span></div><div>${x.l.sort((a,b)=>a.s-b.s).map(i => `<button class="ag" data-item="${esc(i.id)}"><span class="dot" style="background:${G[i.game].c}"></span><span class="grow"><b style="font-weight:600">${esc(G[i.game].n)}</b> ${esc(kindWord(i))}: ${esc(i.featured?i.featured.join(' & '):i.title)}${i.predicted?' <span class="small">(dự kiến)</span>':''}</span><span class="small">${hm(i.s)}</span></button>`).join('')}</div></div>`).join('')}</div></section>`;
+  return h;
+}
+const kindWord = i => ({patch:'phiên bản',banner:'banner',event:'sự kiện',endgame:'endgame',livestream:'livestream'})[i.kind];
+function waitCard(u) {
+  const g = G[u.game], p = pullsBy(u), on = u.d && u.d <= NOW, [n,un] = u.d ? left(u.d) : ['?',''];
+  const pct = Math.min(100, p / 180 * 100), col = p >= 90 ? 'var(--ok)' : g.c;
+  return `<button class="wait card" data-plan="${esc(u.id)}">${por(u.game,u.name,64,76)}<div><div style="font-weight:600;line-height:1.25">${esc(u.name)}</div><div class="small">${esc(g.n)} ${esc(u.when)}${u.d?', '+dd(u.d):''}</div>${RATE[u.game]?`<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:50%"></i></div><div class="small" style="margin-top:3px">Tới ngày ra có khoảng <b style="color:var(--ink)">${p} lượt</b>${p>=90?', đủ đảm bảo 50/50':`, cần thêm ${90-p} để chắc 50/50`}</div>`:''}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on?'Đang':n}</div><div class="small">${on?'chạy':un+' nữa'}</div></div></button>`;
+}
+
+// ---------- Lịch ----------
+function viewCalendar() {
+  const span = S.range, ppd = span === 14 ? 52 : span === 30 ? 34 : 22, back = 3;
+  const vn = V(NOW), t0 = new Date(Date.UTC(vn.getUTCFullYear(), vn.getUTCMonth(), vn.getUTCDate() - back) - 7*36e5), days = span + back, t1 = new Date(+t0 + days*864e5);
+  const W = days * ppd, x = d => Math.max(0, Math.min(W, (d - t0) / 864e5 * ppd)), wd = ['CN','T2','T3','T4','T5','T6','T7'];
+  let head = '', grid = '';
+  for (let k = 0; k < days; k++) { const d = new Date(+t0 + k*864e5), we = vw(d)%6===0;
+    head += `<div class="tday${k===back?' today':''}" style="left:${k*ppd}px;width:${ppd}px"><b>${vd(d)===1?'1/'+(vm(d)+1):vd(d)}</b><span>${ppd>30||k%2===0?wd[vw(d)]:''}</span></div>`;
+    grid += `<i class="vl${we?' wk':''}" style="left:${k*ppd}px;width:${ppd}px"></i>`; }
+  const rows = Object.entries(G).filter(([k]) => inG(k)).map(([k,g]) => {
+    const list = ITEMS.filter(i => i.game === k && i.s < t1 && i.e > t0);
+    let html = '';
+    for (const kinds of [['patch','livestream'],['banner'],['endgame'],['event']]) {
+      const grp = list.filter(i => kinds.includes(i.kind)).sort((a,b) => a.s - b.s), lanes = [];
+      for (const i of grp) {
+        const a0 = x(i.s), point = i.kind === 'livestream', b0 = point ? a0 : Math.max(a0 + 24, x(i.e));
+        const lab = (i.kind === 'banner' ? (i.featured||[]).join(' & ') : i.title) + (i.predicted ? ' (dự kiến)' : '');
+        const tw = lab.length * 6.6 + 18, inside = !point && b0 - a0 >= tw, occ = point ? a0 + tw + 20 : inside ? b0 : b0 + tw;
+        let li = lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0,html:''}); li = lanes.length - 1; }
+        let el;
+        if (point) el = `<button class="mk" data-item="${esc(i.id)}" style="left:${a0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${g.c}"/><path d="M10 8l6 4-6 4z" fill="#1E1B3A"/></svg>${esc(lab)}</button>`;
+        else if (i.kind === 'endgame') el = `<button class="gbar" data-item="${esc(i.id)}" style="left:${a0}px;width:${b0-a0}px;background:repeating-linear-gradient(90deg,${g.t} 0 10px,transparent 10px 14px);border-color:${g.c};border-style:dotted"></button><button class="mk" data-item="${esc(i.id)}" style="left:${b0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 10-9 10-9-10z" fill="${g.c}" stroke="#1E1B3A" stroke-width="1.5"/></svg></button><button class="glab out" data-item="${esc(i.id)}" style="left:${inside?a0:b0+10}px">${esc(lab)} reset</button>`;
+        else { const st = i.kind === 'banner' ? `background:${g.c};border-color:${g.c}` : i.kind === 'event' ? `background:var(--card);border-color:${g.c}` : `background:repeating-linear-gradient(135deg,${g.c} 0 5px,${g.t} 5px 10px);border-color:${g.c}`;
+          el = `<button class="gbar" data-item="${esc(i.id)}" aria-label="${esc(lab)}" style="left:${a0}px;width:${b0-a0}px;${st};${i.predicted?'border-style:dashed;opacity:.75':''}"></button><button class="glab${inside&&i.kind!=='event'?'':' out'}" data-item="${esc(i.id)}" style="left:${inside?a0:b0+2}px">${i.s<t0&&inside?'◂ ':''}${esc(lab)}</button>`; }
+        lanes[li].html += el; lanes[li].end = occ;
+      }
+      html += lanes.map(l => `<div class="lane">${l.html}</div>`).join('');
+    }
+    return `<div class="gname" style="width:${W}px"><span><span class="dot" style="background:${g.c}"></span>${esc(g.n)}</span></div>${html || '<div class="lane small" style="padding-left:10px">Chưa có dữ liệu</div>'}`;
+  }).join('');
+  return `<div class="top"><h1>Lịch game</h1></div>${chips()}<div class="seg" role="group" aria-label="Khoảng thời gian">${[[14,'2 tuần'],[30,'1 tháng'],[60,'2 tháng']].map(([v,t]) => `<button data-range="${v}" aria-pressed="${span===v}">${t}</button>`).join('')}</div>
+  <div class="gwrap" id="gw"><div class="gin" style="width:${W}px"><div class="thead">${head}</div><div class="gbody">${grid}<i class="nowl" style="left:${x(NOW)}px"></i>${rows}</div></div></div>
+  <div class="legend"><span><i style="width:18px;height:12px;border-radius:4px;background:#9C88F0"></i>Banner</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px solid #9C88F0"></i>Sự kiện</span><span><i style="width:18px;height:12px;border-radius:4px;background:repeating-linear-gradient(135deg,#9C88F0 0 3px,#E2DCFA 3px 6px)"></i>Phiên bản</span><span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 2l9 10-9 10-9-10z" fill="#9C88F0"/></svg>Endgame reset</span><span><svg width="14" height="14" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#9C88F0"/></svg>Livestream</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px dashed #9C88F0"></i>Dự kiến</span></div>`;
+}
+
+// ---------- Nhân vật ----------
+function viewChars() {
+  const soon = UP.filter(u => inG(u.game) && (!u.d || u.d > NOW)).sort((a,b) => (a.d||Infinity) - (b.d||Infinity));
+  const running = live.filter(i => i.kind === 'banner' && i.s <= NOW && inG(i.game));
+  let h = `<div class="top"><div><h1>Nhân vật</h1><div class="sub">Chạm ngôi sao để theo dõi và lên kế hoạch tích lượt</div></div></div>${chips()}<div class="seg" role="group"><button data-ctab="soon" aria-pressed="${S.charTab==='soon'}">Sắp ra (${soon.length})</button><button data-ctab="live" aria-pressed="${S.charTab==='live'}">Đang có banner (${running.length})</button></div>`;
+  if (S.charTab === 'soon') h += soon.length ? `<div class="chargrid">${soon.map(u => { const st = STATUS[u.st], on = S.starred.includes(u.id); return `<article class="ch">${por(u.game,u.name,'100%',150)}<button class="star" data-star="${esc(u.id)}" aria-pressed="${on}" aria-label="Theo dõi ${esc(u.name)}">${starSvg(on)}</button><div class="info"><span class="tag ${st[1]}" style="align-self:flex-start">${st[0]}</span><div class="nm">${esc(u.name)}</div><div class="small"><span class="dot" style="background:${G[u.game].c};display:inline-block;margin-right:5px"></span>${esc(G[u.game].n)} ${esc(u.when)}</div><div class="small" style="color:var(--ink);font-weight:600">${u.d?'Từ '+dd(u.d):'Chưa có ngày'}</div></div></article>`; }).join('')}</div>` : `<div class="empty">Chưa có nhân vật sắp ra cho game này.</div>`;
+  else h += running.length ? `<div class="list">${running.map(i => { const g = G[i.game], [n,u] = left(i.e); return `<button class="wait card" data-item="${esc(i.id)}">${por(i.game,(i.featured||[i.title])[0],64,76)}<div><span class="tag st-live">${esc(i.bt||'Banner')}</span><div style="font-weight:600;margin-top:4px">${esc((i.featured||[]).join(' & ')||i.title)}</div><div class="small">${esc(g.n)}, tới ${dd(i.e)} ${hm(i.e)}</div></div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${n}</div><div class="small">${u} nữa</div></div></button>`; }).join('')}</div>` : `<div class="empty">Không có banner nào đang chạy.</div>`;
+  return h;
+}
+
+// ---------- Game ----------
+function viewGames() {
+  const k = S.gamePage, g = G[k], items = ITEMS.filter(i => i.game === k);
+  const cur = items.find(i => i.kind === 'patch' && i.s <= NOW && i.e > NOW), next = items.find(i => i.kind === 'patch' && i.s > NOW);
+  const pct = cur ? Math.round((NOW - cur.s) / (cur.e - cur.s) * 100) : 0;
+  const eg = items.filter(i => i.kind === 'endgame' && i.e > NOW), ls = items.find(i => i.kind === 'livestream' && i.e > NOW);
+  const bn = live.filter(i => i.game === k && i.kind === 'banner' && i.s <= NOW), codes = CODES.filter(c => c.game === k && c.e > NOW);
+  let h = `<div class="top"><h1>Game</h1></div><div class="gtiles" role="group" aria-label="Chọn game">${Object.entries(G).map(([kk,gg]) => `<button class="gt" data-gp="${kk}" aria-pressed="${kk===k}" style="background:${gg.c}">${esc(gg.n)}<small>${gg.warn?'Thiếu dữ liệu':'Đủ dữ liệu'}</small></button>`).join('')}</div>`;
+  h += `<section class="hero" style="background:${g.c}"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><div style="font-size:13px;font-weight:600">${esc(g.n)} đang ở</div><div class="num" style="font-size:26px;line-height:1.1">${esc(cur?cur.title:'Chưa rõ phiên bản')}</div></div>${cur?`<div style="text-align:right"><div class="num" style="font-size:34px;line-height:1">${left(cur.e)[0]}</div><div style="font-size:12px">${left(cur.e)[1]} còn lại</div></div>`:''}</div>${cur?`<div class="vbar" role="img" aria-label="Đã qua ${pct}% phiên bản"><span style="width:${pct}%"></span></div><div class="row" style="justify-content:space-between;font-size:13px"><span>${dd(cur.s)}</span><span>${dd(cur.e)}</span></div>`:''}${next?`<div style="font-size:14px">Tiếp theo: <b>${esc(next.title)}</b>, ${WD[vw(next.s)].toLowerCase()} ${dd(next.s)}${next.predicted?' (dự kiến)':''}</div>`:''}</section>`;
+  h += `<section class="card"><h2 style="margin-bottom:8px">Mốc quan trọng</h2><div class="kv">${ls?`<span>${esc(ls.title)}${ls.predicted?' (dự kiến)':''}</span><b>${dd(ls.s)} ${hm(ls.s)}</b>`:''}${eg.map(i => `<span>${esc(i.title)} reset<br><span class="small">${esc(i.recur)}, ${esc(i.reward)}</span></span><b>${dd(i.e)}</b>`).join('')}${!ls&&!eg.length?'<span class="small">Game này không có endgame hay livestream định kỳ.</span><span></span>':''}</div></section>`;
+  if (bn.length) h += `<section><h2 style="margin-bottom:10px">Banner đang chạy</h2><div class="list">${bn.map(i => `<button class="wait card" data-item="${esc(i.id)}">${por(k,(i.featured||[i.title])[0],64,76)}<div><div style="font-weight:600">${esc((i.featured||[]).join(' & '))}</div><div class="small">${esc(i.title)}</div></div><div class="small" style="text-align:right">tới<br><b style="color:var(--ink)">${dd(i.e)}</b></div></button>`).join('')}</div></section>`;
+  if (codes.length) h += `<section><h2 style="margin-bottom:10px">Code còn hạn</h2><div class="list">${codes.map(c => `<div class="coupon row"><div class="grow"><div class="code">${esc(c.code)}</div><div class="small">${esc(c.reward)}</div></div><button class="btn teal" data-copy="${esc(c.code)}">Copy</button></div>`).join('')}</div></section>`;
+  h += `<section class="card" style="display:flex;flex-direction:column;gap:6px"><h2>Nguồn dữ liệu</h2><div class="health"><span class="hdot" style="background:${g.warn?'#E0A030':'#3FAE6A'}"></span><span>${esc(g.src)}, lấy lúc ${esc(g.ok)} hôm nay</span></div>${g.warn?`<div class="small" style="color:var(--warn)">${esc(g.warn)}. Thêm tay vào manual.json nếu thiếu event.</div>`:''}</section>`;
+  return h;
+}
+
+// ---------- Offline (phase sau) ----------
+function viewOffline() {
+  return `<div class="top"><div><h1>Game offline</h1><div class="sub">Làm ở giai đoạn sau, giữ như bản cũ</div></div></div><div class="card row"><div class="grow"><div style="font-weight:600">inZOI</div><div class="small">Steam VN, chưa giảm giá. Báo khi giảm từ 30%.</div></div><span class="num" style="font-size:20px">$39.99</span></div><article class="card"><div class="small">inZOI, 02/12</div><div style="font-weight:600">DLC miễn phí inZOI: Spotlight ra mắt</div><div class="small">Thành phố mới Evermont, nghề diễn viên và thần tượng nhạc pop.</div></article>`;
+}
+
+// ---------- sheets ----------
+function openSheet(html) { document.getElementById('sheet').innerHTML = html + `<button class="btn ink" data-close style="align-self:flex-end">Đóng</button>`; const d = document.getElementById('dlg'); try { d.showModal(); } catch(e) { d.setAttribute('open',''); } }
+function openItem(id) {
+  const i = ITEMS.find(x => x.id === id); if (!i) return; const g = G[i.game];
+  openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.bt||kindWord(i))}</span></div>${i.featured?por(i.game,i.featured[0],'100%',180):''}<h2>${esc(i.featured?i.featured.join(' & '):i.title)}</h2>${i.featured?`<div class="small">${esc(i.title)}</div>`:''}${i.predicted?'<div class="small" style="color:var(--warn)">Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.</div>':''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.reward?`<div>Quà: ${esc(i.reward)}</div>`:''}${i.recur?`<div class="small">${esc(i.recur)}</div>`:''}<div class="small">Nguồn: ${esc(g.src)}. Bản thật có nút mở bài gốc.</div>`);
+}
+function openPlan(id) {
+  const u = UP.find(x => x.id === id); if (!u) return; const g = G[u.game];
+  openSheet(`<div class="row">${por(u.game,u.name,72,86)}<div><h2>${esc(u.name)}</h2><div class="small">${esc(g.n)} ${esc(u.when)}${u.d?', từ '+dd(u.d):''}</div></div></div>${RATE[u.game]?`<label class="f" for="pl">Số lượt quay chị đang có (tính cả ${esc(g.cur)} chia 160)<input id="pl" type="number" min="0" inputmode="numeric" value="${S.pulls[u.id]??0}" data-pulls="${esc(u.id)}"></label><div class="small">Ước tính thêm ${RATE[u.game]} lượt mỗi ngày từ nhiệm vụ, event và endgame. Bản thật sẽ cộng cả quà event đang có trong lịch.</div><div class="card" style="background:var(--bg)"><div class="num" style="font-size:30px" id="plr">${pullsBy(u)} lượt</div><div class="small">vào ngày ${u.d?dd(u.d):'ra mắt'}. Đảm bảo 50/50 cần 90, chắc chắn có cần 180.</div></div>`:'<div class="small">Game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${S.starred.includes(u.id)?'Bỏ theo dõi':'Theo dõi'}</button>`);
+}
+
+// ---------- render + events ----------
+function render() {
+  const v = ['today','calendar','chars','games','offline'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'today';
+  document.querySelectorAll('nav.tabs a').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
+  const gw = document.getElementById('gw'), sx = gw ? gw.scrollLeft : null;
+  document.getElementById('app').innerHTML = ({today:viewToday,calendar:viewCalendar,chars:viewChars,games:viewGames,offline:viewOffline})[v]() + `<p class="sample">Bản xem trước: dữ liệu thật của artifact, cố định ở 15:30 ngày 06/12. Ảnh nhân vật là hình minh hoạ, bản thật dùng ảnh chính thức. Endgame và livestream là mẫu.</p>`;
+  const ng = document.getElementById('gw'); if (ng) ng.scrollLeft = sx ?? 0;
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return; const ds = t.dataset;
+  if (ds.close !== undefined) { document.getElementById('dlg').close(); return; }
+  if (ds.game) S.game = ds.game;
+  else if (ds.range) S.range = +ds.range;
+  else if (ds.ctab) S.charTab = ds.ctab;
+  else if (ds.gp) S.gamePage = ds.gp;
+  else if (ds.claim) S.claimed = tog(S.claimed, ds.claim);
+  else if (ds.daily) S.daily = tog(S.daily, ds.daily);
+  else if (ds.used) S.used = tog(S.used, ds.used);
+  else if (ds.star) { S.starred = tog(S.starred, ds.star); if (document.getElementById('dlg').open) document.getElementById('dlg').close(); }
+  else if (ds.item) { openItem(ds.item); return; }
+  else if (ds.plan) { openPlan(ds.plan); return; }
+  else if (ds.copy) { const b = t; Promise.resolve().then(() => navigator.clipboard.writeText(ds.copy)).then(() => { b.textContent = 'Đã copy'; }).catch(() => { b.textContent = 'Giữ để copy'; }); return; }
+  else return;
+  save(); render();
+});
+document.addEventListener('input', e => { const id = e.target.dataset.pulls; if (!id) return; S.pulls[id] = Math.max(0, +e.target.value || 0); save(); const u = UP.find(x => x.id === id), r = document.getElementById('plr'); if (u && r) r.textContent = pullsBy(u) + ' lượt'; });
+document.getElementById('dlg').addEventListener('close', render);
+window.addEventListener('hashchange', () => { render(); window.scrollTo(0,0); });
+render();
+}
+</script>
+</body>
+</html>
