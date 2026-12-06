@@ -71,6 +71,7 @@ export async function crawlAnn(game) {
     const html = body[a.ann_id]?.content || '', text = htmlToText(html);
     const title = clean(a.title) || clean(a.subtitle) || clean(body[a.ann_id]?.title) || (text.split('\n')[0] || '').slice(0, 120);
     if (!title) continue;
+    if (/Channel/i.test(title)) console.log(`[${game} channel] ${title} | start ${a.start_time} end ${a.end_time}\n${text.slice(0, 3500)}\n[/channel]`);
     articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, img: a.banner || '' });
     if (/Update (Details|Announcement)/i.test(title) || SKIP.test(title)) continue;
     if (a.group === 'Miliastra Wonderland' || /permanently (?:join|available)|Limited-Time Channels|Outstanding Partner|Creator Contest|Submission/i.test(title + ' ' + text.slice(0, 400))) continue;

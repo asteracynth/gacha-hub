@@ -5,6 +5,7 @@ import { crawlAnn } from './sources/hoyo-ann.mjs';
 import { crawlHoyolab } from './sources/hoyolab.mjs';
 import { crawlWikiCodes } from './sources/wiki-codes.mjs';
 import { crawlSteam } from './sources/steam.mjs';
+import { findPortrait } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN } from './lib/util.mjs';
@@ -26,7 +27,7 @@ const SOURCES = {
   pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })]]
 };
 
-const itemRes = {}, codeRes = {}, articles = [];
+const itemRes = {}, codeRes = {}, articles = [], covers = {};
 for (const [game, list] of Object.entries(SOURCES)) {
   const ok = [], bad = [], notes = [];
   let items = [], codes = null;
@@ -37,6 +38,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
       if (r.items) items.push(...r.items);
       if (r.codes) codes = r.codes;
       if (r.articles) articles.push(...r.articles);
+      if (r.covers) covers[game] = r.covers;
       if (r.seenIds) state.hoyolabSeen[game] = r.seenIds.slice(-300);
       notes.push(`${name}: ${r.note}`);
       log('OK  ', game, name, r.note);
@@ -67,6 +69,24 @@ let items = mergeItems(feed.items, itemRes, now);
 items = predictVersions(items, { gi: 42, zzz: 42 }, now);
 const codes = mergeCodes(feed.codes, codeRes, now);
 
+// version key art: the update notice banner, else the cover of an official post about that version
+for (const p of items.filter(i => i.kind === 'patch' && !i.img && !i.imgSrc)) {
+  const v = (p.title.match(/\d+\.\d+/) || [])[0];
+  if (!v) continue;
+  const hit = (covers[p.game] || []).filter(c => new RegExp(`(Version |V)${v.replace('.', '\\.')}\\b`, 'i').test(c.title))
+    .sort((a, b) => /overview|calendar|preview|update/i.test(b.title) - /overview|calendar|preview|update/i.test(a.title))[0];
+  if (hit) p.imgSrc = hit.cover;
+}
+
+// character portraits from the wikis for upcoming characters
+let portraits = 0;
+for (const u of feed.upcoming || []) {
+  if (u.imgSrc) continue;
+  try { const f = await findPortrait(u.game, u.name); if (f) { u.imgSrc = f.src; u.referer = f.referer; u.wiki = f.page; portraits++; } }
+  catch (e) { log('ảnh nhân vật lỗi', u.name, e.message); }
+}
+log('ảnh nhân vật tìm thấy', portraits);
+
 // Steam
 try {
   const s = await crawlSteam(prefs, state.steamIds);
@@ -80,7 +100,7 @@ try {
 } catch (e) { health.steam = { status: 'error', lastRun: now.toISOString(), note: e.message }; log('LỖI  steam', e.message); }
 
 // images: official art and Steam headers, stored once
-const imgs = await localizeImages([...items, ...(offline.prices || [])], { referer: { 'static.wikia.nocookie.net': 'https://genshin-impact.fandom.com/' } });
+const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || [])]);
 const removed = await pruneImages([...items, ...(feed.upcoming || []), ...(offline.prices || [])]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 

@@ -21,7 +21,8 @@ export async function localizeImages(records, { width = 720, referer = {} } = {}
     if (await exists(file)) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
     try {
       const host = new URL(src).hostname;
-      const { buf } = await http(src, { as: 'buf', headers: referer[host] ? { Referer: referer[host] } : {}, timeout: 30000 });
+      const ref = r.referer || referer[host];
+      const { buf } = await http(src, { as: 'buf', headers: ref ? { Referer: ref, Accept: 'image/avif,image/webp,image/*,*/*' } : {}, timeout: 30000 });
       await mkdir(dir, { recursive: true });
       const out = sharp ? await sharp(buf).resize({ width, withoutEnlargement: true }).webp({ quality: 78 }).toBuffer() : buf;
       await writeFile(file, out);
