@@ -85,6 +85,18 @@ for (const u of feed.upcoming || []) {
   try { const f = await findPortrait(u.game, u.name); if (f) { u.imgSrc = f.src; u.referer = f.referer; u.wiki = f.page; portraits++; } }
   catch (e) { log('ảnh nhân vật lỗi', u.name, e.message); }
 }
+// banners without art (ZZZ channel notices): portrait of the featured character or weapon, cached by name
+state.portraits = state.portraits || {};
+for (const b of items.filter(i => i.kind === 'banner' && !i.img && !i.imgSrc)) {
+  const name = (b.featured || [])[0] || b.weapon;
+  if (!name) continue;
+  const key = `${b.game}:${name}`;
+  try {
+    if (!(key in state.portraits)) state.portraits[key] = await findPortrait(b.game, name);
+    const f = state.portraits[key];
+    if (f) { b.imgSrc = f.src; b.referer = f.referer; portraits++; }
+  } catch (e) { log('ảnh banner lỗi', name, e.message); }
+}
 log('ảnh nhân vật tìm thấy', portraits);
 
 // Steam
