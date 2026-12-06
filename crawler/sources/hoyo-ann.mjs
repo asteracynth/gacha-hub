@@ -91,6 +91,7 @@ export async function crawlAnn(game) {
     const out = [], parts = text.split(/"([^"]+)" Signal Search Details/);
     // Vietnamese channel names appear in the same order in the Vietnamese notice
     const viNames = [...(VI[a.ann_id]?.text || '').matchAll(/["“]([^"”]+)["”]\s*(?:-\s*)?Chi Tiết/g)].map(m => m[1]);
+    if (!viNames.length) console.log('[zzz kênh vi] ' + (VI[a.ann_id]?.text || '(không có)').slice(0, 1500));
     for (let k = 1; k < parts.length; k += 2) {
       const name = parts[k], body = parts[k + 1] || '';
       const m = body.match(/S-Rank (Agent|W-Engine) ([A-Z][\w' .:-]+?) \(/);
