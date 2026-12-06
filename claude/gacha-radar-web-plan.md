@@ -150,4 +150,12 @@ Mới trong v2:
   - idv: wiki Identity V; thử thêm trang chính thức ở bước 5. Không nhập tay.
   - Nhân vật sắp ra: wiki (tầng 2), tải ảnh kèm Referer. hakush.in không kết nối được, Reddit chặn Actions.
   - Steam: appdetails `cc=vn` trả giá VND.
-- **Tiếp theo:** bước 2, crawler gi, zzz, pp và Steam, 1 lần/ngày, tải ảnh, chưa dùng AI.
+- **Bước 2 xong (06/12/2026):** `crawler/` (Node), workflow `crawl.yml` chạy 05:17 giờ VN mỗi ngày rồi tự deploy.
+  - gi, zzz: API thông báo trong game. Giờ thật lấy từ đoạn "Duration" trong nội dung bài (giờ server UTC+8); giờ trong danh sách đổi theo trường `timezone` mà API trả về.
+  - pp: bài HoYoLAB, đọc nội dung từ `structured_content` (Quill delta).
+  - Code: wiki gi/zzz, có hạn (UTC). Code cũ không rõ hạn quá 120 ngày thì bỏ.
+  - Steam: giá VND và tin chính thức.
+  - Ảnh chính thức được tải một lần, nén WebP 720px vào `data/img/` (~1 MB).
+  - Bỏ qua: Miliastra Wonderland, creator contest, kênh cố định, thông báo tổng "Limited-Time Channels" của ZZZ.
+  - Còn thiếu (để bước 3 lo bằng AI): phần thưởng của nhiều event (nằm trong bảng/ảnh), banner ZZZ, tiêu đề tiếng Việt, event chỉ có ngày bắt đầu.
+- **Tiếp theo:** bước 3, eval Haiku/Sonnet trên bài thật, Astera chốt model.
