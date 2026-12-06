@@ -180,8 +180,8 @@ const ITEMS = [
   I('gie2','gi','event','2026-11-11T09:00','2026-12-15T02:59','Stygian Onslaught',{reward:'450 Primogem',free:true}),
   I('gie3','gi','event','2026-12-04T00:00','2026-12-15T23:59','Silhouettes of the Long Night (web)',{reward:'120 Primogem',free:true}),
   I('gie4','gi','event','2026-11-04T10:00','2026-12-16T04:59','The Grand Defense',{reward:'920 Primogem',free:true}),
-  I('gin','gi','endgame','2026-11-16T04:00','2026-12-16T03:59','Spiral Abyss',{reward:'Tối đa 800 Primogem',recur:'Reset ngày 16 hằng tháng'}),
-  I('git','gi','endgame','2026-12-01T04:00','2027-01-01T03:59','Imaginarium Theater',{reward:'Tối đa 800 Primogem',recur:'Reset ngày 1 hằng tháng'}),
+  I('gin','gi','endgame','2026-11-16T04:00','2026-12-16T03:59','Spiral Abyss',{reward:'Tối đa 800 Primogem',recur:'Reset ngày 16 hằng tháng',every:30}),
+  I('git','gi','endgame','2026-12-01T04:00','2027-01-01T03:59','Imaginarium Theater',{reward:'Tối đa 800 Primogem',recur:'Reset ngày 1 hằng tháng',every:31}),
   I('gil','gi','livestream','2027-01-15T19:00','2027-01-15T21:00','Livestream 7.4',{predicted:true}),
   I('z34','zzz','patch','2026-12-02T05:00','2027-01-13T04:59','Phiên bản 3.4 (collab Star Rail)'),
   I('z35','zzz','patch','2027-01-13T05:00','2027-02-24T04:59','Phiên bản 3.5',{predicted:true}),
@@ -191,7 +191,7 @@ const ITEMS = [
   I('ze2','zzz','event','2026-12-02T11:00','2027-01-12T02:59','Lost in a Theatrical Dream',{reward:'Polychrome, Pom-Pom',free:true}),
   I('ze3','zzz','event','2026-12-09T09:00','2027-01-04T02:59','Speak Your Mind Tea Party!',{reward:'Polychrome, namecard',free:true}),
   I('ze4','zzz','event','2026-12-14T03:00','2026-12-19T02:59','Advanced Bounty: Area Patrol',{reward:'Nhân đôi thưởng Area Patrol'}),
-  I('zs','zzz','endgame','2026-11-28T04:00','2026-12-12T03:59','Shiyu Defense',{reward:'Tối đa 720 Polychrome',recur:'Chu kỳ mẫu 2 tuần'}),
+  I('zs','zzz','endgame','2026-11-28T04:00','2026-12-12T03:59','Shiyu Defense',{reward:'Tối đa 720 Polychrome',recur:'Chu kỳ mẫu 2 tuần',every:14}),
   I('zl','zzz','livestream','2027-01-02T19:00','2027-01-02T21:00','Livestream 3.5',{predicted:true}),
   I('w38','ww','patch','2026-11-12T10:00','2026-12-22T10:00','Phiên bản 3.8'),
   I('w40','ww','patch','2026-12-22T10:00','2027-02-02T10:00','Phiên bản 4.0 "Embers of the Everbright"'),
@@ -201,7 +201,7 @@ const ITEMS = [
   I('wb4','ww','banner','2027-01-12T10:00','2027-02-02T09:59','Convene 4.0 phase 2',{featured:['Lucielle'],bt:'Nhân vật',predicted:true}),
   I('we1','ww','event','2026-12-07T03:00','2026-12-21T02:59','Whither the Wind (đăng nhập)',{reward:'Quà đăng nhập hằng ngày',free:true}),
   I('we2','ww','event','2026-12-03T09:00','2026-12-17T02:59','Lollo Campaign: Groundwork',{reward:'Lollo Stamps đổi quà',free:true}),
-  I('wt','ww','endgame','2026-11-24T04:00','2026-12-08T03:59','Tower of Adversity',{reward:'Tối đa 800 Astrite',recur:'Chu kỳ mẫu 4 tuần'}),
+  I('wt','ww','endgame','2026-11-24T04:00','2026-12-08T03:59','Tower of Adversity',{reward:'Tối đa 800 Astrite',recur:'Chu kỳ mẫu 4 tuần',every:28}),
   I('wl','ww','livestream','2026-12-19T19:00','2026-12-19T21:00','Livestream 4.0',{predicted:true}),
   I('i45','idv','patch','2026-11-19T07:00','2027-01-28T07:00','Mùa 45'),
   I('ib1','idv','banner','2026-12-10T07:00','2027-01-28T07:00','Season 45 Essence 2',{featured:['Chief Editor'],bt:'Essence'}),
@@ -235,14 +235,20 @@ const UP = [
   {id:'u11',game:'gi',name:'5★ Pyro cung',st:'leak',when:'7.4'}
 ].map(u => Object.assign(u,{d:u.date?new Date(u.date+'+07:00'):null}));
 const DAILY = [['gi','Điểm danh HoYoLAB'],['zzz','Điểm danh HoYoLAB'],['ww','Nhiệm vụ ngày'],['pp','Điểm danh HoYoLAB']];
-const RATE = {gi:1.2,zzz:1.1,ww:1.0,pp:1.0,idv:0,tft:0};
+// income per game, in premium currency (160 = 1 pull). Sample figures, to be checked against official sources in step 0.
+const INC = {
+  gi:{daily:60,card:['Welkin Moon',90],bp:['Gnostic Hymn',1320]},
+  zzz:{daily:60,card:['Inter-Knot Membership',90],bp:['New Eridu City Fund',1240]},
+  ww:{daily:60,card:['Lunite Subscription',90],bp:['Insider Channel',1320]}
+};
+const PATCH_DAYS = 42;
 const STATUS = {official:['Chính thức','st-official'],beta:['Có trong beta','st-beta'],leak:['Leak, chưa xác nhận','st-leak']};
 
 // ---------- state (localStorage only, preview) ----------
 const store = (() => { try { const k='gr2-preview'; return {get:()=>JSON.parse(localStorage.getItem(k)||'{}'),set:v=>localStorage.setItem(k,JSON.stringify(v))}; } catch(e) { return {get:()=>({}),set:()=>{}}; } })();
 let saved = {}; try { saved = store.get(); } catch(e) {}
-const S = Object.assign({game:'all',range:30,charTab:'soon',gamePage:'gi',claimed:[],used:[],daily:[],starred:['u1','u3'],pulls:{u1:48,u3:31}}, saved);
-const save = () => { try { store.set({claimed:S.claimed,used:S.used,daily:S.daily,starred:S.starred,pulls:S.pulls,range:S.range,gamePage:S.gamePage}); } catch(e) {} };
+const S = Object.assign({game:'all',range:30,charTab:'soon',gamePage:'gi',claimed:[],used:[],daily:[],starred:['u1','u3'],pulls:{u1:48,u3:31},spend:{gi:{card:true}}}, saved);
+const save = () => { try { store.set({spend:S.spend,claimed:S.claimed,used:S.used,daily:S.daily,starred:S.starred,pulls:S.pulls,range:S.range,gamePage:S.gamePage}); } catch(e) {} };
 
 // ---------- helpers ----------
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -262,7 +268,28 @@ const tick = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke
 const por = (game, name, w, h) => { const g = G[game];
   return `<svg class="por" width="${w}" height="${h}" viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ảnh ${esc(name)} (minh hoạ)"><defs><linearGradient id="pg${game}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${g.t}"/><stop offset="1" stop-color="${g.c}"/></linearGradient></defs><rect width="100" height="120" fill="url(#pg${game})"/><circle cx="82" cy="18" r="30" fill="#fff" opacity=".25"/><path d="M14 120c2-26 16-38 36-38s34 12 36 38z" fill="#1E1B3A" opacity=".85"/><circle cx="50" cy="56" r="21" fill="#1E1B3A" opacity=".85"/><path d="M29 52c4-16 38-20 43 0-8-6-30-7-43 0z" fill="${g.c}"/></svg>`; };
 const chips = () => `<div class="chips" role="group" aria-label="Lọc theo game">${[['all','Tất cả'],...Object.entries(G).map(([k,g])=>[k,g.n])].map(([k,n]) => `<button class="chip" data-game="${k}" aria-pressed="${S.game===k}">${k!=='all'?`<span class="dot" style="background:${G[k].c}"></span>`:''}${esc(n)}</button>`).join('')}</div>`;
-const pullsBy = u => { const p = S.pulls[u.id] ?? 0; if (!u.d) return p; return Math.floor(p + Math.max(0,(u.d-NOW)/864e5) * (RATE[u.game]||0)); };
+const amt = r => { const m = String(r||'').match(/([\d.]+)\s*(Primogem|Polychrome|Astrite)/); return m ? +m[1].replace(/\./g,'') : 0; };
+const spend = g => Object.assign({card:false,bp:false}, (S.spend||{})[g]);
+// what will be in hand on the character's release day, split by source
+function plan(u) {
+  const inc = INC[u.game], have = S.pulls[u.id] ?? 0;
+  if (!inc || !u.d) return {have, total:have, parts:[]};
+  const days = Math.max(0, (u.d - NOW) / 864e5), sp = spend(u.game), parts = [];
+  parts.push(['Nhiệm vụ hằng ngày', inc.daily * days]);
+  if (sp.card) parts.push([inc.card[0], inc.card[1] * days]);
+  if (sp.bp) parts.push([inc.bp[0], inc.bp[1] / PATCH_DAYS * days]);
+  const ev = live.filter(i => i.game === u.game && i.kind === 'event' && i.free && i.s < u.d && !S.claimed.includes(i.id)).reduce((a,i) => a + amt(i.reward), 0);
+  parts.push(['Quà event chưa nhận', ev]);
+  let eg = 0;
+  for (const i of live.filter(i => i.game === u.game && i.kind === 'endgame')) {
+    const r = amt(i.reward); if (!S.claimed.includes(i.id)) eg += r;
+    for (let st = +i.e; st < +u.d; st += i.every * 864e5) eg += r;
+  }
+  parts.push(['Endgame (thưởng tối đa)', eg]);
+  const ps = parts.map(([n,v]) => [n, v / 160]);
+  return {have, parts:ps, total: Math.floor(have + ps.reduce((a,[,v]) => a + v, 0))};
+}
+const pullsBy = u => plan(u).total;
 
 // ---------- Hôm nay ----------
 function viewToday() {
@@ -279,7 +306,7 @@ function viewToday() {
   const dl = DAILY.filter(([g]) => inG(g));
   if (dl.length) h += `<section><div class="sechead"><h2>Việc hằng ngày</h2><span class="small">Tự làm mới lúc 4:00</span></div><div class="daily">${dl.map(([g,t]) => { const on = S.daily.includes(g); return `<button class="dchk" data-daily="${g}" aria-pressed="${on}"><span class="box" style="border-color:${G[g].c}">${on?tick:''}</span><span><b style="font-weight:600">${esc(G[g].n)}</b><br><span class="small">${esc(t)}</span></span></button>`; }).join('')}</div></section>`;
   if (codes.length) h += `<section><div class="sechead"><h2>Code đổi quà</h2><span class="small">${codes.filter(c=>!S.used.includes(c.id)).length} chưa nhập</span></div><div class="list">${codes.map(c => { const used = S.used.includes(c.id), [n,u] = left(c.e); return `<div class="coupon${used?' used':''}"><div><div class="row" style="gap:6px;flex-wrap:wrap"><span class="small" style="color:var(--teal);font-weight:600">${esc(G[c.game].n)}</span>${c.isNew&&!used?'<span class="new">Mới</span>':''}</div><div class="code">${esc(c.code)}</div><div class="small">${esc(c.reward)}</div><div class="small" style="color:${hrs(c.e)<48?'var(--warn)':'var(--mut)'}">Còn ${n} ${u}${c.guess?', hạn ước tính theo code livestream':`, hết hạn ${dd(c.e)}`}</div></div><div class="row" style="gap:8px;margin-top:8px"><button class="btn teal" data-copy="${esc(c.code)}">Copy code</button><button class="btn soft" data-used="${esc(c.id)}">${used?'Bỏ đánh dấu':'Đã nhập'}</button></div></div>`; }).join('')}</div></section>`;
-  h += `<section><div class="sechead"><h2>Nhân vật chị chờ</h2><a href="#chars" class="small">Chọn thêm</a></div>` + (stars.length ? `<div class="list">${stars.map(u => waitCard(u)).join('')}</div>` : `<div class="empty">Chưa chờ ai. Vào tab Nhân vật và chạm ngôi sao.</div>`) + `</section>`;
+  h += `<section><div class="sechead"><h2>Nhân vật đang chờ</h2><a href="#chars" class="small">Chọn thêm</a></div>` + (stars.length ? `<div class="list">${stars.map(u => waitCard(u)).join('')}</div>` : `<div class="empty">Chưa chờ ai. Vào tab Nhân vật và chạm ngôi sao.</div>`) + `</section>`;
   const dk = Object.values(days).sort((a,b) => a.d - b.d);
   if (dk.length) h += `<section><h2 style="margin-bottom:6px">7 ngày tới</h2><div class="card">${dk.map(x => `<div class="day"><div class="d"><b>${vd(x.d)}</b><span class="small">${WD[vw(x.d)].replace('Thứ ','T').replace('Chủ nhật','CN')}</span></div><div>${x.l.sort((a,b)=>a.s-b.s).map(i => `<button class="ag" data-item="${esc(i.id)}"><span class="dot" style="background:${G[i.game].c}"></span><span class="grow"><b style="font-weight:600">${esc(G[i.game].n)}</b> ${esc(kindWord(i))}: ${esc(i.featured?i.featured.join(' & '):i.title)}${i.predicted?' <span class="small">(dự kiến)</span>':''}</span><span class="small">${hm(i.s)}</span></button>`).join('')}</div></div>`).join('')}</div></section>`;
   return h;
@@ -288,7 +315,7 @@ const kindWord = i => ({patch:'phiên bản',banner:'banner',event:'sự kiện'
 function waitCard(u) {
   const g = G[u.game], p = pullsBy(u), on = u.d && u.d <= NOW, [n,un] = u.d ? left(u.d) : ['?',''];
   const pct = Math.min(100, p / 180 * 100), col = p >= 90 ? 'var(--ok)' : g.c;
-  return `<button class="wait card" data-plan="${esc(u.id)}">${por(u.game,u.name,64,76)}<div><div style="font-weight:600;line-height:1.25">${esc(u.name)}</div><div class="small">${esc(g.n)} ${esc(u.when)}${u.d?', '+dd(u.d):''}</div>${RATE[u.game]?`<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:50%"></i></div><div class="small" style="margin-top:3px">Tới ngày ra có khoảng <b style="color:var(--ink)">${p} lượt</b>${p>=90?', đủ đảm bảo 50/50':`, cần thêm ${90-p} để chắc 50/50`}</div>`:''}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on?'Đang':n}</div><div class="small">${on?'chạy':un+' nữa'}</div></div></button>`;
+  return `<button class="wait card" data-plan="${esc(u.id)}">${por(u.game,u.name,64,76)}<div><div style="font-weight:600;line-height:1.25">${esc(u.name)}</div><div class="small">${esc(g.n)} ${esc(u.when)}${u.d?', '+dd(u.d):''}</div>${INC[u.game]&&u.d?`<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:50%"></i></div><div class="small" style="margin-top:3px">Ngày ra có khoảng <b style="color:var(--ink)">${p} lượt</b>${p>=180?', đủ chắc chắn có':p>=90?', đã qua mốc 90':`, thiếu ${90-p} lượt tới mốc 90`}</div>`:''}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on?'Đang':n}</div><div class="small">${on?'chạy':un+' nữa'}</div></div></button>`;
 }
 
 // ---------- Lịch ----------
@@ -358,14 +385,19 @@ function viewOffline() {
 }
 
 // ---------- sheets ----------
-function openSheet(html) { document.getElementById('sheet').innerHTML = html + `<button class="btn ink" data-close style="align-self:flex-end">Đóng</button>`; const d = document.getElementById('dlg'); try { d.showModal(); } catch(e) { d.setAttribute('open',''); } }
+function openSheet(html) { document.getElementById('sheet').innerHTML = html + `<button class="btn ink" data-close style="align-self:flex-end">Đóng</button>`; const d = document.getElementById('dlg'); if (d.open) return; try { d.showModal(); } catch(e) { d.setAttribute('open',''); } }
 function openItem(id) {
   const i = ITEMS.find(x => x.id === id); if (!i) return; const g = G[i.game];
   openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.bt||kindWord(i))}</span></div>${i.featured?por(i.game,i.featured[0],'100%',180):''}<h2>${esc(i.featured?i.featured.join(' & '):i.title)}</h2>${i.featured?`<div class="small">${esc(i.title)}</div>`:''}${i.predicted?'<div class="small" style="color:var(--warn)">Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.</div>':''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.reward?`<div>Quà: ${esc(i.reward)}</div>`:''}${i.recur?`<div class="small">${esc(i.recur)}</div>`:''}<div class="small">Nguồn: ${esc(g.src)}. Bản thật có nút mở bài gốc.</div>`);
 }
+function planBox(u) {
+  const r = plan(u), f = v => (Math.round(v*10)/10).toLocaleString('vi-VN');
+  return `<div class="card" style="background:var(--bg)"><div class="kv"><span>Hiện có</span><b>${f(r.have)}</b>${r.parts.map(([n,v]) => `<span>${esc(n)}</span><b>+${f(v)}</b>`).join('')}</div><div class="row" style="justify-content:space-between;border-top:1px solid var(--line);margin-top:8px;padding-top:8px"><span>Ngày ${dd(u.d)} có khoảng</span><span class="num" style="font-size:30px;line-height:1">${r.total} lượt</span></div><div class="small">${r.total>=180?'Đủ chắc chắn có nhân vật (180 lượt).':r.total>=90?`Đủ mốc 90 lượt. Cần thêm ${180-r.total} để chắc chắn có.`:`Cần thêm ${90-r.total} lượt để tới mốc 90.`}</div></div>`;
+}
 function openPlan(id) {
   const u = UP.find(x => x.id === id); if (!u) return; const g = G[u.game];
-  openSheet(`<div class="row">${por(u.game,u.name,72,86)}<div><h2>${esc(u.name)}</h2><div class="small">${esc(g.n)} ${esc(u.when)}${u.d?', từ '+dd(u.d):''}</div></div></div>${RATE[u.game]?`<label class="f" for="pl">Số lượt quay chị đang có (tính cả ${esc(g.cur)} chia 160)<input id="pl" type="number" min="0" inputmode="numeric" value="${S.pulls[u.id]??0}" data-pulls="${esc(u.id)}"></label><div class="small">Ước tính thêm ${RATE[u.game]} lượt mỗi ngày từ nhiệm vụ, event và endgame. Bản thật sẽ cộng cả quà event đang có trong lịch.</div><div class="card" style="background:var(--bg)"><div class="num" style="font-size:30px" id="plr">${pullsBy(u)} lượt</div><div class="small">vào ngày ${u.d?dd(u.d):'ra mắt'}. Đảm bảo 50/50 cần 90, chắc chắn có cần 180.</div></div>`:'<div class="small">Game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${S.starred.includes(u.id)?'Bỏ theo dõi':'Theo dõi'}</button>`);
+  const inc = INC[u.game], sp = spend(u.game);
+  openSheet(`<div class="row">${por(u.game,u.name,72,86)}<div><h2>${esc(u.name)}</h2><div class="small">${esc(g.n)} ${esc(u.when)}${u.d?', từ '+dd(u.d):''}</div></div></div>${inc&&u.d?`<label class="f" for="pl">Lượt quay hiện có (${esc(g.cur)} chia 160, cộng vé quay)<input id="pl" type="number" min="0" inputmode="numeric" value="${S.pulls[u.id]??0}" data-pulls="${esc(u.id)}"></label><div class="daily"><button class="dchk" data-spend="${u.game}:card:${esc(u.id)}" aria-pressed="${sp.card}"><span class="box" style="border-color:${g.c}">${sp.card?tick:''}</span><span>Có thẻ tháng<br><span class="small">${esc(inc.card[0])}</span></span></button><button class="dchk" data-spend="${u.game}:bp:${esc(u.id)}" aria-pressed="${sp.bp}"><span class="box" style="border-color:${g.c}">${sp.bp?tick:''}</span><span>Có battle pass<br><span class="small">${esc(inc.bp[0])}</span></span></button></div><div id="plb">${planBox(u)}</div><div class="small">Số liệu thu nhập đang là ước tính, sẽ đối chiếu với nguồn chính thức. Quà event đã đánh dấu nhận sẽ không được cộng.</div>`:'<div class="small">Chưa có ngày ra hoặc game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${S.starred.includes(u.id)?'Bỏ theo dõi':'Theo dõi'}</button>`);
 }
 
 // ---------- render + events ----------
@@ -389,11 +421,12 @@ document.addEventListener('click', e => {
   else if (ds.star) { S.starred = tog(S.starred, ds.star); if (document.getElementById('dlg').open) document.getElementById('dlg').close(); }
   else if (ds.item) { openItem(ds.item); return; }
   else if (ds.plan) { openPlan(ds.plan); return; }
+  else if (ds.spend) { const [g,k,uid] = ds.spend.split(':'); S.spend = Object.assign({}, S.spend); S.spend[g] = Object.assign(spend(g), {[k]: !spend(g)[k]}); save(); openPlan(uid); return; }
   else if (ds.copy) { const b = t; Promise.resolve().then(() => navigator.clipboard.writeText(ds.copy)).then(() => { b.textContent = 'Đã copy'; }).catch(() => { b.textContent = 'Giữ để copy'; }); return; }
   else return;
   save(); render();
 });
-document.addEventListener('input', e => { const id = e.target.dataset.pulls; if (!id) return; S.pulls[id] = Math.max(0, +e.target.value || 0); save(); const u = UP.find(x => x.id === id), r = document.getElementById('plr'); if (u && r) r.textContent = pullsBy(u) + ' lượt'; });
+document.addEventListener('input', e => { const id = e.target.dataset.pulls; if (!id) return; S.pulls[id] = Math.max(0, +e.target.value || 0); save(); const u = UP.find(x => x.id === id), r = document.getElementById('plb'); if (u && r) r.innerHTML = planBox(u); });
 document.getElementById('dlg').addEventListener('close', render);
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0,0); });
 render();

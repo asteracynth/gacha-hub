@@ -125,3 +125,9 @@ Mới trong v2:
 - Chuyển repo sang public. Bật Pages: Settings → Pages → Source: GitHub Actions.
 - Chạy `claude setup-token`, lưu token vào Secret `CLAUDE_CODE_OAUTH_TOKEN` (cần từ bước 3).
 - Duyệt bản xem trước giao diện và bảng eval model.
+
+## 11. Quyết định đã chốt (06/12/2026)
+
+- Astera duyệt plan v2 và bản xem trước giao diện (`design/preview-v2/`). 5 tab ở thanh dưới là ổn.
+- Kế hoạch tích lượt: app tự tính từ nhiệm vụ hằng ngày, quà event miễn phí chưa nhận và endgame (thưởng tối đa mỗi chu kỳ). Có công tắc thẻ tháng và battle pass cho từng game. Số liệu thu nhập lưu trong `data/rules/income.json` và xác minh ở bước 0.
+- Văn phong: trung tính, không xưng hô ("Nhân vật đang chờ", không dùng "chị").
