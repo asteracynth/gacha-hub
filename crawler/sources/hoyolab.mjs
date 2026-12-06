@@ -19,7 +19,14 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   const sched = p => game === 'pp' && /Starsea Call|Event Details|Seasonal Creation Event/i.test(p.title);
   const fresh = posts.filter(p => sched(p) || !seen.has(p.id)).sort((a, b) => b.created - a.created).slice(0, max + posts.filter(sched).length);
   for (const p of fresh) {
-    try { const f = await http(`${API}getPostFull?post_id=${p.id}`, { headers: H }); p.text = htmlToText(f.data?.post?.post?.content); }
+    try {
+      const post = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: H })).data?.post?.post || {};
+      p.text = htmlToText(post.content);
+      // newer posts keep their text in structured_content (Quill delta); content is just a language tag
+      if (p.text.length < 40 && post.structured_content) {
+        try { p.text = JSON.parse(post.structured_content).map(op => typeof op.insert === 'string' ? op.insert : '\n').join('').replace(/\n{3,}/g, '\n\n').trim(); } catch {}
+      }
+    }
     catch (e) { p.error = e.message; }
   }
   const items = [];

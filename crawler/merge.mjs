@@ -34,6 +34,7 @@ export function mergeItems(oldItems, results, now = new Date()) {
     const fresh = res.items.map(i => ({ ...i }));
     const ids = new Set(fresh.map(i => i.id));
     for (const o of old) {
+      if (o.src === 'rule') continue; // predictions are recomputed every run
       if (ids.has(o.id)) { const n = fresh.find(i => i.id === o.id); carry(n, o); continue; }
       const n = fresh.find(i => covers(i, o));
       if (n) { carry(n, o); continue; }
