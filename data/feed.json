@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:09:00+07:00",
+ "updatedAt": "2026-12-06T22:29:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -299,7 +299,9 @@
    "note": "Ngày 16/12 công bố trong livestream 04/12. Giờ và ngày kết thúc tính theo chu kỳ 42 ngày",
    "src": "community",
    "start": "2026-12-16T05:00:00+07:00",
-   "title": "Phiên bản 7.3 \"The World She Loves\""
+   "title": "Phiên bản 7.3 \"The World She Loves\"",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0d389e7e282c50b00f8384fe97056d65_1989457275206915622.jpg",
+   "img": "img/gi/670383f0228184.webp"
   },
   {
    "bannerType": "character",
@@ -512,7 +514,6 @@
    "featured": [
     "Floradise"
    ],
-   "note": "Giờ chưa rõ",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ecb3240203f452a62666611127a8d101_4909832799808337006.png"
   },
   {
@@ -530,7 +531,6 @@
     "Cloud Waltz",
     "Unfallen Rain"
    ],
-   "note": "Giờ chưa rõ",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/44d99e13d150555e01d832b7d382df9a_8143995155969474628.png"
   },
   {
@@ -561,7 +561,6 @@
    "title": "Petit Planet Seasonal Creation Event | S1: Season of Snowfall Is Now Live!",
    "reward": "10 Curio Sea Whistles (đăng nhập 7 ngày)",
    "free": true,
-   "note": "Đã mở; ngày kết thúc chưa công bố nên là ước tính",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg"
   },
   {
@@ -1244,7 +1243,11 @@
    "when": "Bản 7.3 phase 1, từ 16/12",
    "id": "gi-up-1",
    "date": "2026-12-16T11:00:00+07:00",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest/scale-to-width-down/200?cb=20261106040227",
+   "referer": "https://genshin-impact.fandom.com/",
+   "wiki": "https://genshin-impact.fandom.com/wiki/Anastasya",
+   "img": "img/gi/1f0dd285488f77.webp"
   },
   {
    "game": "gi",
@@ -1254,7 +1257,11 @@
    "when": "Bản 7.3 phase 1, từ 16/12",
    "id": "gi-up-2",
    "date": "2026-12-16T11:00:00+07:00",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest/scale-to-width-down/200?cb=20261107040144",
+   "referer": "https://genshin-impact.fandom.com/",
+   "wiki": "https://genshin-impact.fandom.com/wiki/Danica",
+   "img": "img/gi/8dde018741830d.webp"
   },
   {
    "game": "gi",
@@ -1274,7 +1281,11 @@
    "when": "Bản 3.5 (dự kiến 13/01/2027)",
    "id": "zzz-up-4",
    "date": "2027-01-13T11:00:00+07:00",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest/scale-to-width-down/321?cb=20261128053013",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei",
+   "img": "img/zzz/e29d3b92d264f4.webp"
   },
   {
    "game": "zzz",
@@ -1284,7 +1295,11 @@
    "when": "Bản 3.5 (dự kiến 13/01/2027)",
    "id": "zzz-up-5",
    "date": "2027-01-13T11:00:00+07:00",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest/scale-to-width-down/360?cb=20261128052449",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Hugie_Hermond",
+   "img": "img/zzz/c94585ab6a9875.webp"
   },
   {
    "game": "zzz",
@@ -1294,7 +1309,11 @@
    "when": "Bản 3.6",
    "id": "zzz-up-6",
    "date": null,
-   "src": "community"
+   "src": "community",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7a/Agent_Nicole_Demara_Portrait.png/revision/latest/scale-to-width-down/272?cb=20240707011646",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara",
+   "img": "img/zzz/4c124d840663e4.webp"
   },
   {
    "game": "idv",
@@ -1304,7 +1323,11 @@
    "when": "Season 45 Essence 2, 10/12",
    "id": "idv-up-7",
    "date": "2026-12-10T07:00:00+07:00",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/id5/images/8/8c/ChiefEditor.png/revision/latest/scale-to-width-down/148?cb=20261202215109",
+   "referer": "https://id5.fandom.com/",
+   "wiki": "https://id5.fandom.com/wiki/Chief_Editor",
+   "img": "img/idv/7ab9b1f7290128.webp"
   },
   {
    "game": "ww",
@@ -1314,7 +1337,11 @@
    "when": "Bản 4.0 phase 1, từ 22/12",
    "id": "ww-up-8",
    "date": "2026-12-22T10:00:00+07:00",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118032924",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/Anna",
+   "img": "img/ww/be06b116f7f022.webp"
   },
   {
    "game": "ww",
@@ -1324,7 +1351,11 @@
    "when": "Bản 4.0 phase 2, khoảng 12/01/2027",
    "id": "ww-up-9",
    "date": "2027-01-12T10:00:00+07:00",
-   "src": "community"
+   "src": "community",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118033501",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/Lucielle",
+   "img": ""
   },
   {
    "game": "ww",
@@ -1334,7 +1365,11 @@
    "when": "Các bản 4.x (từ 22/12)",
    "id": "ww-up-10",
    "date": null,
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/7/7a/April_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118033001",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/April",
+   "img": "img/ww/0610a25ac0318a.webp"
   },
   {
    "game": "ww",
@@ -1344,7 +1379,11 @@
    "when": "Các bản 4.x (từ 22/12)",
    "id": "ww-up-11",
    "date": null,
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/5/55/Gordia_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118033745",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/Gordia",
+   "img": "img/ww/795ebd3023a8ea.webp"
   },
   {
    "game": "ww",
@@ -1354,7 +1393,11 @@
    "when": "Các bản 4.x (từ 22/12)",
    "id": "ww-up-12",
    "date": null,
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/9/9f/Cairn_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118033427",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/Cairn",
+   "img": "img/ww/55bb909a653b35.webp"
   },
   {
    "game": "ww",
@@ -1364,7 +1407,11 @@
    "when": "Các bản 4.x (từ 22/12)",
    "id": "ww-up-13",
    "date": null,
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/b/b0/I.YA_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118034346",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/I.YA",
+   "img": "img/ww/08ccb93df45c71.webp"
   },
   {
    "game": "ww",
@@ -1374,7 +1421,11 @@
    "when": "Các bản 4.x (từ 22/12)",
    "id": "ww-up-14",
    "date": null,
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/a/a9/Simulsys_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118034414",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/Simulsys",
+   "img": "img/ww/0450cd5ebc2988.webp"
   }
  ]
 }
