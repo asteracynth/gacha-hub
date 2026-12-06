@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:53:00+07:00",
+ "updatedAt": "2026-12-06T23:38:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -7,13 +7,13 @@
    "start": "2026-11-02T03:00:00+07:00",
    "end": "2027-01-25T02:59:00+07:00",
    "src": "official",
-   "img": "img/gi/20e9fb41bd59bc.webp",
+   "img": "img/gi/f89af81f129ea2.webp",
    "kind": "event",
    "title": "Rèn Luyện Tiến Bước",
    "fullTitle": "Rèn Luyện Tiến Bước: Phần Thưởng Chăm Chỉ",
    "titleEn": "To Temper Thyself and Journey Far",
    "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/08/21/f77abe8a6f4104f1229db987e2c4280a_177291918664626977_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/08/21/be6c48ad0c3f3151bdaab9a2323daecf_7613300173022304985_transformed.png"
   },
   {
    "id": "gi-v7.2",
@@ -24,9 +24,9 @@
    "start": "2026-11-04T05:00:00+07:00",
    "end": "2026-12-16T05:00:00+07:00",
    "src": "official",
-   "img": "img/gi/1f8a9731bc140e.webp",
+   "img": "img/gi/e0df15e925e5bc.webp",
    "version": "7.2",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/02/b143065e5a3273202f4796ab5943eb99_7972061260441773084_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/02/0f6692866fda88c09edaff06defb6b9c_7255018494844441401_transformed.jpg"
   },
   {
    "id": "gi-ann-21969",
@@ -34,7 +34,7 @@
    "start": "2026-11-04T10:00:00+07:00",
    "end": "2026-12-16T06:00:00+07:00",
    "src": "official",
-   "img": "img/gi/1b9a312abd2975.webp",
+   "img": "img/gi/a17d05a3c64339.webp",
    "approxStart": true,
    "kind": "event",
    "title": "Toàn Cõi Trấn Thủ",
@@ -42,7 +42,7 @@
    "titleEn": "The Grand Defense: Defy the Unjust Judgment",
    "free": true,
    "reward": "920 Primogem",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/24d48be1e7998ca6e5f43f6771aedff5_2455336246588177925_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/2a73cbe488cea762745e03518e460485_4834226230452954059_transformed.png"
   },
   {
    "id": "gi-ann-21971",
@@ -50,14 +50,14 @@
    "start": "2026-11-04T10:00:00+07:00",
    "end": "2027-01-26T13:59:00+07:00",
    "src": "official",
-   "img": "img/gi/b4364a97fad71a.webp",
+   "img": "img/gi/87faef2fb6c19b.webp",
    "kind": "event",
    "title": "Nơi Tinh Thạch Mọc Lên Như Rừng",
    "fullTitle": "Nơi Tinh Thạch Mọc Lên Như Rừng: Hoàn thành nhiệm vụ thám hiểm trong thời gian quy định để nhận thêm phần thưởng Nguyên Thạch ×400",
    "titleEn": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
    "free": true,
    "reward": "Primogem ×400",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1848aa6ab1abbbfd8d5635f931dd8076_3177586817696557418_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/008c8ca4b90e6f8baa25f7fc94ef8bc3_526505639887133842_transformed.png"
   },
   {
    "id": "gi-ann-21972",
@@ -65,14 +65,14 @@
    "start": "2026-11-04T10:00:00+07:00",
    "end": "2026-12-15T13:59:00+07:00",
    "src": "official",
-   "img": "img/gi/742994c6956018.webp",
+   "img": "img/gi/fa3fdd1a48bdf4.webp",
    "kind": "event",
    "title": "Thiên Âm Nhã Tập",
    "fullTitle": "Encounter: Interlude of the Long Journey: Cập Nhật Thiên Âm Nhã Tập",
    "titleEn": "Repertoire of Myriad Melodies Update",
    "free": true,
    "reward": "Primogem ×60",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/537714f9a2caf9483166a9145e1998fe_2394825375141082324_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/f0a8559e51153ec7d343a37680a183b9_3529152938981906212_transformed.png"
   },
   {
    "id": "gi-ann-21974",
@@ -80,13 +80,13 @@
    "start": "2026-11-04T10:00:00+07:00",
    "end": "2026-12-14T02:59:00+07:00",
    "src": "official",
-   "img": "img/gi/9c7d7bc174d3b4.webp",
+   "img": "img/gi/d144c184cc47a3.webp",
    "kind": "event",
    "title": "Nhật Ký Hành Trình Linh Thánh",
    "fullTitle": "Giới Thiệu Sự Kiện \"Nhật Ký Hành Trình Linh Thánh\"",
    "titleEn": "Sacred Spirit Chronicle",
    "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/f386a39d6c016a8e9713fefde65263e0_7946567089703729544_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/880508051a01361813562aeb56d16298_8650097175919101069_transformed.png"
   },
   {
    "id": "gi-ann-20834",
@@ -94,14 +94,14 @@
    "start": "2026-11-04T10:00:00+07:00",
    "end": "2026-12-16T06:00:00+07:00",
    "src": "official",
-   "img": "img/gi/262ca5dc57ddad.webp",
+   "img": "img/gi/b5f289eb9c38ff.webp",
    "approxStart": true,
    "kind": "event",
    "title": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện",
    "fullTitle": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Kịch Chiến Vô Hạn",
    "titleEn": "Genius Invokation TCG",
    "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/11/05/cf324597e5d687e26d86f297e59c9ebd_2179973999643752178.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/11/05/519e9120b113a63c8312d5d9bc1420a8_7595432013148326660.jpg"
   },
   {
    "id": "gi-ann-21168",
@@ -109,14 +109,14 @@
    "start": "2026-11-11T09:00:00+07:00",
    "end": "2026-12-15T02:59:00+07:00",
    "src": "official",
-   "img": "img/gi/94257a1732b20e.webp",
+   "img": "img/gi/1e835158322771.webp",
    "kind": "event",
    "title": "Ảo Cảnh Hiểm Ác",
    "fullTitle": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
    "titleEn": "Stygian Onslaught",
    "free": true,
    "reward": "450 Primogem",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/40da7ab1ce17afd008e7a10c6ee6e67b_3372052251159312794_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/6f9df0129c86401d4d357fd2cc162ef0_3064364988507720403_transformed.jpg"
   },
   {
    "id": "gi-endgame-abyss",
@@ -137,13 +137,13 @@
    "start": "2026-11-21T09:00:00+07:00",
    "end": "2026-12-07T02:59:00+07:00",
    "src": "official",
-   "img": "img/gi/42a6e2de318f67.webp",
+   "img": "img/gi/d049bbe8c648cf.webp",
    "kind": "event",
    "title": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết",
    "fullTitle": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết: Kế Sách Chạy Đua",
    "titleEn": "Genius Invokation TCG",
    "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/84e7290fb24b81ac89b7e1809c4b26ed_1559196153906586455.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/614b64cc314bc6fee5900e9594e80779_2670699533281637017.jpg"
   },
   {
    "end": "2026-12-15T22:59:59+07:00",
@@ -163,7 +163,7 @@
    "start": "2026-11-24T17:00:00+07:00",
    "end": "2026-12-15T13:59:00+07:00",
    "src": "official",
-   "img": "img/gi/9fb5459e4161ae.webp",
+   "img": "img/gi/7e0193d161f35c.webp",
    "kind": "banner",
    "bannerType": "character",
    "title": "Sung Túc Hài Hòa",
@@ -176,8 +176,8 @@
     "Aino",
     "Ningguang"
    ],
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e2c619b94dd87549d0d47868b71b60ef_6572500111887862760_transformed.png",
-   "portrait": "img/gi/c85ba793670dd7.webp"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a93b26e80afbfd1155699504fe69d065_6392537083750121171_transformed.png",
+   "portrait": "img/gi/177ed9797caead.webp"
   },
   {
    "id": "gi-ann-21981",
@@ -185,7 +185,7 @@
    "start": "2026-11-24T17:00:00+07:00",
    "end": "2026-12-15T13:59:00+07:00",
    "src": "official",
-   "img": "img/gi/3453be9fb093a8.webp",
+   "img": "img/gi/5e972c48a9440f.webp",
    "kind": "banner",
    "bannerType": "character",
    "title": "Cẩm Nang Ya-hoho!",
@@ -198,8 +198,8 @@
     "Aino",
     "Ningguang"
    ],
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/265a5b94d4bb4c579478a2af5074649c_574905966576030019_transformed.png",
-   "portrait": "img/gi/2592cd567cb663.webp"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d1b845b5d7464be2db4fb0d2d81e658e_6604684380523079272_transformed.png",
+   "portrait": "img/gi/6a071762b46610.webp"
   },
   {
    "id": "gi-ann-21982",
@@ -207,7 +207,7 @@
    "start": "2026-11-24T17:00:00+07:00",
    "end": "2026-12-15T13:59:00+07:00",
    "src": "official",
-   "img": "img/gi/55c2089a58ff9c.webp",
+   "img": "img/gi/7341638d1c3c1c.webp",
    "kind": "banner",
    "bannerType": "weapon",
    "title": "Thân Hình Thần Đúc",
@@ -215,7 +215,7 @@
    "featured": [],
    "fourStar": [],
    "weapon": "Mảnh Trăng Ánh Sáng & Lời Thề Vàng Sương Giá",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/15fb09b86109a9517beb9183e89e1906_4296343326285390127_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/14a7f6967242da2dae2541dfac35b67d_8964060943421057427_transformed.png"
   },
   {
    "id": "gi-ann-21983",
@@ -223,7 +223,7 @@
    "start": "2026-11-24T17:00:00+07:00",
    "end": "2026-12-15T13:59:00+07:00",
    "src": "official",
-   "img": "img/gi/8d48fec335c1a2.webp",
+   "img": "img/gi/560add9c11094c.webp",
    "kind": "banner",
    "bannerType": "chronicled",
    "title": "Lửa Trời Đúc Tên",
@@ -236,8 +236,8 @@
     "Kinich"
    ],
    "fourStar": [],
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/cd78c33a1e5fc32fec8f2879ed0e582b_8764352741366149233_transformed.png",
-   "portrait": "img/gi/0232113962af58.webp"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/80d0aaaff06a22c0092aa076dee3ef8a_5928784594061479711_transformed.png",
+   "portrait": "img/gi/facacf370e60e2.webp"
   },
   {
    "id": "gi-ann-21979",
@@ -245,14 +245,14 @@
    "start": "2026-11-27T09:00:00+07:00",
    "end": "2026-12-07T02:59:00+07:00",
    "src": "official",
-   "img": "img/gi/ea7047da80f9fe.webp",
+   "img": "img/gi/5143488f5b418a.webp",
    "kind": "event",
    "title": "Khung Hình Uy Thế",
    "fullTitle": "Sự Kiện \"Khung Hình Uy Thế\": Khiêu Chiến Chụp Ảnh",
    "titleEn": "Frames of Fierce Splendor",
    "free": true,
    "reward": "420 Primogem",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/bd067e18ac1d6203eba38a07fc477863_6235007342202945544_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/082d96619f72396dcf74a5557ec61f5a_358428033318881055_transformed.png"
   },
   {
    "id": "gi-endgame-theater",
@@ -273,14 +273,14 @@
    "start": "2026-12-03T23:00:00+07:00",
    "end": "2026-12-15T22:59:00+07:00",
    "src": "official",
-   "img": "img/gi/f4040b0fe24f59.webp",
+   "img": "img/gi/0591873927e587.webp",
    "kind": "event",
    "title": "Đêm Dài",
    "fullTitle": "Ra Mắt Sự Kiện Web \"Đêm Dài\", Đăng Ký Trước Phiên Bản Mới Và Thu Thập Đủ \"Hình Bóng Đêm Dài\" Của Bảy Đất Nước Để Nhận 120 Nguyên Thạch!",
    "titleEn": "Long Night",
    "free": true,
    "reward": "120 Primogem",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/1cfbf849463e6454c765d4a8976774d4_5731592269549850896_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/59e48dfee839785c2c9dfd736c5712d8_7463876318247425127_transformed.jpg"
   },
   {
    "id": "gi-ann-22034",
@@ -288,14 +288,14 @@
    "start": "2026-12-04T19:30:00+07:00",
    "end": "2027-01-14T22:59:00+07:00",
    "src": "official",
-   "img": "img/gi/17debee19140d2.webp",
+   "img": "img/gi/70d56aff1a36d8.webp",
    "approxStart": true,
    "kind": "event",
    "title": "Genshin Impact - Trạm Kỷ Niệm Teyvat Ra Mắt",
    "fullTitle": "Genshin Impact - Trạm Kỷ Niệm Teyvat Ra Mắt, Cùng Xem Mảnh Ghép Teyvat.",
    "titleEn": "Genshin Impact · Memories of Teyvat",
    "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/04e8d5c6bd9de1b0cf8f354b7971f47e_4173116993263531104_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/76d0f22cdbdba3f48b1020cb2e59f6dc_8645878979330067693_transformed.jpg"
   },
   {
    "id": "gi-ann-3364",
@@ -303,13 +303,13 @@
    "start": "2026-12-07T03:00:00+07:00",
    "end": "2026-12-14T02:59:00+07:00",
    "src": "official",
-   "img": "img/gi/a921f5fd2ae21c.webp",
+   "img": "img/gi/187bc7bef52219.webp",
    "kind": "event",
    "title": "Dòng Chảy Địa Mạch",
    "fullTitle": "Sự kiện Dòng Chảy Địa Mạch: \"Hoa Tàng Kim\", \"Hoa Chỉ Thị\" rơi gấp đôi!",
    "titleEn": "Ley Line Overflow",
    "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/d76cdab75f5f952a213e564f6b0a5a51_4833124728348338813.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/ea3131057130b45182665fcb16514769_4600613623401140101.jpg"
   },
   {
    "end": "2027-01-27T05:00:00+07:00",
@@ -340,7 +340,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/e306563fab6419.webp",
-   "portrait": "img/gi/2d6dbea1b64331.webp"
+   "portrait": "img/gi/3993278793ac99.webp"
   },
   {
    "bannerType": "character",
@@ -359,7 +359,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest?cb=20261107040144",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/fa52ccbf2fdb24.webp",
-   "portrait": "img/gi/54cffaebd4e6ed.webp"
+   "portrait": "img/gi/933ffad07dbd0d.webp"
   },
   {
    "bannerType": "character",
@@ -379,7 +379,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Character_Nicole_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260520033047",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/074d8baf634e01.webp",
-   "portrait": "img/gi/12effebfc34f01.webp"
+   "portrait": "img/gi/73f721103e2ba9.webp"
   },
   {
    "bannerType": "character",
@@ -399,7 +399,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/3/3e/Character_Varka_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260923150148",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/857e057f36cbd3.webp",
-   "portrait": "img/gi/c974d113d16b22.webp"
+   "portrait": "img/gi/6aa0985ceda427.webp"
   },
   {
    "id": "gi-live-7.4",
@@ -692,7 +692,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/7/72/Hiyuki_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260430155021",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/26cd7a83292ba0.webp",
-   "portrait": "img/ww/3ff0a22b45d73a.webp"
+   "portrait": "img/ww/c460f5451eb4ee.webp"
   },
   {
    "bannerType": "character",
@@ -718,7 +718,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/0/01/Yangyang_Xuanling_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260725151912",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/7ec54a53ed8d7d.webp",
-   "portrait": "img/ww/d5be141153d161.webp"
+   "portrait": "img/ww/afe03374014a3c.webp"
   },
   {
    "bannerType": "character",
@@ -744,7 +744,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/8/84/Suisui_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260711114717",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/0a05c395f925e9.webp",
-   "portrait": "img/ww/9a31ac7302ffbc.webp"
+   "portrait": "img/ww/05498e13502ef4.webp"
   },
   {
    "bannerType": "weapon",
@@ -841,10 +841,10 @@
    "src": "community",
    "start": "2026-12-22T10:00:00+07:00",
    "title": "Convene 4.0 phase 1",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Anna_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120222310",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
    "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/8e19d0cbab27ac.webp",
-   "portrait": "img/ww/518d68d544db8e.webp"
+   "img": "img/ww/2a3442ac6b52ff.webp",
+   "portrait": "img/ww/490a5ad18c1eb4.webp"
   },
   {
    "bannerType": "character",
@@ -861,10 +861,10 @@
    "src": "community",
    "start": "2027-01-12T10:00:00+07:00",
    "title": "Convene 4.0 phase 2",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/a/a3/Lucielle_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120225022",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118033501",
    "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/e2198263eebe9a.webp",
-   "portrait": "img/ww/60a44b873b8a0f.webp"
+   "img": "img/ww/65770c4e3e4c3a.webp",
+   "portrait": "img/ww/4883bf18a279ae.webp"
   },
   {
    "id": "zzz-endgame-shiyu",
@@ -888,9 +888,9 @@
    "start": "2026-12-02T05:00:00+07:00",
    "end": "2027-01-13T05:00:00+07:00",
    "src": "official",
-   "img": "img/zzz/62420012bd07f7.webp",
+   "img": "img/zzz/21a28c87b5691c.webp",
    "version": "3.4",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/25ce45378c299ac701eebfa62a257958_4265696304662937276_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/e8cd0410e4164826e3cbceb4c5b29ed1_1383318728070008438_transformed.jpg"
   },
   {
    "id": "zzz-ann-1361",
@@ -898,14 +898,14 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-02-24T04:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/f3634b3156a62f.webp",
+   "img": "img/zzz/721f8fec234c4b.webp",
    "kind": "event",
    "title": "Vị Khách Đặc Biệt",
    "fullTitle": "Giới Thiệu Sự Kiện \"Vị Khách Đặc Biệt\"",
    "titleEn": "Special Visitor",
    "free": true,
    "reward": "Robin + nguyên liệu + 6 Drive Disc",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/674aed3df9fc9c466c9a8baa3be9455c_597198781358841457_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/2c8ba2ac6c053836393022106537557d_5276184700414915120_transformed.png"
   },
   {
    "id": "zzz-ann-1367",
@@ -913,14 +913,14 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-13T04:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/246b72d4a94a2d.webp",
+   "img": "img/zzz/a40fec1471b03d.webp",
    "kind": "event",
    "title": "Trở Về Ridu: Giấc Mộng Tái Sinh",
    "fullTitle": "Giới Thiệu Sự Kiện \"Trở Về Ridu: Giấc Mộng Tái Sinh\"",
    "titleEn": "Return to Ridu: Dreams Reborn",
    "free": true,
    "reward": "Polychrome ×340, Polychrome ×60",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/c5379f6d0f979879db530de11dc7a730_3117536736188217334_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/25092815ec3a2a07b9fdbda7b06f79ff_6660437764849091514_transformed.png"
   },
   {
    "id": "zzz-ann-1366",
@@ -928,13 +928,13 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-13T04:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/526cea04e5a58d.webp",
+   "img": "img/zzz/d8075c6899bf14.webp",
    "kind": "event",
    "title": "Diễn Tập Tiềm Năng - Kinh Lôi Phi Vũ",
    "fullTitle": "Giới Thiệu Sự Kiện \"Diễn Tập Tiềm Năng - Kinh Lôi Phi Vũ\"",
    "titleEn": "Potential Hypothesis: Thundering Feather",
    "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/53adccd05c1da02160db893be3f93d6d_4812463505610998868_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/5155a1cf309e881de51f3f7880709315_2319701752469971399_transformed.png"
   },
   {
    "id": "zzz-ann-1360",
@@ -942,14 +942,14 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/c3c939bde0af49.webp",
+   "img": "img/zzz/4f95f357706e94.webp",
    "kind": "event",
    "title": "Quà Tặng Mới Mẻ",
    "fullTitle": "Giới Thiệu Sự Kiện \"Quà Tặng Mới Mẻ\"",
    "titleEn": "All-New Program",
    "free": true,
    "reward": "Encrypted Master Tape ×10",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/f696170a5ab563ed57e9959cda7e1d07_3849937435876506443_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/1d738e1059aa20f8cd3073af79d445af_2666924516189922233_transformed.png"
   },
   {
    "id": "zzz-ann-266-burning-night-into-day",
@@ -965,7 +965,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/246c7bb0e4656e.webp",
-   "portrait": "img/zzz/bee509b36df26f.webp"
+   "portrait": "img/zzz/e60ce39cb84442.webp"
   },
   {
    "id": "zzz-ann-266-dragonfire-mirage",
@@ -980,7 +980,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/191051a883a16a.webp",
-   "portrait": "img/zzz/1646506f8d7428.webp"
+   "portrait": "img/zzz/ad8946ca281abd.webp"
   },
   {
    "id": "zzz-ann-266-radiant-timbre",
@@ -996,7 +996,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/e3fcce1e27a52c.webp",
-   "portrait": "img/zzz/69b26f2e99da5f.webp"
+   "portrait": "img/zzz/21b12216b2bcc1.webp"
   },
   {
    "id": "zzz-ann-266-iridescent-starsong",
@@ -1011,7 +1011,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/f19b05976005ee.webp",
-   "portrait": "img/zzz/0411480a24a7cf.webp"
+   "portrait": "img/zzz/4759be20265552.webp"
   },
   {
    "id": "zzz-ann-267",
@@ -1019,14 +1019,14 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/3f1c871c7d94ec.webp",
+   "img": "img/zzz/9d09bcc0876e9a.webp",
    "kind": "event",
    "title": "Lạc Lối Trong Mộng Kịch",
    "fullTitle": "Giới Thiệu Sự Kiện \"Lạc Lối Trong Mộng Kịch\"",
    "titleEn": "Lost in a Theatrical Dream",
    "free": true,
    "reward": "Polychrome, Pom-Pom, Hamster Cage Pass",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/c9b4864f6d4ae40f61bdfc51fd0aa411_7602539382273520861.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/6b06a2aabff0fa6d96252529d045316c_6732370761037310500.jpg"
   },
   {
    "id": "zzz-ann-275",
@@ -1034,13 +1034,13 @@
    "start": "2026-12-02T10:00:00+07:00",
    "end": "2027-01-13T04:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/4a9124f9271c14.webp",
+   "img": "img/zzz/3c3e6e6f0e02d3.webp",
    "kind": "event",
    "title": "Quà Đáp Lễ Điện Ảnh",
    "fullTitle": "Giới Thiệu Sự Kiện \"Quà Đáp Lễ Điện Ảnh\"",
    "titleEn": "Filmgoer Thank-You Gift",
    "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/bb1dca047e9f626ea43c5d7e56958afc_3408615630793676910_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/3ff65e48fbe0fa8484d85819068ef273_7586455986688541400_transformed.png"
   },
   {
    "end": "2027-01-04T02:59:00+07:00",
@@ -1329,8 +1329,9 @@
    "referer": "https://genshin-impact.fandom.com/",
    "wiki": "https://genshin-impact.fandom.com/wiki/Anastasya",
    "img": "img/gi/2d6dbea1b64331.webp",
-   "portraitV": 2,
-   "imgFile": "File:Anastasya Card.png"
+   "portraitV": 3,
+   "imgFile": "File:Anastasya Card.png",
+   "face": "img/gi/3993278793ac99.webp"
   },
   {
    "game": "gi",
@@ -1345,8 +1346,9 @@
    "referer": "https://genshin-impact.fandom.com/",
    "wiki": "https://genshin-impact.fandom.com/wiki/Danica",
    "img": "img/gi/54cffaebd4e6ed.webp",
-   "portraitV": 2,
-   "imgFile": "File:Danica Card.png"
+   "portraitV": 3,
+   "imgFile": "File:Danica Card.png",
+   "face": "img/gi/933ffad07dbd0d.webp"
   },
   {
    "game": "gi",
@@ -1357,7 +1359,7 @@
    "id": "gi-up-3",
    "date": null,
    "src": "community",
-   "portraitV": 2
+   "portraitV": 3
   },
   {
    "game": "zzz",
@@ -1372,8 +1374,9 @@
    "referer": "https://zenless-zone-zero.fandom.com/",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei",
    "img": "img/zzz/5ac9fcf451c31b.webp",
-   "portraitV": 2,
-   "imgFile": "File:Agent Cecilia Lorei Portrait.png"
+   "portraitV": 3,
+   "imgFile": "File:Agent Cecilia Lorei Portrait.png",
+   "face": "img/zzz/80e4337b9ee915.webp"
   },
   {
    "game": "zzz",
@@ -1388,8 +1391,9 @@
    "referer": "https://zenless-zone-zero.fandom.com/",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Hugie_Hermond",
    "img": "img/zzz/6d5495e4b0c2c2.webp",
-   "portraitV": 2,
-   "imgFile": "File:Agent Hugie Hermond Portrait.png"
+   "portraitV": 3,
+   "imgFile": "File:Agent Hugie Hermond Portrait.png",
+   "face": "img/zzz/231d68d410c021.webp"
   },
   {
    "game": "zzz",
@@ -1404,8 +1408,9 @@
    "referer": "https://zenless-zone-zero.fandom.com/",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara",
    "img": "img/zzz/6e8c64e2f79c21.webp",
-   "portraitV": 2,
-   "imgFile": "File:Agent Nicole Demara Portrait.png"
+   "portraitV": 3,
+   "imgFile": "File:Agent Nicole Demara Portrait.png",
+   "face": "img/zzz/e2dc556b7c354e.webp"
   },
   {
    "game": "ww",
@@ -1416,12 +1421,13 @@
    "id": "ww-up-8",
    "date": "2026-12-22T10:00:00+07:00",
    "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Anna_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120222310",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Anna",
-   "img": "img/ww/518d68d544db8e.webp",
-   "portraitV": 2,
-   "imgFile": "File:Anna Splash Art.png"
+   "img": "img/ww/4fc9139e9e8c33.webp",
+   "portraitV": 3,
+   "imgFile": "File:Anna Card.jpg",
+   "face": "img/ww/490a5ad18c1eb4.webp"
   },
   {
    "game": "ww",
@@ -1432,12 +1438,13 @@
    "id": "ww-up-9",
    "date": "2027-01-12T10:00:00+07:00",
    "src": "community",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/a/a3/Lucielle_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120225022",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118033501",
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Lucielle",
-   "img": "img/ww/60a44b873b8a0f.webp",
-   "portraitV": 2,
-   "imgFile": "File:Lucielle Splash Art.png"
+   "img": "img/ww/8bd475ccc3d377.webp",
+   "portraitV": 3,
+   "imgFile": "File:Lucielle Card.jpg",
+   "face": "img/ww/4883bf18a279ae.webp"
   },
   {
    "game": "ww",
@@ -1452,8 +1459,9 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/April",
    "img": "img/ww/dc50b235c9192f.webp",
-   "portraitV": 2,
-   "imgFile": "File:April Card.jpg"
+   "portraitV": 3,
+   "imgFile": "File:April Card.jpg",
+   "face": "img/ww/c70e92a227cb50.webp"
   },
   {
    "game": "ww",
@@ -1468,8 +1476,9 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Gordia",
    "img": "img/ww/be7d1efb7f2053.webp",
-   "portraitV": 2,
-   "imgFile": "File:Gordia Card.jpg"
+   "portraitV": 3,
+   "imgFile": "File:Gordia Card.jpg",
+   "face": "img/ww/3e1f68c8e64d26.webp"
   },
   {
    "game": "ww",
@@ -1484,8 +1493,9 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Cairn",
    "img": "img/ww/f9014bddfab1f1.webp",
-   "portraitV": 2,
-   "imgFile": "File:Cairn Card.jpg"
+   "portraitV": 3,
+   "imgFile": "File:Cairn Card.jpg",
+   "face": "img/ww/fe21a299723dd3.webp"
   },
   {
    "game": "ww",
@@ -1500,8 +1510,9 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/I.YA",
    "img": "img/ww/175dc58a433181.webp",
-   "portraitV": 2,
-   "imgFile": "File:I.YA Card.jpg"
+   "portraitV": 3,
+   "imgFile": "File:I.YA Card.jpg",
+   "face": "img/ww/eb2a508cd8c0c7.webp"
   },
   {
    "game": "ww",
@@ -1516,8 +1527,9 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Simulsys",
    "img": "img/ww/f03cab26d3afcc.webp",
-   "portraitV": 2,
-   "imgFile": "File:Simulsys Card.jpg"
+   "portraitV": 3,
+   "imgFile": "File:Simulsys Card.jpg",
+   "face": "img/ww/faa42e48ad0889.webp"
   }
  ]
 }
