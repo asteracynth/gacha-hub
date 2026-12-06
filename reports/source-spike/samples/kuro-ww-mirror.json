@@ -1,0 +1,59 @@
+{
+ "entries": [
+  {
+   "title": ".gitattributes",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/blob/master/.gitattributes"
+  },
+  {
+   "title": ".github",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/tree/master/.github"
+  },
+  {
+   "title": ".gitignore",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/blob/master/.gitignore"
+  },
+  {
+   "title": ".vscode",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/tree/master/.vscode"
+  },
+  {
+   "title": "README.md",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/blob/master/README.md"
+  },
+  {
+   "title": "articles",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/tree/master/articles"
+  },
+  {
+   "title": "articles_all.xml",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/blob/master/articles_all.xml"
+  },
+  {
+   "title": "articles_latest.xml",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/blob/master/articles_latest.xml"
+  },
+  {
+   "title": "html",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/tree/master/html"
+  },
+  {
+   "title": "logo.png",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/blob/master/logo.png"
+  },
+  {
+   "title": "pyproject.toml",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/blob/master/pyproject.toml"
+  },
+  {
+   "title": "scrape.py",
+   "url": "https://github.com/TheLovinator1/wutheringwaves/blob/master/scrape.py"
+  }
+ ],
+ "raw": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  ".vscode",
+  "README.md"
+ ]
+}

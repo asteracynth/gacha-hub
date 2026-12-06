@@ -1,0 +1,73 @@
+{
+ "entries": [
+  {
+   "title": "Code Redemption",
+   "url": "https://id5.fandom.com/wiki/Code_Redemption"
+  },
+  {
+   "title": "Eureka",
+   "url": "https://id5.fandom.com/wiki/Eureka"
+  },
+  {
+   "title": "Package - Farewell, Phantom Girl (Offline)",
+   "url": "https://id5.fandom.com/wiki/Package_-_Farewell%2C_Phantom_Girl_(Offline)"
+  },
+  {
+   "title": "Package - Redheaded Witch",
+   "url": "https://id5.fandom.com/wiki/Package_-_Redheaded_Witch"
+  },
+  {
+   "title": "Package - The Dark Wanderer",
+   "url": "https://id5.fandom.com/wiki/Package_-_The_Dark_Wanderer"
+  },
+  {
+   "title": "Event Store",
+   "url": "https://id5.fandom.com/wiki/Event_Store"
+  },
+  {
+   "title": "Event Menu",
+   "url": "https://id5.fandom.com/wiki/Event_Menu"
+  },
+  {
+   "title": "Event Host",
+   "url": "https://id5.fandom.com/wiki/Event_Host"
+  },
+  {
+   "title": "Midsummer Carnival",
+   "url": "https://id5.fandom.com/wiki/Midsummer_Carnival"
+  },
+  {
+   "title": "Theater Event",
+   "url": "https://id5.fandom.com/wiki/Theater_Event"
+  }
+ ],
+ "raw": [
+  {
+   "ns": 0,
+   "title": "Code Redemption",
+   "pageid": 60060,
+   "size": 4420,
+   "wordcount": 567,
+   "snippet": "",
+   "timestamp": "2026-02-19T23:56:13Z"
+  },
+  {
+   "ns": 0,
+   "title": "Eureka",
+   "pageid": 12618,
+   "size": 2303,
+   "wordcount": 331,
+   "snippet": "",
+   "timestamp": "2026-01-02T02:51:55Z"
+  },
+  {
+   "ns": 0,
+   "title": "Package - Farewell, Phantom Girl (Offline)",
+   "pageid": 77315,
+   "size": 4599,
+   "wordcount": 559,
+   "snippet": "",
+   "timestamp": "2026-01-14T12:43:55Z"
+  }
+ ]
+}

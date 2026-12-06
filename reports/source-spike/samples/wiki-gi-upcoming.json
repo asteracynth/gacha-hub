@@ -1,0 +1,35 @@
+{
+ "entries": [
+  {
+   "title": "Anastasya",
+   "img": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest/scale-to-width-down/166?cb=20261106040227"
+  },
+  {
+   "title": "Dainsleif",
+   "img": ""
+  },
+  {
+   "title": "Danica",
+   "img": ""
+  }
+ ],
+ "raw": {
+  "categorymembers": [
+   {
+    "pageid": 9413,
+    "ns": 0,
+    "title": "Anastasya"
+   },
+   {
+    "pageid": 2505,
+    "ns": 0,
+    "title": "Dainsleif"
+   },
+   {
+    "pageid": 467687,
+    "ns": 0,
+    "title": "Danica"
+   }
+  ]
+ }
+}

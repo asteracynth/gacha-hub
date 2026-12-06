@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "title": "Graveyard Keeper 2 (appid 4358690)",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/c74bedb07502eb35eedcb3990e44c9593875a1ef/capsule_231x87.jpg?t=1794469399"
+  }
+ ],
+ "raw": {
+  "type": "app",
+  "name": "Graveyard Keeper 2",
+  "id": 4358690,
+  "price": {
+   "currency": "VND",
+   "initial": 33800000,
+   "final": 33800000
+  },
+  "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/c74bedb07502eb35eedcb3990e44c9593875a1ef/capsule_231x87.jpg?t=1794469399",
+  "metascore": "",
+  "platforms": {
+   "windows": true,
+   "mac": false,
+   "linux": false
+  },
+  "streamingvideo": false,
+  "controller_support": "full"
+ }
+}
