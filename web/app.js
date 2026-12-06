@@ -155,7 +155,8 @@ function viewCalendar() {
         const lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : (BT[i.bannerType] || '') + ' ' + i.title) : i.kind === 'endgame' ? i.title + ' reset' : i.title) + (i.predicted ? ' (dự kiến)' : '');
         const tw = textW(lab) + 18, inside = !point && w >= Math.min(tw, 120);
         const occ = point ? a0 + tw + 14 : inside ? b0 : b0 + 6 + tw;
-        let li = lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0, html:''}); li = lanes.length - 1; }
+        // livestreams sit on the version bar itself instead of taking a row
+        let li = point && lanes.length ? 0 : lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0, html:''}); li = lanes.length - 1; }
         const id = esc(i.id), pred = i.predicted ? ';border-style:dashed;opacity:.8' : '';
         let el;
         if (point) el = `<button class="mk" data-item="${id}" style="left:${a0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${g.c}"/><path d="M10 8l6 4-6 4z" fill="#1E1B3A"/></svg>${esc(lab)}</button>`;
@@ -166,7 +167,7 @@ function viewCalendar() {
           if (i.kind === 'endgame') el += `<i class="dia" style="left:${b0-8}px;background:${g.c}"></i>`;
           if (!inside) el += `<button class="glab" data-item="${id}" style="left:${b0+6}px">${esc(lab)}</button>`;
         }
-        lanes[li].html += el; lanes[li].end = occ;
+        lanes[li].html += el; if (!(point && li === 0 && lanes[0].end > a0)) lanes[li].end = Math.max(lanes[li].end, occ);
       }
       html += lanes.map(l => `<div class="lane">${l.html}</div>`).join('');
     }

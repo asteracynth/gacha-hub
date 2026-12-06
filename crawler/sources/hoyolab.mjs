@@ -49,6 +49,5 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   }
   const articles = posts.filter(p => p.text).map(p => ({ id: `${game}-post-${p.id}`, title: p.title, text: p.text, img: p.cover, url: `https://www.hoyolab.com/article/${p.id}`, date: p.created.toISOString() }));
   const covers = posts.filter(p => p.cover).map(p => ({ title: p.title, cover: p.cover, created: p.created.toISOString() }));
-  if (game === 'zzz') console.log('[zzz posts] ' + posts.map(p => p.title).filter(t => /channel|signal|S-Rank|Agent/i.test(t)).join(' || '));
   return { items, articles, covers, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
 }

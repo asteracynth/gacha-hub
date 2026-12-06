@@ -65,13 +65,28 @@ export async function crawlAnn(game) {
     patch = { ver, start, end };
     items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${name ? ` "${name}"` : ''}`, start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || body[a.ann_id]?.banner || '', version: ver });
   }
+  // ZZZ: one notice lists every Signal Search channel of the version with a shared period
+  const zzzChannels = (a, text, title) => {
+    const r = findRange(text);
+    const end = r?.end || listTime(a.end_time), start = r?.start || afterUpdate(r?.afterVersion) || listTime(a.start_time);
+    if (!start || !end || !(start < end)) return [];
+    const out = [], parts = text.split(/"([^"]+)" Signal Search Details/);
+    for (let k = 1; k < parts.length; k += 2) {
+      const name = parts[k], body = parts[k + 1] || '';
+      const m = body.match(/S-Rank (Agent|W-Engine) ([A-Z][\w' .:-]+?) \(/);
+      if (!m) continue;
+      const agent = m[1] === 'Agent';
+      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: a.banner || '' });
+    }
+    return out;
+  };
   const afterUpdate = ver => patch && (!ver || ver === patch.ver) ? new Date(+patch.start + cfg.maint * 36e5) : null;
 
   for (const a of anns) {
     const html = body[a.ann_id]?.content || '', text = htmlToText(html);
     const title = clean(a.title) || clean(a.subtitle) || clean(body[a.ann_id]?.title) || (text.split('\n')[0] || '').slice(0, 120);
     if (!title) continue;
-    if (/Channel/i.test(title)) console.log(`[${game} channel] ${title} | start ${a.start_time} end ${a.end_time}\n${text.slice(0, 3500)}\n[/channel]`);
+    if (game === 'zzz' && /Limited-Time Channels/i.test(title)) { items.push(...zzzChannels(a, text, title)); continue; }
     articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, img: a.banner || '' });
     if (/Update (Details|Announcement)/i.test(title) || SKIP.test(title)) continue;
     if (a.group === 'Miliastra Wonderland' || /permanently (?:join|available)|Limited-Time Channels|Outstanding Partner|Creator Contest|Submission/i.test(title + ' ' + text.slice(0, 400))) continue;

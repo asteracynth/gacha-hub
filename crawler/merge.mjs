@@ -38,6 +38,8 @@ export function mergeItems(oldItems, results, now = new Date()) {
       if (ids.has(o.id)) { const n = fresh.find(i => i.id === o.id); carry(n, o); continue; }
       const n = fresh.find(i => covers(i, o));
       if (n) { carry(n, o); continue; }
+      // the official banner list is complete for its period: older banners overlapping it are wrong
+      if (o.kind === 'banner' && !CRAWLER_ID.test(o.id) && fresh.some(n => n.kind === 'banner' && n.bannerType === o.bannerType && Math.min(+new Date(n.end), +new Date(o.end)) - Math.max(+new Date(n.start), +new Date(o.start)) > 864e5)) continue;
       // a crawler item the source no longer returns was filtered or withdrawn: drop it
       if (CRAWLER_ID.test(o.id) && !o.predicted) continue;
       out.push(o); // not covered: future info, predictions, endgame, livestream
