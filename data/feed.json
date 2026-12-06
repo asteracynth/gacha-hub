@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:51:00+07:00",
+ "updatedAt": "2026-12-06T22:53:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -337,9 +337,9 @@
    "src": "community",
    "start": "2026-12-16T11:00:00+07:00",
    "title": "Banner 7.3 phase 1",
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest/scale-to-width-down/200?cb=20261106040227",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
    "referer": "https://genshin-impact.fandom.com/",
-   "img": "img/gi/f58def14cfd577.webp",
+   "img": "img/gi/e306563fab6419.webp",
    "portrait": "img/gi/2d6dbea1b64331.webp"
   },
   {
@@ -356,9 +356,9 @@
    "src": "community",
    "start": "2026-12-16T11:00:00+07:00",
    "title": "In the Pale Star's Service",
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest/scale-to-width-down/200?cb=20261107040144",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest?cb=20261107040144",
    "referer": "https://genshin-impact.fandom.com/",
-   "img": "img/gi/7335cffa99853b.webp",
+   "img": "img/gi/fa52ccbf2fdb24.webp",
    "portrait": "img/gi/54cffaebd4e6ed.webp"
   },
   {
@@ -376,9 +376,9 @@
    "src": "community",
    "start": "2027-01-05T17:00:00+07:00",
    "title": "Banner 7.3 phase 2 (chạy lại)",
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/1/11/Nicole_Card.png/revision/latest/scale-to-width-down/200?cb=20260413040349",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Character_Nicole_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260520033047",
    "referer": "https://genshin-impact.fandom.com/",
-   "img": "img/gi/ab3b956d4ab1e2.webp",
+   "img": "img/gi/074d8baf634e01.webp",
    "portrait": "img/gi/12effebfc34f01.webp"
   },
   {
@@ -396,9 +396,9 @@
    "src": "community",
    "start": "2027-01-05T17:00:00+07:00",
    "title": "Banner 7.3 phase 2 (chạy lại)",
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e5/Varka_Card.png/revision/latest/scale-to-width-down/200?cb=20260123040343",
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/3/3e/Character_Varka_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260923150148",
    "referer": "https://genshin-impact.fandom.com/",
-   "img": "img/gi/9d9a174e6fb158.webp",
+   "img": "img/gi/857e057f36cbd3.webp",
    "portrait": "img/gi/c974d113d16b22.webp"
   },
   {
@@ -689,9 +689,9 @@
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
    "weapon": "Frostburn",
    "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/d/dc/Hiyuki_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260327233031",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/7/72/Hiyuki_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260430155021",
    "referer": "https://wutheringwaves.fandom.com/",
-   "img": "",
+   "img": "img/ww/26cd7a83292ba0.webp",
    "portrait": "img/ww/3ff0a22b45d73a.webp"
   },
   {
@@ -715,9 +715,9 @@
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
    "weapon": "Azure Oath",
    "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/4d/Yangyang_Xuanling_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260625110024",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/0/01/Yangyang_Xuanling_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260725151912",
    "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/3dd1299ba46b03.webp",
+   "img": "img/ww/7ec54a53ed8d7d.webp",
    "portrait": "img/ww/d5be141153d161.webp"
   },
   {
@@ -741,9 +741,9 @@
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
    "weapon": "Firstlight's Herald",
    "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/8/83/Suisui_Card.jpg/revision/latest/scale-to-width-down/270?cb=20260625110904",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/8/84/Suisui_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260711114717",
    "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/b7f71fb758b426.webp",
+   "img": "img/ww/0a05c395f925e9.webp",
    "portrait": "img/ww/9a31ac7302ffbc.webp"
   },
   {
@@ -841,9 +841,9 @@
    "src": "community",
    "start": "2026-12-22T10:00:00+07:00",
    "title": "Convene 4.0 phase 1",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118032924",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Anna_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120222310",
    "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/a1020e0801c19b.webp",
+   "img": "img/ww/8e19d0cbab27ac.webp",
    "portrait": "img/ww/518d68d544db8e.webp"
   },
   {
@@ -861,9 +861,9 @@
    "src": "community",
    "start": "2027-01-12T10:00:00+07:00",
    "title": "Convene 4.0 phase 2",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/270?cb=20261118033501",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/a/a3/Lucielle_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261120225022",
    "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/1d8eb42cb4051e.webp",
+   "img": "img/ww/e2198263eebe9a.webp",
    "portrait": "img/ww/60a44b873b8a0f.webp"
   },
   {
