@@ -131,3 +131,14 @@ Mới trong v2:
 - Astera duyệt plan v2 và bản xem trước giao diện (`design/preview-v2/`). 5 tab ở thanh dưới là ổn.
 - Kế hoạch tích lượt: app tự tính từ nhiệm vụ hằng ngày, quà event miễn phí chưa nhận và endgame (thưởng tối đa mỗi chu kỳ). Có công tắc thẻ tháng và battle pass cho từng game. Số liệu thu nhập lưu trong `data/rules/income.json` và xác minh ở bước 0.
 - Văn phong: trung tính, không xưng hô ("Nhân vật đang chờ", không dùng "chị").
+
+## 12. Tiến độ
+
+- **Bước 1 xong (06/12/2026):**
+  - `web/` là PWA dựng từ bản xem trước đã duyệt, đọc dữ liệu từ `data/*.json`.
+  - Service worker: giao diện ưu tiên lấy từ cache; dữ liệu ưu tiên lấy từ mạng, mất mạng thì dùng bản đã lưu.
+  - `data/` chứa dữ liệu chuyển từ artifact. Endgame và livestream đang là mẫu (`src:"sample"`).
+  - `scripts/check-data.mjs` kiểm tra dữ liệu trước mỗi lần deploy.
+  - `pages.yml` tự deploy lên GitHub Pages.
+  - Trạng thái riêng của máy (đã nhận, đã nhập code, điểm danh, sao, lượt quay, thẻ tháng/battle pass) lưu trong localStorage.
+- **Tiếp theo:** bước 0b, workflow kiểm tra nguồn trên Actions. Sau đó là bước 2, crawler HoYoLAB.

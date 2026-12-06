@@ -1,0 +1,1061 @@
+{
+ "updatedAt": "2026-12-06T15:20:00+07:00",
+ "items": [
+  {
+   "end": "2026-12-16T05:00:00+07:00",
+   "game": "gi",
+   "id": "gi-7.2-version",
+   "kind": "patch",
+   "note": "Giờ chuyển phiên bản theo bảo trì 06:00 UTC+8 (ước tính giờ)",
+   "src": "community",
+   "start": "2026-11-04T05:00:00+07:00",
+   "title": "Phiên bản 7.2 \"Hour of Ruin\""
+  },
+  {
+   "bannerType": "character",
+   "end": "2026-12-15T13:59:00+07:00",
+   "featured": [
+    "Zibai"
+   ],
+   "fourStar": [
+    "Illuga",
+    "Aino",
+    "Ningguang"
+   ],
+   "game": "gi",
+   "id": "gi-7.2-wish-1-zibai",
+   "kind": "banner",
+   "phase": 2,
+   "start": "2026-11-24T17:00:00+07:00",
+   "title": "Harmonious Abundance",
+   "url": "https://www.hoyolab.com/article/47494924",
+   "src": "official"
+  },
+  {
+   "bannerType": "character",
+   "end": "2026-12-15T13:59:00+07:00",
+   "featured": [
+    "Linnea"
+   ],
+   "fourStar": [
+    "Illuga",
+    "Aino",
+    "Ningguang"
+   ],
+   "game": "gi",
+   "id": "gi-7.2-wish-2-linnea",
+   "kind": "banner",
+   "note": "Chung bảo hiểm với banner Zibai",
+   "phase": 2,
+   "start": "2026-11-24T17:00:00+07:00",
+   "title": "Ya-hoho! Compendium",
+   "url": "https://www.hoyolab.com/article/47494924",
+   "src": "official"
+  },
+  {
+   "bannerType": "weapon",
+   "end": "2026-12-15T13:59:00+07:00",
+   "featured": [],
+   "fourStar": [
+    "Portable Power Saw",
+    "Range Gauge",
+    "Sacrificial Sword",
+    "Favonius Lance",
+    "Eye of Perception"
+   ],
+   "game": "gi",
+   "id": "gi-7.2-weapon-moonshard",
+   "kind": "banner",
+   "phase": 2,
+   "start": "2026-11-24T17:00:00+07:00",
+   "title": "Epitome Invocation",
+   "url": "https://www.hoyolab.com/article/47494924",
+   "weapon": "Lightbearing Moonshard, Golden Frostbound Oath",
+   "src": "official"
+  },
+  {
+   "bannerType": "chronicled",
+   "end": "2026-12-15T13:59:00+07:00",
+   "featured": [
+    "Varesa",
+    "Chasca",
+    "Xilonen",
+    "Mualani",
+    "Kinich"
+   ],
+   "fourStar": [
+    "Ifa",
+    "Iansan",
+    "Ororon",
+    "Kachina"
+   ],
+   "game": "gi",
+   "id": "gi-7.2-chronicled",
+   "kind": "banner",
+   "note": "Chọn 1 nhân vật 5★ làm mục tiêu",
+   "phase": 2,
+   "start": "2026-11-24T17:00:00+07:00",
+   "title": "Chronicled Wish: Names Forged Beneath Blazing Skies",
+   "url": "https://www.hoyolab.com/article/47494924",
+   "src": "official"
+  },
+  {
+   "end": "2026-12-16T04:59:00+07:00",
+   "game": "gi",
+   "id": "gi-7.2-ev-grand-defense",
+   "kind": "event",
+   "note": "Nguồn cộng đồng tổng hợp từ lịch sự kiện chính thức",
+   "reward": "920 Primogem",
+   "src": "community",
+   "start": "2026-11-04T10:00:00+07:00",
+   "title": "The Grand Defense: Defy the Unjust Judgment (sự kiện chính)",
+   "free": true
+  },
+  {
+   "end": "2026-12-15T02:59:00+07:00",
+   "game": "gi",
+   "id": "gi-7.2-ev-stygian",
+   "kind": "event",
+   "note": "10:00 → 03:59 UTC+8",
+   "reward": "450 Primogem",
+   "src": "community",
+   "start": "2026-11-11T09:00:00+07:00",
+   "title": "Stygian Onslaught",
+   "free": true
+  },
+  {
+   "end": "2026-12-07T02:59:00+07:00",
+   "game": "gi",
+   "id": "gi-7.2-ev-photo",
+   "kind": "event",
+   "note": "Hết 03:59 UTC+8 ngày 07/12. Giờ bắt đầu ước tính",
+   "reward": "420 Primogem",
+   "src": "community",
+   "start": "2026-11-27T09:00:00+07:00",
+   "title": "Frames of Fierce Splendor (sự kiện chụp ảnh)",
+   "free": true
+  },
+  {
+   "end": "2026-12-15T23:59:00+07:00",
+   "game": "gi",
+   "id": "gi-7.2-web-long-night",
+   "kind": "event",
+   "note": "Giờ bắt đầu/kết thúc ước tính",
+   "reward": "120 Primogem",
+   "start": "2026-12-04T00:00:00+07:00",
+   "title": "Silhouettes of the Long Night (sự kiện web)",
+   "url": "https://www.hoyolab.com/article/47655712",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2026-12-15T22:59:59+07:00",
+   "game": "gi",
+   "id": "gi-7.2-topup-share",
+   "kind": "event",
+   "reward": "Rút thăm 120 Primogem; nạp lần đầu +300 Primogem",
+   "start": "2026-11-24T00:00:00+07:00",
+   "title": "Chia sẻ Top-Up Center (phase 2)",
+   "url": "https://www.hoyolab.com/article/47546927",
+   "free": false,
+   "src": "official"
+  },
+  {
+   "end": "2027-01-27T05:00:00+07:00",
+   "game": "gi",
+   "id": "gi-7.3-version",
+   "kind": "patch",
+   "note": "Ngày 16/12 công bố trong livestream 04/12. Giờ và ngày kết thúc tính theo chu kỳ 42 ngày",
+   "src": "community",
+   "start": "2026-12-16T05:00:00+07:00",
+   "title": "Phiên bản 7.3 \"The World She Loves\""
+  },
+  {
+   "bannerType": "character",
+   "end": "2027-01-05T13:59:00+07:00",
+   "featured": [
+    "Anastasya (Tsaritsa)"
+   ],
+   "game": "gi",
+   "id": "gi-7.3-p1-anastasya",
+   "kind": "banner",
+   "note": "Công bố trong livestream 7.3. Giờ mở/đóng ước tính theo quy luật",
+   "phase": 1,
+   "src": "community",
+   "start": "2026-12-16T11:00:00+07:00",
+   "title": "Banner 7.3 phase 1"
+  },
+  {
+   "bannerType": "character",
+   "end": "2027-01-05T13:59:00+07:00",
+   "featured": [
+    "Danica"
+   ],
+   "game": "gi",
+   "id": "gi-7.3-p1-danica",
+   "kind": "banner",
+   "note": "Công bố trong livestream 7.3. Giờ ước tính",
+   "phase": 1,
+   "src": "community",
+   "start": "2026-12-16T11:00:00+07:00",
+   "title": "In the Pale Star's Service"
+  },
+  {
+   "bannerType": "character",
+   "end": "2027-01-26T13:59:00+07:00",
+   "featured": [
+    "Nicole"
+   ],
+   "game": "gi",
+   "id": "gi-7.3-p2-nicole",
+   "kind": "banner",
+   "note": "Công bố trong livestream 7.3. Ngày tính theo quy luật 21 ngày",
+   "phase": 2,
+   "predicted": true,
+   "src": "community",
+   "start": "2027-01-05T17:00:00+07:00",
+   "title": "Banner 7.3 phase 2 (chạy lại)"
+  },
+  {
+   "bannerType": "character",
+   "end": "2027-01-26T13:59:00+07:00",
+   "featured": [
+    "Varka"
+   ],
+   "game": "gi",
+   "id": "gi-7.3-p2-varka",
+   "kind": "banner",
+   "note": "Công bố trong livestream 7.3. Ngày tính theo quy luật 21 ngày",
+   "phase": 2,
+   "predicted": true,
+   "src": "community",
+   "start": "2027-01-05T17:00:00+07:00",
+   "title": "Banner 7.3 phase 2 (chạy lại)"
+  },
+  {
+   "end": "2027-01-13T04:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-version",
+   "kind": "patch",
+   "note": "Kết thúc theo hạn sự kiện 05:59 UTC+8 ngày 13/01",
+   "start": "2026-12-02T05:00:00+07:00",
+   "title": "Phiên bản 3.4 \"The Finality of the Day\" (collab Star Rail)",
+   "url": "https://www.hoyoverse.com/en-us/news/167445",
+   "src": "official"
+  },
+  {
+   "bannerType": "character",
+   "end": "2026-12-23T10:59:00+07:00",
+   "featured": [
+    "Sunbringer"
+   ],
+   "game": "zzz",
+   "id": "zzz-3.4-banner-1",
+   "kind": "banner",
+   "note": "Giờ ước tính theo quy luật 21 ngày. Robin được tặng miễn phí qua sự kiện Special Visitor",
+   "phase": 1,
+   "start": "2026-12-02T11:00:00+07:00",
+   "title": "Signal Search 3.4 phase 1",
+   "url": "https://www.hoyolab.com/article/47509613",
+   "src": "official"
+  },
+  {
+   "bannerType": "character",
+   "end": "2027-01-13T04:59:00+07:00",
+   "featured": [
+    "Kafka",
+    "Alice"
+   ],
+   "game": "zzz",
+   "id": "zzz-3.4-banner-2",
+   "kind": "banner",
+   "note": "Ngày ước tính theo quy luật. Có nguồn ghi banner Kafka mở 01/01",
+   "phase": 2,
+   "predicted": true,
+   "start": "2026-12-23T11:00:00+07:00",
+   "title": "Signal Search 3.4 phase 2",
+   "url": "https://www.hoyolab.com/article/47509613",
+   "src": "official"
+  },
+  {
+   "end": "2027-02-24T04:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-special-visitor",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "Robin + nguyên liệu + 6 Drive Disc",
+   "src": "community",
+   "start": "2026-12-02T11:00:00+07:00",
+   "title": "Special Visitor (nhận Robin miễn phí)",
+   "free": true
+  },
+  {
+   "end": "2027-01-12T02:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-theatrical-dream",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "Polychrome, Pom-Pom, Hamster Cage Pass",
+   "src": "community",
+   "start": "2026-12-02T11:00:00+07:00",
+   "title": "Lost in a Theatrical Dream (collab chính)",
+   "free": true
+  },
+  {
+   "end": "2027-01-12T02:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-all-new-program",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "10 Encrypted Master Tape",
+   "src": "community",
+   "start": "2026-12-02T11:00:00+07:00",
+   "title": "All-New Program (đăng nhập)",
+   "free": true
+  },
+  {
+   "end": "2027-01-13T04:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-return-ridu-web",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "Tối đa 340 Polychrome",
+   "src": "community",
+   "start": "2026-12-02T11:00:00+07:00",
+   "title": "Return to Ridu: Dreams Reborn (web)",
+   "free": true
+  },
+  {
+   "end": "2027-01-04T02:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-tea-party",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "Polychrome, namecard",
+   "src": "community",
+   "start": "2026-12-09T09:00:00+07:00",
+   "title": "Speak Your Mind Tea Party!",
+   "free": true
+  },
+  {
+   "end": "2026-12-19T02:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-bounty-patrol",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "Nhân đôi thưởng Area Patrol",
+   "src": "community",
+   "start": "2026-12-14T03:00:00+07:00",
+   "title": "Advanced Bounty: Area Patrol (x2 thưởng)",
+   "free": false
+  },
+  {
+   "end": "2027-01-04T02:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-unbelievable-heart",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "Polychrome, Boopon",
+   "src": "community",
+   "start": "2026-12-16T09:00:00+07:00",
+   "title": "Unbelievable Heart!",
+   "free": true
+  },
+  {
+   "end": "2027-01-12T02:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-starbound",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "240 Polychrome",
+   "src": "community",
+   "start": "2026-12-23T09:00:00+07:00",
+   "title": "Starbound Rendezvous (đăng nhập 7 ngày)",
+   "free": true
+  },
+  {
+   "end": "2027-01-12T02:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-max-decibels",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "Polychrome, Boopon",
+   "src": "community",
+   "start": "2026-12-23T09:00:00+07:00",
+   "title": "Operation Maximum Decibels",
+   "free": true
+  },
+  {
+   "end": "2027-01-12T02:59:00+07:00",
+   "game": "zzz",
+   "id": "zzz-3.4-ev-surprises",
+   "kind": "event",
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "reward": "1.600 Polychrome",
+   "src": "community",
+   "start": "2027-01-01T09:00:00+07:00",
+   "title": "Surprises Are on the Way (đăng nhập 7 ngày)",
+   "free": true
+  },
+  {
+   "end": "2026-12-22T10:00:00+07:00",
+   "game": "ww",
+   "id": "ww-3.8-version",
+   "kind": "patch",
+   "note": "Kéo dài tới khi ra bản 4.0 ngày 22/12",
+   "start": "2026-11-12T10:00:00+07:00",
+   "title": "Phiên bản 3.8 \"Lilies in a Dying Dream\"",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
+   "src": "official"
+  },
+  {
+   "end": "2027-01-28T07:00:00+07:00",
+   "game": "idv",
+   "id": "idv-season45",
+   "kind": "patch",
+   "note": "Bắt đầu 19/11. Ngày kết thúc dự kiến (mỗi mùa ~60–70 ngày)",
+   "predicted": false,
+   "src": "community",
+   "start": "2026-11-19T07:00:00+07:00",
+   "title": "Mùa 45"
+  },
+  {
+   "bannerType": "essence",
+   "end": "2027-01-28T07:00:00+07:00",
+   "featured": [
+    "Chief Editor (survivor mới)"
+   ],
+   "game": "idv",
+   "id": "idv-season45-essence2",
+   "kind": "banner",
+   "note": "Ra sau bảo trì thứ 5 ngày 10/12. Đăng nhập nhận 10 Essence. Ngày kết thúc dự kiến theo mùa",
+   "start": "2026-12-10T07:00:00+07:00",
+   "title": "Season 45 Essence 2",
+   "url": "https://idv.163.com/en/news/announcement/20261203/35288_1321915.html",
+   "src": "official"
+  },
+  {
+   "end": "2027-01-05T00:00:00+07:00",
+   "game": "pp",
+   "id": "pp-launch",
+   "kind": "patch",
+   "note": "Ngày kết thúc mùa ước tính theo banner trang phục",
+   "start": "2026-12-04T00:00:00+07:00",
+   "title": "Ra mắt toàn cầu – Mùa 1 Season of Snowfall",
+   "url": "https://planet.hoyoverse.com/en-us/news?detail=167464",
+   "src": "official"
+  },
+  {
+   "bannerType": "outfit",
+   "end": "2027-01-05T00:00:00+07:00",
+   "featured": [
+    "Cloud Waltz",
+    "Unfallen Rain"
+   ],
+   "game": "pp",
+   "id": "pp-starsea-outfit",
+   "kind": "banner",
+   "note": "Giờ chưa rõ",
+   "src": "community",
+   "start": "2026-12-04T00:00:00+07:00",
+   "title": "Starsea Call trang phục (kèm nội thất Sprouting Star)"
+  },
+  {
+   "bannerType": "furniture",
+   "end": "2027-02-24T00:00:00+07:00",
+   "featured": [
+    "Floradise"
+   ],
+   "game": "pp",
+   "id": "pp-starsea-floradise",
+   "kind": "banner",
+   "note": "Giờ chưa rõ",
+   "src": "community",
+   "start": "2026-12-04T00:00:00+07:00",
+   "title": "Starsea Call nội thất"
+  },
+  {
+   "end": "2026-12-16T02:00:00+07:00",
+   "game": "tft",
+   "id": "tft-19.1-patch",
+   "kind": "patch",
+   "start": "2026-12-02T02:00:00+07:00",
+   "title": "Patch 19.1 – Set 19 Prismatic Tour",
+   "url": "https://teamfighttactics.leagueoflegends.com/en-au/news/game-updates/teamfight-tactics-patch-19-1",
+   "src": "official"
+  },
+  {
+   "end": "2026-12-30T02:00:00+07:00",
+   "game": "tft",
+   "id": "tft-19.2-patch",
+   "kind": "patch",
+   "note": "Theo lịch patch chính thức của Riot (15/12 giờ Mỹ). Ngày kết thúc dự kiến +14 ngày",
+   "start": "2026-12-16T02:00:00+07:00",
+   "title": "Patch 19.2",
+   "url": "https://support.riotgames.com/tft/events/patch-schedule-teamfight-tactics",
+   "src": "official"
+  },
+  {
+   "bannerType": "character",
+   "end": "2026-12-21T10:59:00+07:00",
+   "featured": [
+    "Hiyuki"
+   ],
+   "fourStar": [
+    "Danjin",
+    "Baizhi",
+    "Yuanwu"
+   ],
+   "game": "ww",
+   "id": "ww-3.8-p2-convene-hiyuki",
+   "kind": "banner",
+   "note": "Giờ server UTC+8 đổi sang VN. Bảo hiểm 5★ chung với các banner nhân vật",
+   "phase": 2,
+   "start": "2026-12-03T09:00:00+07:00",
+   "title": "Thousand Futures Mirrored in Snow",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
+   "weapon": "Frostburn",
+   "src": "official"
+  },
+  {
+   "bannerType": "character",
+   "end": "2026-12-21T10:59:00+07:00",
+   "featured": [
+    "Yangyang: Xuanling"
+   ],
+   "fourStar": [
+    "Danjin",
+    "Baizhi",
+    "Yuanwu"
+   ],
+   "game": "ww",
+   "id": "ww-3.8-p2-convene-yangyang",
+   "kind": "banner",
+   "note": "Giờ server UTC+8 đổi sang VN",
+   "phase": 2,
+   "start": "2026-12-03T09:00:00+07:00",
+   "title": "Voices on Azure Feathers",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
+   "weapon": "Azure Oath",
+   "src": "official"
+  },
+  {
+   "bannerType": "character",
+   "end": "2026-12-21T10:59:00+07:00",
+   "featured": [
+    "Suisui"
+   ],
+   "fourStar": [
+    "Danjin",
+    "Baizhi",
+    "Yuanwu"
+   ],
+   "game": "ww",
+   "id": "ww-3.8-p2-convene-suisui",
+   "kind": "banner",
+   "note": "Giờ server UTC+8 đổi sang VN",
+   "phase": 2,
+   "start": "2026-12-03T09:00:00+07:00",
+   "title": "Blessings From Dewy Winds",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
+   "weapon": "Firstlight's Herald",
+   "src": "official"
+  },
+  {
+   "bannerType": "weapon",
+   "end": "2026-12-21T10:59:00+07:00",
+   "featured": [],
+   "fourStar": [
+    "Commando of Conviction",
+    "Variation",
+    "Hollow Mirage"
+   ],
+   "game": "ww",
+   "id": "ww-3.8-p2-weapon",
+   "kind": "banner",
+   "note": "Dùng Forging Tide; bảo hiểm riêng cho vũ khí",
+   "phase": 2,
+   "start": "2026-12-03T09:00:00+07:00",
+   "title": "Absolute Pulsation",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
+   "weapon": "Frostburn, Azure Oath, Firstlight's Herald",
+   "src": "official"
+  },
+  {
+   "end": "2026-12-21T02:59:00+07:00",
+   "game": "ww",
+   "id": "ww-3.8-ev-dreamfield",
+   "kind": "event",
+   "note": "Giờ UTC+8 đổi sang VN",
+   "reward": "Danh hiệu Beyond the Dreamfield",
+   "start": "2026-12-03T09:00:00+07:00",
+   "title": "Dreamfield Odyssey (sự kiện chiến đấu)",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2026-12-17T02:59:00+07:00",
+   "game": "ww",
+   "id": "ww-3.8-ev-lollo",
+   "kind": "event",
+   "note": "Giờ UTC+8 đổi sang VN",
+   "reward": "Lollo Stamps đổi quà giao hàng",
+   "start": "2026-12-03T09:00:00+07:00",
+   "title": "Lollo Campaign: Groundwork",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2026-12-21T02:59:00+07:00",
+   "game": "ww",
+   "id": "ww-3.8-ev-login-wind",
+   "kind": "event",
+   "note": "Giờ UTC+8 đổi sang VN",
+   "reward": "Quà đăng nhập hằng ngày",
+   "start": "2026-12-07T03:00:00+07:00",
+   "title": "Whither the Wind (đăng nhập giới hạn)",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2026-12-21T10:59:00+07:00",
+   "game": "ww",
+   "id": "ww-3.8-ev-solaris",
+   "kind": "event",
+   "note": "Giờ bắt đầu là ước tính (theo bản cập nhật 3.8)",
+   "reward": "Sigil Graduation Season, Avatar Between Classes",
+   "start": "2026-11-12T10:00:00+07:00",
+   "title": "Second Coming of Solaris: Unwritten Dreams",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2026-12-26T22:59:00+07:00",
+   "game": "idv",
+   "id": "idv-snow-child",
+   "kind": "event",
+   "note": "Bắt đầu sau bảo trì 26/11 (giờ bắt đầu ước tính), hết 23:59 UTC+8",
+   "reward": "Trang phục hạng A khi hoàn thành sự kiện",
+   "start": "2026-11-26T11:00:00+07:00",
+   "title": "Sự kiện crossover Snow Child",
+   "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2026-12-09T22:59:00+07:00",
+   "game": "idv",
+   "id": "idv-thanksgiving",
+   "kind": "event",
+   "note": "Hết 23:59 UTC+8",
+   "reward": "Thẻ giảm giá 40% trang phục/phụ kiện miễn phí",
+   "start": "2026-11-26T11:00:00+07:00",
+   "title": "Sự kiện Thanksgiving",
+   "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2026-12-06T22:59:00+07:00",
+   "game": "idv",
+   "id": "idv-free-characters",
+   "kind": "event",
+   "note": "Hết 23:59 UTC+8",
+   "reward": "Chơi thử mọi nhân vật",
+   "start": "2026-11-26T11:00:00+07:00",
+   "title": "Miễn phí dùng toàn bộ nhân vật (trừ Prodigy)",
+   "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
+   "free": false,
+   "src": "official"
+  },
+  {
+   "end": "2026-12-08T00:00:00+07:00",
+   "game": "idv",
+   "id": "idv-final-set",
+   "kind": "event",
+   "note": "Ngày 07/12 theo thông báo (múi giờ không nêu rõ)",
+   "reward": "Phần thưởng nhiệm vụ Character Day, vòng 2 từ 11–13/12",
+   "start": "2026-12-07T00:00:00+07:00",
+   "title": "Ithaqua (Night Watch) Character Day",
+   "url": "https://idv.163.com/en/news/announcement/20261203/35288_1321915.html",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "bannerType": "costume",
+   "end": "2026-12-10T22:59:00+07:00",
+   "featured": [
+    "Poet Laureate"
+   ],
+   "fourStar": [],
+   "game": "idv",
+   "id": "idv-once-poet-sale",
+   "kind": "banner",
+   "note": "Giảm giá 988 Echoes đến 23:59 ngày 09/12 (UTC+8), sau đó 1.388 Echoes; bán đến 30/12. Giờ bắt đầu ước tính",
+   "start": "2026-12-04T00:00:00+07:00",
+   "title": "Shop ONCE (giảm giá 988 Echoes)",
+   "url": "https://idv.163.com/en/news/announcement/20261203/35288_1321915.html",
+   "weapon": "",
+   "src": "official"
+  },
+  {
+   "end": "2027-01-04T00:00:00+07:00",
+   "game": "pp",
+   "id": "pp-s1-seasonal",
+   "kind": "event",
+   "note": "Đã mở; ngày kết thúc chưa công bố nên là ước tính",
+   "reward": "10 Curio Sea Whistles (đăng nhập 7 ngày)",
+   "start": "2026-12-04T00:00:00+07:00",
+   "title": "Seasonal Creation Event S1: Season of Snowfall",
+   "url": "https://planet.hoyoverse.com/en-us/news?detail=167464",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2027-03-02T02:00:00+07:00",
+   "game": "tft",
+   "id": "tft-set19-event",
+   "kind": "event",
+   "note": "Ngày kết thúc ước tính (hết mùa set)",
+   "reward": "Treasure Tokens, Mythic Chibis",
+   "start": "2026-12-02T02:00:00+07:00",
+   "title": "Set 19 Prismatic Tour: nhiệm vụ Player Appreciation",
+   "url": "https://teamfighttactics.leagueoflegends.com/en-au/news/game-updates/teamfight-tactics-patch-19-1",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "end": "2027-02-02T10:00:00+07:00",
+   "game": "ww",
+   "id": "ww-4.0-version",
+   "kind": "patch",
+   "note": "Ngày 22/12 (UTC+8) Kuro công bố ngày 18/11. Giờ mở và ngày kết thúc ước tính",
+   "src": "community",
+   "start": "2026-12-22T10:00:00+07:00",
+   "title": "Phiên bản 4.0 \"Embers of the Everbright\" (khu vực New Federation)"
+  },
+  {
+   "bannerType": "character",
+   "end": "2027-01-12T10:59:00+07:00",
+   "featured": [
+    "Anna"
+   ],
+   "game": "ww",
+   "id": "ww-4.0-p1",
+   "kind": "banner",
+   "note": "Bản 4.0 ra 22/12 (chính thức). Anna mở phase 1 theo thứ tự công bố và dữ liệu beta. Giờ ước tính",
+   "phase": 1,
+   "predicted": false,
+   "src": "community",
+   "start": "2026-12-22T10:00:00+07:00",
+   "title": "Convene 4.0 phase 1"
+  },
+  {
+   "end": "2026-12-22T02:59:00+07:00",
+   "game": "ww",
+   "id": "ww-3.8-endstate",
+   "kind": "event",
+   "note": "Hết 03:59 UTC+8 ngày 22/12",
+   "reward": "Astrite",
+   "start": "2026-11-12T10:00:00+07:00",
+   "title": "Endstate Matrix",
+   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
+   "free": true,
+   "src": "official"
+  },
+  {
+   "bannerType": "character",
+   "end": "2027-02-02T09:59:00+07:00",
+   "featured": [
+    "Lucielle"
+   ],
+   "game": "ww",
+   "id": "ww-4.0-p2",
+   "kind": "banner",
+   "note": "Lucielle phase 2 theo dữ liệu beta. Ngày tính theo quy luật 21 ngày",
+   "phase": 2,
+   "predicted": true,
+   "src": "community",
+   "start": "2027-01-12T10:00:00+07:00",
+   "title": "Convene 4.0 phase 2"
+  },
+  {
+   "id": "gi-endgame-abyss",
+   "game": "gi",
+   "kind": "endgame",
+   "title": "Spiral Abyss",
+   "start": "2026-11-16T04:00:00+07:00",
+   "end": "2026-12-16T03:59:00+07:00",
+   "reward": "Tối đa 800 Primogem",
+   "recur": "Reset ngày 16 hằng tháng",
+   "every": 30,
+   "src": "sample",
+   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+  },
+  {
+   "id": "gi-endgame-theater",
+   "game": "gi",
+   "kind": "endgame",
+   "title": "Imaginarium Theater",
+   "start": "2026-12-01T04:00:00+07:00",
+   "end": "2027-01-01T03:59:00+07:00",
+   "reward": "Tối đa 800 Primogem",
+   "recur": "Reset ngày 1 hằng tháng",
+   "every": 31,
+   "src": "sample",
+   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+  },
+  {
+   "id": "zzz-endgame-shiyu",
+   "game": "zzz",
+   "kind": "endgame",
+   "title": "Shiyu Defense",
+   "start": "2026-11-28T04:00:00+07:00",
+   "end": "2026-12-12T03:59:00+07:00",
+   "reward": "Tối đa 720 Polychrome",
+   "recur": "Chu kỳ 2 tuần",
+   "every": 14,
+   "src": "sample",
+   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+  },
+  {
+   "id": "ww-endgame-toa",
+   "game": "ww",
+   "kind": "endgame",
+   "title": "Tower of Adversity",
+   "start": "2026-11-24T04:00:00+07:00",
+   "end": "2026-12-22T03:59:00+07:00",
+   "reward": "Tối đa 800 Astrite",
+   "recur": "Chu kỳ 4 tuần",
+   "every": 28,
+   "src": "sample",
+   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+  },
+  {
+   "id": "gi-live-7.4",
+   "game": "gi",
+   "kind": "livestream",
+   "title": "Livestream 7.4",
+   "start": "2027-01-15T19:00:00+07:00",
+   "end": "2027-01-15T21:00:00+07:00",
+   "predicted": true,
+   "src": "sample",
+   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+  },
+  {
+   "id": "zzz-live-3.5",
+   "game": "zzz",
+   "kind": "livestream",
+   "title": "Livestream 3.5",
+   "start": "2027-01-01T19:00:00+07:00",
+   "end": "2027-01-01T21:00:00+07:00",
+   "predicted": true,
+   "src": "sample",
+   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+  },
+  {
+   "id": "ww-live-4.0",
+   "game": "ww",
+   "kind": "livestream",
+   "title": "Livestream 4.0",
+   "start": "2026-12-19T19:00:00+07:00",
+   "end": "2026-12-19T21:00:00+07:00",
+   "predicted": true,
+   "src": "sample",
+   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+  }
+ ],
+ "codes": [
+  {
+   "game": "gi",
+   "code": "THEWORLDSHELOVES",
+   "reward": "100 Primogem, 10 Mystic Enhancement Ore",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn (code livestream 7.3, thường hết hạn nhanh)",
+   "url": "https://www.hoyolab.com/article/47663595",
+   "addedAt": "2026-12-06T15:20:00+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "CRYOARCHONAFS",
+   "reward": "100 Primogem, 5 Hero's Wit",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn (code livestream 7.3)",
+   "url": "https://www.hoyolab.com/article/47663595",
+   "addedAt": "2026-12-06T15:20:00+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "THEHEADMAID",
+   "reward": "100 Primogem, 50.000 Mora",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn (code livestream 7.3)",
+   "url": "https://www.hoyolab.com/article/47663595",
+   "addedAt": "2026-12-06T15:20:00+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "ZZZHSRCOLLAB",
+   "reward": "50 Polychrome",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "url": "https://www.hoyolab.com/article/47601660",
+   "addedAt": "2026-12-06T15:20:00+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "ZZZ34SUNBRINGER",
+   "reward": "60 Polychrome",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "url": "https://www.hoyolab.com/article/47509458",
+   "addedAt": "2026-12-06T15:20:00+07:00"
+  }
+ ],
+ "upcoming": [
+  {
+   "game": "gi",
+   "name": "Anastasya (Tsaritsa)",
+   "note": "Đã công bố trong livestream 7.3",
+   "status": "official",
+   "when": "Bản 7.3 phase 1, từ 16/12",
+   "id": "gi-up-1",
+   "date": "2026-12-16T11:00:00+07:00",
+   "src": "official"
+  },
+  {
+   "game": "gi",
+   "name": "Danica",
+   "note": "Đã công bố trong livestream 7.3",
+   "status": "official",
+   "when": "Bản 7.3 phase 1, từ 16/12",
+   "id": "gi-up-2",
+   "date": "2026-12-16T11:00:00+07:00",
+   "src": "official"
+  },
+  {
+   "game": "gi",
+   "name": "2 nhân vật mới (5★ Pyro cung, 4★ Dendro)",
+   "note": "Leak cộng đồng, gắn với khu vực Hyperborea và Lantern Rite. Chưa xác nhận",
+   "status": "leak",
+   "when": "Bản 7.4 (dự kiến 27/01/2027)",
+   "id": "gi-up-3",
+   "date": null,
+   "src": "community"
+  },
+  {
+   "game": "zzz",
+   "name": "Cecilia Lorei",
+   "note": "S-Rank Wind Support, phe Angels of Delusion. Đã công bố. Đang có trong bản beta 3.5",
+   "status": "official",
+   "when": "Bản 3.5 (dự kiến 13/01/2027)",
+   "id": "zzz-up-4",
+   "date": "2027-01-13T11:00:00+07:00",
+   "src": "official"
+  },
+  {
+   "game": "zzz",
+   "name": "Hugie Hermond",
+   "note": "S-Rank Ice Rupture, phe Ridu Times. Đã công bố. Đang có trong bản beta 3.5",
+   "status": "official",
+   "when": "Bản 3.5 (dự kiến 13/01/2027)",
+   "id": "zzz-up-5",
+   "date": "2027-01-13T11:00:00+07:00",
+   "src": "official"
+  },
+  {
+   "game": "zzz",
+   "name": "Nicole (bản SP)",
+   "note": "Leak cộng đồng, chưa xác nhận",
+   "status": "leak",
+   "when": "Bản 3.6",
+   "id": "zzz-up-6",
+   "date": null,
+   "src": "community"
+  },
+  {
+   "game": "idv",
+   "name": "Chief Editor (survivor mới)",
+   "note": "Có trong thông báo bảo trì chính thức",
+   "status": "official",
+   "when": "Season 45 Essence 2, 10/12",
+   "id": "idv-up-7",
+   "date": "2026-12-10T07:00:00+07:00",
+   "src": "official"
+  },
+  {
+   "game": "ww",
+   "name": "Anna",
+   "note": "Kuro đã công bố hệ, vũ khí và ngày ra 22/12. Chủ đề \"Roses & Desires\"",
+   "status": "official",
+   "when": "Bản 4.0 phase 1, từ 22/12",
+   "id": "ww-up-8",
+   "date": "2026-12-22T10:00:00+07:00",
+   "src": "official"
+  },
+  {
+   "game": "ww",
+   "name": "Lucielle",
+   "note": "Spectro, súng. Thứ tự phase theo dữ liệu beta",
+   "status": "beta",
+   "when": "Bản 4.0 phase 2, khoảng 12/01/2027",
+   "id": "ww-up-9",
+   "date": "2027-01-12T10:00:00+07:00",
+   "src": "community"
+  },
+  {
+   "game": "ww",
+   "name": "April",
+   "note": "Kuro công bố 18/11, chủ đề \"Truth & Illusion\"",
+   "status": "official",
+   "when": "Các bản 4.x (từ 22/12)",
+   "id": "ww-up-10",
+   "date": null,
+   "src": "official"
+  },
+  {
+   "game": "ww",
+   "name": "Gordia",
+   "note": "Kuro công bố 18/11, chủ đề \"Silent & Honed\"",
+   "status": "official",
+   "when": "Các bản 4.x (từ 22/12)",
+   "id": "ww-up-11",
+   "date": null,
+   "src": "official"
+  },
+  {
+   "game": "ww",
+   "name": "Cairn",
+   "note": "Kuro công bố 18/11, chủ đề \"Blood Debts & Purifying Rain\"",
+   "status": "official",
+   "when": "Các bản 4.x (từ 22/12)",
+   "id": "ww-up-12",
+   "date": null,
+   "src": "official"
+  },
+  {
+   "game": "ww",
+   "name": "I.YA",
+   "note": "Kuro công bố 18/11",
+   "status": "official",
+   "when": "Các bản 4.x (từ 22/12)",
+   "id": "ww-up-13",
+   "date": null,
+   "src": "official"
+  },
+  {
+   "game": "ww",
+   "name": "Simulsys",
+   "note": "Kuro công bố 18/11",
+   "status": "official",
+   "when": "Các bản 4.x (từ 22/12)",
+   "id": "ww-up-14",
+   "date": null,
+   "src": "official"
+  }
+ ]
+}

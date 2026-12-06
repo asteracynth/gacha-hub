@@ -1,0 +1,56 @@
+{
+ "news": [
+  {
+   "big": true,
+   "date": "2026-12-02",
+   "game": "inZOI",
+   "source": "Trang chính thức",
+   "summary": "Thành phố mới Evermont, nghề diễn viên và thần tượng nhạc pop, lễ trao giải cùng nhiều kiểu tóc, trang phục mới. DLC tải miễn phí trong giai đoạn Early Access.",
+   "tag": "release",
+   "title": "DLC miễn phí inZOI: Spotlight ra mắt",
+   "url": "https://playinzoi.com/en/news/11477"
+  },
+  {
+   "big": true,
+   "date": "2026-12-02",
+   "game": "inZOI",
+   "source": "Trang chính thức",
+   "summary": "Thêm ứng dụng mạng xã hội Bubbly, chỉ số nổi tiếng và uy tín cho Zoi, tab tuyển dụng việc làm ở doanh nghiệp nhỏ và hỗ trợ tiếng Trung giản thể cho Smart Zoi.",
+   "tag": "update",
+   "title": "Bản vá v0.12.0: mạng xã hội Bubbly và danh tiếng",
+   "url": "https://playinzoi.com/en/news/11409"
+  }
+ ],
+ "prices": [
+  {
+   "currency": "USD",
+   "discount": 0,
+   "name": "inZOI",
+   "original": "",
+   "price": "$39.99",
+   "saleEnd": "",
+   "url": "https://store.steampowered.com/app/2456740"
+  }
+ ],
+ "suggestions": [
+  {
+   "name": "Fields of Mistria",
+   "price": "$13.99",
+   "url": "https://store.steampowered.com/app/2142790/Fields_of_Mistria/",
+   "why": "Game nông trại pixel art chi tiết, cùng chất với Stardew Valley."
+  },
+  {
+   "name": "Coral Island",
+   "price": "$29.99",
+   "url": "https://store.steampowered.com/app/1158160/Coral_Island/",
+   "why": "Làm nông kết hợp đời sống trên đảo, không khí thư giãn giống Stardew Valley."
+  },
+  {
+   "name": "The Sisterhood Pasture: Cozy Folklore Farming",
+   "price": "Chưa phát hành, chưa có giá",
+   "url": "https://store.steampowered.com/app/3297080/The_Sisterhood_Pasture_Cozy_Folklore_Farming/",
+   "why": "Nông trại cozy mang màu sắc dân gian huyền bí."
+  }
+ ],
+ "updatedAt": "2026-12-06T15:20:00+07:00"
+}

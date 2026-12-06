@@ -1,0 +1,55 @@
+// Validates data/*.json before deploy. Exit code 1 on any error.
+// Usage: node scripts/check-data.mjs
+import { readFileSync } from 'node:fs';
+
+const GAMES = ['gi', 'zzz', 'ww', 'idv', 'pp', 'tft'];
+const KINDS = ['patch', 'banner', 'event', 'endgame', 'livestream'];
+const STATUS = ['official', 'beta', 'leak'];
+const SRC = ['official', 'wiki', 'community', 'manual', 'sample'];
+const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(\.\d+)?([+-]\d{2}:\d{2}|Z)$/;
+
+const errors = [];
+const warn = [];
+const read = p => { try { return JSON.parse(readFileSync(new URL('../' + p, import.meta.url))); } catch (e) { errors.push(`${p}: không đọc được JSON (${e.message})`); return null; } };
+const date = (where, v) => { if (typeof v !== 'string' || !ISO.test(v) || isNaN(new Date(v))) { errors.push(`${where}: ngày không hợp lệ "${v}"`); return null; } return new Date(v); };
+
+const feed = read('data/feed.json');
+if (feed) {
+  date('feed.updatedAt', feed.updatedAt);
+  const ids = new Set();
+  for (const i of feed.items || []) {
+    const w = `item ${i.id}`;
+    if (!i.id) errors.push('item thiếu id');
+    if (ids.has(i.id)) errors.push(`${w}: trùng id`);
+    ids.add(i.id);
+    if (!GAMES.includes(i.game)) errors.push(`${w}: game "${i.game}" không hợp lệ`);
+    if (!KINDS.includes(i.kind)) errors.push(`${w}: kind "${i.kind}" không hợp lệ`);
+    if (i.src && !SRC.includes(i.src)) errors.push(`${w}: src "${i.src}" không hợp lệ`);
+    if (!i.title) errors.push(`${w}: thiếu title`);
+    const s = date(`${w}.start`, i.start), e = date(`${w}.end`, i.end);
+    if (s && e && !(s < e)) errors.push(`${w}: start phải trước end`);
+    if (i.kind === 'banner' && i.bannerType !== 'weapon' && !(i.featured || []).length) warn.push(`${w}: banner chưa có featured`);
+    if (i.kind === 'event' && !i.reward) warn.push(`${w}: event chưa có reward`);
+    if (i.kind === 'endgame' && !(i.every > 0)) errors.push(`${w}: endgame cần every (số ngày mỗi chu kỳ)`);
+  }
+  for (const c of feed.codes || []) {
+    if (!GAMES.includes(c.game) || !c.code) errors.push(`code ${c.code}: thiếu game hoặc code`);
+    if (c.expires != null) date(`code ${c.code}.expires`, c.expires);
+  }
+  for (const u of feed.upcoming || []) {
+    if (!u.id || !u.name || !GAMES.includes(u.game)) errors.push(`upcoming ${u.name}: thiếu id, name hoặc game`);
+    if (!STATUS.includes(u.status)) errors.push(`upcoming ${u.name}: status "${u.status}" không hợp lệ`);
+    if (u.date != null) date(`upcoming ${u.name}.date`, u.date);
+    if (u.status !== 'official' && u.src === 'official') errors.push(`upcoming ${u.name}: leak/beta không được ghi src official`);
+  }
+}
+read('data/offline.json');
+read('data/prefs.json');
+read('data/health.json');
+read('data/rules/income.json');
+read('data/rules/daily.json');
+
+for (const m of warn) console.log('cảnh báo:', m);
+for (const m of errors) console.error('lỗi:', m);
+console.log(errors.length ? `${errors.length} lỗi` : `Dữ liệu hợp lệ (${feed?.items?.length ?? 0} item, ${feed?.codes?.length ?? 0} code, ${feed?.upcoming?.length ?? 0} nhân vật sắp ra)`);
+process.exit(errors.length ? 1 : 0);

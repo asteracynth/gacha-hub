@@ -1,0 +1,17 @@
+{
+  "name": "Gacha Radar",
+  "short_name": "Gacha Radar",
+  "description": "Banner, event, code và nhân vật sắp ra của các game đang chơi.",
+  "lang": "vi",
+  "start_url": "./#today",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F1EEF8",
+  "theme_color": "#F1EEF8",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}

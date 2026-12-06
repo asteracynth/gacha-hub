@@ -1,0 +1,42 @@
+{
+ "_note": "Thu nhập theo đơn vị tiền tệ cao cấp, 160 = 1 lượt. Số liệu mẫu, xác minh ở bước 0.",
+ "patchDays": 42,
+ "games": {
+  "gi": {
+   "currency": "Primogem",
+   "daily": 60,
+   "card": [
+    "Welkin Moon",
+    90
+   ],
+   "bp": [
+    "Gnostic Hymn",
+    1320
+   ]
+  },
+  "zzz": {
+   "currency": "Polychrome",
+   "daily": 60,
+   "card": [
+    "Inter-Knot Membership",
+    90
+   ],
+   "bp": [
+    "New Eridu City Fund",
+    1240
+   ]
+  },
+  "ww": {
+   "currency": "Astrite",
+   "daily": 60,
+   "card": [
+    "Lunite Subscription",
+    90
+   ],
+   "bp": [
+    "Insider Channel",
+    1320
+   ]
+  }
+ }
+}

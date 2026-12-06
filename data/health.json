@@ -1,0 +1,41 @@
+{
+ "updatedAt": "2026-12-06T15:20:00+07:00",
+ "games": {
+  "gi": {
+   "source": "HoYoLAB",
+   "status": "migrated",
+   "lastOk": "2026-12-06T15:20:00+07:00",
+   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+  },
+  "zzz": {
+   "source": "HoYoLAB",
+   "status": "migrated",
+   "lastOk": "2026-12-06T15:20:00+07:00",
+   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+  },
+  "pp": {
+   "source": "HoYoLAB",
+   "status": "migrated",
+   "lastOk": "2026-12-06T15:20:00+07:00",
+   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+  },
+  "ww": {
+   "source": "Kuro Games",
+   "status": "migrated",
+   "lastOk": "2026-12-06T15:20:00+07:00",
+   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+  },
+  "idv": {
+   "source": "idv.163.com",
+   "status": "migrated",
+   "lastOk": "2026-12-06T15:20:00+07:00",
+   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+  },
+  "tft": {
+   "source": "Riot Games",
+   "status": "migrated",
+   "lastOk": "2026-12-06T15:20:00+07:00",
+   "note": "Dữ liệu chuyển từ artifact cũ, chưa có crawler"
+  }
+ }
+}
