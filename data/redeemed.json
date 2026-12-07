@@ -1,6 +1,212 @@
 {
- "updatedAt": null,
- "cookieStatus": "unconfigured",
- "daily": {},
- "codes": {}
+ "updatedAt": "2026-12-07T21:01:12+07:00",
+ "cookieStatus": "ok",
+ "daily": {
+  "pp": {
+   "date": "2026-12-07",
+   "status": "claimed",
+   "reward": "",
+   "at": "2026-12-07T20:58:00+07:00"
+  },
+  "gi": {
+   "date": "2026-12-07",
+   "status": "claimed",
+   "reward": "",
+   "at": "2026-12-07T20:59:18+07:00"
+  },
+  "zzz": {
+   "date": "2026-12-07",
+   "status": "claimed",
+   "reward": "Dennies ×3000",
+   "at": "2026-12-07T21:00:22+07:00"
+  }
+ },
+ "codes": {
+  "pp:EB6BZW2FK4YV": {
+   "game": "pp",
+   "code": "EB6BZW2FK4YV",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:00+07:00"
+  },
+  "pp:PTPL1204": {
+   "game": "pp",
+   "code": "PTPL1204",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:07+07:00"
+  },
+  "pp:PTPL1204COZY": {
+   "game": "pp",
+   "code": "PTPL1204COZY",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:13+07:00"
+  },
+  "pp:CUPTPL1204": {
+   "game": "pp",
+   "code": "CUPTPL1204",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:20+07:00"
+  },
+  "pp:PTPL1204WINX": {
+   "game": "pp",
+   "code": "PTPL1204WINX",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:26+07:00"
+  },
+  "pp:PTPL1204SMURFS": {
+   "game": "pp",
+   "code": "PTPL1204SMURFS",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:32+07:00"
+  },
+  "pp:PTPL1204MUFFIN": {
+   "game": "pp",
+   "code": "PTPL1204MUFFIN",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:39+07:00"
+  },
+  "pp:PTPL1204CHIITAN": {
+   "game": "pp",
+   "code": "PTPL1204CHIITAN",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:45+07:00"
+  },
+  "pp:PTPL1204LIFESIM": {
+   "game": "pp",
+   "code": "PTPL1204LIFESIM",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:51+07:00"
+  },
+  "pp:PTPL1204LOOPY": {
+   "game": "pp",
+   "code": "PTPL1204LOOPY",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:58:58+07:00"
+  },
+  "pp:PTPL1204MIRALA": {
+   "game": "pp",
+   "code": "PTPL1204MIRALA",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:59:04+07:00"
+  },
+  "pp:PTPL1204GA": {
+   "game": "pp",
+   "code": "PTPL1204GA",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:59:10+07:00"
+  },
+  "pp:PTPL1204PLANET": {
+   "game": "pp",
+   "code": "PTPL1204PLANET",
+   "status": "already_claimed",
+   "at": "2026-12-07T20:59:17+07:00"
+  },
+  "gi:CRYOARCHONAFS": {
+   "game": "gi",
+   "code": "CRYOARCHONAFS",
+   "status": "expired",
+   "at": "2026-12-07T20:59:24+07:00"
+  },
+  "gi:THEHEADMAID": {
+   "game": "gi",
+   "code": "THEHEADMAID",
+   "status": "expired",
+   "at": "2026-12-07T20:59:30+07:00"
+  },
+  "gi:BDDXLL2RKD9S": {
+   "game": "gi",
+   "code": "BDDXLL2RKD9S",
+   "status": "claimed",
+   "at": "2026-12-07T20:59:37+07:00"
+  },
+  "gi:AZHGG7H2ZQZS": {
+   "game": "gi",
+   "code": "AZHGG7H2ZQZS",
+   "status": "claimed",
+   "at": "2026-12-07T20:59:43+07:00"
+  },
+  "gi:PJ2KEBRAYSRM": {
+   "game": "gi",
+   "code": "PJ2KEBRAYSRM",
+   "status": "claimed",
+   "at": "2026-12-07T20:59:49+07:00"
+  },
+  "gi:ANASTASYA": {
+   "game": "gi",
+   "code": "ANASTASYA",
+   "status": "claimed",
+   "at": "2026-12-07T20:59:56+07:00"
+  },
+  "gi:CDOF4X83H7X2": {
+   "game": "gi",
+   "code": "CDOF4X83H7X2",
+   "status": "claimed",
+   "at": "2026-12-07T21:00:02+07:00"
+  },
+  "gi:QYJWFB784MFL": {
+   "game": "gi",
+   "code": "QYJWFB784MFL",
+   "status": "already_claimed",
+   "at": "2026-12-07T21:00:08+07:00"
+  },
+  "gi:POYMANSXF877": {
+   "game": "gi",
+   "code": "POYMANSXF877",
+   "status": "claimed",
+   "at": "2026-12-07T21:00:14+07:00"
+  },
+  "gi:THEWORLDSHELOVES": {
+   "game": "gi",
+   "code": "THEWORLDSHELOVES",
+   "status": "expired",
+   "at": "2026-12-07T21:00:21+07:00"
+  },
+  "zzz:ZENLESSGIFT": {
+   "game": "zzz",
+   "code": "ZENLESSGIFT",
+   "status": "claimed",
+   "at": "2026-12-07T21:00:28+07:00"
+  },
+  "zzz:RETURN2ZZZ": {
+   "game": "zzz",
+   "code": "RETURN2ZZZ",
+   "status": "claimed",
+   "at": "2026-12-07T21:00:34+07:00"
+  },
+  "zzz:ZZZ34SUNBRINGER": {
+   "game": "zzz",
+   "code": "ZZZ34SUNBRINGER",
+   "status": "already_claimed",
+   "at": "2026-12-07T21:00:41+07:00"
+  },
+  "zzz:INKSHIFT34": {
+   "game": "zzz",
+   "code": "INKSHIFT34",
+   "status": "claimed",
+   "at": "2026-12-07T21:00:47+07:00"
+  },
+  "zzz:HOLLOWRUN34": {
+   "game": "zzz",
+   "code": "HOLLOWRUN34",
+   "status": "claimed",
+   "at": "2026-12-07T21:00:53+07:00"
+  },
+  "zzz:LEVELUP34": {
+   "game": "zzz",
+   "code": "LEVELUP34",
+   "status": "claimed",
+   "at": "2026-12-07T21:01:00+07:00"
+  },
+  "zzz:ZZZHSRCOLLAB": {
+   "game": "zzz",
+   "code": "ZZZHSRCOLLAB",
+   "status": "claimed",
+   "at": "2026-12-07T21:01:06+07:00"
+  },
+  "zzz:SUNBRINGERCOMBAT34": {
+   "game": "zzz",
+   "code": "SUNBRINGERCOMBAT34",
+   "status": "region_locked",
+   "at": "2026-12-07T21:01:12+07:00"
+  }
+ }
 }
