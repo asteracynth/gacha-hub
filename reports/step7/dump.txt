@@ -1,0 +1,904 @@
+
+## gi ann 22011 | Khái Quát Nội Dung Mới | Phiên Bản 7.2 Hiện Đã Mở
+ banner: 
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/03/0ff619e15ad331e1d1e367960cb3189a_219419168591861224.jpg
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/03/e553695d03dde04564c4383db5b9661c_1592491060439342103.jpg
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/03/bf5f9e8d67c30723ad2166b64ded4882_3065628291057970690.jpg
+
+## gi ann 22014 | Giới Thiệu Cập Nhật Phiên Bản 7.2 "Thời Khắc Hủy Diệt" | Giới Thiệu Cập Nhật Phiên Bản 7.2
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/02/0f6692866fda88c09edaff06defb6b9c_7255018494844441401_transformed.jpg
+
+## gi ann 22031 | Thông Báo Về Việc Cập Nhật, Sửa Lỗi Và Tối Ưu Hóa Game | Nội Dung Cập Nhật
+ banner: https://sdk.hoyoverse.com/upload/announcement/2020/11/11/3e98077bd95a7f1e3cfa6e07ac01c4ce_9202589535834774285.jpg
+
+## gi ann 22034 | Genshin Impact - Trạm Kỷ Niệm Teyvat Ra Mắt, Cùng Xem Mảnh Ghép Teyvat. | Genshin Impact - Trạm Kỷ Niệm Teyvat Ra Mắt!
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/76d0f22cdbdba3f48b1020cb2e59f6dc_8645878979330067693_transformed.jpg
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://act.hoyoverse.com/ys/event/e20261204album/index.html?game_biz=hk4e_global&hyl_presentation_style=fullscreen&hyl_auth_required=true&hyl_landscape=true&hyl_hide_status_bar=true&utm_source=ingame&utm_medium=notice
+
+## gi ann 21992 | Du Ngoạn Ánh Sao - Ngẫu Hứng: Tham Gia Nhận Pha Lê Kỳ Diệu Để Đổi Hộp Quà Bất Ngờ | Du Ngoạn Ánh Sao - Ngẫu Hứng
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/26/b47000b5f615969f911bbd36a8798568_2891029402334007824_transformed.jpg
+
+## gi ann 22032 | Sự Kiện Web "Mùa Kỷ Niệm Kỳ Vực" Đã Mở, Tham Gia Để Nhận Thưởng Hạn Giờ! | Ra Mắt Sự Kiện Web Genshin Impact "Mùa Kỷ Niệm Kỳ Vực"!
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/26/9ffb55621c07eedecd2a62f658aec29a_6703937502476212571_transformed.png
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://act.hoyoverse.com/ys/event/e20261127ugc-hf6f6k/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261127scenery&authkey_ver=1&utm_source=ingame&utm_medium=notice
+ text: Sự kiện web "Mùa Kỷ Niệm Kỳ Vực" đang mở hạn giờ!
+ text: c phần thưởng Tinh Thể Tái Hiện, đạo cụ "Thiên Tinh Kỳ Vực" v.v. Chi tiết nhiệm vụ vui lòng xem tại trang sự kiện.
+ text: 4. Sự kiện web chỉ mang tính chất giải trí, không đại diện cho cốt truyện và thiết lập thực tế trong game, không l
+
+## gi ann 3364 | Sự kiện Dòng Chảy Địa Mạch: "Hoa Tàng Kim", "Hoa Chỉ Thị" rơi gấp đôi! | Dòng Chảy Địa Mạch
+ banner: https://sdk.hoyoverse.com/upload/ann/2022/12/07/ea3131057130b45182665fcb16514769_4600613623401140101.jpg
+
+## gi ann 21980 | Cầu Nguyện "Sung Túc Hài Hòa": UP Xác Suất Ngựa Phi Suối Chảy - Zibai (Nham)! | Cầu Nguyện "Sung Túc Hài Hòa"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/10/a93b26e80afbfd1155699504fe69d065_6392537083750121171_transformed.png
+
+## gi ann 21981 | Cầu Nguyện "Cẩm Nang Ya-hoho!": UP Xác Suất Lữ Khách Uyên Bác - Linnea (Nham)! | Cầu Nguyện "Cẩm Nang Ya-hoho!"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/10/d1b845b5d7464be2db4fb0d2d81e658e_6604684380523079272_transformed.png
+
+## gi ann 21982 | Cầu Nguyện "Thân Hình Thần Đúc": UP Xác Suất Kiếm Đơn - Mảnh Trăng Ánh Sáng, Cung - Lời Thề Vàng Sương Giá! | Cầu Nguyện "Thân Hình Thần Đúc"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/10/14a7f6967242da2dae2541dfac35b67d_8964060943421057427_transformed.png
+
+## gi ann 21983 | Cầu Nguyện "Lửa Trời Đúc Tên": Sử Ký Cầu Nguyện Đã Mở! | Cầu Nguyện "Lửa Trời Đúc Tên"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/10/80d0aaaff06a22c0092aa076dee3ef8a_5928784594061479711_transformed.png
+
+## gi ann 21993 | Thông Báo Mở Mùa Giải "Mùa Giải Phức Điệu" | Mùa Giải Phức Điệu
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/26/8a2f47c285b191fd03c9b7fb4acc225a_2113013954704033379_transformed.jpg
+
+## gi ann 21991 | Sưu Tầm Trang Phục - Rực Cháy: Tham Gia Tùy Chọn Một Bộ Ngoại Hình Người Mẫu Trong Bộ "Góp Nhặt Niềm Vui" | Sưu Tầm Trang Phục - Rực Cháy
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/26/4255068d768d740acf1ada29229df06d_3821105376649808275_transformed.jpg
+
+## gi ann 21990 | "Kho Báu Kỳ Vực - Sảnh Sương Tuyết Rơi" Cập Nhật Ngoại Hình Người Mẫu | Kho Báu Kỳ Vực - Sảnh Sương Tuyết Rơi
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/26/77fecb62f2c5fdec2d61682c1eb6577e_2409394454107849442_transformed.jpg
+
+## gi ann 21989 | "Kho Báu Kỳ Vực - Phức Điệu Hài Hòa" Cập Nhật Ngoại Hình Người Mẫu | Kho Báu Kỳ Vực - Phức Điệu Hài Hòa
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/26/d0b2da0b43a40546366afcc0813bef11_5259034449595847787_transformed.jpg
+
+## gi ann 22023 | Ra Mắt Sự Kiện Web "Đêm Dài", Đăng Ký Trước Phiên Bản Mới Và Thu Thập Đủ "Hình Bóng Đêm Dài" Của Bảy Đất Nước Để Nhận 120 Nguyên Thạch! | Ra Mắt Sự Kiện Web Genshin Impact "Đêm Dài"!
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/59e48dfee839785c2c9dfd736c5712d8_7463876318247425127_transformed.jpg
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://act.hoyoverse.com/ys/event/ys73preview7dlgjw/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261204preview&authkey_ver=1&utm_source=ingame&utm_medium=notice
+ text: Sự kiện web "Đêm Dài" mở hạn giờ.
+ text: Sự kiện web chỉ mang tính chất giải trí, không đại diện cho cốt truyện và thiết lập thực tế trong game, không l
+
+## gi ann 22065 | Tính Năng "Điểm Danh Hằng Ngày" Của Cộng Đồng HoYoLAB | Tính năng Điểm Danh Hằng Ngày
+ banner: https://sdk.hoyoverse.com/upload/ann/2022/12/06/dc98a6b07b35231e45a4381b6029cdde_4217228578308376725.png
+
+## gi ann 21168 | Sự Kiện "Ảo Cảnh Hiểm Ác": Khiêu Chiến Địa Mạch Nhiễu Loạn | Ảo Cảnh Hiểm Ác
+ banner: https://sdk.hoyoverse.com/upload/ann/2025/10/23/6f9df0129c86401d4d357fd2cc162ef0_3064364988507720403_transformed.jpg
+ img: https://sdk.hoyoverse.com/upload/ann/2025/06/05/2b8eaa5bc75b36d842c22a91c3bb4fb4_2475835335613495492.png
+
+## gi ann 21969 | Sự Kiện Toàn Cõi Trấn Thủ: Phản Kháng Bất Công: Tham Gia Tùy Chọn Mời Nhân Vật 4 Sao | Toàn Cõi Trấn Thủ: Phản Kháng Bất Công
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/22/2a73cbe488cea762745e03518e460485_4834226230452954059_transformed.png
+ img: https://sdk.hoyoverse.com/upload/ann/2026/09/24/405a55b86e5074691d97521dc6c0d5e5_6814700333827861367_transformed.png
+
+## gi ann 21970 | Thời Khắc Hủy Diệt: Hoàn thành Nhiệm Vụ Ma Thần trong thời gian quy định để nhận thêm Nguyên Thạch, nguyên liệu đột phá nhân vật và các phần thưởng khác | Thời Khắc Hủy Diệt
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/22/65e6c2b65c49a1fb572cddd65dbeb0bf_4663275608439741891_transformed.png
+
+## gi ann 21971 | Nơi Tinh Thạch Mọc Lên Như Rừng: Hoàn thành nhiệm vụ thám hiểm trong thời gian quy định để nhận thêm phần thưởng Nguyên Thạch ×400 | Nơi Tinh Thạch Mọc Lên Như Rừng
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/22/008c8ca4b90e6f8baa25f7fc94ef8bc3_526505639887133842_transformed.png
+
+## gi ann 21972 | Encounter: Interlude of the Long Journey: Cập Nhật Thiên Âm Nhã Tập | Encounter: Interlude of the Long Journey
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/22/f0a8559e51153ec7d343a37680a183b9_3529152938981906212_transformed.png
+
+## gi ann 22008 | Cẩn Thận Web Lừa Đảo, Bảo Vệ An Toàn Tài Khoản | Cẩn Thận Web Lừa Đảo, Bảo Vệ An Toàn Tài Khoản
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/29/a05b77dc19895db836ffa20ada9cc006_4235804805962751199_transformed.png
+ text: Không nhấn vào các đường link không rõ nguồn gốc, không nhập tài khoản, mật khẩu hoặc mã xác nhận trên các trang k
+ text:  chiêu trò như "phần thưởng miễn phí", "rút thưởng hoàn lợi nhuận", "tài khoản bất thường" để dụ dỗ truy cập, hãy luôn cảnh giác.
+
+## gi ann 21974 | Giới Thiệu Sự Kiện "Nhật Ký Hành Trình Linh Thánh" | Nhật Ký Hành Trình Linh Thánh
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/22/880508051a01361813562aeb56d16298_8650097175919101069_transformed.png
+
+## gi ann 21999 | Sự Kiện "Cuộc Thi Sáng Tạo Thiên Tinh - Mùa Kỷ Niệm" Chính Thức Bắt Đầu! | Sự Kiện "Cuộc Thi Sáng Tạo Thiên Tinh - Mùa Kỷ Niệm" Chính Thức Bắt Đầu!
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/04/722efda8ef88fd79bed369a3392a9650_8208020092352087351_transformed.png
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://act.hoyoverse.com/ys/event/e20261104creator-qpl4xt/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261104contribution&authkey_ver=1
+
+## gi ann 20834 | Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Kịch Chiến Vô Hạn | Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện
+ banner: https://sdk.hoyoverse.com/upload/ann/2024/11/05/519e9120b113a63c8312d5d9bc1420a8_7595432013148326660.jpg
+ img: https://sdk.hoyoverse.com/upload/ann/2024/10/17/77bc8ce33030bc36a950e3ef25faf437_4187973441338794750.png
+
+## gi ann 21848 | Khảo Sát Game | Điền Phiếu Khảo Sát Nhận Ngay Phần Quà Nguyên Thạch
+ banner: https://sdk.hoyoverse.com/upload/announcement/2022/08/17/b14f251657d67575242408d62eb4c699_7763363239702216940.jpg
+ link: javascript:miHoYoGameJSSDK.openInWebview(
+ link: https://webstatic.hoyoverse.com/common/event/survey-user-v2/index.html?auth_appid=survey_CNn_k-BFsx-seXZlJUP2c9jilDCgAXAuxCjVT72gll6OFBK&game_biz=hk4e_global&surveyId=39582&format=1&sign_type=2&authkey_ver=1
+ text: Nhấp vào đây để điền Phiếu Khảo Sát đặc biệt
+ text: Nhà Lữ Hành còn có thể mở Giao diện Paimon - Thư - "Khảo Sát Game" - nhấn vào liên kết Phiếu Khảo Sát hoặc mở Giao diện Paimon - Lối vào Phiếu Khảo Sát - Chọn "Khảo Sát Game" để
+
+## gi ann 21968 | Sự Kiện "Tuần Tra Vùng Tuyết, Rèn Giũa Bản Lĩnh": Tân Thủ Tùy Chọn Mời Nhân Vật 5 Sao Trong Cầu Nguyện Thường "Du Hành Thế Gian" | Tuần Tra Vùng Tuyết, Rèn Giũa Bản Lĩnh
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/10/22/d9774c6a8dc355d3d6c7d27fdbc1112e_4536719195771264657_transformed.png
+
+## gi ann 21892 | Rèn Luyện Tiến Bước: Phần Thưởng Chăm Chỉ | Rèn Luyện Tiến Bước
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/08/21/be6c48ad0c3f3151bdaab9a2323daecf_7613300173022304985_transformed.png
+ img: https://sdk.hoyoverse.com/upload/ann/2026/03/04/9e61fb52eb6c278d1c0c354a4cc12047_4995103702422196073_transformed.png
+
+## gi ann 21812 | Sự Kiện "Cuộc Đi Săn Bắt Đầu": Tiến Hành Nhiệm Vụ Ma Thần "Đất Nước Của Tuyết Không Được Thần Thương Yêu", Mời "Chiến Khuyển Thần Tốc - Alyosha (Lôi)" | Cuộc Đi Săn Bắt Đầu!
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/08/04/560e4feee171e52274fe6caa8fd000ef_7374164320752122450_transformed.jpg
+ img: https://sdk.hoyoverse.com/upload/ann/2026/07/09/56bd90b919874797d7afa896b62834b5_4984527752073858135_transformed.png
+ text: Thương Yêu" chỉ có thể mời Chiến Khuyển Thần Tốc Alyosha (Lôi) một lần, sau khi hoàn thành lời mời, trang sự kiện sẽ đóng lại.
+ text: ※ Khi chưa hoàn thành mời, trang sự kiện sẽ tiếp tục mở trong phiên bản 7.x; sau khi phiên bản 7.x kết thúc, trang sự kiện sẽ đóng lại, nhưn
+
+## gi ann 1249 | Ra Mắt Cổng Nạp Trên Web Chính Thức Của Genshin Impact | Cổng Nạp Trên Web
+ banner: https://sdk.hoyoverse.com/upload/ann/2022/12/06/361ef35f8ce885150d3a022ef747887c_8977150091324025443.jpg
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://genshin.hoyoverse.com/vi
+ text: Mở trang chủ và nhấp vào nút "Nạp" ở đầu trang để vào trang nạp.
+ text: Trước khi nạp, Nhà Lữ Hành vui lòng xác nhận đúng UID cần nạp (UID có thể vào game, nhấn vào avatar Paimon và xem trong giao diện Paimon). Số tiền nạp được sẽ được chuyển trực tiếp vào tài kho
+
+## gi ann 1250 | Nhóm Cộng Đồng Genshin Impact | Nhóm Cộng Đồng Genshin Impact
+ banner: https://sdk.hoyoverse.com/upload/announcement/2020/09/22/0fd84baa107e0b10a7e227203d39b6f3_1885652927056705955.jpg
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://www.hoyolab.com/download.html?gid=2&utm_id=2&utm_medium=notice&utm_source=ingame
+ link: https://discord.gg/genshinimpact
+ link: https://www.facebook.com/Genshinimpact/
+ link: https://twitter.com/GenshinImpact
+ link: http://www.youtube.com/c/GenshinImpact
+ link: https://www.twitch.tv/genshinimpactofficial
+
+## gi ann 21455 | Quy Tắc Chơi Thiên Tinh Kỳ Vực | Quy Tắc Chơi Thiên Tinh Kỳ Vực
+ banner: https://sdk.hoyoverse.com/upload/ann/2025/11/12/c6217ae240f5294a049085836d72c464_564864279030762956_transformed.jpg
+ text: o gồm nạp tiền bên thứ ba, quảng cáo nhận tiền tệ ảo miễn phí v.v. Nếu có bất kỳ thông tin nào chứa đường dẫn bên ngoài và yêu cầu bạn cung cấp thông tin tài khoản, thông tin ngân hàng, bao gồm nhưng không giớ
+
+## gi ann 1251 | Tuyên Bố Về Việc Vận Hành Công Bằng Genshin Impact | Tuyên Bố Về Việc Vận Hành Công Bằng 
+ banner: https://sdk.hoyoverse.com/upload/announcement/2020/09/17/93a79a9d83741e368cf351f5e40e8333_8218924031295898619.jpg
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://genshin.hoyoverse.com/vi/company/terms
+
+## zzz ann 1373 | <p style="white-space: pre-wrap;">Thông báo cập nhật phiên bản 3.4 "Ngày Dài Khép Lại"</p> | Giới Thiệu Cập Nhật Phiên Bản 3.4
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/12/01/e8cd0410e4164826e3cbceb4c5b29ed1_1383318728070008438_transformed.jpg
+ text: Mở giao diện chính của hệ thống Xbox > Trò chơi và ứng dụng của tôi > Quản Lý > Cập nhật, nhấn vào Zenless Zone Zero và xác nhận cập nhật.
+ text: • Ưu hóa biểu tượng chi tiết Điện Lượng trong Sổ Tay, nhấn vào để chọn nhanh Điện Lượng cần hồi phục.
+
+## zzz ann 1379 | <p style="white-space: pre-wrap;">Thông Báo Vấn Đề Đã Biết & Ưu Hóa Game</p> | Thông Báo Vấn Đề Đã Biết & Ưu Hóa Game
+ banner: https://sdk.hoyoverse.com/upload/ann/2025/12/30/163a0b38ea85e418294476d4a61b3b0b_1612049910041571760_transformed.png
+ text: ất định, giao diện Hướng Dẫn Tân Thủ trong sự kiện Diễn Xuất Mở Màn: Kỵ Sĩ Giáng Lâm bị bất thường, nhấn vào không phản hồi.
+
+## zzz ann 1363 | <p style="white-space: pre-wrap;">Giới Thiệu Sự Kiện "Tiệc Trà Trải Lòng!"</p> | Giới Thiệu Sự Kiện "Tiệc Trà Trải Lòng!"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/18/a77385ab6f66ec66a780302b323d99af_946903315732907004_transformed.png
+
+## zzz ann 1383 | <p style="white-space: pre-wrap;">Chi Tiết Lỗi & Phương Án Xử Lý Vấn Đề Liên Quan Đến Việc Mua Trang Phục "Dạo Bước Đêm Quang" Của Sunbringer</p> | Chi Tiết Lỗi & Phương Án Xử Lý Vấn Đề Liên Quan Đến Trang Phục Sunbringer
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/12/02/52fbe1352e5385899795f3a3dc512725_6054940226543379824_transformed.png
+
+## zzz ann 1385 | <p style="white-space: pre-wrap;">Chi tiết chỉnh sửa tên một số Ràng Buộc trong "Diễn Xuất Mở Màn: Kỵ Sĩ Giáng Lâm"</p> | Chi tiết chỉnh sửa tên một số Ràng Buộc trong "Diễn Xuất Mở Màn: Kỵ Sĩ Giáng Lâm"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/12/02/52fbe1352e5385899795f3a3dc512725_7971410581724982879_transformed.png
+
+## zzz ann 1361 | <p style="white-space: pre-wrap;">Giới Thiệu Sự Kiện "Vị Khách Đặc Biệt"</p> | Giới Thiệu Sự Kiện "Vị Khách Đặc Biệt"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/2c8ba2ac6c053836393022106537557d_5276184700414915120_transformed.png
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/30/1c6ee7b48afefb2363e80aa781240a61_8449697326318132627_transformed.png
+
+## zzz ann 1367 | <p style="white-space: pre-wrap;">Giới Thiệu Sự Kiện "Trở Về Ridu: Giấc Mộng Tái Sinh"</p> | Giới Thiệu Sự Kiện "Trở Về Ridu, Giấc Mộng Tái Sinh"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/12/01/25092815ec3a2a07b9fdbda7b06f79ff_6660437764849091514_transformed.png
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/18/42c1cc157d6d095f6109ab83f8c882af_2103715444604522357_transformed.png
+
+## zzz ann 1366 | <p style="white-space: pre-wrap;">Giới Thiệu Sự Kiện "Diễn Tập Tiềm Năng - Kinh Lôi Phi Vũ"</p> | Giới Thiệu Sự Kiện "Diễn Tập Tiềm Năng - Kinh Lôi Phi Vũ"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/5155a1cf309e881de51f3f7880709315_2319701752469971399_transformed.png
+
+## zzz ann 1357 | <p style="white-space: pre-wrap;">Giới Thiệu Ra Mắt "Đồng Đội Xuất Chúng"</p> | Giới Thiệu Ra Mắt "Đồng Đội Xuất Chúng"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/03bb11a86766f7bcce4c111ae1159d11_7052591164333800011_transformed.png
+ text: ※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào nút Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.
+
+## zzz ann 1358 | <p style="white-space: pre-wrap;">Giới Thiệu Ridu Chiêu Mộ Phiên Bản 3.4</p> | Giới Thiệu Ridu Chiêu Mộ Phiên Bản 3.4
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/940ee2bdf57fbafdf0ae006d19af939d_8987235431731354277_transformed.png
+
+## zzz ann 1360 | <p style="white-space: pre-wrap;">Giới Thiệu Sự Kiện "Quà Tặng Mới Mẻ"</p> | Giới Thiệu Sự Kiện "Quà Tặng Mới Mẻ"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/1d738e1059aa20f8cd3073af79d445af_2666924516189922233_transformed.png
+
+## zzz ann 1359 | <p style="white-space: pre-wrap;">Giới Thiệu Cập Nhật "Cửa Hàng" Phiên Bản 3.4</p> | Giới Thiệu Cập Nhật "Cửa Hàng" Phiên Bản 3.4
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/05d86ce0cbb77e316fe0dc77c4f24b8b_169995612189867371_transformed.jpg
+
+## zzz ann 1245 | <p style="white-space: pre-wrap;">FAQ Về Tính Năng Nâng Cấp Trải Nghiệm Thị Giác Trên PC Của Zenless Zone Zero (Cập nhật ngày 29/7)</p> | FAQ Về Tính Năng Nâng Cấp Trải Nghiệm Thị Giác Trên PC
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/07/15/5323c8207726d78c6cd4ac897cd2a11a_8811957982067557580_transformed.png
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://www.nvidia.cn/drivers/details/263203/
+ link: https://www.amd.com/en/support/download/drivers.html
+
+## zzz ann 298 | <p style="white-space: pre-wrap;">Zenless Zone Zero - Tổng Quan Cộng Đồng Chính Thức</p> | Tổng Quan Cộng Đồng Chính Thức
+ banner: https://sdk.hoyoverse.com/upload/ann/2025/04/22/43a0e6a35223eca64ecb811de713fdeb_7517917318108400831.png
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://www.youtube.com/@ZZZ_Official?
+ link: https://www.facebook.com/ZZZ.Official.VI?
+ link: https://www.instagram.com/zzz.official.en/?
+ link: https://www.tiktok.com/@zenlesszonezero?
+ link: https://discord.gg/zenlesszonezero?
+ link: https://www.reddit.com/r/ZZZ_Official/?
+ link: https://t.me/zzz_official?
+ link: https://www.twitch.tv/zenlesszonezero?
+ link: https://www.hoyolab.com/accountCenter/postList?id=219270333
+ link: https://zenless.hoyoverse.com/?
+
+## zzz ann 241 | <p style="white-space: pre-wrap;">Tuyên Bố Vận Hành Công Bằng</p> | Tuyên Bố Vận Hành Công Bằng
+ banner: https://sdk.hoyoverse.com/upload/ann/2025/04/22/af572808f6001b57b591c50ea058ee46_828602763795184554.png
+ link: javascript:miHoYoGameJSSDK.openInBrowser(
+ link: https://zenless.hoyoverse.com/vi-vn/company/terms?
+
+## zzz ann 277 |  | 
+ banner: 
+
+## zzz ann 266 | <p style="white-space: pre-wrap;">Kênh Giới Hạn Phiên Bản 3.4</p> | Kênh Giới Hạn Phiên Bản 3.4
+ banner: 
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/30/79a2911d1939efe1e6ad03597e12cd8d_1208227316502164324.jpg
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/30/607e8c3b0d49ba5e9e7bae1661bd3fc8_6911245449064073075_transformed.png
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/30/6246c797c2bf72865da4c500e997e82d_5326211137545060025_transformed.png
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/30/e220fc05b66a65e7c0aec5c2e4a9f965_6034891393415706039_transformed.png
+ text: ※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.
+
+## zzz ann 269 | <p style="white-space: pre-wrap;">Cốt Truyện Mới: Chính Tuyến Mùa 3 Chương 5 "Ngày Dài Khép Lại"</p> | Cốt Truyện Mới "Ngày Dài Khép Lại"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/b6bca1db6668b522aff649ab3a782a58_1250808591092487377.jpg
+
+## zzz ann 267 | <p style="white-space: pre-wrap;">Giới Thiệu Sự Kiện "Lạc Lối Trong Mộng Kịch"</p> | Giới Thiệu Sự Kiện "Lạc Lối Trong Mộng Kịch"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/6b06a2aabff0fa6d96252529d045316c_6732370761037310500.jpg
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/18/9766899f8c929f16c93060fceccc7523_4453385165980371114_transformed.png
+
+## zzz ann 275 | <p style="white-space: pre-wrap;">Giới Thiệu Sự Kiện "Quà Đáp Lễ Điện Ảnh"</p> | Giới Thiệu Sự Kiện "Quà Đáp Lễ Điện Ảnh"
+ banner: https://sdk.hoyoverse.com/upload/ann/2026/11/30/3ff65e48fbe0fa8484d85819068ef273_7586455986688541400_transformed.png
+ img: https://sdk.hoyoverse.com/upload/ann/2026/11/18/a7b683853620cb725ee0de11c430f56e_1601705434448010524_transformed.png
+ text: ※ Sau khi tiến độ sự kiện đạt mốc chỉ định, Người Kết Nối cần nhấn vào nhận thưởng tại giao diện sự kiện.
+
+## kuro 5830 | [Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ] | cover 
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/eo5beajldj5ct7edf2-1795662787982.jpg | before: hallenges to obtain rewards.  ※For more details, please refer to the in-game Convene page. | after: [Azure Oath] Featured Weapon Convene  During the event, 5-Star Weapon: Azure Oath, 4-Star 
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/sz4fsjwa1l44v2u92l-1795662878916.jpg | before: r means once the event ends.  ※For more details, please refer to the in-game Convene page. | after: [Blessings From Dewy Winds] Featured Resonator Convene  During the event, 5-Star Resonator
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/4ox5nkxuwxde3fg0m1-1795662980719.jpg | before: hallenges to obtain rewards.  ※For more details, please refer to the in-game Convene page. | after: [Firstlight's Herald] Featured Weapon Convene  During the event, 5-Star Weapon: Firstlight
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/0zi7ilqm7fooj7vnkr-1795663040055.jpg | before: r means once the event ends.  ※For more details, please refer to the in-game Convene page. | after: [Thousand Futures Mirrored in Snow] Featured Resonator Conven  During the event, 5-Star Re
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/0izz5dz8pdy6temu4z-1795663121527.jpg | before: hallenges to obtain rewards.  ※For more details, please refer to the in-game Convene page. | after: [Frostburn] Featured Weapon Convene  During the event, 5-Star Weapon: Frostburn, 4-Star We
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/a5i69996210ktnnqlx-1795663179259.jpg | before: r means once the event ends.  ※For more details, please refer to the in-game Convene page. | after: 
+
+## kuro 5754 | [Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅰ] | cover 
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1794153600000/0tcfl26uutu87ic3ii-1794217188451.jpg | before: hallenges to obtain rewards.  ※For more details, please refer to the in-game Convene page. | after: [Solsworn Ciphers] Featured Weapon Convene  During the event, 5-Star Weapon: Solsworn Ciph
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1794153600000/arvn4r6mm2sdhe1u84-1794217258374.jpg | before: r means once the event ends.  ※For more details, please refer to the in-game Convene page. | after: [Wanderer Knows No Far and Near] Featured Resonator Convene  During the event, 5-Star Reso
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1794153600000/0cfk08eu5stdq840z7-1794217313864.jpg | before: hallenges to obtain rewards.  ※For more details, please refer to the in-game Convene page. | after: [Emerald Sentence] Featured Weapon Convene  During the event, 5-Star Weapon: Emerald Sente
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1794153600000/tfpnhpsdre748nmzz8-1794217370680.jpg | before: r means once the event ends.  ※For more details, please refer to the in-game Convene page. | after: 
+
+## kuro 5668 | [Version 3.7 Featured Resonator/Weapon Convene: Phase Ⅱ] | cover 
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1792425600000/xhali8ty5l43rrwp79-1792491287655.jpg | before: hallenges to obtain rewards.  ※For more details, please refer to the in-game Convene page. | after: [Freeze Frame] Featured Weapon Convene  During the event, 5-Star Weapon: Freeze Frame, 4-S
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1792425600000/mkwgesoxygmvpr5kwu-1792490848114.jpg | before: r means once the event ends.  ※For more details, please refer to the in-game Convene page. | after: [Undefined Spectrum] Featured Resonator Convene  During the event, 5-Star Resonator: Lynae
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1792425600000/avcdasdjqql65vo90n-1792490903974.jpg | before: hallenges to obtain rewards.  ※For more details, please refer to the in-game Convene page. | after: [Spectrum Blaster] Featured Weapon Convene  During the event, 5-Star Weapon: Spectrum Blas
+ img: https://hw-media-cdn-mingchao.kurogame.com/object/1792425600000/swu3k9nrl8j55cd92n-1792490946923.jpg | before: r means once the event ends.  ※For more details, please refer to the in-game Convene page. | after: 
+kuro list 5830 2026-11-26 11:25:33 | [Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]
+kuro list 5828 2026-11-25 17:46:24 | Resonator Review | Futures' Tithe — Hiyuki
+kuro list 5813 2026-11-24 16:57:53 | Upcoming Events in Wuthering Waves Version 3.8
+kuro list 5811 2026-11-24 16:44:08 | Resonator Review | Host of Harmony — Suisui
+kuro list 5810 2026-11-24 16:31:26 | Resonator Review | Voices of Azure Plume — Yangyang: Xuanling
+kuro list 5799 2026-11-23 10:50:58 | Version 3.8 Story Cinematics Wallpaper
+kuro list 5788 2026-11-12 11:33:54 | Wuthering Waves Fan Creation Event "Lilies in a Dying Dream" is now live!
+kuro list 5786 2026-11-12 09:21:02 | V3.8 Wuthering Waves Battle Rush
+kuro list 5783 2026-11-11 18:04:37 | Patch Notes for Version 3.8: Lilies in a Dying Dream
+kuro list 5769 2026-11-10 20:59:16 | Wuthering Waves Fan Creation Event Winners Reveal
+kuro list 5757 2026-11-10 11:16:20 | Resonator Review | Bambooscape — Qiuyuan
+kuro list 5754 2026-11-09 17:49:24 | [Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅰ]
+kuro list 5741 2026-11-09 12:04:50 | Event Preview | [Second Coming of Solaris: Unwritten Dreams] Leisure Event Coming Soon!
+kuro list 5737 2026-11-09 10:42:22 | Resonator Review | True Name Manifestation  — Sigrika
+kuro list 5736 2026-11-09 08:55:58 | Wuthering Waves Update Content | Version 3.8 "Lilies in a Dying Dream" Planned for Release on November 12th (UTC+8)
+kuro list 5725 2026-11-07 10:06:05 | Profile Reveal | Dream Weaving — Lily
+kuro list 5710 2026-11-06 15:17:24 | Post-Lament Anthropocene: Stars Intertwined | Lily
+kuro list 5705 2026-11-06 14:47:51 | Wuthering Waves Version 3.8 Update Maintenance Notice
+kuro list 5698 2026-11-05 19:42:30 | Hiyuki's Deluxe Outfit "Lune Noire" will be permanently available
+kuro list 5689 2026-11-04 16:59:04 | Wuthering Waves Version Preview | Version 3.8 "Lilies in a Dying Dream" Scheduled for Release on November 12th (UTC+8)
+kuro list 5668 2026-10-20 18:18:40 | [Version 3.7 Featured Resonator/Weapon Convene: Phase Ⅱ]
+kuro list 5653 2026-10-20 09:40:28 | Upcoming Events in Wuthering Waves Version 3.7
+kuro list 5644 2026-10-16 16:19:24 | Profile Reveal | Power of Ten — Suoming
+kuro list 5626 2026-10-14 17:06:43 | Resonator Review | Memory Palace — Lucilla
+kuro list 5625 2026-10-13 19:10:35 | Post-Lament Anthropocene: Stars Intertwined | Suoming
+kuro list 5616 2026-10-12 20:08:28 | Resonator Review | Radiant Spectrum — Lynae
+kuro list 5615 2026-10-12 19:58:21 | Version 3.7 Story Cinematics Wallpaper
+kuro list 5608 2026-10-12 17:36:36 | Post-Lament Anthropocene: Comprehensive Mirror for Historians — Records of the Huanglong Sentinels
+kuro list 5607 2026-10-12 17:30:28 | Post-Lament Anthropocene: Enemies — Suhsin the Inevitable
+kuro list 5603 2026-10-05 22:00:30 | Tidal Photography: Land of Xuanfang Photo Challenge | Winners Reveal
+kuro list 5575 2026-09-30 12:43:43 | Wuthering Waves Fan Creation Event Winners Reveal
+kuro list 5574 2026-09-30 11:55:03 | V3.7 Wuthering Waves Battle Rush
+kuro list 5573 2026-09-30 11:51:44 | Wuthering Waves Fan Creation Event "Prism's Illusion, Heart's Illumination" is now live!
+kuro list 5571 2026-09-29 19:18:45 | Patch Notes for Wuthering Waves Version 3.7: Prism's Illusion, Heart's Illumination
+kuro list 5557 2026-09-29 14:41:51 | Resonator Review | Stasis, Cycle, Renewal — Iuno
+kuro list 5555 2026-09-29 14:17:05 | Event Preview | [Cubie Wars] Leisure Event Coming Soon!
+kuro list 5546 2026-09-28 20:51:59 | [Version 3.7 Featured Resonator/Weapon Convene: Phase Ⅰ]
+kuro list 5532 2026-09-28 16:04:28 | New Region Preview II | Simulacrum Nexus of Mengzhou, Coming Soon!
+kuro list 5529 2026-09-28 14:54:24 | Wuthering Waves Update Content | Version 3.7 "Prism's Illusion, Heart's Illumination" Planned for Release on September 30th (UTC+8)
+kuro list 5521 2026-09-26 13:08:39 | New Region Preview I | Simulacrum Nexus of Mengzhou, Coming Soon!
+gi en-us t1 2026-11-04 | V7.2 Known Issues & Update | https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/4f1a3f167c3d0da42fbef4ec84f17a54_6696428006059291001.webp
+gi en-us t1 2026-11-03 | "Hour of Ruin" Version 7.2 Update Details | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/4fb6643771f39afd98e992be24db7c2a_1890517915922016676.jpeg
+gi en-us t1 2026-11-02 | Version 7.2 Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/8320fa8820ace261f98ca8e2caa97cfc_8201903188242373386.jpeg
+gi en-us t1 2026-10-30 | Beware of Phishing Websites: Keep Your Account Secure | https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_1989870331311821863.png
+gi en-us t1 2026-09-30 | PlayStation®Store Payment System Maintenance Notice for the United Arab Emirates and Saudi Arabia | https://upload-os-bbs.hoyolab.com/upload/2026/09/30/05c288b456815fbaf6aeb54f362f4f9f_3170646147861150357.png
+gi en-us t1 2026-09-23 | V7.1 Known Issues & Update | https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0/270ba92afc6021d49ae27083b89a96b2_5163406159021114653.webp
+gi en-us t1 2026-09-22 | "A Rekviem for the Underworld" Version 7.1 Update Details | https://upload-os-bbs.hoyolab.com/upload/2026/09/22/0/769afb257533e1e3fc075b3262ba0623_8479938435863502783.jpeg
+gi en-us t1 2026-09-21 | Version 7.1 Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2026/09/20/0/8320fa8820ace261f98ca8e2caa97cfc_6500038487422716794.jpeg
+gi en-us t1 2026-09-15 | Genshin Impact - Initial Top-Up Bonus Reset | https://upload-os-bbs.hoyolab.com/upload/2026/09/14/d062e1eb109c1fbf3e19a66ad5794fe0_3269469838199715988.jpg
+gi en-us t1 2026-08-12 | V7.0 Known Issues & Update | https://upload-os-bbs.hoyolab.com/upload/2026/08/12/0/af087418fed411325874b07f887858fd_5332707375240846216.webp
+gi en-us t1 2026-08-11 | "Everwinter Without Mercy" Version 7.0 Update Details | https://upload-os-bbs.hoyolab.com/upload/2026/08/11/0/bce0963941ee2f288f37d8153053d04c_6055301608089306545.jpeg
+gi en-us t1 2026-08-10 | Version 7.0 Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2026/08/07/0/8320fa8820ace261f98ca8e2caa97cfc_4470021523084429869.jpeg
+gi en-us t1 2026-07-09 | Genshin Impact Version 7.0 Device Performance Requirements Preview | https://upload-os-bbs.hoyolab.com/upload/2026/07/08/05c288b456815fbaf6aeb54f362f4f9f_8460316244770188753.png
+gi en-us t1 2026-07-01 | Version Luna VIII Version Details - What's New | https://upload-os-bbs.hoyolab.com/upload/2026/07/01/0/40cf78190a96739c6681b03af75a87ca_7547655472955533537.webp
+gi en-us t1 2026-06-30 | "Song of the Welkin Moon: Scherzo — Sunny Summer Fontinalia": Version "Luna VIII" Update Details | https://upload-os-bbs.hoyolab.com/upload/2026/06/30/0/866ce1d69aab014876b243c4b77e6f3f_8403460820030530600.jpeg
+gi en-us t1 2026-06-29 | Version "Luna VIII" Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2026/06/26/0/8320fa8820ace261f98ca8e2caa97cfc_8489163827264510576.jpeg
+gi en-us t1 2026-06-16 | X Login Failure Issue Summary | https://upload-os-bbs.hoyolab.com/upload/2026/06/16/fe7e72baa8e4ac5e237f027a819b212e_5099851276924958286.jpg
+gi en-us t1 2026-05-20 | Version Luna VII Version Details - What's New | https://upload-os-bbs.hoyolab.com/upload/2026/05/20/0/6a2215efb79a716e300602e75352a3a3_7411837952042465067.webp
+gi en-us t1 2026-05-19 | "Song of the Welkin Moon: Andante — Truth Amongst the Pages of Purana" Version "Luna VII" Update Details | https://upload-os-bbs.hoyolab.com/upload/2026/05/19/0/30c177af04938429d7ead2d3217f7583_7369309154582648193.jpeg
+gi en-us t1 2026-05-18 | Version "Luna VII" Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2026/05/15/c941908b14dcaf160083796a10645f89_841993950478659775.jpg
+gi en-us t1 2026-04-08 | Version Luna VI Version Details - What's New | https://upload-os-bbs.hoyolab.com/upload/2026/04/08/e6b96f61fdfc2b9ac61f4ea133d0ad70_2978865432428512378.png
+gi en-us t1 2026-04-07 | "Song of the Welkin Moon: Rondo — Augured Homecoming" Version Luna VI Update Details | https://upload-os-bbs.hoyolab.com/upload/2026/04/07/0/8ca12cff04a590f49f354ce65d02d519_2530948873871418084.jpeg
+gi en-us t1 2026-04-06 | Version "Luna VI" Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2026/04/03/0/8320fa8820ace261f98ca8e2caa97cfc_1085230267773891075.jpeg
+gi en-us t1 2026-04-03 | Login Failure Issue Summary | https://upload-os-bbs.hoyolab.com/upload/2026/04/03/fe7e72baa8e4ac5e237f027a819b212e_6923791284695862242.jpg
+gi en-us t1 2026-02-27 | Version Luna V Version Details - What's New(03/19) | https://upload-os-bbs.hoyolab.com/upload/2026/02/27/0/7c2ef5ead15063401268379e66906853_3032008072853763596.webp
+gi en-us t1 2026-02-24 | "Song of the Welkin Moon: Variation — Homeward, He Who Caught the Wind": Version "Luna V" Update Details | https://upload-os-bbs.hoyolab.com/upload/2026/02/23/0/580a9aaddeee8620560aa266cf3f468a_399633354727759619.png
+gi en-us t1 2026-02-23 | Version "Luna V" Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2026/02/13/0/8320fa8820ace261f98ca8e2caa97cfc_7313785226201695736.jpeg
+gi en-us t1 2026-01-14 | Version Luna IV Version Details - What's New (02/11) | https://upload-os-bbs.hoyolab.com/upload/2026/01/14/0/683dd8a8eb7bf8fcbcfaac5992a60e83_879439395414359801.webp
+gi en-us t1 2026-01-13 | Song of the Welkin Moon: Postlude — "A Traveler on a Winter's Night": Version "Luna IV" Update Details | https://upload-os-bbs.hoyolab.com/upload/2026/01/13/0/24afa77a56ffe3770f95953845a948c3_1899116699591843527.jpeg
+gi en-us t1 2026-01-12 | Version "Luna IV" Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2026/01/09/0/8320fa8820ace261f98ca8e2caa97cfc_804693130217264750.jpeg
+gi en-us t1 2025-12-03 | Version Luna III Version Details - What's New(12/25) | https://upload-os-bbs.hoyolab.com/upload/2025/12/03/0/a9d84411cb1abd85f2d6bfa342a27683_1633329021611134835.webp
+gi en-us t1 2025-12-02 | "Song of the Welkin Moon: Interlude - A Nocturne of the Far North": Version "Luna III" Update Details | https://upload-os-bbs.hoyolab.com/upload/2025/12/02/0/70e8be33abc2bb07fd5dfdb4013ff973_9021522513821863758.png
+gi en-us t1 2025-12-01 | Version "Luna III" Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2025/11/28/0/8320fa8820ace261f98ca8e2caa97cfc_2119615953441886393.jpeg
+gi en-us t1 2025-11-07 | Notice Regarding Recent Actions Taken Against Third-Party Tool Violations | https://upload-os-bbs.hoyolab.com/upload/2025/11/07/5f018fa19e3126856550af1c6a72bbde_900881775534525854.jpg
+gi en-us t1 2025-10-22 | Fixes to In-Game Top-Up Issues | https://upload-os-bbs.hoyolab.com/upload/2025/10/22/05c288b456815fbaf6aeb54f362f4f9f_5738125855567532201.png
+gi en-us t1 2025-10-22 | Version Luna I Version Details - What's New (11/26) | https://upload-os-bbs.hoyolab.com/upload/2025/10/22/0/478cdefb4220ae5e579d6408f71d7d2d_7126782734765227076.webp
+gi en-us t1 2025-10-21 | Song of the Welkin Moon: Reprise — "An Elegy for Faded Moonlight": Version "Luna II" Update Details | https://upload-os-bbs.hoyolab.com/upload/2025/10/21/94eab0e3bac2cc3f12712632b959eee5_4158780240636703488.jpg
+gi en-us t1 2025-10-20 | Issue Fix Details | https://upload-os-bbs.hoyolab.com/upload/2025/10/20/5f018fa19e3126856550af1c6a72bbde_2604268800290395151.jpg
+gi en-us t1 2025-10-20 | In-Game Issue Summary | https://upload-os-bbs.hoyolab.com/upload/2025/10/20/5f018fa19e3126856550af1c6a72bbde_6261690807728894871.jpg
+gi en-us t1 2025-10-20 | Version "Luna II" Update Maintenance Preview | https://upload-os-bbs.hoyolab.com/upload/2025/10/17/c941908b14dcaf160083796a10645f89_8909884332179412483.jpg
+gi en-us t2 2026-12-04 | Genshin Impact · Memories of Teyvat is now live! | https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/0b70af5e056c99dd84f723ef0af8e514_5262318608122846545.jpeg
+gi en-us t2 2026-12-04 | Version 7.3 Preview Discussion Room! Intertwined Fate ×500 Giveaway! | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0d389e7e282c50b00f8384fe97056d65_1989457275206915622.jpg
+gi en-us t2 2026-12-04 | Take part in the event and get a chance to win Intertwined Fate ×10! | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ed19e3bd96053210041aa5f73d2153c9_118778850821518427.jpg
+gi en-us t2 2026-12-04 | The new limited-time web event "Long Night" is now available | https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/2a2f15ff419228abfa129330ae08c9c0_3244744273801556660.jpeg
+gi en-us t2 2026-11-27 | The "Miliastra Wonderland: Moments to Treasure" web event is now live for a limited time! | https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/cd4bce0d30b56abf246c50307d26e2c3_2504396631793008013.png
+gi en-us t2 2026-11-24 | Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2 | https://upload-os-bbs.hoyolab.com/upload/2026/11/23/21fc46e614744d5e749e7f2011a683db_8752472757314805695.jpg
+gi en-us t2 2026-11-24 | Primogem Rewards: Participate in Zibai and Linnea's Topic Discussions and Earn Primogems | https://upload-os-bbs.hoyolab.com/upload/2026/11/23/f99ba4ca1803bd24fc1b5c10dfb61478_2999315348469910053.jpg
+gi en-us t2 2026-11-04 | The Version 7.2 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards! | https://upload-os-bbs.hoyolab.com/upload/2026/11/04/3fbc7ccd7f5db58cb1c7e0df19a54b02_2425684458718532051.jpg
+gi en-us t2 2026-11-04 | Version 7.2 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1 | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/1660340cbbf430d05369e10c858d7167_656015204583394882.jpg
+gi en-us t2 2026-11-04 | Primogem Rewards: Participate in Mitya and Furina's Topic Discussions and Earn Primogems | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/ffef629a6c7f5876ba840371c2f91c7a_4074571189731827463.jpg
+gi en-us t2 2026-10-23 | Version 7.2 Preview Discussion Room! Intertwined Fate ×500 Giveaway! | https://upload-os-bbs.hoyolab.com/upload/2026/10/23/0d389e7e282c50b00f8384fe97056d65_3490218861710545809.jpg
+gi en-us t2 2026-10-23 | Take part in the event and get a chance to win Intertwined Fate ×10! | https://upload-os-bbs.hoyolab.com/upload/2026/10/22/ed19e3bd96053210041aa5f73d2153c9_3147959789347748326.jpg
+gi en-us t2 2026-10-22 | Dear Traveler, more content is now available in the "Starlit Gala" Web Event! Take part to earn in-game rewards such as Geodes of Replication, "Miliastra Wonderland" items, and more! | https://upload-os-bbs.hoyolab.com/upload/2026/10/22/0/d47ad0324dc8ed26abedecf9f175f487_4405781992155324744.jpeg
+gi en-us t2 2026-10-13 | Version 7.1 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2 | https://upload-os-bbs.hoyolab.com/upload/2026/10/10/b94c862ac64f8fdc52995dca3785e0c4_7565450137320262844.jpg
+gi en-us t2 2026-10-13 | Primogem Rewards: Participate in Skirk and Escoffier's Topic Discussions and Earn Primogems | https://upload-os-bbs.hoyolab.com/upload/2026/10/10/cb02e3b87332dd3fe8fd66abc5ddc4b6_6684686069896817711.jpg
+gi en-us t2 2026-10-02 | Genshin Impact Miliastra Wonderland "Starlit Gala" Web Event Now Live for a Limited Time! | https://upload-os-bbs.hoyolab.com/upload/2026/09/30/0/a8af53fafc255295172eff4b8dd9cfc3_1491427254591636197.jpeg
+gi en-us t2 2026-09-28 | The "Anniversary Memories Album" web event is now live for a limited time. | https://upload-os-bbs.hoyolab.com/upload/2026/09/24/4a880707a0f74e8ff5d1e70a5ea58d29_7957990220660453419.jpg
+gi en-us t2 2026-09-28 | Genshin Impact 6th Anniversary Forum Commenting Event! Unlimited "Blessings of the Welkin Moon" up for Grabs! | https://upload-os-bbs.hoyolab.com/upload/2026/09/24/2caa557de1d6174910131c3ebe83defa_3166723057586902777.png
+gi en-us t2 2026-09-23 | The Version 7.1 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards! | https://upload-os-bbs.hoyolab.com/upload/2026/09/23/edda01f6756d7c4d5ff3430e17a804ba_8048126410789383537.jpg
+gi en-us t2 2026-09-23 | Primogem Rewards: Participate in Vesna and Vodyanitsa's Topic Discussions and Earn Primogems | https://upload-os-bbs.hoyolab.com/upload/2026/09/21/b36ab4ef08f3dda3e9b1702173e031a5_6881025996030733396.jpg
+gi en-us t2 2026-09-23 | The First Creator Contest Begins | https://upload-os-bbs.hoyolab.com/upload/2026/09/22/0/8f793b815f1c74f6c700b5bee9c7e70d_3486745550408847127.jpeg
+gi en-us t2 2026-09-23 | Version 7.1 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1 | https://upload-os-bbs.hoyolab.com/upload/2026/09/18/134140ebce8a1266daeefeda7602e71b_9013701726002482327.jpg
+gi en-us t2 2026-09-12 | Version 7.1 Preview Discussion Room! Intertwined Fate ×500 Giveaway! | https://upload-os-bbs.hoyolab.com/upload/2026/09/11/0d389e7e282c50b00f8384fe97056d65_1439630836620105269.jpg
+gi en-us t2 2026-09-12 | Take part in the event and get a chance to win Intertwined Fate ×10! | https://upload-os-bbs.hoyolab.com/upload/2026/09/08/ed19e3bd96053210041aa5f73d2153c9_6003335607578284185.jpg
+gi en-us t2 2026-09-01 | Version 7.0 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 2 | https://upload-os-bbs.hoyolab.com/upload/2026/08/27/f5c0c11d5836c53908099d22f9e998b4_3402419078557301354.jpg
+gi en-us t2 2026-09-01 | Primogem Rewards: Participate in Flins and Ineffa's Topic Discussions and Earn Primogems | https://upload-os-bbs.hoyolab.com/upload/2026/08/31/988af412418ee081e2d3bef781a6e70b_5008611438038798316.jpg
+gi en-us t2 2026-08-12 | The Version 7.0 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards! | https://upload-os-bbs.hoyolab.com/upload/2026/08/12/c32229c4ca91ab1ef32f050b889853bd_2993340220374327378.jpeg
+gi en-us t2 2026-08-12 | The new limited-time web event "Snezhnaya Travel Guide" is now available | https://upload-os-bbs.hoyolab.com/upload/2026/08/11/0/274d8303eb310f939bf05e8a4beafe54_8175682847617530619.jpeg
+gi en-us t2 2026-08-12 | Version 7.0 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1 | https://upload-os-bbs.hoyolab.com/upload/2026/08/10/fd06f12d6e5263ce63c2a2db6b5b8b13_9033966045511087078.jpg
+gi en-us t2 2026-08-12 | Primogem Rewards: Participate in Odette and Arlecchino's Topic Discussions and Earn Primogems | https://upload-os-bbs.hoyolab.com/upload/2026/08/11/11e5956d223b6cb4fe385a34982a42ab_4273596986401453998.jpg
+gi en-us t2 2026-07-31 | Version 7.0 Preview Discussion Room! Intertwined Fate ×500 Giveaway! | https://upload-os-bbs.hoyolab.com/upload/2026/07/31/0d389e7e282c50b00f8384fe97056d65_1170647984003965336.jpg
+gi en-us t2 2026-07-31 | Take part in the event and get a chance to win Intertwined Fate ×10! | https://upload-os-bbs.hoyolab.com/upload/2026/07/29/ed19e3bd96053210041aa5f73d2153c9_8567952796194600616.jpg
+gi en-us t2 2026-07-31 | The new limited-time web event "Snezhnaya Awaits" is now available. | https://upload-os-bbs.hoyolab.com/upload/2026/07/30/0/07d3966b6f081982f78250c0df4050b1_4729318823073395703.jpeg
+gi en-us t2 2026-07-21 | Version "Luna VIII" HoYoverse Top-Up Center Event: Share the Promotional Image to Win Primogems — Phase 2 | https://upload-os-bbs.hoyolab.com/upload/2026/07/17/5e958e862c6ea5c23c1f3f30eaec8b28_1319332662006685512.jpg
+gi en-us t2 2026-07-21 | Primogem Rewards: Participate in Columbina and Raiden Shogun's Topic Discussions and Earn Primogems | https://upload-os-bbs.hoyolab.com/upload/2026/07/21/d9c6092e9597562a4ec53ae102a83ced_4741605251105023279.jpg
+gi en-us t2 2026-07-15 | "Have a Smashing Summer With Miliastra Wonderland!" New Limited-Time Web Event Now Available! | https://upload-os-bbs.hoyolab.com/upload/2026/07/14/0/c1f95f942be4c7a23085e5f962abe746_7360957270610618055.jpeg
+gi en-us t2 2026-07-01 | The "Luna VIII" Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards! | https://upload-os-bbs.hoyolab.com/upload/2026/07/01/65aebb617e63253ac346cd0d48ba989a_5455547676357304645.jpg
+gi en-us t2 2026-07-01 | Version "Luna VIII" HoYoverse Top-Up Center Event: Share the Promotional Image to Win Primogems — Phase 1 | https://upload-os-bbs.hoyolab.com/upload/2026/06/30/bc450bf7cdc043cf463fb98fe0b1eb6f_2481075859068986789.jpg
+gi en-us t2 2026-07-01 | Primogem Rewards: Participate in Sandrone and Citlali's Topic Discussions and Earn Primogems | https://upload-os-bbs.hoyolab.com/upload/2026/06/29/ab60f06a000fbd50b73aa76cc02b6805_4059031905510937949.jpg
+gi en-us t2 2026-06-18 | Version Luna VIII Discussion Room! Intertwined Fate ×500 Giveaway! | https://upload-os-bbs.hoyolab.com/upload/2026/06/18/be548ef9e42d283887e2928d8d7d48e4_5257728767619865264.jpg
+gi en-us t3 2026-12-07 | Character Skill Showcase — "Winter Palace's Attendant Shadow" Danica | https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/44dc5d815c7b3412ffd3f8ab226b72f0_2794918758521668759.jpeg
+gi en-us t3 2026-12-07 | Version 7.3 - Event Ode Legendary Cosmetics | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/6c45109e1ae215117f73748ab7ff9161_9005644187802690693.jpg
+gi en-us t3 2026-12-07 | Genshin Impact's Official Amazon Store Launches a Variety of New Merch for December! | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/984ba640dab55490de2931110dce7a4a_3313461738001632046.jpg
+gi en-us t3 2026-12-06 | Character Skill Showcase — "Frostcrown Revival" Anastasya | https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/55713da1551e9d01042e56db19f81600_7942628010987015555.jpeg
+gi en-us t3 2026-12-05 | "Team Cryo Archon" Offline Event is coming soon! ❄️ | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/fa9bfe19f837f9eac8125b1500152100_7658235823939681328.png
+gi en-us t3 2026-12-05 | Her Chains, Her Love — Anecdotes of Anastasya | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg
+gi en-us t3 2026-12-05 | Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/1ae21341c05c1ffb06a579631d9b5263_8118542734535178866.jpg
+gi en-us t3 2026-12-04 | The "Miliastra Wonderland Creator Contest: Where Stars Meet" Event Is Coming Soon | https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a725d53003289fbf349ae22a3bf41904_8107160004632057445.jpg
+gi en-us t3 2026-12-04 | Version 7.3 Event Calendar | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/990d014ffc73d0ac2e206070ab37bfc3_5453680942087247774.jpg
+gi en-us t3 2026-12-04 | "Winter Funfair Frolic" Is Coming Soon! | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0d93ffc5ba2b196905ede05ca3190b4a_2928286292361282655.jpg
+gi en-us t3 2026-12-04 | Version 7.3 "The World She Loves" Events Overview | Genshin Impact | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f39f07555ccf9e62508c14d8618a1012_1641898976640783648.jpg
+gi en-us t3 2026-12-04 | Version 7.3 "The World She Loves" Trailer | Genshin Impact | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0/a191483fa70d17eec90b5b126717d504_7270720308288436840.jpeg
+gi en-us t3 2026-12-04 | "Ley Line Overflow" Event - Double Drops From Blossoms of Wealth and Blossoms of Revelation! | https://upload-os-bbs.hoyolab.com/upload/2026/12/03/d76cdab75f5f952a213e564f6b0a5a51_5128804022057209165.jpg
+gi en-us t3 2026-12-03 | Genshin Impact Version 7.3 Miliastra Wonderland Preview | https://upload-os-bbs.hoyolab.com/upload/2026/12/01/1c278dcc2846c4546b50be320514a426_5895642631992529382.jpg
+gi en-us t3 2026-12-02 | Genshin Impact Version 7.3 Special Program Preview | https://upload-os-bbs.hoyolab.com/upload/2026/12/02/0/11a2083eed6c98ba458eb94b4223f5a9_3639366094075494541.jpeg
+gi en-us t3 2026-11-29 | Participate in "Starlight Voyage: Spontaneous Composition" to Obtain Prismatic Crystals, the Token for the Colorful Surprise Box | https://upload-os-bbs.hoyolab.com/upload/2026/11/25/9d1cd8acd4db7535f308d8009ef8d9b4_5820203530561188045.jpg
+gi en-us t3 2026-11-27 | Genshin Impact Is Now on Threads! | https://upload-os-bbs.hoyolab.com/upload/2026/11/25/6ece1b33dc8fbf09775e068f76348b6c_3203850141186357449.jpg
+gi en-us t3 2026-11-25 | The "Hour of Ruin" wallpaper collection is now available! | https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_2416004435941657702.jpg
+gi en-us t3 2026-11-25 | "Frames of Fierce Splendor" Event: Photography Challenge | https://upload-os-bbs.hoyolab.com/upload/2026/11/24/bd067e18ac1d6203eba38a07fc477863_8182560656124883851.png
+gi en-us t3 2026-11-22 | Then, as their god, I shall die among them — Notes on Zibai | https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/6b31439e173d764b9fabe81ec0da0e0c_7824006328227305949.jpeg
+gi en-us t3 2026-11-22 | The end may have already been marked out for us, but there is more than one path that leads to it | Notes on Linnea | https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/6acf60d09463b3128af2391e6205fee6_8278289404686278285.jpeg
+gi en-us t3 2026-11-21 | Before the Holy Soil Phenomenon Resumes - Interlude: "Resistance" | https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/a6a5de5104e1eeb4e29ddd70941e0057_4130115114924420591.jpeg
+gi en-us t3 2026-11-20 | Before the Holy Soil Phenomenon Resumes - Part II: "Shoulder to Shoulder" | https://upload-os-bbs.hoyolab.com/upload/2026/11/18/0/887d99bfdf983804bbbf16704b7eff07_4874118075076600531.jpeg
+gi en-us t3 2026-11-20 | Genshin Impact's Official Amazon Store Launches a Variety of New Merch for November! | https://upload-os-bbs.hoyolab.com/upload/2026/11/19/b36bcacf8b94b0b72cf8f342b60a68ed_7673684714786560479.jpg
+gi en-us t3 2026-11-19 | "Hour of Ruin" Version 7.2 Events Overview - Phase II | https://upload-os-bbs.hoyolab.com/upload/2026/11/19/0/7b7f19c7dfcaec849eed1b68d54ba571_259850487322461709.jpeg
+gi en-us t3 2026-11-19 | Version 7.2 Event Wishes Notice - Phase II | https://upload-os-bbs.hoyolab.com/upload/2026/11/17/0/8700b4b1b39fed914d801bc31a7a5a0e_2458558035299318510.jpeg
+gi en-us t3 2026-11-19 | "Genius Invokation TCG" Heated Battle Mode: Sprinting Stratagems | https://upload-os-bbs.hoyolab.com/upload/2026/11/17/84e7290fb24b81ac89b7e1809c4b26ed_593450085075218516.jpg
+gi en-us t3 2026-11-19 | Before the Holy Soil Phenomenon Resumes - Part I: "Hand in Hand" | https://upload-os-bbs.hoyolab.com/upload/2026/11/18/0/db2d6efce6b0a9514d1bc559554528bd_448999622252067488.jpeg
+gi en-us t3 2026-11-18 | "Stress Block Smashing Project" Event: Digging Challenge | https://upload-os-bbs.hoyolab.com/upload/2026/11/16/26e63efacb631860bb8d404707efe35e_4438943964407842424.png
+gi en-us t3 2026-11-16 | Genshin Impact ｜ Paimon's Paintings Set 54 Emojis Now Available! | https://upload-os-bbs.hoyolab.com/upload/2026/11/16/c92948da68531f37be43d29143e07060_3937028016318608000.jpg
+gi en-us t3 2026-11-15 | Amid the Turmoil, New Mysteries Emerge... | https://upload-os-bbs.hoyolab.com/upload/2026/11/12/0/1b827dbd127f0e34a20245b7daa47275_5850054803190964126.jpeg
+gi en-us t3 2026-11-15 | Cutscene Animation: "The Gates of the Firmament" | Genshin Impact | https://upload-os-bbs.hoyolab.com/upload/2026/11/13/0/128691aba76b32514812cd0e6c243cc2_703507110374609710.jpeg
+gi en-us t3 2026-11-14 | Story Teaser: "The Bestowed Love" | Genshin Impact | https://upload-os-bbs.hoyolab.com/upload/2026/11/13/0/cc61b6932668668271180648cd05a25f_7628489071750394884.jpeg
+gi en-us t3 2026-11-13 | Cutscene Animation: "Thunder and Eternity" | Genshin Impact | https://upload-os-bbs.hoyolab.com/upload/2026/11/13/0/b040c624f6c16d98315a2ad1211d9536_191441260653098763.jpeg
+gi en-us t3 2026-11-12 | Cutscene Animation: "Stone and Contracts" | Genshin Impact | https://upload-os-bbs.hoyolab.com/upload/2026/11/12/0/63aae3a5aef8b80543da5933b9fed783_633190768396244881.jpeg
+gi en-us t3 2026-11-09 | Stygian Onslaught Event: Disturbance-affected Ley Line challenges | https://upload-os-bbs.hoyolab.com/upload/2026/11/06/40da7ab1ce17afd008e7a10c6ee6e67b_4305518610610530940.jpg
+gi en-us t3 2026-11-08 | Observations on Specialist Mitya | https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/fc7866ce395b7c717c4bbf3d48910b64_274216046770061688.jpeg
+gi en-us t3 2026-11-07 | Steel Sheathed in Courtly Poise | https://upload-os-bbs.hoyolab.com/upload/2026/11/07/6af52d7bd1e132c6db3a8fa861a46f4e_4265746443981239609.jpg
+gi en-us t3 2026-11-06 | "Hour of Ruin" Version 7.2 Miliastra Wonderland Stage Creation Guide Submission Event | https://upload-os-bbs.hoyolab.com/upload/2026/11/06/bc2fc1c077096bd4bbb5c04e6c146c54_5193667494320394504.jpg
+gi en-us t3 2026-11-06 | Dawn Breaks the Long Winter | https://upload-os-bbs.hoyolab.com/upload/2026/11/06/141f3707ca9af1f5aeff959a6c55ce0f_3132425623498928193.jpg
+gi vi-vn t1 2026-11-04 | 7.2 Vấn đề đã biết và cập nhật | https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/7e82ef2dcd998d71f1bb0c02bb725e08_414519090991838869.webp
+gi vi-vn t1 2026-11-04 | Chi Tiết Lỗi Bất Thường Khi Thanh Toán Trong Game | https://upload-os-bbs.hoyolab.com/upload/2026/11/04/05c288b456815fbaf6aeb54f362f4f9f_2193153103479794899.png
+gi vi-vn t1 2026-11-03 | Giới Thiệu Cập Nhật Phiên Bản 7.2 "Thời Khắc Hủy Diệt" | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0f6692866fda88c09edaff06defb6b9c_5279194517995802211.jpg
+gi vi-vn t1 2026-11-02 | Thông Báo Bảo Trì Cập Nhật Phiên Bản 7.2 | https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/bb86417d8662f0571ad048859c850de7_8480344572798554100.jpeg
+gi vi-vn t1 2026-10-30 | Cẩn Thận Web Lừa Đảo, Bảo Vệ An Toàn Tài Khoản | https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_6332056879481230790.png
+gi vi-vn t1 2026-09-23 | 7.1 Vấn đề đã biết và cập nhật | https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0/f4d38f261358f836d99c47c6552aa4bd_1007489825173682450.webp
+gi vi-vn t1 2026-09-22 | Giới Thiệu Cập Nhật Phiên Bản 7.1 "Khúc An Hồn Cõi Âm" | https://upload-os-bbs.hoyolab.com/upload/2026/09/22/0/5a4983d84cf50b0637dac86a49b339ac_7442116454393434940.jpeg
+gi vi-vn t1 2026-09-21 | Thông Báo Bảo Trì Cập Nhật Phiên Bản 7.1 | https://upload-os-bbs.hoyolab.com/upload/2026/09/20/0/bb86417d8662f0571ad048859c850de7_6125648909092456411.jpeg
+gi vi-vn t1 2026-09-15 | Genshin Impact - Thông Báo Đặt Lại x2 Nạp Lần Đầu | https://upload-os-bbs.hoyolab.com/upload/2026/09/14/dbaa51193df980c921fbe0c0ca763eb7_2659268190374903748.jpg
+gi vi-vn t1 2026-08-12 | 7.0 Vấn đề đã biết và cập nhật | https://upload-os-bbs.hoyolab.com/upload/2026/08/12/0/da1145ca9627c5f85cc4705eaceafbd1_548946583910255364.webp
+gi vi-vn t1 2026-08-11 | Giới Thiệu Cập Nhật Phiên Bản 7.0 "Đất Nước Của Tuyết Không Được Thần Thương Yêu" | https://upload-os-bbs.hoyolab.com/upload/2026/08/11/0/6475a9308bb6001461bc0fd8149648f9_6239516726669682281.jpeg
+gi vi-vn t1 2026-08-10 | Thông Báo Bảo Trì Cập Nhật Phiên Bản 7.0 | https://upload-os-bbs.hoyolab.com/upload/2026/08/07/0/bb86417d8662f0571ad048859c850de7_4961362542311150454.jpeg
+gi vi-vn t1 2026-07-09 | Thông Báo Về Yêu Cầu Tính Năng Thiết Bị Genshin Impact 7.0 | https://upload-os-bbs.hoyolab.com/upload/2026/07/08/05c288b456815fbaf6aeb54f362f4f9f_6624566928272490621.png
+gi vi-vn t1 2026-07-01 | Thông Báo Về Việc Cập Nhật, Sửa Lỗi Và Ưu Hóa Phiên Bản Luna VIII | https://upload-os-bbs.hoyolab.com/upload/2026/07/01/0/f73bec03271699e236fb4ba81966a3f1_7880375326083890942.webp
+gi vi-vn t1 2026-06-30 | Giới Thiệu Cập Nhật Phiên Bản Luna VIII "Bài Ca Không Nguyệt - Vui Đùa: Nắng Hạ, Về Nhà? Fontinalia!" | https://upload-os-bbs.hoyolab.com/upload/2026/06/30/0/0cddad29fbd3fdc7c4b1e02b471eb529_1440340031249763893.jpeg
+gi vi-vn t1 2026-06-29 | Thông Báo Bảo Trì Cập Nhật Phiên Bản "Luna VIII" | https://upload-os-bbs.hoyolab.com/upload/2026/06/26/0/bb86417d8662f0571ad048859c850de7_6884311573831383259.jpeg
+gi vi-vn t1 2026-06-16 | Chi Tiết Lỗi Không Thể Đăng Nhập | https://upload-os-bbs.hoyolab.com/upload/2026/06/16/47fd1ffdc15877839ce81fc4e6450982_365071885938279803.jpg
+gi vi-vn t1 2026-05-20 | Thông Báo Về Việc Cập Nhật, Sửa Lỗi Và Ưu Hóa Phiên Bản Luna VII | https://upload-os-bbs.hoyolab.com/upload/2026/05/20/0/c5ab21dde397d2a3b112f6f4901da340_4212407517976712323.webp
+gi vi-vn t1 2026-05-19 | Giới Thiệu Cập Nhật Phiên Bản Luna VII "Bài Ca Không Nguyệt - Nhịp Nhàng: Purana Hư Không Và Tro Tàn" | https://upload-os-bbs.hoyolab.com/upload/2026/05/19/0/4cd5d008b4dba2c976d20a732bbf5e02_660624079382757239.jpeg
+gi vi-vn t1 2026-05-18 | Thông Báo Bảo Trì Cập Nhật Phiên Bản "Luna VII" | https://upload-os-bbs.hoyolab.com/upload/2026/05/15/bbe59dc8d39a10bd4c6a94fc45190dbd_2591322739546807310.jpg
+gi vi-vn t1 2026-04-08 | Thông Báo Về Việc Cập Nhật, Sửa Lỗi Và Ưu Hóa Phiên Bản Luna Ⅵ | https://upload-os-bbs.hoyolab.com/upload/2026/04/08/ab3e5f431dae35062320e7914abc7cae_4359217097042766089.png
+gi vi-vn t1 2026-04-07 | Giới Thiệu Cập Nhật Phiên Bản Luna VI "Bài Ca Không Nguyệt - Xoay Vòng: Điềm Báo Trở Về" | https://upload-os-bbs.hoyolab.com/upload/2026/04/07/0/d7e0191d407018f77c68c864e6c4ec60_8679951786118547535.jpeg
+gi vi-vn t1 2026-04-06 | Thông Báo Bảo Trì Cập Nhật Phiên Bản Luna VI | https://upload-os-bbs.hoyolab.com/upload/2026/04/03/0/bb86417d8662f0571ad048859c850de7_977774379854971256.jpeg
+gi vi-vn t1 2026-04-03 | Chi Tiết Lỗi Không Thể Đăng Nhập | https://upload-os-bbs.hoyolab.com/upload/2026/04/03/47fd1ffdc15877839ce81fc4e6450982_6415162993810917145.jpg
+gi vi-vn t1 2026-02-27 | Thông Báo Về Việc Cập Nhật, Sửa Lỗi Và Ưu Hóa Phiên Bản Luna V(19/03) | https://upload-os-bbs.hoyolab.com/upload/2026/02/27/0/861d5244482af8f8595a72fd8f015c9e_2865191002598521613.webp
+gi vi-vn t1 2026-02-24 | Giới Thiệu Cập Nhật Phiên Bản Luna V "Bài Ca Không Nguyệt - Biến Tấu: Người Trở Về Đuổi Theo Gió" | https://upload-os-bbs.hoyolab.com/upload/2026/02/23/0/0c42b8d743cc6dc50c8b82761c47632e_3107779907422163252.png
+gi vi-vn t1 2026-02-23 | Thông Báo Bảo Trì Cập Nhật Phiên Bản Luna V | https://upload-os-bbs.hoyolab.com/upload/2026/02/13/0/bb86417d8662f0571ad048859c850de7_3352482184273308844.jpeg
+gi vi-vn t1 2026-01-14 | Thông Báo Về Việc Cập Nhật, Sửa Lỗi Và Ưu Hóa Phiên Bản Luna IV(11/02) | https://upload-os-bbs.hoyolab.com/upload/2026/01/14/0/b9881f7aebe63bedc030249d5dbe895b_3532221728278632921.webp
+gi vi-vn t1 2026-01-13 | Giới Thiệu Cập Nhật Phiên Bản Luna IV "Bài Ca Không Nguyệt - Đoạn Kết: Nếu Một Đêm Đông, Có Vị Lữ Khách" | https://upload-os-bbs.hoyolab.com/upload/2026/01/13/0/2a3f75c81c47754634fff6fcd9527585_6777932441927386048.jpeg
+gi vi-vn t1 2026-01-12 | Thông Báo Bảo Trì Cập Nhật Phiên Bản Luna IV | https://upload-os-bbs.hoyolab.com/upload/2026/01/09/0/bb86417d8662f0571ad048859c850de7_8055262700220755181.jpeg
+gi vi-vn t1 2026-01-09 | Thông Báo Điều Chỉnh Giá | 
+gi vi-vn t1 2025-12-03 | Thông Báo Về Việc Cập Nhật, Sửa Lỗi Và Ưu Hóa Phiên Bản Luna III(25/12) | https://upload-os-bbs.hoyolab.com/upload/2025/12/03/0/8e36b74a66fc8260c830c970c6fddf2d_8785048932908846792.webp
+gi vi-vn t1 2025-12-02 | Giới Thiệu Cập Nhật Phiên Bản Luna III "Bài Ca Không Nguyệt - Chương Đệm: Thơ Dạ Hành Cực Bắc" | https://upload-os-bbs.hoyolab.com/upload/2025/12/02/0/315f79da662453076698474af0246b87_6802537105964971126.png
+gi vi-vn t1 2025-12-02 | Thông Báo Về Vấn Đề Không Thể Tìm Kiếm, Tải Xuống Và Cập Nhật Genshin Impact Trên Galaxy Store | https://upload-os-bbs.hoyolab.com/upload/2025/12/02/5f018fa19e3126856550af1c6a72bbde_1538540011359291199.jpg
+gi vi-vn t1 2025-12-01 | Thông Báo Bảo Trì Cập Nhật Phiên Bản Luna III | https://upload-os-bbs.hoyolab.com/upload/2025/11/28/0/bb86417d8662f0571ad048859c850de7_3698203653326097002.jpeg
+gi vi-vn t1 2025-11-07 | Thông Báo Xử Lý Vi Phạm Sử Dụng Công Cụ Bên Thứ Ba Gần Đây | https://upload-os-bbs.hoyolab.com/upload/2025/11/07/5f018fa19e3126856550af1c6a72bbde_3387089913226205173.jpg
+gi vi-vn t1 2025-10-22 | Thông Báo Sửa Lỗi Nạp Game Bất Thường | https://upload-os-bbs.hoyolab.com/upload/2025/10/22/05c288b456815fbaf6aeb54f362f4f9f_8799482877658857572.png
+gi vi-vn t1 2025-10-22 | Thông Báo Về Việc Cập Nhật, Sửa Lỗi Và Ưu Hóa Phiên Bản Luna II (26/11) | https://upload-os-bbs.hoyolab.com/upload/2025/10/22/0/e72a5c6aceace1b9ed2aa415dedcdb8b_8118539691759740586.webp
+gi vi-vn t1 2025-10-21 | Giới Thiệu Cập Nhật Phiên Bản Luna II "Bài Ca Không Nguyệt - Tái Diễn: Bi Ca Ánh Trăng Tàn" | https://upload-os-bbs.hoyolab.com/upload/2025/10/21/b0ba6bdf4c4d2f5ebcf489845c53d7b4_2736485624521146081.jpg
+gi vi-vn t1 2025-10-20 | Thông Báo Xử Lý Lỗi | https://upload-os-bbs.hoyolab.com/upload/2025/10/20/5f018fa19e3126856550af1c6a72bbde_4180939965055374177.jpg
+gi vi-vn t2 2026-12-04 | Genshin Impact - Trạm Kỷ Niệm Teyvat đã chính thức ra mắt! | https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/b0bdc6b2a1d2e8c12c6af0546084c94c_5552490089488597277.jpeg
+gi vi-vn t2 2026-12-04 | Phòng Thảo Luận Xem Trước Phiên Bản 7.3! Tặng Miễn Phí 500 Phần Mối Duyên Vương Vấn! | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f5e76d49905d2ee72f1f1d12fc926c6c_885922528702245214.jpg
+gi vi-vn t2 2026-12-04 | Đến tham gia sự kiện để có cơ hội nhận được 1 phần [Mối Duyên Vương Vấn ×10]! | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ffe14f83178a749aa1775d736d128421_2343623115324632338.jpg
+gi vi-vn t2 2026-12-04 | Sự kiện web "Đêm Dài" mở hạn giờ | https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/175f7b87a6feba6df401b685c4e55af7_7156690880077546860.jpeg
+gi vi-vn t2 2026-11-27 | Sự kiện web "Mùa Kỷ Niệm Kỳ Vực" đang mở hạn giờ! | https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/547d4512d27e1fa8e34fd8bccb07352a_6964204828097609078.png
+gi vi-vn t2 2026-11-24 | Sự Kiện Chia Sẻ Trung Tâm Nạp HoYoverse Nhận Nguyên Thạch Phiên Bản 7.2 - Kỳ 2 | https://upload-os-bbs.hoyolab.com/upload/2026/11/23/63aada87ab707aef72453ba961a64d42_7578576592091753578.jpg
+gi vi-vn t2 2026-11-24 | [Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Zibai, Linnea Để Giành Nguyên Thạch | https://upload-os-bbs.hoyolab.com/upload/2026/11/23/ca275211d4164ed2953c09a87e401a6d_1407576953380547556.jpg
+gi vi-vn t2 2026-11-04 | Sự Kiện Thu Thập Chuyên Mục Tài Năng Phiên Bản 7.2 Đã Mở, Chia Sẻ Kiến Thức Ải Để Nhận Phần Thưởng | https://upload-os-bbs.hoyolab.com/upload/2026/11/04/1337063c843cd161b98f57cdc84a2193_8077535533646131413.jpg
+gi vi-vn t2 2026-11-04 | Sự Kiện Chia Sẻ Trung Tâm Nạp HoYoverse Nhận Nguyên Thạch Phiên Bản 7.2 - Kỳ 1 | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/e9983ffd57de3cbc0d15cad33d5b7d98_4078463391564026749.jpg
+gi vi-vn t2 2026-11-04 | [Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Mitya, Furina Giành Nguyên Thạch | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/929ae9284aaa0b424cf9b7c8f5cf06c0_3956698941300029902.jpg
+gi vi-vn t2 2026-10-23 | Phòng Thảo Luận Xem Trước Phiên Bản 7.2! Tặng Miễn Phí 500 Phần Mối Duyên Vương Vấn! | https://upload-os-bbs.hoyolab.com/upload/2026/10/23/f5e76d49905d2ee72f1f1d12fc926c6c_6826237325594956228.jpg
+gi vi-vn t2 2026-10-23 | Đến tham gia sự kiện để có cơ hội nhận được 1 phần [Mối Duyên Vương Vấn ×10]! | https://upload-os-bbs.hoyolab.com/upload/2026/10/22/ffe14f83178a749aa1775d736d128421_5998046073486070681.jpg
+gi vi-vn t2 2026-10-22 | Nhà Lữ Hành thân mến, sự kiện web Lễ Hội Sao Sáng đã cập nhật thêm nhiều nội dung mới, tham gia để nhận Tinh Thể Tái Hiện, đạo cụ Thiên Tinh Kỳ Vực và các phần thưởng khác! | https://upload-os-bbs.hoyolab.com/upload/2026/10/22/0/2770f0fd278a93fea823130c83c3202a_6521882045296087653.jpeg
+gi vi-vn t2 2026-10-13 | Sự Kiện Chia Sẻ Trung Tâm Nạp HoYoverse Nhận Nguyên Thạch Phiên Bản 7.1 - Kỳ 2 | https://upload-os-bbs.hoyolab.com/upload/2026/10/10/6a25ef0cfbfdbf3a34aec2b7d8d69f94_266681078670072747.jpg
+gi vi-vn t2 2026-10-13 | [Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Skirk, Escoffier Giành Nguyên Thạch | https://upload-os-bbs.hoyolab.com/upload/2026/10/10/4202f5fe04e3f20f8ca7374e4a3195a8_3338842088252491434.jpg
+gi vi-vn t2 2026-10-02 | Sự kiện web Thiên Tinh Kỳ Vực "Lễ Hội Sao Sáng" của Genshin Impact mở hạn giờ | https://upload-os-bbs.hoyolab.com/upload/2026/09/30/0/24ed58e292daee412e4d6a730d792914_8255574636772041547.jpeg
+gi vi-vn t2 2026-09-28 | Sự kiện web Sổ Lưu Giữ Kỷ Niệm đang mở hạn giờ. | https://upload-os-bbs.hoyolab.com/upload/2026/09/24/8984d08830dbe383f9ef181697e8b695_824636721284196843.jpg
+gi vi-vn t2 2026-09-28 | Sự Kiện Diễn Đàn Kỷ Niệm 6 Năm Genshin Impact! Nhận Không Nguyệt Chúc Phúc Không Giới Hạn! | https://upload-os-bbs.hoyolab.com/upload/2026/09/24/fb15c9e96d51976de8626c7f278c9356_5473482995000797876.png
+gi vi-vn t2 2026-09-23 | Sự Kiện Thu Thập Chuyên Mục Tài Năng Phiên Bản 7.1 Đã Mở, Chia Sẻ Kiến Thức Ải Để Nhận Phần Thưởng | https://upload-os-bbs.hoyolab.com/upload/2026/09/23/660780f28113fe2aab2a76e12f2aac1e_2535290750477181367.jpg
+gi vi-vn t2 2026-09-23 | [Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Vesna, Vodyanitsa Để Giành Nguyên Thạch | https://upload-os-bbs.hoyolab.com/upload/2026/09/21/8e5025e4c2477ddd13055501577b4362_8906318652333999618.jpg
+gi vi-vn t2 2026-09-23 | Sự Kiện Chia Sẻ Trung Tâm Nạp HoYoverse Nhận Nguyên Thạch Phiên Bản 7.1 - Kỳ 1 | https://upload-os-bbs.hoyolab.com/upload/2026/09/18/2cbcc2b1fe023572d8a0e8383e744604_987034246114459652.jpg
+gi vi-vn t2 2026-09-12 | Phòng Thảo Luận Xem Trước Phiên Bản 7.1! Tặng Miễn Phí 500 Phần Mối Duyên Vương Vấn! | https://upload-os-bbs.hoyolab.com/upload/2026/09/11/f5e76d49905d2ee72f1f1d12fc926c6c_5208350071694545139.jpg
+gi vi-vn t2 2026-09-12 | Đến tham gia sự kiện để có cơ hội nhận được 1 phần [Mối Duyên Vương Vấn ×10]! | https://upload-os-bbs.hoyolab.com/upload/2026/09/08/ffe14f83178a749aa1775d736d128421_3065159888514544587.jpg
+gi vi-vn t2 2026-09-01 | Sự Kiện Chia Sẻ Trung Tâm Nạp HoYoverse Nhận Nguyên Thạch Phiên Bản 7.0 - Kỳ 2 | https://upload-os-bbs.hoyolab.com/upload/2026/08/27/79ea4f8adafd01504eb85aa6f2d98f94_2428593587880584927.jpg
+gi vi-vn t2 2026-09-01 | [Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Flins, Ineffa Để Giành Nguyên Thạch | https://upload-os-bbs.hoyolab.com/upload/2026/08/31/74f1a0b5f5ab1caf2bc692cd6aa3c076_8574912034377432985.jpg
+gi vi-vn t2 2026-08-12 | Sự Kiện Thu Thập Chuyên Mục Tài Năng Phiên Bản 7.0 Đã Mở, Chia Sẻ Kiến Thức Ải Để Nhận Phần Thưởng | https://upload-os-bbs.hoyolab.com/upload/2026/08/12/49874c94f7e83eecb1e31c79a0160cbc_7866389589343982687.jpeg
+gi vi-vn t2 2026-08-12 | Sự kiện web "Cẩm Nang Du Lịch Snezhnaya" mở hạn giờ | https://upload-os-bbs.hoyolab.com/upload/2026/08/11/0/2d8da55bf2d4f41d1ef7a335833ac0c7_3898975378408957665.jpeg
+gi vi-vn t2 2026-08-12 | Sự Kiện Chia Sẻ Trung Tâm Nạp HoYoverse Nhận Nguyên Thạch Phiên Bản 7.0 - Kỳ 1 | https://upload-os-bbs.hoyolab.com/upload/2026/08/10/07298902fedf4fedfec2547b4bdde7e9_5678780016403814743.jpg
+gi vi-vn t2 2026-08-12 | [Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Arlecchino, Odette Để Giành Nguyên Thạch | https://upload-os-bbs.hoyolab.com/upload/2026/08/11/33893b60ce357d4d4f1130cff155af4c_2266952099375891124.jpg
+gi vi-vn t2 2026-07-31 | Phòng Thảo Luận Xem Trước Phiên Bản 7.0! Tặng Miễn Phí 500 Phần Mối Duyên Vương Vấn! | https://upload-os-bbs.hoyolab.com/upload/2026/07/31/f5e76d49905d2ee72f1f1d12fc926c6c_3132476958212365873.jpg
+gi vi-vn t2 2026-07-31 | Đến tham gia sự kiện để có cơ hội nhận được 1 phần [Mối Duyên Vương Vấn ×10]! | https://upload-os-bbs.hoyolab.com/upload/2026/07/30/ffe14f83178a749aa1775d736d128421_8987636780767396403.jpg
+gi vi-vn t2 2026-07-31 | Sự kiện web "Sắp Đến Snezhnaya" mở hạn giờ. | https://upload-os-bbs.hoyolab.com/upload/2026/07/30/0/b0815881ee6c1410e76b8632db1e509a_3688500905557993383.jpeg
+gi vi-vn t2 2026-07-21 | Trung Tâm Nạp HoYoverse Chia Sẻ Ảnh Quảng Bá Nhận Nguyên Thạch Phiên Bản Luna VIII - Kỳ 2 | https://upload-os-bbs.hoyolab.com/upload/2026/07/17/3e01bd27751218430493bb0f084271be_8764708217447984622.jpg
+gi vi-vn t2 2026-07-21 | [Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Columbina, Raiden Shogun Để Nhận Nguyên Thạch | https://upload-os-bbs.hoyolab.com/upload/2026/07/21/56ac160b7bc1c38889e20f3060a52969_4430459938967484095.jpg
+gi vi-vn t2 2026-07-15 | Sự kiện web "Đến Kỳ Vực, Đón Hè Vui!" mở hạn giờ! | https://upload-os-bbs.hoyolab.com/upload/2026/07/14/b6ed5a5ccb196b431f495884a712bff2_9030212409033523316.jpg
+gi vi-vn t2 2026-07-01 | Sự Kiện Thu Thập Chuyên Mục Tài Năng Phiên Bản Luna VIII Đã Mở, Chia Sẻ Kiến Thức Ải Để Nhận Phần Thưởng | https://upload-os-bbs.hoyolab.com/upload/2026/07/01/ac9ae247a3735a4eba1bba8536ddadde_7228032373417935282.jpg
+gi vi-vn t2 2026-07-01 | Trung Tâm Nạp HoYoverse Chia Sẻ Ảnh Quảng Bá Nhận Nguyên Thạch Phiên Bản Luna VIII - Kỳ 1 | https://upload-os-bbs.hoyolab.com/upload/2026/06/30/3360e4c55a6d97391b72cccbcd4b18cc_9117904399673453513.jpg
+gi vi-vn t2 2026-07-01 | [Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Sandrone, Citlali Giành Nguyên Thạch | https://upload-os-bbs.hoyolab.com/upload/2026/06/29/735b052a68dd2d3f0fe9a90b45f31946_4242861241407665160.jpg
+gi vi-vn t2 2026-06-18 | Phòng Thảo Luận Xem Trước Phiên Bản Luna VIII! Tặng Miễn Phí 500 Phần Mối Duyên Vương Vấn! | https://upload-os-bbs.hoyolab.com/upload/2026/06/18/288b92e040637d996ec00e22139a95a1_5418086626857665302.jpg
+gi vi-vn t2 2026-06-18 | Đến tham gia sự kiện để có cơ hội nhận được 1 phần [Mối Duyên Vương Vấn ×10]! | https://upload-os-bbs.hoyolab.com/upload/2026/06/17/0b7686a932949e48c4ea2cc811695007_6915923503588311760.jpg
+gi vi-vn t3 2026-12-07 | Giới Thiệu Kỹ Năng Nhân Vật: Hầu Cận Băng Cung - Danica | https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/ac5f18e507b1e74d581c0689b750d9aa_1240302221924062483.jpeg
+gi vi-vn t3 2026-12-06 | Giới Thiệu Kỹ Năng Nhân Vật: Vương Miện Băng Tái Sinh - Anastasya | https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/e719d036b6ed8fb96a622f8cdedb3d25_4915463108249765493.jpeg
+gi vi-vn t3 2026-12-05 | "Xiềng Xích" Và "Yêu Thương" Của Cô Ấy - Giai Thoại Anastasya | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/8cc83d9416e9180311fdb356f77c568f_5839140478134152968.jpg
+gi vi-vn t3 2026-12-04 | Lịch Sự Kiện Phiên Bản 7.3 | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/7f90f423c52e9d613c4dd836061ec251_4399907733778758868.jpg
+gi vi-vn t3 2026-12-04 | Genshin Impact: Tổng Hợp Sự Kiện Phiên Bản 7.3 "Thế Giới Mà Cô Ấy Yêu Thương" | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f39f07555ccf9e62508c14d8618a1012_4846818015043470296.jpg
+gi vi-vn t3 2026-12-04 | [Genshin Impact] Video Giới Thiệu Phiên Bản 7.3 "Thế Giới Mà Cô Ấy Yêu Thương" | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0/a191483fa70d17eec90b5b126717d504_5747913814918683398.jpeg
+gi vi-vn t3 2026-12-04 | Sự kiện Dòng Chảy Địa Mạch: "Hoa Tàng Kim", "Hoa Chỉ Thị" rơi gấp đôi! | https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ea3131057130b45182665fcb16514769_163233292911034351.jpg
+gi vi-vn t3 2026-12-02 | Thông Báo Chương Trình Đặc Biệt Genshin Impact Phiên Bản 7.3 | https://upload-os-bbs.hoyolab.com/upload/2026/12/02/0/11a2083eed6c98ba458eb94b4223f5a9_5038674749693421940.jpeg
+gi vi-vn t3 2026-11-29 | Du Ngoạn Ánh Sao - Ngẫu Hứng: Tham Gia Nhận Pha Lê Kỳ Diệu Để Đổi Hộp Quà Bất Ngờ | https://upload-os-bbs.hoyolab.com/upload/2026/11/25/b47000b5f615969f911bbd36a8798568_2509705912441113395.jpg
+gi vi-vn t3 2026-11-25 | Hình nền "Thời Khắc Hủy Diệt" đã ra mắt! | https://upload-os-bbs.hoyolab.com/upload/2026/11/24/58dcbfdd24ce599adc18f80cc24f5fac_3819766765272765776.jpg
+gi vi-vn t3 2026-11-25 | Sự Kiện "Khung Hình Uy Thế": Khiêu Chiến Chụp Ảnh | https://upload-os-bbs.hoyolab.com/upload/2026/11/24/082d96619f72396dcf74a5557ec61f5a_6269065587443368366.png
+gi vi-vn t3 2026-11-22 | Thân là Thần Xã Tắc, đương nhiên phải chết vì xã tắc - Ghi Chép Về Zibai | https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/60791bbd07557269b964e539701393bf_9025486958283525144.jpeg
+gi vi-vn t3 2026-11-22 | Đích đến duy nhất luôn ở đó, nhưng đường đi lại có rất nhiều | Ghi Chép Về Linnea | https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/beec7acf957b411369ad3a61f2a6c9b2_1281206569735160318.jpeg
+gi vi-vn t3 2026-11-21 | Trước khi Hóa Đất Thánh khởi động lại (phần giữa) - "Phản Kháng" | https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/925eee445e29bd6b9f628c6c6cfa7c6c_6284338938658941655.jpeg
+gi vi-vn t3 2026-11-20 | Trước khi Hóa Đất Thánh khởi động lại II - "Tương Trợ" | https://upload-os-bbs.hoyolab.com/upload/2026/11/18/0/644afbcc6c19ade34dcbcab2510edd24_5802916074987387587.jpeg
+gi vi-vn t3 2026-11-19 | Bản Tin Sự Kiện Phiên Bản 7.2 "Thời Khắc Hủy Diệt" Kỳ 2 | https://upload-os-bbs.hoyolab.com/upload/2026/11/19/0/a7635fe1f369cd8906f47c48afd43d17_2434247917166591831.jpeg
+gi vi-vn t3 2026-11-19 | Thông Báo Sự Kiện Cầu Nguyện Phiên Bản 7.2 Kỳ 2 | https://upload-os-bbs.hoyolab.com/upload/2026/11/17/0/8c687d21be3ed6562553d59abfb3d750_640170102299153986.jpeg
+gi vi-vn t3 2026-11-19 | Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết: Kế Sách Chạy Đua | https://upload-os-bbs.hoyolab.com/upload/2026/11/17/614b64cc314bc6fee5900e9594e80779_6803555434442925404.jpg
+gi vi-vn t3 2026-11-19 | Trước khi Hóa Đất Thánh khởi động lại I - "Hợp Sức" | https://upload-os-bbs.hoyolab.com/upload/2026/11/18/0/ece88674f0f887bfa7f70e4748b7908e_8040239648949180578.jpeg
+gi vi-vn t3 2026-11-18 | Sự Kiện "Đập Tan Khối Vuông Áp Lực": Khiêu Chiến Khai Quật | https://upload-os-bbs.hoyolab.com/upload/2026/11/16/42481b5c2c201445f8feeacbf8de3279_6406514383609238978.png
+gi vi-vn t3 2026-11-16 | [Genshin Impact] Ra mắt Sticker - Tranh của Paimon 54! | https://upload-os-bbs.hoyolab.com/upload/2026/11/16/42bd75dac20f727a772d0cf93b26de12_2022145196724889917.jpg
+gi vi-vn t3 2026-11-15 | [Genshin Impact] Hoạt Cảnh - Cánh Cửa Trời Cao | https://upload-os-bbs.hoyolab.com/upload/2026/11/13/0/128691aba76b32514812cd0e6c243cc2_1577806652330169118.jpeg
+gi vi-vn t3 2026-11-14 | Video Cốt Truyện Genshin Impact - Sự Yêu Thương Được Ban Tặng | https://upload-os-bbs.hoyolab.com/upload/2026/11/13/0/cc61b6932668668271180648cd05a25f_978561542580377318.jpeg
+gi vi-vn t3 2026-11-13 | [Genshin Impact] Hoạt Cảnh -  Sấm Sét Và Vĩnh Hằng | https://upload-os-bbs.hoyolab.com/upload/2026/11/13/0/b040c624f6c16d98315a2ad1211d9536_2930856203415263561.jpeg
+gi vi-vn t3 2026-11-12 | [Genshin Impact] Hoạt Cảnh - Đá Và Khế Ước | https://upload-os-bbs.hoyolab.com/upload/2026/11/12/0/63aae3a5aef8b80543da5933b9fed783_6979483972787870889.jpeg
+gi vi-vn t3 2026-11-09 | Sự Kiện "Ảo Cảnh Hiểm Ác": Khiêu Chiến Địa Mạch Nhiễu Loạn | https://upload-os-bbs.hoyolab.com/upload/2026/11/06/6f9df0129c86401d4d357fd2cc162ef0_9126187678455955288.jpg
+gi vi-vn t3 2026-11-08 | Nhật Ký Quan Sát Cố Vấn Mitya | https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/f562f58acfbf4cc026d6d99ab924be01_5930930251489990585.jpeg
+gi vi-vn t3 2026-11-07 | Lễ Nghi Vẹn Toàn, Dáng Lặng Sắc Bén | https://upload-os-bbs.hoyolab.com/upload/2026/11/07/551ab16a4ecf9dd93caed5d8c04a5a61_6296503636380896595.jpg
+gi vi-vn t3 2026-11-06 | Xén Tuyết Chặn Đêm, Bình Minh Rọi Sáng | https://upload-os-bbs.hoyolab.com/upload/2026/11/06/0e14fb758c34ecb755425686691cf717_6598025086365928296.jpg
+gi vi-vn t3 2026-11-04 | Hóa Đất Thánh lan rộng, đại diện bảy quốc gia tề tựu về Snezhnaya | https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/39dc2430d3ca705aff2f39458e00b872_8222398813799911822.jpeg
+gi vi-vn t3 2026-11-04 | Thông Tin Cập Nhật Sửa Lỗi Và Ưu Hóa Trình Chỉnh Sửa Và Sandbox Thiên Tinh Phiên Bản 7.2 | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/ea422717c4761c168b03beb41f341e3e_7677528598317657264.jpg
+gi vi-vn t3 2026-11-03 | Thông Báo Mở Mùa Giải "Mùa Giải Phức Điệu" | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/8a2f47c285b191fd03c9b7fb4acc225a_3497814066536556881.jpg
+gi vi-vn t3 2026-11-03 | Sưu Tầm Trang Phục - Rực Cháy: Tham Gia Tùy Chọn Một Bộ Ngoại Hình Người Mẫu Trong Bộ "Góp Nhặt Niềm Vui" | https://upload-os-bbs.hoyolab.com/upload/2026/11/02/4255068d768d740acf1ada29229df06d_8093614722814923552.jpg
+gi vi-vn t3 2026-11-03 | "Kho Báu Kỳ Vực - Sảnh Sương Tuyết Rơi" Cập Nhật Ngoại Hình Người Mẫu | https://upload-os-bbs.hoyolab.com/upload/2026/11/02/77fecb62f2c5fdec2d61682c1eb6577e_6342247488868068254.jpg
+gi vi-vn t3 2026-11-03 | "Kho Báu Kỳ Vực - Phức Điệu Hài Hòa" Cập Nhật Ngoại Hình Người Mẫu | https://upload-os-bbs.hoyolab.com/upload/2026/11/02/d0b2da0b43a40546366afcc0813bef11_3206058385763774029.jpg
+gi vi-vn t3 2026-11-03 | [Genshin Impact] Giới Thiệu Nhân Vật - Mitya: Trật Tự Rõ Ràng | https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/398cf9450b931fc25deca349dfe5e854_8084022008507827265.jpeg
+gi vi-vn t3 2026-11-02 | Bản Tin Sự Kiện Phiên Bản 7.2 "Thời Khắc Hủy Diệt" Kỳ 1 | https://upload-os-bbs.hoyolab.com/upload/2026/11/01/0/03eba49714d2303eb1f983d9e1786757_7007958482493534277.jpeg
+gi vi-vn t3 2026-11-02 | Sự Kiện "Tuần Tra Vùng Tuyết, Rèn Giũa Bản Lĩnh": Tân Thủ Tùy Chọn Mời Nhân Vật 5 Sao Trong Cầu Nguyện Thường "Du Hành Thế Gian" | https://upload-os-bbs.hoyolab.com/upload/2026/10/30/d9774c6a8dc355d3d6c7d27fdbc1112e_3823870782336453989.png
+gi vi-vn t3 2026-11-02 | Encounter: Interlude of the Long Journey: Cập Nhật Thiên Âm Nhã Tập | https://upload-os-bbs.hoyolab.com/upload/2026/10/30/f0a8559e51153ec7d343a37680a183b9_3252731218553523376.png
+gi vi-vn t3 2026-11-02 | Sự Kiện Toàn Cõi Trấn Thủ: Phản Kháng Bất Công: Tham Gia Tùy Chọn Mời Nhân Vật 4 Sao | https://upload-os-bbs.hoyolab.com/upload/2026/10/30/2a73cbe488cea762745e03518e460485_1789612295532239464.png
+tft news: 2026-12-02T17:00:00.000Z | TFT Set 19 - Prismatic Tour | Teamfight Tactics
+tft news: TFT Set 19 - Prismatic Tour | Teamfight Tactics | Steal the spotlight and stand center-stage as you put on the performance of a lifetime in TFT Set 19.
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/410ded867cac2494179866e7ace1c47cb9f8b447-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/410ded867cac2494179866e7ace1c47cb9f8b447-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4ccc949142a2ae873f5bc220f46f79c2ebdb2542-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4ccc949142a2ae873f5bc220f46f79c2ebdb2542-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4655b20a93afd761e45a6442a0aecb33aa0077af-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4655b20a93afd761e45a6442a0aecb33aa0077af-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ad8c4d32706eae3d46501ea8acfd572ee5e8683a-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ad8c4d32706eae3d46501ea8acfd572ee5e8683a-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/13707ad4803e947d8cc5698c9642f9e16d32dba3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/13707ad4803e947d8cc5698c9642f9e16d32dba3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/72d0f75884f133f6020dcee699fd077ffe2ed96c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/72d0f75884f133f6020dcee699fd077ffe2ed96c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2046b94758c3bd0f1bf5b07f9969e62611002326-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2046b94758c3bd0f1bf5b07f9969e62611002326-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c0bbde3a4c8fe3a31d62fd132865ce3d2136f6f3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c0bbde3a4c8fe3a31d62fd132865ce3d2136f6f3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31535ee876aaaa636616f9144e49734b34fee82-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31535ee876aaaa636616f9144e49734b34fee82-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ab49438d29093c9375bce3f137dc0864f96a7d2c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ab49438d29093c9375bce3f137dc0864f96a7d2c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ab49438d29093c9375bce3f137dc0864f96a7d2c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/11313893c272063d8228b7cc7e606bb84a50613b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/11313893c272063d8228b7cc7e606bb84a50613b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/23d2dfe413f527dcff69c9607e318a6292d8af5e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/23d2dfe413f527dcff69c9607e318a6292d8af5e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f76771bb6105e8fe201ec3ba29eb44f09190f8a3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f76771bb6105e8fe201ec3ba29eb44f09190f8a3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7aaebca3079aebd84cd6c257a16beeb8a8ff31fb-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7aaebca3079aebd84cd6c257a16beeb8a8ff31fb-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8060a3a89aedf31494d695a901ed5a1d483b962f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8060a3a89aedf31494d695a901ed5a1d483b962f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f615285432950650345d59ecca7c8166eb49bbb5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f615285432950650345d59ecca7c8166eb49bbb5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f47be253d311c49c0d8c7d6ec904c38bb03f4ccd-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f47be253d311c49c0d8c7d6ec904c38bb03f4ccd-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f085ab5649e0018e6928762d67f29d4460a30641-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f085ab5649e0018e6928762d67f29d4460a30641-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d3a74fd1c3aa575c3a50af069576fa6e4d96ce3f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d3a74fd1c3aa575c3a50af069576fa6e4d96ce3f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fb0c02f6c84f12dd00200afe079d89bec07643e4-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fb0c02f6c84f12dd00200afe079d89bec07643e4-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/17cf0688958112582998567c6c8849e1685db1a3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/17cf0688958112582998567c6c8849e1685db1a3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e4f3c7aabe54c5b17506e386a8e9a05e96daac47-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e4f3c7aabe54c5b17506e386a8e9a05e96daac47-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/db99e08b9b518fcb799ea211960857f34aab33c9-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/db99e08b9b518fcb799ea211960857f34aab33c9-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6677fa537eea3d084cbb6847384a6eb781b39166-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6677fa537eea3d084cbb6847384a6eb781b39166-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f3ab7a11a3e2adcf8854e245982d853b0f3f01dc-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f3ab7a11a3e2adcf8854e245982d853b0f3f01dc-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/81966c96c695cf1138a9457a1c7336af00c43056-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/81966c96c695cf1138a9457a1c7336af00c43056-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/81966c96c695cf1138a9457a1c7336af00c43056-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e87645ab7c64b764c5623e06d70b90fbf0528ec2-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e87645ab7c64b764c5623e06d70b90fbf0528ec2-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4655b20a93afd761e45a6442a0aecb33aa0077af-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4655b20a93afd761e45a6442a0aecb33aa0077af-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f332e7822582fa9a6298e220659b36be63abdb3a-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f332e7822582fa9a6298e220659b36be63abdb3a-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/77c51191b4547ff9f3e843a3847ef2c9b4cfa9c5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/77c51191b4547ff9f3e843a3847ef2c9b4cfa9c5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1decad95bd06ea00182d4bf9eb046f26388e6e2f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1decad95bd06ea00182d4bf9eb046f26388e6e2f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f47be253d311c49c0d8c7d6ec904c38bb03f4ccd-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f47be253d311c49c0d8c7d6ec904c38bb03f4ccd-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3611f0b7e7b80b6c803c8a667cf61bfcfb3e7752-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3611f0b7e7b80b6c803c8a667cf61bfcfb3e7752-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f962dcbdcbf62c611666d7089e4c3cce6efbe81d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f962dcbdcbf62c611666d7089e4c3cce6efbe81d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4a4706b11b43e7df9514de0e3e546091c2e3a424-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4a4706b11b43e7df9514de0e3e546091c2e3a424-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4655b20a93afd761e45a6442a0aecb33aa0077af-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4655b20a93afd761e45a6442a0aecb33aa0077af-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/35f7409786eb7bf04eea05fed599c9d70a98f3d7-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/35f7409786eb7bf04eea05fed599c9d70a98f3d7-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/698449b301128a8cebf163c0a7b9dc781a434016-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/698449b301128a8cebf163c0a7b9dc781a434016-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd3d376823a56188fba7ce498c92456b2e9c485d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd3d376823a56188fba7ce498c92456b2e9c485d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fe573dda85899aa2d5ec25cdec213aa6f1717386-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fe573dda85899aa2d5ec25cdec213aa6f1717386-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7f9d304e8674d2601020a9a83280e7dbd8617157-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7f9d304e8674d2601020a9a83280e7dbd8617157-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ef3d20f41fa32b1c70c2ee39b54eddc791163f4e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ef3d20f41fa32b1c70c2ee39b54eddc791163f4e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4000060d329201a377bc66c8ae591bf1fdfa9450-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4000060d329201a377bc66c8ae591bf1fdfa9450-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/edb2d2cf01e8f95fbb5b8ea9d0d3e5fdf1801f3c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/edb2d2cf01e8f95fbb5b8ea9d0d3e5fdf1801f3c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1730d25c748248cd83a0aa944726e8341ece7ddd-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1730d25c748248cd83a0aa944726e8341ece7ddd-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/af2f343fbdafd4ad5c1f56a24fe1b24f32586e46-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/af2f343fbdafd4ad5c1f56a24fe1b24f32586e46-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/129f8e0ce6bab4bcd8fa3bed2ea6bd19ae154771-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/129f8e0ce6bab4bcd8fa3bed2ea6bd19ae154771-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1b5e92577df021776838fc9d49c7524cf11a354a-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1b5e92577df021776838fc9d49c7524cf11a354a-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/5b4fb62015bec914a2c6dd1cd401d9ec72b4e537-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/5b4fb62015bec914a2c6dd1cd401d9ec72b4e537-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/06779a2d232242e8817f02e7bc9c066c31d4fe97-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/06779a2d232242e8817f02e7bc9c066c31d4fe97-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/37053d766a26e032acdb9e04227879f43ddf24aa-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/37053d766a26e032acdb9e04227879f43ddf24aa-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bb53991cea4c2093ff1fdb220f9c6a5eef660e39-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bb53991cea4c2093ff1fdb220f9c6a5eef660e39-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bc476e6e8385d93123bf2886641f359ac176532f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bc476e6e8385d93123bf2886641f359ac176532f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bc476e6e8385d93123bf2886641f359ac176532f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bc476e6e8385d93123bf2886641f359ac176532f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/30200ea951ac95a583fce47ce7813bc57b6ab2a6-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/30200ea951ac95a583fce47ce7813bc57b6ab2a6-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2928cbc3dc8e3c0ad5e4d11a23d5037f17067082-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2928cbc3dc8e3c0ad5e4d11a23d5037f17067082-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0ea2261682452a5440fe634590f39bd8e12ae7fb-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0ea2261682452a5440fe634590f39bd8e12ae7fb-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9fc10cca651b4dd183627af8c0c5b6a072d1a110-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9fc10cca651b4dd183627af8c0c5b6a072d1a110-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bba0418922e28ffcff14dfe663b0e2bd91063066-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bba0418922e28ffcff14dfe663b0e2bd91063066-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0acca3812b5be5d67830cc22764751be56f604f5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0acca3812b5be5d67830cc22764751be56f604f5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3f38df760d2a883bb84843c15f8ddbee5e1428b1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3f38df760d2a883bb84843c15f8ddbee5e1428b1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c3b1e733f9241c7a0b15a108e3bc8b0bb4aa0bc3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c3b1e733f9241c7a0b15a108e3bc8b0bb4aa0bc3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c3b1e733f9241c7a0b15a108e3bc8b0bb4aa0bc3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b3988f5249f0ace774d8dacc451f1218d165a470-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b3988f5249f0ace774d8dacc451f1218d165a470-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9315d030b2008695555719b5cd494106766da691-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9315d030b2008695555719b5cd494106766da691-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3d92e9680b213d43869a6473a23ba7cf04bc3168-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3d92e9680b213d43869a6473a23ba7cf04bc3168-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ad52ea8e75a5b312d974e8fa73e367a4e9bdb148-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ad52ea8e75a5b312d974e8fa73e367a4e9bdb148-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/77c51191b4547ff9f3e843a3847ef2c9b4cfa9c5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/77c51191b4547ff9f3e843a3847ef2c9b4cfa9c5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4ed6deb7fdb3d5e4d99ea364dfc70dddc63ae2c9-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4ed6deb7fdb3d5e4d99ea364dfc70dddc63ae2c9-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d98a823a1544162d352625fc934b705944db7d1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d98a823a1544162d352625fc934b705944db7d1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d018d0eb6c574a0a0e84a0bd7f182e7304056d0f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d018d0eb6c574a0a0e84a0bd7f182e7304056d0f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/07b78ea73d9c337747876fc23ab5c987a12e50c3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/07b78ea73d9c337747876fc23ab5c987a12e50c3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f1b3646af18e713a1324ba7d90d54652c2969259-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f1b3646af18e713a1324ba7d90d54652c2969259-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd96e5fd82611087dfe9c6539f31b27e5dec1dd1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd96e5fd82611087dfe9c6539f31b27e5dec1dd1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9d31e0df480c81bbbeb0227dee80bc48fe73bd1a-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9d31e0df480c81bbbeb0227dee80bc48fe73bd1a-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/23d2492224ca8db558b5fe270e979e7c0b8b4a9d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/23d2492224ca8db558b5fe270e979e7c0b8b4a9d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd024ef903ce3124c26b4593a224c9d2a6dabec1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd024ef903ce3124c26b4593a224c9d2a6dabec1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/69c274136f7f11b90223ea007ebb667ee988f574-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/69c274136f7f11b90223ea007ebb667ee988f574-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/036c0ffeab7d3d3031ecb0c3f3d443456f347037-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/036c0ffeab7d3d3031ecb0c3f3d443456f347037-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/036c0ffeab7d3d3031ecb0c3f3d443456f347037-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ddb8abc08ad1d88978de83191206ee0977e8434d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ddb8abc08ad1d88978de83191206ee0977e8434d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2b00ff4e9e60c337842dde7b76901cbe9ecde331-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2b00ff4e9e60c337842dde7b76901cbe9ecde331-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/28df5bd9ff992fc12c0468fa6e2e79f1468d01de-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/28df5bd9ff992fc12c0468fa6e2e79f1468d01de-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a6a89eaa421d81ce594f495150375e2ba3632307-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a6a89eaa421d81ce594f495150375e2ba3632307-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/785d5e09335cdff85daa19d5a9c95d441b09322f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/785d5e09335cdff85daa19d5a9c95d441b09322f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9ff31e9eb38b2d61f0c2733c87f8f36762c83cbe-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9ff31e9eb38b2d61f0c2733c87f8f36762c83cbe-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f8734d93075c518cb5820683b26dba84b21c4356-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f8734d93075c518cb5820683b26dba84b21c4356-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/604f108a0be1aa7d2f0ff6dd98e6f0dd07c3e5c1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/604f108a0be1aa7d2f0ff6dd98e6f0dd07c3e5c1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7865a4236fd08ad1c888fbe63f8d7ee25d4ec1e3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7865a4236fd08ad1c888fbe63f8d7ee25d4ec1e3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/92ed0a711d9501ea85a7053273bc1a95ed670039-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/92ed0a711d9501ea85a7053273bc1a95ed670039-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c690412edf1825b5838ec9d3cb999744d55b36e8-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c690412edf1825b5838ec9d3cb999744d55b36e8-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fb60cf82171edddb1ebc4b4ff6b558f803489f87-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fb60cf82171edddb1ebc4b4ff6b558f803489f87-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/604f108a0be1aa7d2f0ff6dd98e6f0dd07c3e5c1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/604f108a0be1aa7d2f0ff6dd98e6f0dd07c3e5c1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e7306fb1a9e92c5c1b14bc8466e339813cafdfc3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e7306fb1a9e92c5c1b14bc8466e339813cafdfc3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/baf0354f2a3d8eea89b831a86083e9d9869affa6-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/baf0354f2a3d8eea89b831a86083e9d9869affa6-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/455e9f9adf049d0817503be520cb517697b98c99-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/455e9f9adf049d0817503be520cb517697b98c99-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6ab190c47086112edad7b7073cc4b4d195630177-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6ab190c47086112edad7b7073cc4b4d195630177-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ec32c56e3478062082bf7cc25c153298ea15098c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ec32c56e3478062082bf7cc25c153298ea15098c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b4ce2011a883224b0c0c76f09402a866866f4cb7-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b4ce2011a883224b0c0c76f09402a866866f4cb7-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/52f9b2bddeed925bbb77e5ed15446e8c5b9ff6f0-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/52f9b2bddeed925bbb77e5ed15446e8c5b9ff6f0-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6994cc265795082d7f200157dd2174399b3ff096-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6994cc265795082d7f200157dd2174399b3ff096-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e44a91304f4e1b19e95ca4bb966a7bb3b447fc66-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e44a91304f4e1b19e95ca4bb966a7bb3b447fc66-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8309c4b233c43f0af18045d20f86102028b92ef4-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8309c4b233c43f0af18045d20f86102028b92ef4-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7f18ef41b2a2527830c1fdcb5c641b392a4dcc91-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7f18ef41b2a2527830c1fdcb5c641b392a4dcc91-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/29532c0dbb0338a483745064196e9bf87fb86ec3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/29532c0dbb0338a483745064196e9bf87fb86ec3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8041c3331ab71fb52b0635f0b6c77288864dc495-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8041c3331ab71fb52b0635f0b6c77288864dc495-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1f785fb87e543b191826c7ac5a7932e4d654aa54-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1f785fb87e543b191826c7ac5a7932e4d654aa54-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8f7efde8f06e6c918d9a3a1d72665a6eeea0e888-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8f7efde8f06e6c918d9a3a1d72665a6eeea0e888-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4834cd06c2d17f64a298839256715cd268aecf47-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4834cd06c2d17f64a298839256715cd268aecf47-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8bbafd5aa09d87dc200d08ec2f3c81c11eaf0955-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8bbafd5aa09d87dc200d08ec2f3c81c11eaf0955-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f6cd927848a933e3b339263804b107dcf26e7f09-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f6cd927848a933e3b339263804b107dcf26e7f09-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c3d2cd2dc0edb67dcd34d0c84492c475c9e6ab05-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c3d2cd2dc0edb67dcd34d0c84492c475c9e6ab05-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4530f884e500f0b7bcc6d001ce61ffa5278710d8-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4530f884e500f0b7bcc6d001ce61ffa5278710d8-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d91d1335d1842a29a98189a958003daba67beb67-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d91d1335d1842a29a98189a958003daba67beb67-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd96e5fd82611087dfe9c6539f31b27e5dec1dd1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd96e5fd82611087dfe9c6539f31b27e5dec1dd1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/801215b2a88e838d961c5d1ca6b9b4386ceff27e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/801215b2a88e838d961c5d1ca6b9b4386ceff27e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a2a53ea37193878867399895075e12fa73fdbd62-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a2a53ea37193878867399895075e12fa73fdbd62-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8448a688f63d753739ccb74a6f592ecbf3e41c41-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8448a688f63d753739ccb74a6f592ecbf3e41c41-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/45405331cebc1c19326e6a132300625a5c302caf-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/45405331cebc1c19326e6a132300625a5c302caf-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1890172480bc21a5e978ce4924d2e00fb586c09b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1890172480bc21a5e978ce4924d2e00fb586c09b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31463cbd9b22cc71767425dbedb6c42954a741d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31463cbd9b22cc71767425dbedb6c42954a741d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f7f2261c5b1d7cc582e70e32052d6e948bdc46d5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f7f2261c5b1d7cc582e70e32052d6e948bdc46d5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/69edc2365dba4d7c94b1f6e39ff10e9e2e095d8e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/69edc2365dba4d7c94b1f6e39ff10e9e2e095d8e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bfafa1901b23ced20c0762a1da84ade50e1064b1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bfafa1901b23ced20c0762a1da84ade50e1064b1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f411ac552720f52796a66a9a962c5b559e903350-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f411ac552720f52796a66a9a962c5b559e903350-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d1e3b08ecce71224d28d478fdd7d3cacb738de8e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d1e3b08ecce71224d28d478fdd7d3cacb738de8e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/19799ffef79cfefb302cf167a15a56c54a26d32f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/19799ffef79cfefb302cf167a15a56c54a26d32f-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/234a6941502512306d15f7be948fe004e515be64-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/234a6941502512306d15f7be948fe004e515be64-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/da72533487baeb1321664917a409d22315f67b6b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/da72533487baeb1321664917a409d22315f67b6b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/98d5f004c0d277ef00156be5e9605c426fe704c3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/98d5f004c0d277ef00156be5e9605c426fe704c3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c1c99a3ddf5eff1631af2279f9c0faf8433b8341-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c1c99a3ddf5eff1631af2279f9c0faf8433b8341-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/339244a87a2eec7c9ef5a922d23fab91ef4e0595-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/339244a87a2eec7c9ef5a922d23fab91ef4e0595-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f13e1f818846c2ae69b6d21b45c2982d9135b041-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f13e1f818846c2ae69b6d21b45c2982d9135b041-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/da8241548bc4582d9d019b12d041ba4e03921b0c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/da8241548bc4582d9d019b12d041ba4e03921b0c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a98c4e6c51a1e211660caf5398e33420c9a6bbd5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a98c4e6c51a1e211660caf5398e33420c9a6bbd5-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4789387f1decccd1958e98888d19bd97aaf350aa-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4789387f1decccd1958e98888d19bd97aaf350aa-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/49c17905bb6470bff7ef2b9da0c54e40e35c7283-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/49c17905bb6470bff7ef2b9da0c54e40e35c7283-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31463cbd9b22cc71767425dbedb6c42954a741d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31463cbd9b22cc71767425dbedb6c42954a741d-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c3a05654749c04f8d9ec26554ca0aa533253771b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c3a05654749c04f8d9ec26554ca0aa533253771b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/13e6f0dc0023e4ce6f0ef06c31b422c7b55fcba6-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/13e6f0dc0023e4ce6f0ef06c31b422c7b55fcba6-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/56501595077dbf7c7418853728d2ef56c8785b62-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/56501595077dbf7c7418853728d2ef56c8785b62-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8c0485bc32d71efbb30dcd21f33b174e5fb207a3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8c0485bc32d71efbb30dcd21f33b174e5fb207a3-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ec9ec82466dd80fd4af30ccf6e9cb49ca524c10e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ec9ec82466dd80fd4af30ccf6e9cb49ca524c10e-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/48412a67b03785042c44061b4b5541b26e4995c8-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/48412a67b03785042c44061b4b5541b26e4995c8-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2bc1ed613e4c84db826996e03c4eab789faa4c9b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2bc1ed613e4c84db826996e03c4eab789faa4c9b-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/124ac8138ff34acd0b6a6a7c22373a23107fd457-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/124ac8138ff34acd0b6a6a7c22373a23107fd457-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/854bfda3b958e695a269feb88b0041e9befc6057-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/854bfda3b958e695a269feb88b0041e9befc6057-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/574956539e48de01670dbf70fab83f1c5cbe4bb7-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/574956539e48de01670dbf70fab83f1c5cbe4bb7-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c450c425917ca52ba69d94a593856c6ece5f0f30-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c450c425917ca52ba69d94a593856c6ece5f0f30-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/45f2183d01697e6cab997a701b06b36124f80acd-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/45f2183d01697e6cab997a701b06b36124f80acd-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fb60cf82171edddb1ebc4b4ff6b558f803489f87-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fb60cf82171edddb1ebc4b4ff6b558f803489f87-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/91701ab052ee2855068eb0f8c56db8527052c221-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/91701ab052ee2855068eb0f8c56db8527052c221-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/899cbf168a63c2e7300ff5baa99995907393ac79-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/899cbf168a63c2e7300ff5baa99995907393ac79-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8299d574e4a0b4dc58e2a8d3ab270391c48262cb-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8299d574e4a0b4dc58e2a8d3ab270391c48262cb-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d649acdb8fd6327710f9ec1afc2ab986566a0543-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d649acdb8fd6327710f9ec1afc2ab986566a0543-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d7e6413895e4e9a36aa747f4ac002da2e39223c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d7e6413895e4e9a36aa747f4ac002da2e39223c-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/82a619c331c1cf79a206c3c82b7aca65e79212eb-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/82a619c331c1cf79a206c3c82b7aca65e79212eb-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4b24d17f3ff5bc7fa76bea3a541ea9a226a5bcfe-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4b24d17f3ff5bc7fa76bea3a541ea9a226a5bcfe-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6a1cb8a0b69c25cc3a060a6ade9d235624560bc1-1920x1080.jpg
+tft art: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6a1cb8a0b69c25cc3a060a6ade9d235624560bc1-1920x1080.jpg
+tft wiki:
+<!--mainpage-header-->
+{{Portal navigation|TFT}}{{DISPLAYTITLE:Teamfight Tactics Wiki}}
+<!--mainpage-endheader-->
+<mainpage-leftcolumn-start/>
+<div class="portal welcome"><div class="portal__overlay"></div>
+<div class="portal__wrapper"><div class="portal__content" style="text-align:center; padding: 20px 0;">
+<h3>Welcome Teamfight Tactics players!</h3>
+Welcome to the wiki for {{game|Teamfight Tactics}}, the autobattler game developed by {{tip|Riot Games}}.
+</div></div>
+</div>
+{{portal
+|header = {{game|Teamfight Tactics}}
+|content = 
+{{#tag:gallery|
+Reckoning TFT set icon.png{{!}}link=Set (Teamfight Tactics){{!}}[[Set (Teamfight Tactics)|Sets]]
+Teamfight Tactics Champions.jpg{{!}}link=Champion (Teamfight Tactics){{!}}[[Champion (Teamfight Tactics)|Champions]]
+Irelia SentinelSquare.png{{!}}link=List of champions (Teamfight Tactics){{!}}[[List of champions (Teamfight Tactics)|Current roster]]
+Runaan's Hurricane TFT item.png{{!}}link=Item (Teamfight Tactics){{!}}[[Item (Teamfight Tactics)|Items]]
+TFT augment 2 Standunited.png{{!}}link=Augment (Teamfight Tactics){{!}}[[Augment (Teamfight Tactics)|Augments]]
+Rift HeraldSquare.png{{!}}link=Monster (Teamfight Tactics){{!}}[[Monster (Teamfight Tactics)|Monsters]]
+Teamfight Tactics Default Arena map.jpg{{!}}link=Arena (Teamfight Tactics){{!}}[[Arena (Teamfight Tactics)|Arenas]]
+League Client Alpha Tester profileicon.png{{!}}link=V{{#sub:{{cmd|Patch}}|1|}} (Teamfight Tactics){{!}}[[V{{#sub:{{cmd|Patch}}|1|}}  (Teamfight Tactics)|V{{#sub:{{cmd|Patch}}|1|}}]]
+<!---->10th Anniversary Summoner profileicon.png{{!}}link=Events{{!}}[[Events]]
+|navigation=true
+|orientation=square
+|widths=64px
+|spacing=small
+|position=center
+|captionalign=center
+}}
+
+{{Portal subheader|Account and Collection}}
+{{#tag:gallery|
+<!---->RP icon.png{{!}}link=Currency (League of Legends){{!}}[[RP]]
+<!---->Thumbs Up Emote.png{{!}}link=Emotes{{!}}[[Emote|Emotes]]
+<!---->TFT Odyssey Yasuo Arena.png{{!}}link=Arena (Teamfight Tactics){{!}}[[Arena (Teamfight Tactics)|Arena skins]]
+<!---->TFT Burn Bright Starlight 2 Boom Tier 3.png{{!}}link=Boom (Teamfight Tactics){{!}}[[Boom (Teamfight Tactics)|Boom skins]]
+<!---->Tocker profileicon.png{{!}}link=Little Legend (Teamfight Tactics){{!}}[[Little Legend (Teamfight Tactics)|Little Legends]]
+<!---->SS icon.png{{!}}link=Star Shard (Teamfight Tactics){{!}}[[Star Shard (Teamfight Tactics)|Star Shards]]
+<!---->Mission Daily First Win of the Day.png{{!}}link=Battle Pass (Teamfight Tactics){{!}}[[Battle Pass (Teamfigh
