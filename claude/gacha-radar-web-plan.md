@@ -179,4 +179,9 @@ Mới trong v2:
   - Endgame: chỉ Genshin, theo luật đã xác nhận (Abyss ngày 16, Theater ngày 1, 04:00 giờ server). ZZZ/WuWa chưa có nguồn ghi ngày mốc nên không hiển thị thay vì đoán.
   - Livestream: giờ chính thức từ bài "Special Program" trên HoYoLAB; chưa có thì dự đoán (gi/zzz 12 ngày, WuWa 8 ngày trước phiên bản).
   - Dữ liệu mẫu (`src:"sample"`) đã gỡ hết.
-- **Tiếp theo:** giai đoạn Offline đầy đủ, sửa prefs ngay trên app, Web Push (tuỳ chọn).
+- **Hoàn thiện (07/12/2026):**
+  - Offline: wishlist có ảnh, giá VND, ngưỡng giảm giá; bảng tin Steam; gợi ý game hằng tuần (Haiku đề xuất theo `prefs.taste`, Steam kiểm chứng, game không có trên Steam bị loại).
+  - Sửa cài đặt trên app: GitHub token fine-grained lưu trên máy; wishlist, ngưỡng, game theo dõi tin, nhân vật đang chờ ghi vào `data/prefs.json`, mọi máy và crawler dùng chung.
+  - Web Push: app đăng ký và lưu vào `data/push.json`; crawler gửi một thông báo tổng hợp mỗi sáng, mỗi tin chỉ báo một lần, chỉ đánh dấu khi đã gửi được. Cần secret `VAPID_PRIVATE_KEY`.
+  - Kiểm thử: `tests/e2e.cjs` (25 bài, giả lập GitHub API) đều đạt.
+- **Còn lại:** chạy song song 1 tuần rồi tắt scheduled task cũ trên claude.ai; tìm nguồn có ngày mốc cho endgame ZZZ/WuWa.

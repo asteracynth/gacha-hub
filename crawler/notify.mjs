@@ -1,7 +1,8 @@
 // Web Push (plan §7): one summary notification per run, only for things not reported before.
 // Subscriptions are saved by the app in data/push.json; the VAPID private key is the
 // VAPID_PRIVATE_KEY secret. Nothing is sent without it.
-export const VAPID_PUBLIC = 'BLf2DFEQek8MsrXCisNao5ROTH58Hg5sUegK-wG6I7Y2dxDneLQpKmMVTPLdftv-ScFwm0urRAF19uHK3M-MPDM';
+// keys come from the repository: variable VAPID_PUBLIC_KEY and secret VAPID_PRIVATE_KEY
+export const VAPID_PUBLIC = process.env.VAPID_PUBLIC_KEY || '';
 const APP = 'https://asteracynth.github.io/gacha-hub/';
 
 const day = 864e5;
@@ -43,7 +44,7 @@ export async function notify({ feed, offline, prefs, health, push, state, now = 
   const subs = Array.isArray(push?.subscriptions) ? push.subscriptions : [];
   if (!lines.length) { mark(fresh); return { sent: 0, lines: 0, subs: subs.length }; }
   // nothing is marked as reported until it has actually been sent
-  if (!process.env.VAPID_PRIVATE_KEY || !subs.length) return { sent: 0, lines: lines.length, subs: subs.length, note: !subs.length ? 'chưa có máy nào bật thông báo' : 'thiếu VAPID_PRIVATE_KEY' };
+  if (!process.env.VAPID_PRIVATE_KEY || !VAPID_PUBLIC || !subs.length) return { sent: 0, lines: lines.length, subs: subs.length, note: !subs.length ? 'chưa có máy nào bật thông báo' : 'thiếu khoá VAPID' };
   const webpush = (await import('web-push')).default;
   webpush.setVapidDetails(APP, VAPID_PUBLIC, process.env.VAPID_PRIVATE_KEY);
   const body = lines.slice(0, 4).join('\n') + (lines.length > 4 ? `\n… và ${lines.length - 4} tin khác` : '');

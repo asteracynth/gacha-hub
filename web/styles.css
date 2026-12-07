@@ -151,3 +151,4 @@ img.por{object-fit:cover;object-position:50% 6%}
 select{height:40px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 10px;font-size:16px}
 .sr{position:absolute;left:-9999px}
 input[type=text]{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px}
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}

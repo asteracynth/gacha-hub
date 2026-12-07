@@ -197,7 +197,8 @@ health.updatedAt = now.toISOString();
 state.lastRun = now.toISOString();
 state.articles = articles.length;
 
-// Web Push: one summary of what is new since the last run
+// Web Push: one summary of what is new since the last run. The app reads the public key from data/vapid.json.
+if (process.env.VAPID_PUBLIC_KEY) await write('vapid.json', { publicKey: process.env.VAPID_PUBLIC_KEY });
 const push = await read('push.json', { subscriptions: [] });
 try { const n = await notify({ feed, offline, prefs, health, push, state, now }); health.push = { ...n, lastRun: now.toISOString() }; log('thông báo:', JSON.stringify(n)); if (n.sent || n.subs !== (push.subscriptions || []).length) await write('push.json', push); }
 catch (e) { health.push = { error: e.message, lastRun: now.toISOString() }; log('LỖI  thông báo', e.message); }

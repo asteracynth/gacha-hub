@@ -39,7 +39,9 @@ Tab Game hoặc Offline → **Cài đặt**:
 | Secret | Dùng cho |
 |---|---|
 | `CLAUDE_CODE_OAUTH_TOKEN` | AI đọc ảnh lịch event, gợi ý game (từ `claude setup-token`) |
-| `VAPID_PRIVATE_KEY` | ký thông báo đẩy (khoá công khai nằm trong `web/app.js` và `crawler/notify.mjs`) |
+| `VAPID_PRIVATE_KEY` | ký thông báo đẩy |
+
+Biến (Settings → Secrets and variables → Actions → **Variables**): `VAPID_PUBLIC_KEY`, khoá công khai đi cùng. Tạo cặp khoá trên máy: `npx web-push generate-vapid-keys`. Crawler ghi khoá công khai ra `data/vapid.json` cho app.
 
 ## Kiểm thử
 
