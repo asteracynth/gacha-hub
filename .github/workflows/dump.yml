@@ -1,0 +1,36 @@
+name: Lấy dữ liệu thô (khảo sát nguồn)
+
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: 'Script trong crawler/spike/'
+        required: true
+        default: 'step5.mjs'
+  push:
+    branches: [ccr-deae9afa-v1b5nh]
+    paths: ['crawler/spike/step5.mjs']
+
+permissions:
+  contents: write
+
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Chạy script
+        run: node "crawler/spike/${{ inputs.script || 'step5.mjs' }}"
+      - name: Lưu kết quả vào nhánh
+        if: always()
+        run: |
+          git config user.name "gacha-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Source dump [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
