@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:04:00+07:00",
+ "updatedAt": "2026-12-07T07:05:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -14,7 +14,6 @@
    "titleEn": "To Temper Thyself and Journey Far",
    "free": false,
    "reward": "Item, Chest",
-   "rewardBy": "sonnet",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/08/21/be6c48ad0c3f3151bdaab9a2323daecf_7613300173022304985_transformed.png"
   },
   {
@@ -308,7 +307,7 @@
    "url": "https://www.hoyolab.com/article/47665080",
    "rewardBy": "sonnet",
    "approxStart": true,
-   "reward": "Primogem, Item, Book",
+   "reward": "Primogem",
    "free": true
   },
   {
@@ -421,7 +420,7 @@
    "url": "https://www.hoyolab.com/article/47665080",
    "rewardBy": "sonnet",
    "approxStart": true,
-   "reward": "Primogem ×920, Weapon",
+   "reward": "Primogem ×920",
    "free": true
   },
   {
