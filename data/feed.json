@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T10:05:00+07:00",
+ "updatedAt": "2026-12-07T12:09:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -14,6 +14,7 @@
    "titleEn": "To Temper Thyself and Journey Far",
    "free": false,
    "reward": "Item, Chest",
+   "summary": "Rèn Luyện Tiến Bước yêu cầu Hạng mạo hiểm ≥14 và hoàn thành hai nhiệm vụ mở khóa Cầu Nguyện và Bằng Chứng Mạo Hiểm. Mỗi ngày, nhận 4 lần thưởng ủy thác và tiêu hao 120 Nhựa Nguyên Chất để hoàn thành mục tiêu rèn luyện; đạt 5 mục tiêu mỗi ngày trong tuần thì hoàn thành mục tiêu tuần. Tích lũy 8 mục tiêu tuần trong kỳ sẽ đổi được Chòm Sao cho nhân vật đã sở hữu, và có thể nhận thêm Món Quà Rèn Luyện được làm mới mỗi tuần.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/08/21/be6c48ad0c3f3151bdaab9a2323daecf_7613300173022304985_transformed.png"
   },
   {
@@ -43,6 +44,7 @@
    "titleEn": "The Grand Defense: Defy the Unjust Judgment",
    "free": true,
    "reward": "920 Primogem",
+   "summary": "Toàn Cõi Trấn Thủ là sự kiện phiên bản 7.2, người chơi chi viện chiến khu qua ba hành động: Cứu Viện Khẩn Cấp, Củng Cố Vùng Trời và Tuần Tra Trấn Áp. Hoàn thành các hành động sẽ giảm mức đe dọa Hóa Đất Thánh, khi đạt ngưỡng có thể mời một nhân vật 4 sao như Amber, Xiangling hoặc Thoma, cùng phần thưởng như Nguyên Thạch và Vương Miện Trí Thức. Điều kiện là hạng mạo hiểm ≥20 và hoàn thành Nhiệm Vụ Ma Thần Chương 7 Màn 4.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/2a73cbe488cea762745e03518e460485_4834226230452954059_transformed.png"
   },
   {
@@ -58,6 +60,7 @@
    "titleEn": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
    "free": true,
    "reward": "Primogem ×400",
+   "summary": "Nơi Tinh Thạch Mọc Lên Như Rừng mở khóa khu vực mới ở Snezhnaya gồm Novokitezhgrad và Đỉnh Sải Cánh sau khi cập nhật phiên bản. Hoàn thành nhiệm vụ thám hiểm tương ứng trong thời gian quy định sẽ nhận thêm 400 Nguyên Thạch. Phần thưởng có thời hạn nhận riêng của sự kiện.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/008c8ca4b90e6f8baa25f7fc94ef8bc3_526505639887133842_transformed.png"
   },
   {
@@ -73,6 +76,7 @@
    "titleEn": "Repertoire of Myriad Melodies Update",
    "free": true,
    "reward": "Primogem ×60",
+   "summary": "Thiên Âm Nhã Tập bổ sung album \"Encounter: Interlude of the Long Journey\" sau khi cập nhật phiên bản 7.2. Người chơi hoàn thành nhiệm vụ diễn tấu tương ứng trong thời gian quy định để nhận thêm 60 Nguyên Thạch. Phần thưởng có thời hạn nhận riêng của sự kiện.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/f0a8559e51153ec7d343a37680a183b9_3529152938981906212_transformed.png"
   },
   {
@@ -102,6 +106,7 @@
    "fullTitle": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Kịch Chiến Vô Hạn",
    "titleEn": "Genius Invokation TCG",
    "free": false,
+   "summary": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện là sự kiện gồm 4 ải, mỗi ải có quy tắc đặc biệt riêng, yêu cầu Hạng mạo hiểm ≥32 và hoàn thành hai nhiệm vụ liên quan. Nhà Lữ Hành chọn ải và khiêu chiến với Tiểu Hoàng Tử tại Quán Rượu Đuôi Mèo, đánh bại quái để tích điểm; ở các hiệp giới hạn, đánh bại càng nhiều quái thì điểm càng cao. Đạt số điểm chỉ định sẽ nhận phần thưởng tương ứng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/11/05/519e9120b113a63c8312d5d9bc1420a8_7595432013148326660.jpg"
   },
   {
@@ -110,20 +115,23 @@
    "start": "2026-11-11T09:00:00+07:00",
    "end": "2026-12-15T02:59:00+07:00",
    "src": "official",
-   "img": "img/gi/1e835158322771.webp",
-   "kind": "event",
+   "img": "img/gi/dd6dbd82beb2e1.webp",
+   "kind": "endgame",
    "title": "Ảo Cảnh Hiểm Ác",
    "fullTitle": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
    "titleEn": "Stygian Onslaught",
    "free": true,
    "reward": "450 Primogem",
+   "recur": "Mở theo từng phiên bản",
+   "summary": "Ảo Cảnh Hiểm Ác là chế độ khiêu chiến gồm sáu độ khó từ Thường đến Tuyệt Cảnh, người chơi phải liên tiếp hoàn thành 3 trận chiến có giới hạn thời gian. Người chơi cần hạng mạo hiểm ≥20 và đã hoàn thành Nhiệm Vụ Ma Thần Mở Đầu Màn 3. Trong giai đoạn Bùng Nổ Nhiễu Loạn, hạng mạo hiểm ≥45 có thể tiêu hao Nhựa để nhận Bí Cảnh Chúc Phúc tự chọn, tích lũy Uy Danh Kịch Chiến để nhận thêm Thánh Di Vật và Bụi Khai Sáng; khiêu chiến tối đa 4 người.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/6f9df0129c86401d4d357fd2cc162ef0_3064364988507720403_transformed.jpg"
   },
   {
    "id": "gi-endgame-abyss",
    "game": "gi",
    "kind": "endgame",
-   "title": "Spiral Abyss",
+   "title": "La Hoàn Thâm Cảnh",
+   "titleEn": "Spiral Abyss",
    "start": "2026-11-16T03:00:00+07:00",
    "end": "2026-12-16T02:59:00+07:00",
    "reward": "Tối đa 800 Primogem",
@@ -163,7 +171,7 @@
     "Ningguang"
    ],
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a93b26e80afbfd1155699504fe69d065_6392537083750121171_transformed.png",
-   "portrait": "img/gi/177ed9797caead.webp"
+   "portrait": "img/gi/f61db396675647.webp"
   },
   {
    "id": "gi-ann-21981",
@@ -185,7 +193,7 @@
     "Ningguang"
    ],
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d1b845b5d7464be2db4fb0d2d81e658e_6604684380523079272_transformed.png",
-   "portrait": "img/gi/6a071762b46610.webp"
+   "portrait": "img/gi/0f3d7d026ff2ab.webp"
   },
   {
    "id": "gi-ann-21982",
@@ -223,13 +231,14 @@
    ],
    "fourStar": [],
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/80d0aaaff06a22c0092aa076dee3ef8a_5928784594061479711_transformed.png",
-   "portrait": "img/gi/facacf370e60e2.webp"
+   "portrait": "img/gi/63c3d114e79662.webp"
   },
   {
    "id": "gi-endgame-theater",
    "game": "gi",
    "kind": "endgame",
-   "title": "Imaginarium Theater",
+   "title": "Nhà Hát Giả Tưởng",
+   "titleEn": "Imaginarium Theater",
    "start": "2026-12-01T03:00:00+07:00",
    "end": "2027-01-01T02:59:00+07:00",
    "reward": "Primogem theo số sao",
@@ -250,6 +259,7 @@
    "titleEn": "Long Night",
    "free": true,
    "reward": "120 Primogem",
+   "summary": "Đêm Dài là sự kiện web, Nhà Lữ Hành hoàn thành nhiệm vụ tương ứng để nhận Hình Bóng Đêm Dài ngẫu nhiên, sau đó dùng hình bóng để thắp sáng và nhận Nguyên Thạch; thắp sáng tất cả hình bóng sẽ nhận thêm nhiều Nguyên Thạch. Điều kiện tham gia là hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật trong game. Phần thưởng gửi qua thư trong game có hạn 30 ngày.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/59e48dfee839785c2c9dfd736c5712d8_7463876318247425127_transformed.jpg"
   },
   {
@@ -275,6 +285,7 @@
    "fullTitle": "Genshin Impact - Trạm Kỷ Niệm Teyvat Ra Mắt, Cùng Xem Mảnh Ghép Teyvat.",
    "titleEn": "Genshin Impact · Memories of Teyvat",
    "free": false,
+   "summary": "Trạm Kỷ Niệm Teyvat là sổ tay kỷ niệm ghi lại câu chuyện và trải nghiệm của đội ngũ phát triển qua các chặng đường đã qua. Hiện thư viện đã mở chương Nhà Lữ Hành và Paimon, các chương tiếp theo sẽ lần lượt mở miễn phí. Nhà Lữ Hành có hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật trong game để tham gia. Bài viết không nêu phần thưởng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/76d0f22cdbdba3f48b1020cb2e59f6dc_8645878979330067693_transformed.jpg"
   },
   {
@@ -289,6 +300,7 @@
    "fullTitle": "Sự kiện Dòng Chảy Địa Mạch: \"Hoa Tàng Kim\", \"Hoa Chỉ Thị\" rơi gấp đôi!",
    "titleEn": "Ley Line Overflow",
    "free": false,
+   "summary": "Dòng Chảy Địa Mạch là sự kiện nhân đôi phần thưởng, khi khiêu chiến thành công \"Địa Mạch Sinh Thành - Hoa Tàng Kim\" hoặc \"Địa Mạch Sinh Thành - Hoa Chỉ Thị\" và nhận rương phần thưởng bí mật. Sự kiện áp dụng khi tiêu hao Nhựa Nguyên Chất, mỗi ngày có tối đa 3 lần cơ hội nhận thưởng gấp đôi. Điều kiện là đã kích hoạt một trong hai Địa Mạch Sinh Thành nêu trên.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/ea3131057130b45182665fcb16514769_4600613623401140101.jpg"
   },
   {
@@ -350,7 +362,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/e306563fab6419.webp",
-   "portrait": "img/gi/3993278793ac99.webp"
+   "portrait": "img/gi/5842a4690ee6e8.webp"
   },
   {
    "bannerType": "character",
@@ -369,7 +381,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest?cb=20261107040144",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/fa52ccbf2fdb24.webp",
-   "portrait": "img/gi/933ffad07dbd0d.webp"
+   "portrait": "img/gi/26f9458807aa3e.webp"
   },
   {
    "id": "gi-cal-7.3-astudyindivergence",
@@ -447,7 +459,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Character_Nicole_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260520033047",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/074d8baf634e01.webp",
-   "portrait": "img/gi/73f721103e2ba9.webp"
+   "portrait": "img/gi/03aae3e05efa56.webp"
   },
   {
    "bannerType": "character",
@@ -467,7 +479,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/3/3e/Character_Varka_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260923150148",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/857e057f36cbd3.webp",
-   "portrait": "img/gi/6aa0985ceda427.webp"
+   "portrait": "img/gi/2be32a0f2b7dcf.webp"
   },
   {
    "id": "gi-cal-7.3-strategicplanninginsightfulinquiry",
@@ -501,6 +513,8 @@
    "id": "idv-s45",
    "game": "idv",
    "kind": "patch",
+   "imgSrc": "https://static.wikia.nocookie.net/id5/images/6/6c/S45E1Poster.jpg/revision/latest?cb=20261102105914",
+   "referer": "https://id5.fandom.com/",
    "title": "Mùa 45",
    "start": "2026-11-18T23:00:00+07:00",
    "end": "2027-01-27T23:00:00+07:00",
@@ -508,7 +522,8 @@
    "url": "https://id5.fandom.com/wiki/Season_45",
    "predicted": true,
    "approxEnd": true,
-   "note": "Ngày kết thúc dự đoán (mùa thường 60–70 ngày)"
+   "note": "Ngày kết thúc dự đoán (mùa thường 60–70 ngày)",
+   "img": "img/idv/6a8678bd21c001.webp"
   },
   {
    "id": "idv-wiki-thanksgiving-2026",
@@ -521,7 +536,8 @@
    "url": "https://id5.fandom.com/wiki/Thanksgiving%2F2026",
    "approxStart": true,
    "reward": "Thẻ giảm giá 40% trang phục/phụ kiện miễn phí",
-   "free": true
+   "free": true,
+   "summary": "Đây là sự kiện khởi động Lễ Tạ Ơn của Identity V, có các nhiệm vụ sự kiện để người chơi hoàn thành. Cách tham gia là đăng nhập, online đủ thời gian, hoàn thành trận đấu hoặc Tiết lộ Sự thật trong Cryptic Notes, và kiếm đủ Điểm Suy Luận. Phần thưởng chính gồm Season 45 Essence 1, Nốt Nhạc, Manh Mối và Movements; ngoài ra còn có nhiều trang phục, vật phẩm trở lại ở Illusion Hall và Event Store."
   },
   {
    "end": "2026-12-26T22:59:00+07:00",
@@ -573,6 +589,7 @@
    "kind": "event",
    "titleEn": "\"A Letter to Planet Tenders\" Event Details",
    "title": "Thư Gửi Nhà Ươm Sao",
+   "summary": "Thư Gửi Nhà Ươm Sao là sự kiện đăng ký trước, mở sau khi hoàn thành hồ sơ câu chuyện “Miracle Parade Station”. Nhà Ươm Sao vào Trung Tâm Sự Kiện, mở “A Letter to Planet Tenders” để nhận quà đăng ký trước gồm trang phục Sproutling, 100 Bazaar Jellies, Bestie Star-Light, 2 Red Star Firework, 2 Sweet Special và 2 Blissful Floral & Fruit Tea. Phần thưởng chưa nhận sau khi sự kiện kết thúc vẫn có thể lấy từ PuffPost Box.",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/60eece3903e7c55188e674dd2f22ea14_2588508548820208866.jpg"
   },
   {
@@ -658,6 +675,7 @@
    "title": "Sự Kiện Sáng Tạo Bốn Mùa Petit Planet",
    "reward": "10 Curio Sea Whistles (đăng nhập 7 ngày)",
    "free": true,
+   "summary": "Sự kiện Sáng Tạo Bốn Mùa Petit Planet S1: Mùa Tuyết Rơi mời người chơi tạo hành tinh mùa đông hoặc tranh fan art cho “Thử Thách Sáng Tạo Chủ Đề”, hoặc chia sẻ điều yêu thích về Petit Planet qua “Chương Trình Khuyến Khích Sáng Tạo”. Bài dự thi có cơ hội nhận giải thưởng tiền mặt, phần thưởng trong game và merch chính thức.",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg"
   },
   {
@@ -669,7 +687,9 @@
    "start": "2026-12-04T00:00:00+07:00",
    "title": "Ra mắt toàn cầu – Mùa 1 Season of Snowfall",
    "url": "https://planet.hoyoverse.com/en-us/news?detail=167464",
-   "src": "official"
+   "src": "official",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f87fe7383018ff9a79c0d2ab88d4e9d5_795071315924082881.jpg",
+   "img": "img/pp/9dab7303efb489.webp"
   },
   {
    "end": "2027-03-02T02:00:00+07:00",
@@ -688,11 +708,13 @@
    "id": "tft-v19.1",
    "game": "tft",
    "kind": "patch",
+   "img": "img/tft/cc3a511ea405c3.webp",
    "title": "Patch 19.1",
    "start": "2026-12-03T00:00:00+07:00",
    "end": "2026-12-10T00:00:00+07:00",
    "src": "official",
-   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/"
+   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/",
+   "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg"
   },
   {
    "id": "tft-v19.2",
@@ -715,7 +737,8 @@
    "end": "2026-12-22T03:00:00+07:00",
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5783",
-   "img": ""
+   "img": "img/ww/82be8a508b2101.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1794326400000/cselekr70qwkawu0tn-1794391345509.png"
   },
   {
    "end": "2026-12-21T10:59:00+07:00",
@@ -789,7 +812,7 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/7ec54a53ed8d7d.webp",
-   "portrait": "img/ww/afe03374014a3c.webp"
+   "portrait": "img/ww/0059aee565063f.webp"
   },
   {
    "id": "ww-ann-5830-azure-oath",
@@ -809,7 +832,7 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/d22ea5775eb835.webp",
-   "portrait": "img/ww/f5d8a7b12371c5.webp"
+   "portrait": "img/ww/a3329e56eec89e.webp"
   },
   {
    "id": "ww-ann-5830-blessings-from-dewy-winds",
@@ -830,7 +853,7 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/0a05c395f925e9.webp",
-   "portrait": "img/ww/05498e13502ef4.webp"
+   "portrait": "img/ww/b6054442209780.webp"
   },
   {
    "id": "ww-ann-5830-firstlight-s-herald",
@@ -850,7 +873,7 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/65f9e476481968.webp",
-   "portrait": "img/ww/9f9d1ec68997d2.webp"
+   "portrait": "img/ww/2b111a6f93a585.webp"
   },
   {
    "id": "ww-ann-5830-thousand-futures-mirrored-in-snow",
@@ -871,7 +894,7 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/26cd7a83292ba0.webp",
-   "portrait": "img/ww/c460f5451eb4ee.webp"
+   "portrait": "img/ww/25195b42124df4.webp"
   },
   {
    "id": "ww-ann-5830-frostburn",
@@ -891,7 +914,7 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/90b90a70b51052.webp",
-   "portrait": "img/ww/12702a7cdfaaa2.webp"
+   "portrait": "img/ww/d73de907ce0533.webp"
   },
   {
    "end": "2026-12-21T02:59:00+07:00",
@@ -957,7 +980,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/2a3442ac6b52ff.webp",
-   "portrait": "img/ww/490a5ad18c1eb4.webp"
+   "portrait": "img/ww/d179fc9c21263e.webp"
   },
   {
    "bannerType": "character",
@@ -977,7 +1000,35 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118033501",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/65770c4e3e4c3a.webp",
-   "portrait": "img/ww/4883bf18a279ae.webp"
+   "portrait": "img/ww/57b588dac760e4.webp"
+  },
+  {
+   "id": "zzz-endgame-shiyu",
+   "game": "zzz",
+   "kind": "endgame",
+   "title": "Bảo Vệ Trụ Shiyu",
+   "titleEn": "Shiyu Defense",
+   "start": "2026-11-27T03:00:00+07:00",
+   "end": "2026-12-11T02:59:00+07:00",
+   "reward": "Tối đa 780 Polychrome",
+   "recur": "Đổi kỳ mỗi 2 tuần, 04:00 giờ server",
+   "every": 14,
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense%2FCritical_Node%2F2026-11-27"
+  },
+  {
+   "id": "zzz-endgame-assault",
+   "game": "zzz",
+   "kind": "endgame",
+   "title": "Tập Kích Nguy Cấp",
+   "titleEn": "Deadly Assault",
+   "start": "2026-12-02T03:00:00+07:00",
+   "end": "2026-12-16T02:59:00+07:00",
+   "reward": "Tối đa 300 Polychrome",
+   "recur": "Đổi kỳ mỗi 2 tuần, 04:00 giờ server",
+   "every": 14,
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault%2F2026-12-02"
   },
   {
    "id": "zzz-v3.4",
@@ -1005,6 +1056,7 @@
    "titleEn": "Special Visitor",
    "free": true,
    "reward": "Robin + nguyên liệu + 6 Drive Disc",
+   "summary": "Vị Khách Đặc Biệt yêu cầu Inter-Knot cấp 5, hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối và mở khóa tính năng Sự Kiện. Trong thời gian sự kiện, đăng nhập sẽ nhận Người Đại Diện cấp S giới hạn Robin, tiếp tế tăng cấp Người Đại Diện đến cấp 40, bộ 2 Đĩa Vân Khuy Như Ngã và bộ 4 Đĩa Thỏ Tuyết Lạc Vào Xứ Thần Tiên. Đĩa nhận trong sự kiện mặc định bị khóa, cần mở khóa thủ công trước khi dùng chức năng tách.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/2c8ba2ac6c053836393022106537557d_5276184700414915120_transformed.png"
   },
   {
@@ -1020,6 +1072,7 @@
    "titleEn": "Return to Ridu: Dreams Reborn",
    "free": true,
    "reward": "Polychrome ×340, Polychrome ×60",
+   "summary": "Trở Về Ridu: Giấc Mộng Tái Sinh là sự kiện mời bạn bè trở lại hoặc đăng ký game, nhận tối đa 340 Film Màu. Người Kết Nối mới, Người Kết Nối trở lại và Người Kết Nối chờ trở lại liên kết mã mời của bạn bè sẽ nhận 60 Film Màu; Người Kết Nối mới liên kết mã mời cần Inter-Knot đạt cấp 10. Ngoài ra, tham gia sự kiện rút thưởng trên web có thể nhận điện thoại, máy chơi game, quà lưu niệm và Film Màu.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/25092815ec3a2a07b9fdbda7b06f79ff_6660437764849091514_transformed.png"
   },
   {
@@ -1034,6 +1087,7 @@
    "fullTitle": "Giới Thiệu Sự Kiện \"Diễn Tập Tiềm Năng - Kinh Lôi Phi Vũ\"",
    "titleEn": "Potential Hypothesis: Thundering Feather",
    "free": false,
+   "summary": "Sự kiện cho phép Người Kết Nối dùng đội hình chỉ định chơi lặp lại ải thử Tập Luyện Ăn Ý và ải thử Diễn Tập Tiềm Năng sau khi kích hoạt Tiềm Năng của Người Đại Diện, nhưng không thể thay đổi đội hình hay Đĩa W-Engine. Sau khi hoàn thành ải Diễn Tập Tiềm Năng lần đầu, phần thưởng ải thử Tiềm Năng có thể nhận tự động tại giao diện tổng kết ải. Mỗi phần thưởng chỉ nhận được một lần trong thời gian sự kiện.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/5155a1cf309e881de51f3f7880709315_2319701752469971399_transformed.png"
   },
   {
@@ -1049,6 +1103,7 @@
    "titleEn": "All-New Program",
    "free": true,
    "reward": "Encrypted Master Tape ×10",
+   "summary": "Sự kiện đăng nhập tích lũy, đăng nhập đủ 7 ngày sẽ nhận Băng Gốc Mã Hóa ×10. Điều kiện tham gia là đạt Cấp Inter-Knot ≥5, hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối và đã mở khóa tính năng Sự Kiện.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/1d738e1059aa20f8cd3073af79d445af_2666924516189922233_transformed.png"
   },
   {
@@ -1065,7 +1120,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/246c7bb0e4656e.webp",
-   "portrait": "img/zzz/e60ce39cb84442.webp"
+   "portrait": "img/zzz/c6961670a6b9e5.webp"
   },
   {
    "id": "zzz-ann-266-dragonfire-mirage",
@@ -1080,7 +1135,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/191051a883a16a.webp",
-   "portrait": "img/zzz/ad8946ca281abd.webp"
+   "portrait": "img/zzz/7e8f8a1fd4736d.webp"
   },
   {
    "id": "zzz-ann-266-radiant-timbre",
@@ -1096,7 +1151,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/e3fcce1e27a52c.webp",
-   "portrait": "img/zzz/21b12216b2bcc1.webp"
+   "portrait": "img/zzz/7871d6e5e90448.webp"
   },
   {
    "id": "zzz-ann-266-iridescent-starsong",
@@ -1111,7 +1166,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/f19b05976005ee.webp",
-   "portrait": "img/zzz/4759be20265552.webp"
+   "portrait": "img/zzz/e3e21c06da2d99.webp"
   },
   {
    "id": "zzz-ann-267",
@@ -1143,16 +1198,22 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/3ff65e48fbe0fa8484d85819068ef273_7586455986688541400_transformed.png"
   },
   {
-   "end": "2027-01-04T02:59:00+07:00",
+   "id": "zzz-ann-1363",
    "game": "zzz",
-   "id": "zzz-3.4-ev-tea-party",
+   "start": "2026-12-07T04:00:00+07:00",
+   "end": "2027-01-03T19:59:00+07:00",
+   "src": "official",
+   "img": "img/zzz/39543f84e797da.webp",
+   "approxStart": true,
    "kind": "event",
-   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "title": "Tiệc Trà Trải Lòng!",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Tiệc Trà Trải Lòng!\"",
+   "titleEn": "Speak Your Mind Tea Party!",
+   "free": true,
    "reward": "Polychrome, namecard",
-   "src": "community",
-   "start": "2026-12-09T09:00:00+07:00",
-   "title": "Speak Your Mind Tea Party!",
-   "free": true
+   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
+   "summary": "Tiệc Trà Trải Lòng! là sự kiện ủy thác tại Cuppa Moment, nơi Người Kết Nối cùng ba vị Sunbringer mở tiệc trà với bạn bè ở Roscaelifer để hiểu nhau hơn. Điều kiện tham gia là Cấp Inter-Knot từ 20 trở lên và đã hoàn thành chính tuyến Chương 1; sự kiện gồm 5 ủy thác, hoàn thành ủy thác trước sẽ mở khóa ủy thác sau. Phần thưởng chính là danh thiếp độc quyền \"Người Chủ Trì Tiệc Trà\", Film Màu và các nguyên liệu bồi dưỡng.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png"
   },
   {
    "end": "2026-12-19T02:59:00+07:00",
@@ -1442,7 +1503,7 @@
    "img": "img/gi/2d6dbea1b64331.webp",
    "portraitV": 3,
    "imgFile": "File:Anastasya Card.png",
-   "face": "img/gi/3993278793ac99.webp"
+   "face": "img/gi/5842a4690ee6e8.webp"
   },
   {
    "game": "gi",
@@ -1459,7 +1520,7 @@
    "img": "img/gi/54cffaebd4e6ed.webp",
    "portraitV": 3,
    "imgFile": "File:Danica Card.png",
-   "face": "img/gi/933ffad07dbd0d.webp"
+   "face": "img/gi/26f9458807aa3e.webp"
   },
   {
    "game": "gi",
@@ -1487,7 +1548,7 @@
    "img": "img/zzz/5ac9fcf451c31b.webp",
    "portraitV": 3,
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
-   "face": "img/zzz/80e4337b9ee915.webp"
+   "face": "img/zzz/4652c5041de9db.webp"
   },
   {
    "game": "zzz",
@@ -1504,7 +1565,7 @@
    "img": "img/zzz/6d5495e4b0c2c2.webp",
    "portraitV": 3,
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
-   "face": "img/zzz/231d68d410c021.webp"
+   "face": "img/zzz/1a9e4838865ea8.webp"
   },
   {
    "game": "zzz",
@@ -1521,7 +1582,7 @@
    "img": "img/zzz/6e8c64e2f79c21.webp",
    "portraitV": 3,
    "imgFile": "File:Agent Nicole Demara Portrait.png",
-   "face": "img/zzz/e2dc556b7c354e.webp"
+   "face": "img/zzz/fa3c5dc5fae3e1.webp"
   },
   {
    "game": "ww",
@@ -1538,7 +1599,7 @@
    "img": "img/ww/4fc9139e9e8c33.webp",
    "portraitV": 3,
    "imgFile": "File:Anna Card.jpg",
-   "face": "img/ww/490a5ad18c1eb4.webp"
+   "face": "img/ww/d179fc9c21263e.webp"
   },
   {
    "game": "ww",
@@ -1555,7 +1616,7 @@
    "img": "img/ww/8bd475ccc3d377.webp",
    "portraitV": 3,
    "imgFile": "File:Lucielle Card.jpg",
-   "face": "img/ww/4883bf18a279ae.webp"
+   "face": "img/ww/57b588dac760e4.webp"
   },
   {
    "game": "ww",
@@ -1572,7 +1633,7 @@
    "img": "img/ww/dc50b235c9192f.webp",
    "portraitV": 3,
    "imgFile": "File:April Card.jpg",
-   "face": "img/ww/c70e92a227cb50.webp"
+   "face": "img/ww/8f14ed7202d1b5.webp"
   },
   {
    "game": "ww",
@@ -1589,7 +1650,7 @@
    "img": "img/ww/be7d1efb7f2053.webp",
    "portraitV": 3,
    "imgFile": "File:Gordia Card.jpg",
-   "face": "img/ww/3e1f68c8e64d26.webp"
+   "face": "img/ww/1785ff7eca9b15.webp"
   },
   {
    "game": "ww",
@@ -1606,7 +1667,7 @@
    "img": "img/ww/f9014bddfab1f1.webp",
    "portraitV": 3,
    "imgFile": "File:Cairn Card.jpg",
-   "face": "img/ww/fe21a299723dd3.webp"
+   "face": "img/ww/1e9eaf0322c6b0.webp"
   },
   {
    "game": "ww",
@@ -1623,7 +1684,7 @@
    "img": "img/ww/175dc58a433181.webp",
    "portraitV": 3,
    "imgFile": "File:I.YA Card.jpg",
-   "face": "img/ww/eb2a508cd8c0c7.webp"
+   "face": "img/ww/7791694cd0fe61.webp"
   },
   {
    "game": "ww",
@@ -1640,7 +1701,7 @@
    "img": "img/ww/f03cab26d3afcc.webp",
    "portraitV": 3,
    "imgFile": "File:Simulsys Card.jpg",
-   "face": "img/ww/faa42e48ad0889.webp"
+   "face": "img/ww/85df0459c71f79.webp"
   }
  ]
 }
