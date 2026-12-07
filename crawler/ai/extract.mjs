@@ -30,7 +30,7 @@ Rules:
 - rewards: each reward shown for that event with the number printed on or next to its icon; qty null when no number is printed. Use the printed English name, or the plain item name (Primogem, Astrite, Polychrome, Mora...).`;
 
 // ---- pictures: download, cut very tall ones into readable slices ----
-async function prepare(urls, sharp) {
+export async function prepare(urls, sharp, cap = 24) {
   const dir = join(tmpdir(), 'gr-ai-' + createHash('sha1').update(urls.join('|')).digest('hex').slice(0, 10));
   await mkdir(dir, { recursive: true });
   const files = [];
@@ -41,13 +41,13 @@ async function prepare(urls, sharp) {
     const W = Math.min(meta.width, 1600), scale = W / meta.width, H = Math.round(meta.height * scale);
     const img = await sharp(buf).resize({ width: W }).jpeg({ quality: 85 }).toBuffer();
     const step = 1700;
-    for (let top = 0; top < H; top += step - 120) {
+    for (let top = 0; top < H && files.length < cap; top += step - 120) {
       const h = Math.min(step, H - top);
       if (h < 150) break;
       const f = `p${++n}.jpg`;
       await writeFile(join(dir, f), await sharp(img).extract({ left: 0, top, width: W, height: h }).toBuffer());
       files.push(f);
-      if (files.length >= 24) break;
+      if (files.length >= cap) break;
     }
   }
   return { dir, files };

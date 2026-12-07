@@ -15,6 +15,7 @@ import { crawlIdv } from './sources/idv.mjs';
 import { endgameItems, livestreamItems, zzzEndgame } from './rules.mjs';
 import { aiAvailable, askJson } from './ai/claude.mjs';
 import { extractPictures, keyOf } from './ai/extract.mjs';
+import { extractBanners, applySummaryBanners } from './ai/banners.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
 import { suggestGames } from './sources/suggest.mjs';
 import { summarize } from './ai/summarize.mjs';
@@ -40,7 +41,7 @@ const SOURCES = {
   idv: [['Wiki Identity V', () => crawlIdv()]]
 };
 
-const itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, eventPages = [];
+const itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, summaries = {}, eventPages = [];
 for (const [game, list] of Object.entries(SOURCES)) {
   const ok = [], bad = [], notes = [];
   let items = [], codes = null;
@@ -54,6 +55,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
       if (r.covers) covers[game] = r.covers;
       if (r.calendars) calendars[game] = r.calendars;
       if (r.livestreams) livestreams[game] = r.livestreams;
+      if (r.summaries) summaries[game] = r.summaries;
       if (r.pages) eventPages.push(...r.pages.map(p => ({ game, ...p })));
       if (r.seenIds) state.hoyolabSeen[game] = r.seenIds.slice(-300);
       notes.push(`${name}: ${r.note}`);
@@ -123,6 +125,20 @@ else {
       log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.events.length} event, +${r.added}, quà ${r.filled}`);
     } catch (e) { ai.failed.push(`${j.title}: ${e.message}`); log('LỖI  AI', j.title, e.message); }
   }
+}
+// livestream summaries: the whole banner plan of the version, read once per post (cached)
+if (ai.status === 'ok') for (const [game, list] of Object.entries(summaries)) for (const j of list) {
+  const patch = items.find(i => i.game === game && i.kind === 'patch' && j.ver && (i.title.match(/\d+\.\d+/) || [])[0] === j.ver);
+  if (!patch || new Date(patch.end) < now) continue; // only the current or the next version
+  const ps = new Date(patch.start), pe = new Date(patch.end);
+  const ctx = { anchor: new Date(+ps + 21 * 864e5), afterUpdate: new Date(+ps + 5 * 36e5), window: [new Date(+ps - 2 * 864e5), new Date(+pe + 30 * 864e5)] };
+  try {
+    const res = await extractBanners({ key: 'ban:' + keyOf(j.images), title: j.title, urls: j.images, ctx, sharp, cache: aiCache });
+    if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}`); continue; }
+    const r = applySummaryBanners(items, { game, ver: j.ver, banners: res.banners, url: j.url });
+    ai.done.push(`${j.title}: ${res.banners.length} banner, thêm ${r.added} (${res.cached ? 'đã đọc trước đó' : res.by})`);
+    log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.banners.length} banner, +${r.added}`);
+  } catch (e) { ai.failed.push(`${j.title}: ${e.message}`); log('LỖI  AI', j.title, e.message); }
 }
 // short Vietnamese summaries of events (official Vietnamese text first)
 if (ai.status === 'ok') {

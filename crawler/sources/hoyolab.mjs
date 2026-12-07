@@ -6,11 +6,12 @@ import { http, htmlToText, findRange, isoVN, uniq } from '../lib/util.mjs';
 const GID = { gi: 2, zzz: 8, pp: 10 };
 const hdr = (lang = 'en-us') => ({ Origin: 'https://www.hoyolab.com', Referer: 'https://www.hoyolab.com/', 'x-rpc-language': lang, 'x-rpc-show-translated': 'false' });
 const API = 'https://bbs-api-os.hoyolab.com/community/post/wapi/';
+const SUMMARY = /Special Program.*\b(Intel Report|Summary|Recap|Highlights)\b|Livestream (Summary|Recap)/i;
 
 export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   const posts = [];
   for (const type of [1, 2, 3]) {
-    const r = await http(`${API}getNewsList?gids=${GID[game]}&page_size=15&type=${type}`, { headers: hdr() });
+    const r = await http(`${API}getNewsList?gids=${GID[game]}&page_size=40&type=${type}`, { headers: hdr() });
     if (r.retcode !== 0) throw new Error(`getNewsList retcode ${r.retcode}`);
     for (const x of r.data?.list || []) posts.push({ type, id: String(x.post.post_id), title: x.post.subject, created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' });
   }
@@ -33,7 +34,7 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   // official Vietnamese twin of each post (posted at the same moment), used for names
   const vi = [];
   for (const type of [1, 2, 3]) {
-    try { const r = await http(`${API}getNewsList?gids=${GID[game]}&page_size=15&type=${type}`, { headers: hdr('vi-vn') }); for (const x of r.data?.list || []) vi.push({ type, title: x.post.subject, created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' }); } catch {}
+    try { const r = await http(`${API}getNewsList?gids=${GID[game]}&page_size=40&type=${type}`, { headers: hdr('vi-vn') }); for (const x of r.data?.list || []) vi.push({ type, title: x.post.subject, created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' }); } catch {}
   }
   const twin = p => vi.filter(v => v.type === p.type && Math.abs(v.created - p.created) < 180e3).sort((a, b) => Math.abs(a.created - p.created) - Math.abs(b.created - p.created))[0];
   const items = [];
@@ -84,6 +85,16 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
       calendars.push({ id: p.id, title: p.title, ver: (p.title.match(/\d+\.\d+/) || [])[0], created: p.created, images: big.length ? big : imgs.slice(0, 2), url: `https://www.hoyolab.com/article/${p.id}` });
     } catch (e) { console.log('lịch phiên bản lỗi', p.title, e.message); }
   }
+  // livestream summaries ("Special Program | Intel Report"): every banner of the version with its period.
+  // The Vietnamese pictures are used (same post id, Vietnamese content).
+  const summaries = [];
+  for (const p of posts.filter(p => SUMMARY.test(p.title)).sort((a, b) => b.created - a.created).slice(0, 1)) {
+    try {
+      const full = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: hdr('vi-vn') })).data?.post || {};
+      const images = (full.image_list || []).filter(i => +i.width >= 600).map(i => i.url);
+      if (images.length) summaries.push({ id: p.id, title: p.title, ver: (p.title.match(/\d+\.\d+/) || [])[0], created: p.created, images, url: `https://www.hoyolab.com/article/${p.id}` });
+    } catch (e) { console.log('tổng quan livestream lỗi', p.title, e.message); }
+  }
   const covers = [...posts.filter(p => p.cover).map(p => { const t = twin(p); return { title: p.title, cover: t?.cover || p.cover, created: p.created.toISOString() }; })];
-  return { items, articles, covers, calendars, livestreams, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
+  return { items, articles, covers, calendars, livestreams, summaries, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
 }
