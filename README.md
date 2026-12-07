@@ -15,8 +15,10 @@ App cá nhân (PWA) theo dõi phiên bản, banner, event, endgame, code và nh�
 | `data/offline.json` | giá Steam, bảng tin, gợi ý game |
 | `data/prefs.json` | `starred`, `wishlist`, `newsGames`: sửa thẳng file |
 | `data/health.json` | trạng thái nguồn dữ liệu của từng game |
+| `data/redeemed.json` | trạng thái auto-redeem code & điểm danh HoYoLAB (không chứa cookie/UID) |
 | `data/rules/` | thu nhập để tính lượt quay, việc hằng ngày |
 | `scripts/check-data.mjs` | kiểm tra dữ liệu, chạy trước mỗi lần deploy |
+| `scripts/auto-redeem.py` | tự động nhập code & điểm danh HoYo (`pp`, `gi`, `zzz`) qua `redeem.yml` |
 
 Giờ lưu dạng ISO có múi giờ, ví dụ `2026-12-16T11:00:00+07:00`. App luôn hiển thị theo giờ Việt Nam.
 
@@ -31,13 +33,15 @@ python3 -m http.server -d _site 8000   # mở http://localhost:8000
 ## Cài đặt trên app
 
 Tab Game hoặc Offline → **Cài đặt**:
-- **GitHub token** (fine-grained, chỉ repo `gacha-hub`, Contents: Read and write) để sửa wishlist, ngưỡng giảm giá, game theo dõi tin và nhân vật đang chờ ngay trên app. Thay đổi ghi vào `data/prefs.json`, mọi máy và crawler dùng chung. Token chỉ lưu trên máy.
+- **GitHub token** (fine-grained, chỉ repo `gacha-hub`, Contents: Read and write; thêm Actions: Read and write nếu muốn dùng nút **Nhập code ngay**) để sửa wishlist, ngưỡng giảm giá, game theo dõi tin, nhân vật đang chờ và kích hoạt nhập code ngay trên app. Thay đổi ghi vào `data/prefs.json`, mọi máy và crawler dùng chung. Token chỉ lưu trên máy.
 
 ## Secrets của repo
 
 | Secret | Dùng cho |
 |---|---|
 | `CLAUDE_CODE_OAUTH_TOKEN` | AI đọc ảnh lịch event, gợi ý game (từ `claude setup-token`) |
+| `HOYO_COOKIES` | Gồm 6 cookie lấy từ Application → Cookies trên trình duyệt: `ltuid_v2`, `ltoken_v2`, `ltmid_v2` (từ `hoyolab.com`) + `cookie_token_v2`, `account_id_v2`, `account_mid_v2` (từ `planet.hoyoverse.com/en-us/redeem`) ghép dạng `k1=v1; k2=v2; ...` (hoặc JSON `{"default": "...", "pp": "...", "gi": "...", "zzz": "..."}`; `stoken_v2` là tuỳ chọn) |
+| `HOYO_UIDS` | *(Tuỳ chọn)* JSON `{"pp": 123, "gi": 456, "zzz": 789}` nếu muốn ép UID thay vì tự nhận diện |
 
 
 ## Kiểm thử

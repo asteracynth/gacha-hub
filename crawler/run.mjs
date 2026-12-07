@@ -4,6 +4,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { crawlAnn } from './sources/hoyo-ann.mjs';
 import { crawlHoyolab } from './sources/hoyolab.mjs';
 import { crawlWikiCodes } from './sources/wiki-codes.mjs';
+import { crawlHoyoCodes } from './sources/hoyo-codes.mjs';
 import { crawlSteam } from './sources/steam.mjs';
 import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
@@ -33,9 +34,9 @@ const health = await read('health.json', { games: {} });
 const state = await read('state.json', { hoyolabSeen: {}, steamIds: {} });
 
 const SOURCES = {
-  gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)]],
-  zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)]],
-  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })]],
+  gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['HoYo Codes', g => crawlHoyoCodes(g)]],
   ww: [['Kuro Games', () => crawlKuro()]],
   tft: [['Riot Games', () => crawlRiot()]],
   idv: [['Wiki Identity V', () => crawlIdv()]]
@@ -44,13 +45,22 @@ const SOURCES = {
 const itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, summaries = {}, eventPages = [];
 for (const [game, list] of Object.entries(SOURCES)) {
   const ok = [], bad = [], notes = [];
-  let items = [], codes = null;
+  let items = [], codeMap = null;
   for (const [name, fn] of list) {
     try {
       const r = await fn(game);
       ok.push(name);
       if (r.items) items.push(...r.items);
-      if (r.codes) codes = r.codes;
+      if (r.codes) {
+        if (!codeMap) codeMap = new Map();
+        for (const c of r.codes) {
+          const key = String(c.code || '').trim().toUpperCase();
+          if (!key) continue;
+          const prevCode = codeMap.get(key);
+          if (!prevCode) codeMap.set(key, { ...c, code: key });
+          else if (!prevCode.reward && c.reward) prevCode.reward = c.reward;
+        }
+      }
       if (r.articles) articles.push(...r.articles);
       if (r.covers) covers[game] = r.covers;
       if (r.calendars) calendars[game] = r.calendars;
@@ -69,7 +79,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
   // schedule data counts as fresh only when the main source worked
   const mainOk = ok.includes(list[0][0]);
   itemRes[game] = { ok: mainOk && items.length > 0, items };
-  if (codes) codeRes[game] = { ok: true, codes };
+  if (codeMap) codeRes[game] = { ok: true, codes: [...codeMap.values()] };
   const prev = health.games[game] || {};
   health.games[game] = {
     source: list.map(([n]) => n).join(' + '),

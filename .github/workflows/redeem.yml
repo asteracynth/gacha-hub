@@ -1,0 +1,95 @@
+name: Tự động nhập code & điểm danh HoYo
+
+on:
+  schedule:
+    - cron: '23 */3 * * *'   # mỗi 3 giờ
+  workflow_dispatch:
+    inputs:
+      games:
+        description: 'Danh sách game (pp,gi,zzz)'
+        required: false
+        default: 'pp,gi,zzz'
+        type: string
+      code:
+        description: 'Nhập 1 code thủ công (để trống để quét tất cả)'
+        required: false
+        default: ''
+        type: string
+      run_daily:
+        description: 'Điểm danh HoYoLAB hằng ngày'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: redeem-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  redeem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'scripts/requirements-redeem.txt'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Cài thư viện auto-redeem
+        run: pip install -r scripts/requirements-redeem.txt
+      - name: Chạy auto-redeem & điểm danh
+        env:
+          HOYO_COOKIES: ${{ secrets.HOYO_COOKIES }}
+          HOYO_UIDS: ${{ secrets.HOYO_UIDS }}
+          INPUT_GAMES: ${{ inputs.games }}
+          INPUT_CODE: ${{ inputs.code }}
+          INPUT_RUN_DAILY: ${{ inputs.run_daily }}
+        run: |
+          args=(--sync-feed --games "${INPUT_GAMES:-pp,gi,zzz}")
+          if [ -n "$INPUT_CODE" ]; then
+            args+=(--code "$INPUT_CODE")
+          fi
+          if [ "$INPUT_RUN_DAILY" = "false" ]; then
+            args+=(--no-daily)
+          fi
+          python scripts/auto-redeem.py "${args[@]}"
+      - name: Kiểm tra dữ liệu
+        run: node scripts/check-data.mjs
+      - id: commit
+        name: Lưu kết quả
+        run: |
+          git config user.name "gacha-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/redeemed.json data/feed.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Không có thay đổi"
+            exit 0
+          fi
+          git commit -m "Tự động nhập code $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M') [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && {
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            }
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::error::Không ghi được dữ liệu lên nhánh"
+          exit 1
+
+  deploy:
+    needs: redeem
+    if: github.ref == 'refs/heads/main' && needs.redeem.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml

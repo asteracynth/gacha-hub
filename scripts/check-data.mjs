@@ -1,6 +1,6 @@
 // Validates data/*.json before deploy. Exit code 1 on any error.
 // Usage: node scripts/check-data.mjs
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
 const GAMES = ['gi', 'zzz', 'ww', 'idv', 'pp', 'tft'];
 const KINDS = ['patch', 'banner', 'event', 'endgame', 'livestream'];
@@ -49,6 +49,30 @@ read('data/prefs.json');
 read('data/health.json');
 read('data/rules/income.json');
 read('data/rules/daily.json');
+
+const redeemedUrl = new URL('../data/redeemed.json', import.meta.url);
+if (existsSync(redeemedUrl)) {
+  const rawRedeemed = readFileSync(redeemedUrl, 'utf8');
+  if (/(ltoken|stoken|cookie_token|ltuid|account_id|"uid")/i.test(rawRedeemed)) {
+    errors.push('data/redeemed.json: phát hiện từ khóa nhạy cảm (cookie/uid)');
+  }
+  const redeemed = read('data/redeemed.json');
+  if (redeemed !== null) {
+    if (typeof redeemed !== 'object' || Array.isArray(redeemed)) {
+      errors.push('data/redeemed.json: phải là JSON object');
+    } else {
+      if (redeemed.updatedAt != null) date('redeemed.updatedAt', redeemed.updatedAt);
+      if (!['unconfigured', 'ok', 'expired', 'error'].includes(redeemed.cookieStatus)) {
+        errors.push(`redeemed.cookieStatus "${redeemed.cookieStatus}" không hợp lệ`);
+      }
+      for (const [k, c] of Object.entries(redeemed.codes || {})) {
+        if (!c || typeof c !== 'object') { errors.push(`redeemed.codes[${k}]: không hợp lệ`); continue; }
+        if (!GAMES.includes(c.game) || !c.code) errors.push(`redeemed.codes[${k}]: thiếu game hoặc code`);
+        date(`redeemed.codes[${k}].at`, c.at);
+      }
+    }
+  }
+}
 
 for (const m of warn) console.log('cảnh báo:', m);
 for (const m of errors) console.error('lỗi:', m);
