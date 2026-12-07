@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T13:13:00+07:00",
+ "updatedAt": "2026-12-07T13:15:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -1307,9 +1307,9 @@
    "predicted": true,
    "approxStart": true,
    "note": "Có trong thông báo cập nhật 3.4; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức",
+   "img": "img/zzz/b280ca87d71674.webp",
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
    "referer": "https://zenless-zone-zero.fandom.com/",
-   "img": "img/zzz/b280ca87d71674.webp",
    "portrait": "img/zzz/0eaf957c2106c0.webp"
   },
   {
