@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T00:05:51.392Z",
+ "updatedAt": "2026-12-07T00:06:54.771Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-07T00:05:51.392Z",
-   "lastRun": "2026-12-07T00:05:51.392Z",
+   "lastOk": "2026-12-07T00:06:54.771Z",
+   "lastRun": "2026-12-07T00:06:54.771Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 34 thông báo, 15 mục lịch",
@@ -16,8 +16,8 @@
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-07T00:05:51.392Z",
-   "lastRun": "2026-12-07T00:05:51.392Z",
+   "lastOk": "2026-12-07T00:06:54.771Z",
+   "lastRun": "2026-12-07T00:06:54.771Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 19 thông báo, 11 mục lịch",
@@ -28,8 +28,8 @@
   "pp": {
    "source": "HoYoLAB",
    "status": "ok",
-   "lastOk": "2026-12-07T00:05:51.392Z",
-   "lastRun": "2026-12-07T00:05:51.392Z",
+   "lastOk": "2026-12-07T00:06:54.771Z",
+   "lastRun": "2026-12-07T00:06:54.771Z",
    "note": "",
    "detail": [
     "HoYoLAB: 45 bài, đọc mới 8"
@@ -40,7 +40,7 @@
    "status": "migrated",
    "lastOk": "2026-12-06T15:20:00+07:00",
    "note": "Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ",
-   "lastRun": "2026-12-07T00:05:51.392Z"
+   "lastRun": "2026-12-07T00:06:54.771Z"
   },
   "idv": {
    "source": "idv.163.com",
@@ -57,7 +57,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-07T00:05:51.392Z",
+  "lastRun": "2026-12-07T00:06:54.771Z",
   "note": ""
  },
  "ai": {
@@ -67,6 +67,6 @@
    "Upcoming Events in Wuthering Waves Version 3.8: 4 event, thêm 0, điền quà 0 (đã đọc trước đó)"
   ],
   "failed": [],
-  "lastRun": "2026-12-07T00:05:51.392Z"
+  "lastRun": "2026-12-07T00:06:54.771Z"
  }
 }

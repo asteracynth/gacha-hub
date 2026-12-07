@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:05:00+07:00",
+ "updatedAt": "2026-12-07T07:06:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -404,9 +404,7 @@
    "src": "official",
    "url": "https://www.hoyolab.com/article/47665080",
    "rewardBy": "sonnet",
-   "approxStart": true,
-   "reward": "Book, Dish, Dish",
-   "free": false
+   "approxStart": true
   },
   {
    "id": "gi-cal-7.3-thewindsrefraintheflowersname",
@@ -500,9 +498,7 @@
    "src": "official",
    "url": "https://www.hoyolab.com/article/47665080",
    "rewardBy": "sonnet",
-   "approxStart": true,
-   "reward": "Item",
-   "free": false
+   "approxStart": true
   },
   {
    "end": "2027-01-28T07:00:00+07:00",
