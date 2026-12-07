@@ -4,9 +4,6 @@ on:
   schedule:
     - cron: '17 22 * * *'   # 05:17 giờ VN
   workflow_dispatch:
-  push:
-    branches: [ccr-deae9afa-v1b5nh]   # chạy thử trên nhánh làm việc, không deploy
-    paths: ['crawler/**', '.github/workflows/crawl.yml']
 
 permissions:
   contents: write
@@ -20,17 +17,23 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # downloads are cached: no repeated downloading of sharp, opencv and the Claude CLI
+      - uses: actions/cache@v4
+        with:
+          path: ~/.npm
+          key: npm-${{ hashFiles('crawler/package.json') }}-claude
+          restore-keys: npm-
       - name: Cài thư viện crawler
         working-directory: crawler
-        run: npm install --no-audit --no-fund
+        run: npm install --no-audit --no-fund --prefer-offline
       - name: Cài Claude Code CLI (AI đọc ảnh lịch event)
-        run: npm i -g @anthropic-ai/claude-code >/dev/null 2>&1 || echo "không cài được Claude CLI, bỏ qua bước AI"
+        run: npm i -g @anthropic-ai/claude-code --prefer-offline --no-audit --no-fund >/dev/null 2>&1 || echo "không cài được Claude CLI, bỏ qua bước AI"
       - name: Lấy dữ liệu từ nguồn
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}

@@ -2,9 +2,6 @@ name: Kiểm tra nhanh (tiếng Việt, token AI)
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ccr-deae9afa-v1b5nh]
-    paths: ['crawler/spike/vi.mjs', '.github/workflows/check.yml']
 
 jobs:
   check:

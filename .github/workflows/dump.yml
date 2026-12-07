@@ -7,9 +7,6 @@ on:
         description: 'Script trong crawler/spike/'
         required: true
         default: 'step5.mjs'
-  push:
-    branches: [ccr-deae9afa-v1b5nh]
-    paths: ['crawler/spike/step5.mjs']
 
 permissions:
   contents: write
