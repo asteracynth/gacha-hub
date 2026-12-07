@@ -172,4 +172,11 @@ Mới trong v2:
   - Phát hiện: thông báo trong game chỉ có icon quà, không có số lượng. Số Nguyên Thạch/Astrite lấy từ ảnh "Version X.Y Event Calendar" (HoYoLAB) và ảnh "Upcoming Events" (Kuro).
   - Hạn chế lỗi của Haiku: prompt chặt; Haiku chạy 2 lần độc lập, phải qua kiểm tra và khớp nhau ở tên, ngày, tiền tệ; không khớp thì Sonnet làm trọng tài; Sonnet cũng lỗi thì bỏ ảnh và báo trong `health.json`. Năm và giờ do code tính. Kết quả lưu theo mã băm ảnh (`data/ai-cache.json`), tối đa 4 ảnh mới mỗi lần chạy.
   - AI chỉ bổ sung: số lượng quà cho event đã có, và event chưa công bố (event bản sau). Tên tiếng Việt và giờ chính xác từ thông báo luôn thay mục do AI đọc.
-- **Tiếp theo:** bước 5 (WuWa đầy đủ, TFT, IDV), luật endgame và livestream thật.
+- **Bước 5 (07/12/2026):**
+  - WuWa (Kuro JSON, không có bản tiếng Việt nên tên giữ tiếng Anh): phiên bản từ "Patch Notes" và "Version Preview"; banner từ thông báo "Featured Convene" (chia theo câu "During the event, 5-Star …", vì tiêu đề một số phần nằm trong ảnh); event từ trang "Upcoming Events" (AI).
+  - TFT: patch notes trên trang TFT + lịch patch năm của Riot (patch sau là dự đoán số).
+  - Identity V: mùa ("Season N") và event ("Category:<năm> Events", trường `date=`) từ wiki. Trang tin chính thức không đọc được.
+  - Endgame: chỉ Genshin, theo luật đã xác nhận (Abyss ngày 16, Theater ngày 1, 04:00 giờ server). ZZZ/WuWa chưa có nguồn ghi ngày mốc nên không hiển thị thay vì đoán.
+  - Livestream: giờ chính thức từ bài "Special Program" trên HoYoLAB; chưa có thì dự đoán (gi/zzz 12 ngày, WuWa 8 ngày trước phiên bản).
+  - Dữ liệu mẫu (`src:"sample"`) đã gỡ hết.
+- **Tiếp theo:** giai đoạn Offline đầy đủ, sửa prefs ngay trên app, Web Push (tuỳ chọn).

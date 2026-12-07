@@ -48,20 +48,21 @@ export async function crawlKuro() {
   // ---- banners: the two latest Convene notices ----
   for (const a of list.filter(x => /Featured Resonator\/Weapon Convene: Phase/i.test(x.articleTitle || '')).slice(0, 2)) {
     const { text } = await article(a);
-    const parts = text.split(/\[([^\]]+)\] Featured (Resonator|Weapon) Convene\s*\n/);
-    for (let k = 1; k + 2 < parts.length + 1; k += 3) {
-      const name = parts[k], kind = parts[k + 1], body = parts[k + 2] || '';
-      const r = findRange(body);
-      if (!r || !r.end) continue;
+    // one section per "During the event, 5-Star …" line; a section header can be an image, so the
+    // banner name comes from "[Name] is a Featured Resonator Convene event banner"
+    for (const seg of text.split(/(?=During the event, 5-Star (?:Resonator|Weapon):)/).slice(1)) {
+      const kind = /^During the event, 5-Star Resonator/.test(seg) ? 'Resonator' : 'Weapon';
+      const five = (seg.match(/5-Star (?:Resonator|Weapon):\s*(.+?)(?:,\s*4-Star|\s+receive)/) || [])[1]?.trim();
+      const four = (seg.match(/4-Star (?:Resonators|Weapons):\s*(.+?)\s+receive/) || [])[1];
+      const fourStar = four ? uniq(four.split(/,\s*|\s+and\s+/).map(x => x.replace(/^and\s+/, '').trim())) : [];
+      const name = kind === 'Resonator' ? ((seg.match(/\[([^\]]+)\] is a Featured Resonator Convene/) || [])[1] || five) : five;
+      const r = findRange(seg);
+      if (!five || !r || !r.end) { console.log(`[ww banner] bỏ qua một đoạn: ${seg.slice(0, 160)}`); continue; }
       const start = r.start || (r.afterVersion && current && r.afterVersion === current.v ? new Date(+current.start + 7 * 36e5) : null);
       if (!start || r.end < now - 2 * 864e5) continue;
-      const five = (body.match(/5-Star (?:Resonator|Weapon)s?[:：]?\s*([^,\n]+?)(?:,|\s+(?:and|receive)|\n)/) || body.match(/Featured (?:Resonator|Weapon) ([A-Z][\w' :.-]+?) is exclusive/) || body.match(/guaranteed to be ([A-Z][\w' :.-]+?)\./) || [])[1]?.trim();
-      if (!five) console.log(`[ww banner] không đọc được tên 5★ của [${name}]:\n${body.slice(0, 400)}`);
-      const four = (body.match(/4-Star (?:Resonators|Weapons):\s*([^\n]+?)\s+receive/) || [])[1];
-      const fourStar = four ? uniq(four.split(/,\s*|\s+and\s+/).map(s => s.replace(/^and\s+/, '').trim())) : [];
       const id = `ww-ann-${a.articleId}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
       items.push(kind === 'Resonator'
-        ? { id, game: 'ww', kind: 'banner', bannerType: 'character', title: name, featured: five ? [five] : [], fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId) }
+        ? { id, game: 'ww', kind: 'banner', bannerType: 'character', title: name, featured: [five], fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId) }
         : { id, game: 'ww', kind: 'banner', bannerType: 'weapon', title: name, featured: [], weapon: five, fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId) });
     }
   }
