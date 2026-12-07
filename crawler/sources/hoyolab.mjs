@@ -59,6 +59,19 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   }
   const articles = posts.filter(p => p.text).map(p => ({ id: `${game}-post-${p.id}`, title: p.title, text: p.text, img: p.cover, url: `https://www.hoyolab.com/article/${p.id}`, date: p.created.toISOString() }));
   // Vietnamese covers first: art for versions that have no update notice yet
+  // official livestream time: "Version 7.3 Special Program Preview … on 12/04/2026 at 07:00 AM (UTC-5)"
+  const livestreams = [];
+  for (const p of posts.filter(p => /Special Program/i.test(p.title) && /Version \d+\.\d+/i.test(p.title)).slice(0, 2)) {
+    try {
+      const post = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: hdr() })).data?.post?.post || {};
+      let t = htmlToText(post.content); if (t.length < 40 && post.structured_content) t = JSON.parse(post.structured_content).map(o => typeof o.insert === 'string' ? o.insert : ' ').join('');
+      const m = t.match(/(\d{1,2})\/(\d{1,2})\/(\d{4}) at (\d{1,2}):(\d{2}) ?(AM|PM)? \(UTC([+-]\d{1,2})\)/i);
+      if (!m) continue;
+      let h = +m[4]; if (m[6]) { if (/PM/i.test(m[6]) && h < 12) h += 12; if (/AM/i.test(m[6]) && h === 12) h = 0; }
+      const start = new Date(Date.UTC(+m[3], +m[1] - 1, +m[2], h, +m[5]) - (+m[7]) * 36e5);
+      livestreams.push({ ver: p.title.match(/Version (\d+\.\d+)/i)[1], start, url: `https://www.hoyolab.com/article/${p.id}` });
+    } catch (e) { console.log('livestream lỗi', p.title, e.message); }
+  }
   // version event calendars: the picture lists every event of the version with its dates and rewards
   const calendars = [];
   for (const p of posts.filter(p => /Event Calendar/i.test(p.title)).slice(0, 2)) {
@@ -72,5 +85,5 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
     } catch (e) { console.log('lịch phiên bản lỗi', p.title, e.message); }
   }
   const covers = [...posts.filter(p => p.cover).map(p => { const t = twin(p); return { title: p.title, cover: t?.cover || p.cover, created: p.created.toISOString() }; })];
-  return { items, articles, covers, calendars, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
+  return { items, articles, covers, calendars, livestreams, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
 }

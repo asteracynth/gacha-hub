@@ -11,11 +11,11 @@ import { isoVN } from './lib/util.mjs';
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
 const ver = s => (String(s || '').match(/\b(\d+\.\d+)\b/) || [])[1];
 const overlap = (a, b) => new Date(a.start) < new Date(b.end) && new Date(b.start) < new Date(a.end);
-const CRAWLER_ID = /-(ann|post|v\d)/;
+const CRAWLER_ID = /-(ann|post|v\d|wiki|s\d)/;
 
 function covers(n, o) {
   if (n.game !== o.game || n.kind !== o.kind) return false;
-  if (n.kind === 'patch') return ver(n.title) && ver(n.title) === ver(o.title);
+  if (n.kind === 'patch') { const vn = t => ver(t) || (String(t).match(/Mùa (\d+)/) || [])[1]; return !!vn(n.title) && vn(n.title) === vn(o.title); }
   if (!overlap(n, o)) return false;
   if (n.kind === 'banner') {
     const nf = (n.featured || []).map(norm), of = (o.featured || []).map(norm);

@@ -10,6 +10,9 @@ import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN } from './lib/util.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
+import { crawlRiot } from './sources/riot.mjs';
+import { crawlIdv } from './sources/idv.mjs';
+import { endgameItems, livestreamItems } from './rules.mjs';
 import { aiAvailable } from './ai/claude.mjs';
 import { extractPictures, keyOf } from './ai/extract.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
@@ -29,10 +32,13 @@ const state = await read('state.json', { hoyolabSeen: {}, steamIds: {} });
 const SOURCES = {
   gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)]],
   zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)]],
-  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })]]
+  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })]],
+  ww: [['Kuro Games', () => crawlKuro()]],
+  tft: [['Riot Games', () => crawlRiot()]],
+  idv: [['Wiki Identity V', () => crawlIdv()]]
 };
 
-const itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {};
+const itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, eventPages = [];
 for (const [game, list] of Object.entries(SOURCES)) {
   const ok = [], bad = [], notes = [];
   let items = [], codes = null;
@@ -45,6 +51,8 @@ for (const [game, list] of Object.entries(SOURCES)) {
       if (r.articles) articles.push(...r.articles);
       if (r.covers) covers[game] = r.covers;
       if (r.calendars) calendars[game] = r.calendars;
+      if (r.livestreams) livestreams[game] = r.livestreams;
+      if (r.pages) eventPages.push(...r.pages.map(p => ({ game, ...p })));
       if (r.seenIds) state.hoyolabSeen[game] = r.seenIds.slice(-300);
       notes.push(`${name}: ${r.note}`);
       log('OK  ', game, name, r.note);
@@ -69,21 +77,28 @@ for (const [game, list] of Object.entries(SOURCES)) {
   };
 }
 // games without a crawler yet keep the migrated data, marked as such
-for (const g of ['idv', 'tft']) health.games[g] = { ...(health.games[g] || {}), status: 'migrated', note: 'Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ' };
 
 let items = mergeItems(feed.items, itemRes, now);
 // Identity V: only seasons and events are tracked (essence banners run all season)
 items = items.filter(i => !(i.game === 'idv' && i.kind === 'banner'));
 feed.upcoming = (feed.upcoming || []).filter(u => u.game !== 'idv');
-items = predictVersions(items, { gi: 42, zzz: 42 }, now);
+items = predictVersions(items, { gi: 42, zzz: 42, ww: 42 }, now);
+// sample data from the old artifact is replaced by rules and real sources
+items = items.filter(i => i.src !== 'sample');
+items.push(...endgameItems(now));
+for (const [game, list] of Object.entries(livestreams)) for (const l of list) {
+  const id = `${game}-live-${l.ver}`;
+  items = items.filter(i => i.id !== id);
+  items.push({ id, game, kind: 'livestream', title: `Livestream ${l.ver}`, start: isoVN(l.start), end: isoVN(new Date(+l.start + 2 * 36e5)), src: 'official', url: l.url });
+}
+items.push(...livestreamItems(items, now));
 
 // ---- AI: version event calendars (gi, zzz) and the WuWa event page; Haiku x2, Sonnet as referee ----
 const aiCache = await read('ai-cache.json', {});
 const ai = { status: 'off', done: [], failed: [] };
 const jobs = [];
 for (const [game, list] of Object.entries(calendars)) for (const c of list) if (c.images.length) jobs.push({ game, ...c });
-try { const k = await crawlKuro(); for (const p of k.pages) if (p.images.length) jobs.push({ game: 'ww', ...p }); health.games.ww = { ...(health.games.ww || {}), source: 'Kuro Games (trang tin chính thức) + AI đọc ảnh', lastRun: now.toISOString() }; }
-catch (e) { log('LỖI  ww Kuro', e.message); }
+for (const p of eventPages) if (p.images.length) jobs.push(p);
 if (!aiAvailable() || !sharp) ai.status = !sharp ? 'thiếu sharp' : 'chưa có CLAUDE_CODE_OAUTH_TOKEN';
 else {
   ai.status = 'ok';

@@ -51,8 +51,8 @@ export function parseServer(str, offset = 8) {
 }
 
 const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
-const DATE_RE = String.raw`(?:(\d{4})/(\d{1,2})/(\d{1,2})(?:\s+(\d{1,2}):(\d{2})(?::(\d{2}))?)?|(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2}),? (\d{4})(?:,? (?:at )?(\d{1,2}):(\d{2})(?::\d{2})?)?)`;
-const AFTER_RE = String.raw`(?:(?:after|following) (?:the )?Version (\d+\.\d+)(?: update| Update)?|Sau khi cập nhật phiên bản (\d+\.\d+))`;
+const DATE_RE = String.raw`(?:(\d{4})[/-](\d{1,2})[/-](\d{1,2})(?:\s+(\d{1,2}):(\d{2})(?::(\d{2}))?)?|(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2}),? (\d{4})(?:,? (?:at )?(\d{1,2}):(\d{2})(?::\d{2})?)?)`;
+const AFTER_RE = String.raw`(?:(?:(?:after|following) (?:the )?)?Version (\d+\.\d+)(?: update| Update)|(?:after|following) (?:the )?Version (\d+\.\d+)|Sau khi cập nhật phiên bản (\d+\.\d+))`;
 function dateFrom(m, i, offset) {
   if (m[i]) return { d: fromServer(m[i], m[i + 1], m[i + 2], m[i + 3] || 0, m[i + 4] || 0, m[i + 5] || 0, offset), timed: !!m[i + 3] };
   if (m[i + 6]) return { d: fromServer(m[i + 8], MONTHS[m[i + 6].toLowerCase().slice(0, 3)], m[i + 7], m[i + 9] || 0, m[i + 10] || 0, 0, offset), timed: !!m[i + 9] };
@@ -63,13 +63,13 @@ export function findRange(text, { offset = 8 } = {}) {
   const t = String(text || '');
   const sep = String.raw`\s*(?:–|-|—|~|to|until)\s*`;
   const re = new RegExp(`(?:${AFTER_RE}|${DATE_RE})${sep}${DATE_RE}`, 'i');
-  const anchors = [...t.matchAll(/Duration|Period|Event Time|Available|Wish Duration|Thời Gian/gi)].map(m => m.index);
+  const anchors = [...t.matchAll(/Duration|Period|Event Time|Available|Wish Duration|Thời Gian|✦Duration✦/gi)].map(m => m.index);
   for (const from of [...anchors, 0]) {
     const m = t.slice(from, from === 0 ? undefined : from + 400).match(re);
     if (!m) continue;
-    const after = m[1] || m[2] || null;
-    const start = after ? null : dateFrom(m, 3, offset);
-    const end = dateFrom(m, 14, offset);
+    const after = m[1] || m[2] || m[3] || null;
+    const start = after ? null : dateFrom(m, 4, offset);
+    const end = dateFrom(m, 15, offset);
     if (!end) continue;
     if (end.d && !end.timed) end.d = new Date(+end.d + (24 * 36e5 - 60e3)); // date only: end of that day
     return { afterVersion: after, start: start && start.d, end: end.d };
