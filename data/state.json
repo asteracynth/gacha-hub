@@ -147,7 +147,7 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-07T00:12:14.437Z",
+ "lastRun": "2026-12-07T00:17:48.256Z",
  "articles": 59,
  "portraits": {
   "gi:Anastasya (Tsaritsa)": {
@@ -250,6 +250,24 @@
    "file": "File:W-Engine Iridescent Starsong.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Iridescent_Starsong",
    "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "ww:Azure Oath": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/2/20/Weapon_Azure_Oath.png/revision/latest?cb=20260710081109",
+   "file": null,
+   "page": "https://wutheringwaves.fandom.com/wiki/Azure_Oath",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Firstlight's Herald": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/3/3d/Weapon_Firstlight%27s_Herald.png/revision/latest?cb=20260711160127",
+   "file": null,
+   "page": "https://wutheringwaves.fandom.com/wiki/Firstlight's_Herald",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Frostburn": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/2/21/Weapon_Frostburn.png/revision/latest?cb=20260430134825",
+   "file": null,
+   "page": "https://wutheringwaves.fandom.com/wiki/Frostburn",
+   "referer": "https://wutheringwaves.fandom.com/"
   }
  },
  "portraitsV": 3

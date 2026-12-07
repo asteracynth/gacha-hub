@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:12:00+07:00",
+ "updatedAt": "2026-12-07T07:17:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -124,13 +124,12 @@
    "game": "gi",
    "kind": "endgame",
    "title": "Spiral Abyss",
-   "start": "2026-11-16T04:00:00+07:00",
-   "end": "2026-12-16T03:59:00+07:00",
+   "start": "2026-11-16T03:00:00+07:00",
+   "end": "2026-12-16T02:59:00+07:00",
    "reward": "Tối đa 800 Primogem",
-   "recur": "Reset ngày 16 hằng tháng",
+   "recur": "Reset ngày 16 hằng tháng, 04:00 giờ server",
    "every": 30,
-   "src": "sample",
-   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+   "src": "rule"
   },
   {
    "end": "2026-12-15T22:59:59+07:00",
@@ -231,13 +230,12 @@
    "game": "gi",
    "kind": "endgame",
    "title": "Imaginarium Theater",
-   "start": "2026-12-01T04:00:00+07:00",
-   "end": "2027-01-01T03:59:00+07:00",
-   "reward": "Tối đa 800 Primogem",
-   "recur": "Reset ngày 1 hằng tháng",
+   "start": "2026-12-01T03:00:00+07:00",
+   "end": "2027-01-01T02:59:00+07:00",
+   "reward": "Primogem theo số sao",
+   "recur": "Reset ngày 1 hằng tháng, 04:00 giờ server",
    "every": 31,
-   "src": "sample",
-   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+   "src": "rule"
   },
   {
    "id": "gi-ann-22023",
@@ -253,6 +251,16 @@
    "free": true,
    "reward": "120 Primogem",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/59e48dfee839785c2c9dfd736c5712d8_7463876318247425127_transformed.jpg"
+  },
+  {
+   "id": "gi-live-7.3",
+   "game": "gi",
+   "kind": "livestream",
+   "title": "Livestream 7.3",
+   "start": "2026-12-04T19:00:00+07:00",
+   "end": "2026-12-04T21:00:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47629506"
   },
   {
    "id": "gi-ann-22034",
@@ -477,17 +485,6 @@
    "free": true
   },
   {
-   "id": "gi-live-7.4",
-   "game": "gi",
-   "kind": "livestream",
-   "title": "Livestream 7.4",
-   "start": "2027-01-15T19:00:00+07:00",
-   "end": "2027-01-15T21:00:00+07:00",
-   "predicted": true,
-   "src": "sample",
-   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
-  },
-  {
    "id": "gi-cal-7.3-overflowingfavor",
    "game": "gi",
    "kind": "event",
@@ -501,15 +498,31 @@
    "approxStart": true
   },
   {
-   "end": "2027-01-28T07:00:00+07:00",
+   "id": "idv-s45",
    "game": "idv",
-   "id": "idv-season45",
    "kind": "patch",
-   "note": "Bắt đầu 19/11. Ngày kết thúc dự kiến (mỗi mùa ~60–70 ngày)",
-   "predicted": false,
-   "src": "community",
-   "start": "2026-11-19T07:00:00+07:00",
-   "title": "Mùa 45"
+   "title": "Mùa 45",
+   "start": "2026-11-18T23:00:00+07:00",
+   "end": "2027-01-27T23:00:00+07:00",
+   "src": "wiki",
+   "url": "https://id5.fandom.com/wiki/Season_45",
+   "predicted": true,
+   "approxEnd": true,
+   "note": "Ngày kết thúc dự đoán (mùa thường 60–70 ngày)"
+  },
+  {
+   "id": "idv-wiki-thanksgiving-2026",
+   "game": "idv",
+   "kind": "event",
+   "title": "Thanksgiving",
+   "start": "2026-11-18T23:00:00+07:00",
+   "end": "2026-12-09T22:59:00+07:00",
+   "src": "wiki",
+   "url": "https://id5.fandom.com/wiki/Thanksgiving%2F2026",
+   "approxStart": true,
+   "reward": "Thẻ giảm giá 40% trang phục/phụ kiện miễn phí",
+   "free": true,
+   "note": "Hết 23:59 UTC+8"
   },
   {
    "end": "2026-12-26T22:59:00+07:00",
@@ -520,19 +533,6 @@
    "reward": "Trang phục hạng A khi hoàn thành sự kiện",
    "start": "2026-11-26T11:00:00+07:00",
    "title": "Sự kiện crossover Snow Child",
-   "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
-   "free": true,
-   "src": "official"
-  },
-  {
-   "end": "2026-12-09T22:59:00+07:00",
-   "game": "idv",
-   "id": "idv-thanksgiving",
-   "kind": "event",
-   "note": "Hết 23:59 UTC+8",
-   "reward": "Thẻ giảm giá 40% trang phục/phụ kiện miễn phí",
-   "start": "2026-11-26T11:00:00+07:00",
-   "title": "Sự kiện Thanksgiving",
    "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
    "free": true,
    "src": "official"
@@ -673,16 +673,6 @@
    "src": "official"
   },
   {
-   "end": "2026-12-16T02:00:00+07:00",
-   "game": "tft",
-   "id": "tft-19.1-patch",
-   "kind": "patch",
-   "start": "2026-12-02T02:00:00+07:00",
-   "title": "Patch 19.1 – Set 19 Prismatic Tour",
-   "url": "https://teamfighttactics.leagueoflegends.com/en-au/news/game-updates/teamfight-tactics-patch-19-1",
-   "src": "official"
-  },
-  {
    "end": "2027-03-02T02:00:00+07:00",
    "game": "tft",
    "id": "tft-set19-event",
@@ -696,26 +686,38 @@
    "src": "official"
   },
   {
-   "end": "2026-12-30T02:00:00+07:00",
+   "id": "tft-v19.1",
    "game": "tft",
-   "id": "tft-19.2-patch",
    "kind": "patch",
-   "note": "Theo lịch patch chính thức của Riot (15/12 giờ Mỹ). Ngày kết thúc dự kiến +14 ngày",
-   "start": "2026-12-16T02:00:00+07:00",
-   "title": "Patch 19.2",
-   "url": "https://support.riotgames.com/tft/events/patch-schedule-teamfight-tactics",
-   "src": "official"
+   "title": "Patch 19.1",
+   "start": "2026-12-03T00:00:00+07:00",
+   "end": "2026-12-10T00:00:00+07:00",
+   "src": "official",
+   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/"
   },
   {
-   "end": "2026-12-22T10:00:00+07:00",
-   "game": "ww",
-   "id": "ww-3.8-version",
+   "id": "tft-v19.2",
+   "game": "tft",
    "kind": "patch",
-   "note": "Kéo dài tới khi ra bản 4.0 ngày 22/12",
-   "start": "2026-11-12T10:00:00+07:00",
+   "title": "Patch 19.2",
+   "start": "2026-12-10T00:00:00+07:00",
+   "end": "2026-12-24T00:00:00+07:00",
+   "src": "official",
+   "predicted": true,
+   "note": "Theo lịch patch của Riot (LMHT 26.24); số patch TFT là dự đoán",
+   "url": "https://support-leagueoflegends.riotgames.com/hc/en-us/articles/360018987893-Patch-Schedule-League-of-Legends"
+  },
+  {
+   "id": "ww-v3.8",
+   "game": "ww",
+   "kind": "patch",
    "title": "Phiên bản 3.8 \"Lilies in a Dying Dream\"",
-   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
-   "src": "official"
+   "start": "2026-11-12T03:00:00+07:00",
+   "end": "2026-12-22T03:00:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5783",
+   "img": "",
+   "note": "Kéo dài tới khi ra bản 4.0 ngày 22/12"
   },
   {
    "end": "2026-12-21T10:59:00+07:00",
@@ -744,117 +746,6 @@
    "src": "official"
   },
   {
-   "id": "ww-endgame-toa",
-   "game": "ww",
-   "kind": "endgame",
-   "title": "Tower of Adversity",
-   "start": "2026-11-24T04:00:00+07:00",
-   "end": "2026-12-22T03:59:00+07:00",
-   "reward": "Tối đa 800 Astrite",
-   "recur": "Chu kỳ 4 tuần",
-   "every": 28,
-   "src": "sample",
-   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
-  },
-  {
-   "bannerType": "character",
-   "end": "2026-12-21T10:59:00+07:00",
-   "featured": [
-    "Hiyuki"
-   ],
-   "fourStar": [
-    "Danjin",
-    "Baizhi",
-    "Yuanwu"
-   ],
-   "game": "ww",
-   "id": "ww-3.8-p2-convene-hiyuki",
-   "kind": "banner",
-   "note": "Giờ server UTC+8 đổi sang VN. Bảo hiểm 5★ chung với các banner nhân vật",
-   "phase": 2,
-   "start": "2026-12-03T09:00:00+07:00",
-   "title": "Thousand Futures Mirrored in Snow",
-   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
-   "weapon": "Frostburn",
-   "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/7/72/Hiyuki_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260430155021",
-   "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/26cd7a83292ba0.webp",
-   "portrait": "img/ww/c460f5451eb4ee.webp"
-  },
-  {
-   "bannerType": "character",
-   "end": "2026-12-21T10:59:00+07:00",
-   "featured": [
-    "Yangyang: Xuanling"
-   ],
-   "fourStar": [
-    "Danjin",
-    "Baizhi",
-    "Yuanwu"
-   ],
-   "game": "ww",
-   "id": "ww-3.8-p2-convene-yangyang",
-   "kind": "banner",
-   "note": "Giờ server UTC+8 đổi sang VN",
-   "phase": 2,
-   "start": "2026-12-03T09:00:00+07:00",
-   "title": "Voices on Azure Feathers",
-   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
-   "weapon": "Azure Oath",
-   "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/0/01/Yangyang_Xuanling_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260725151912",
-   "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/7ec54a53ed8d7d.webp",
-   "portrait": "img/ww/afe03374014a3c.webp"
-  },
-  {
-   "bannerType": "character",
-   "end": "2026-12-21T10:59:00+07:00",
-   "featured": [
-    "Suisui"
-   ],
-   "fourStar": [
-    "Danjin",
-    "Baizhi",
-    "Yuanwu"
-   ],
-   "game": "ww",
-   "id": "ww-3.8-p2-convene-suisui",
-   "kind": "banner",
-   "note": "Giờ server UTC+8 đổi sang VN",
-   "phase": 2,
-   "start": "2026-12-03T09:00:00+07:00",
-   "title": "Blessings From Dewy Winds",
-   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
-   "weapon": "Firstlight's Herald",
-   "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/8/84/Suisui_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260711114717",
-   "referer": "https://wutheringwaves.fandom.com/",
-   "img": "img/ww/0a05c395f925e9.webp",
-   "portrait": "img/ww/05498e13502ef4.webp"
-  },
-  {
-   "bannerType": "weapon",
-   "end": "2026-12-21T10:59:00+07:00",
-   "featured": [],
-   "fourStar": [
-    "Commando of Conviction",
-    "Variation",
-    "Hollow Mirage"
-   ],
-   "game": "ww",
-   "id": "ww-3.8-p2-weapon",
-   "kind": "banner",
-   "note": "Dùng Forging Tide; bảo hiểm riêng cho vũ khí",
-   "phase": 2,
-   "start": "2026-12-03T09:00:00+07:00",
-   "title": "Absolute Pulsation",
-   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
-   "weapon": "Frostburn, Azure Oath, Firstlight's Herald",
-   "src": "official"
-  },
-  {
    "end": "2026-12-21T02:59:00+07:00",
    "game": "ww",
    "id": "ww-3.8-ev-dreamfield",
@@ -880,6 +771,117 @@
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
    "free": true,
    "src": "official"
+  },
+  {
+   "id": "ww-ann-5830-voices-on-azure-feathers",
+   "game": "ww",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Voices on Azure Feathers",
+   "featured": [
+    "Yangyang: Xuanling"
+   ],
+   "fourStar": [
+    "Danjin",
+    "Baizhi",
+    "Yuanwu"
+   ],
+   "start": "2026-12-03T09:00:00+07:00",
+   "end": "2026-12-21T10:59:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
+   "note": "Giờ server UTC+8 đổi sang VN",
+   "img": "img/ww/7ec54a53ed8d7d.webp",
+   "portrait": "img/ww/afe03374014a3c.webp"
+  },
+  {
+   "id": "ww-ann-5830-azure-oath",
+   "game": "ww",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Azure Oath",
+   "featured": [],
+   "weapon": "Azure Oath",
+   "fourStar": [
+    "Commando of Conviction",
+    "Variation",
+    "Hollow Mirage"
+   ],
+   "start": "2026-12-03T09:00:00+07:00",
+   "end": "2026-12-21T10:59:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
+   "note": "Dùng Forging Tide; bảo hiểm riêng cho vũ khí",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/2/20/Weapon_Azure_Oath.png/revision/latest?cb=20260710081109",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "img": "img/ww/d22ea5775eb835.webp",
+   "portrait": "img/ww/f5d8a7b12371c5.webp"
+  },
+  {
+   "id": "ww-ann-5830-blessings-from-dewy-winds",
+   "game": "ww",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Blessings From Dewy Winds",
+   "featured": [
+    "Suisui"
+   ],
+   "fourStar": [
+    "Danjin",
+    "Baizhi",
+    "Yuanwu"
+   ],
+   "start": "2026-12-03T09:00:00+07:00",
+   "end": "2026-12-21T10:59:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
+   "note": "Giờ server UTC+8 đổi sang VN",
+   "img": "img/ww/0a05c395f925e9.webp",
+   "portrait": "img/ww/05498e13502ef4.webp"
+  },
+  {
+   "id": "ww-ann-5830-firstlight-s-herald",
+   "game": "ww",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Firstlight's Herald",
+   "featured": [],
+   "weapon": "Firstlight's Herald",
+   "fourStar": [
+    "Commando of Conviction",
+    "Variation",
+    "Hollow Mirage"
+   ],
+   "start": "2026-12-03T09:00:00+07:00",
+   "end": "2026-12-21T10:59:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/3/3d/Weapon_Firstlight%27s_Herald.png/revision/latest?cb=20260711160127",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "img": "img/ww/65f9e476481968.webp",
+   "portrait": "img/ww/9f9d1ec68997d2.webp"
+  },
+  {
+   "id": "ww-ann-5830-frostburn",
+   "game": "ww",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Frostburn",
+   "featured": [],
+   "weapon": "Frostburn",
+   "fourStar": [
+    "Commando of Conviction",
+    "Variation",
+    "Hollow Mirage"
+   ],
+   "start": "2026-12-03T09:00:00+07:00",
+   "end": "2026-12-21T10:59:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/2/21/Weapon_Frostburn.png/revision/latest?cb=20260430134825",
+   "referer": "https://wutheringwaves.fandom.com/",
+   "img": "img/ww/90b90a70b51052.webp",
+   "portrait": "img/ww/12702a7cdfaaa2.webp"
   },
   {
    "end": "2026-12-21T02:59:00+07:00",
@@ -911,11 +913,11 @@
    "game": "ww",
    "kind": "livestream",
    "title": "Livestream 4.0",
-   "start": "2026-12-19T19:00:00+07:00",
-   "end": "2026-12-19T21:00:00+07:00",
+   "start": "2026-12-14T18:30:00+07:00",
+   "end": "2026-12-14T20:30:00+07:00",
    "predicted": true,
-   "src": "sample",
-   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+   "src": "rule",
+   "note": "Dự đoán: thường 8 ngày trước phiên bản"
   },
   {
    "end": "2027-02-02T10:00:00+07:00",
@@ -966,19 +968,6 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/65770c4e3e4c3a.webp",
    "portrait": "img/ww/4883bf18a279ae.webp"
-  },
-  {
-   "id": "zzz-endgame-shiyu",
-   "game": "zzz",
-   "kind": "endgame",
-   "title": "Shiyu Defense",
-   "start": "2026-11-28T04:00:00+07:00",
-   "end": "2026-12-12T03:59:00+07:00",
-   "reward": "Tối đa 720 Polychrome",
-   "recur": "Chu kỳ 2 tuần",
-   "every": 14,
-   "src": "sample",
-   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
   },
   {
    "id": "zzz-v3.4",
@@ -1220,11 +1209,11 @@
    "game": "zzz",
    "kind": "livestream",
    "title": "Livestream 3.5",
-   "start": "2027-01-01T19:00:00+07:00",
-   "end": "2027-01-01T21:00:00+07:00",
+   "start": "2027-01-01T18:00:00+07:00",
+   "end": "2027-01-01T20:00:00+07:00",
    "predicted": true,
-   "src": "sample",
-   "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+   "src": "rule",
+   "note": "Dự đoán: thường 12 ngày trước phiên bản"
   },
   {
    "id": "zzz-v3.5-predicted",
