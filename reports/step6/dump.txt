@@ -1,0 +1,185 @@
+zzz en-us t2 2026-11-20T11:30 | [Prize Event] The Final Battle Before Dawn
+zzz en-us t3 2026-11-29T04:30 | The Final Battle Before Dawn | Resources Sharing 
+zzz vi ann 1373: Có thể nhận miễn phí thông qua sự kiện hạn giờ "Lạc Lối Trong Mộng Kịch".
+zzz vi ann 1373: • Lạc Lối Trong Mộng Kịch
+zzz vi ann 1373:  Tin Cậy Người Đại Diện, Mục Tiêu Đối Địch, Mê Cung Quỷ Vực, Lạc Lối Trong Mộng Kịch, Diễn Xuất Mở Màn - Kỵ Sĩ Giáng Lâm.
+zzz vi ann 1373: ▶ Bảo Vệ Trụ Shiyu
+zzz vi ann 1373: ▶Tập Kích Nguy Cấp
+zzz vi ann 1373: Sau khi hoàn thành cập nhật phiên bản 3.4, Tập Kích Nguy Cấp cập nhật lần này cần đối mặt với những kẻ địch sau:
+zzz vi ann 1373: ※Tập Kích Nguy Cấp kỳ đầu tiên của phiên bản 3.4 sẽ được cập nhật vào 2026/12/02 04:00 (UTC+8)
+zzz vi ann 1373: Thử Thách Kỳ 2: Nút Thắt Tái Sinh - ???, Kẻ Trói Mộng - Ye Shiyuan, Girtablullu
+zzz vi ann 1373: a lỗi hiển thị sai loại kẻ địch trên giao diện chi tiết tại phòng thứ hai thuộc Phòng Tuyến 5 của "Bảo Vệ Trụ Shiyu".
+gi vi ann 22014: Với phiên bản mới, Đại Sảnh Chung sẽ được thay đổi thành chủ đề mới "Nhà Hát Dạ Khúc - Chuyện Kể Kỳ Thú".
+gi vi ann 22014: Nhà Lữ Hành có thể mua Sử Ký để sở hữu đại sảnh riêng "Nhà Hát Dạ Khúc - Vần Điệu Du Dương".
+gi vi ann 22014: ứu Tập Luyện" sẽ mở lại, chủ đề của cách chơi kỳ này là "Nghiên Cứu Tập Luyện - Kịch Chiến Vô Hạn".
+gi vi ann 22014: (1) Trong ván đấu "Nghiên Cứu Tập Luyện - Kịch Chiến Vô Hạn", liên tục đánh bại kẻ địch để nhận được điểm tương ứng.
+gi vi ann 22014: (IX) Nhà Hát Giả Tưởng
+gi vi ann 22014: Cập Nhật 01/12Sau khi hoàn thành cập nhật phiên bản 7.2, Nhà Hát Giả Tưởng kỳ mới sẽ cập nhật vào 01/12.
+gi vi ann 22014: Trong thời gian mở Nhà Hát Giả Tưởng, Nhân Vật Mở Màn tương ứng sẽ nhận được Chúc Phúc Ảo Cảnh.
+gi vi ann 22014: Sau khi Nhà Hát Giả Tưởng kỳ mới bắt đầu, nhân vật Vầng Trăng Tai Họa - Arlecchino (Hỏa), Lữ Khách Uyên Bác - Linnea (Nham), Gió Xanh D
+gi vi ann 22014: (X) La Hoàn Thâm Cảnh
+gi vi ann 22014: Cập Nhật 16/11◇ Sau khi hoàn thành cập nhật phiên bản 7.2, La Hoàn Thâm Cảnh kỳ 1 sẽ được cập nhật vào 16/11.
+gi vi ann 22014: ◆ Làm mới đội hình kẻ địch trong La Hoàn Thâm Cảnh Tầng 11 và Tầng 12.
+gi vi ann 22014: Cập Nhật 16/12◇ Sau khi hoàn thành cập nhật phiên bản 7.2, La Hoàn Thâm Cảnh kỳ 2 sẽ được cập nhật vào 16/12.
+gi vi ann 22014: ◆ Làm mới đội hình kẻ địch trong La Hoàn Thâm Cảnh Tầng 11 và Tầng 12.
+gi vi ann 22014: hống KhácƯu hóa giao diện hiển thị phần thưởng liên quan đến Thánh Di Vật trong Ảo Cảnh Hiểm Ác.
+gi vi ann 22014: Ưu hóa một số mô tả văn bản và trải nghiệm tương tác trong giao diện Ảo Cảnh Hiểm Ác.
+gi vi ann 22014: Sửa lỗi trong Nhà Hát Giả Tưởng, Chúc Phúc Rực Rỡ "Thủy Tinh: Đá Suối Sơ Cấp" có xác suất nhỏ khiến Đá Suối rơi xuống sai vị trí.
+gi vi ann 21989: ực tiếp Sử Thi Vượt Muôn Cõi còn có thể nhận được đại sảnh độc quyền của Sử Ký "Nhà Hát Dạ Khúc - Vần Điệu Du Dương".
+gi vi ann 21168: ● Độ khó: Từ dễ đến khó, chia thành Thường, Nâng Cao, Khó, Hiểm Ác, Dũng Cảm, Tuyệt Cảnh.
+gi vi ann 21168: ao Nhựa để nhận thưởng tự chọn Bí Cảnh Chúc Phúc, đồng thời sẽ tích lũy Uy Danh Kịch Chiến.
+gi vi ann 21168: Uy Danh Kịch Chiến đạt mục tiêu tương ứng, có thể nhận thêm phần thưởng Thánh Di Vật và Bụi Khai Sáng.
+gi vi ann 21168: Trong độ khó "Hiểm Ác", "Dũng Cảm", "Tuyệt Cảnh", chỉ hỗ trợ khiêu chiến nhiều người trong cùng 1 thế giới.
+zzz wiki Shiyu Defense/: Shiyu Defense | Shiyu Defense (Commission) | Shiyu Defense: Adaption (Badge) | Shiyu Defense: Adaption | Shiyu Defense/Stable Node | Shiyu Defense/Disputed Node | Shiyu Defense: Lingering Sun | Tutorial/Shiyu Defense | Shiyu Defense: Waypoint | Guardian of Shiyu | I'm Shiyu | Shiyu Defense/Change History | Shiyu Defense/Critical Node/2026-01-23 | Shiyu Defense/Critical Node | Shiyu Defense/Critical Node/Change History | Shiyu Defense/Critical Node/History | Shiyu Defense/Ambush Node | Shiyu Defense/Critical Node/2026-03-06 | Shiyu Defense/Critical Node/2026-05-15 | Shiyu Defense/Critical Node/2026-10-02 | Shiyu Defense/Critical Node/2026-05-01 | Shiyu Defense/Critical Node/2026-04-03 | Shiyu Defense/Critical Node/2026-01-09 | Shiyu Defense/Critical Node/2026-10-16 | Shiyu Defense/Critical Node/2025-05-23 | Shiyu Defense/Critical Node/2024-12-17 | Shiyu Defense/Critical Node/2026-04-17 | Shiyu Defense/Critical Node/2025-04-11 | Shiyu Defense/Critical Node/2026-09-18 | Shiyu Defense/Critical Node/2025-09-26
+zzz wiki Deadly Assault/: Deadly Assault | Deadly Assault/History | Deadly Situation | Deadly Assault: Line Breaker | Deadly Assault/2026-08-28 | Deadly Assault: Line Breaker (Badge) | Deadly Assault/2025-01-24 | Deadly Assault/2026-04-24 | Deadly Assault/2026-05-22 | Deadly Assault/2026-06-19 | Deadly Assault/2026-04-10 | Deadly Assault/2026-05-08 | Deadly Assault/2025-12-12 | Deadly Assault/2026-08-14 | Deadly Assault/2026-11-20 | Deadly Assault/2026-02-27 | Deadly Assault/2026-03-27 | Deadly Assault/2026-06-05 | Deadly Assault/2026-01-16 | Deadly Assault/2026-03-13 | Deadly Assault/2025-08-08 | Deadly Assault/2026-01-02 | Deadly Assault/2025-09-19 | Deadly Assault/2025-11-14 | Deadly Assault/2026-07-17 | Deadly Assault/2025-05-30 | Deadly Assault/2026-07-03 | Deadly Assault/2025-03-07 | Deadly Assault/2025-02-21 | Deadly Assault/2026-09-25
+Deadly Assault current rotation:
+Current Rotation==
+{{Current Event|Deadly Assault}}
+
+==Rewards==
+===Trial Mode===
+{| class="wikitable"
+! Total Stars !! Rewards !! Total Stars !! Rewards
+|-
+| 1 Star
+| {{Card List|Polychrome*50;Investigation Merits*80;Denny*25,000}}
+| 6 Stars
+| {{Card List|Polychrome*50;Investigation Merits*80;Denny*25,000}}
+|-
+| 2 Stars
+| {{Card List|Polychrome*50;Investigation Merits*80;Denny*25,000}}
+| 7 Stars
+| {{Card List|Investigation Merits*80;Denny*25,000}}
+|-
+| 3 Stars
+| {{Card List|Polychrome*50;Investigation Merits*80;Denny*25,000}}
+| 8 Stars
+| {{Card List|Investigation Merits*80;Denny*25,000}}
+|-
+| 4 Stars
+| {{Card List|Polychrome*50;Investigation Merits*80;Denny*25,000}}
+| 9 Stars
+| {{Card List|Investigation Merits*80;Denny*25,000}}
+|-
+| 5 Stars
+| {{Card List|Polychrome*50;Investigation Merits*80;Denny*25,000}}
+|-
+|}
+
+===Adversity Mode===
+{| class="wikitable"
+! Total Stars !! Rewards
+|-
+| 1 Star
+| {{Card|Title|text=Crisis: First Edge}}{{Card|Investigation Certificate|x=300}}
+|-
+| 2 Stars
+| {{Card List|Starforged Sword Song;Investigation Certificate*300}}
+|-
+| 3 Stars
+| {{Card List|Tempered Crown;Investigation Certificate*100}}
+|-
+|}
+
+===Total Rewards===
+{| class="wikitable"
+! Category !! Total Rewards
+|-
+| Maximum Rewards
+| {{Card List|Polychrome*300; Tempered Crown*1; Starforged Sword Song*1; Title*1; Investigation Merits*720; Investigation Certificate*700; Denny*225,000}}
+|}
+
+==Other Languages==
+{{Other Languages
+|en       = Deadly Assault
+|zhs      = 危局强袭战
+|zht      = 危局強襲戰
+|j
+Shiyu critical node (cuối trang):
+ || {{Card List|Polychrome*40;Hi-Fi Master Copy*1;Denny*10,000}}
+|-
+| Third || || {{Card List|Polychrome*50;Investigation Merits*120;Denny*30,000}} || {{Card List|Polychrome*50;W-Engine Chip*1;Denny*20,000}} || {{Card List|Polychrome*50;Hi-Fi Master Copy*1;Denny*10,000}}
+|-
+| Fourth || || {{Card List|Polychrome*50;Investigation Merits*120;Denny*30,000}} || {{Card List|Polychrome*50;Investigation Merits*120;Denny*20,000}} || {{Card List|Polychrome*50;Hi-Fi Master Copy*1;Denny*10,000}}
+|-
+| Fifth || {{Card List|Investigation Merits*160;Denny*50,000}} || {{Card List|Polychrome*80;Investigation Merits*160;Denny*30,000}} || {{Card List|Polychrome*80;Investigation Merits*160;Denny*20,000}} || {{Card List|Polychrome*80;Hi-Fi Master Copy*1;Denny*10,000}}
+|}
+
+===Total Rewards===
+{| class="wikitable"
+! All {{Icon|Objective Rank S}}-Grade + {{Icon|Objective Rank S+}}-Grade 
+|-
+| {{Card List|Polychrome*780;Investigation Merits*1,080;Hi-Fi Master Copy*5;W-Engine Chip*3;Denny*350,000}}
+|-
+! All {{Icon|Objective Rank S}}-Grade
+|-
+| {{Card List|Polychrome*780;Investigation Merits*920;Hi-Fi Master Copy*5;W-Engine Chip*3;Denny*300,000}}
+|-
+! All {{Icon|Objective Rank A}}-Grade
+|-
+| {{Card List|Polychrome*520;Investigation Merits*280;Hi-Fi Master Copy*5;W-Engine Chip*3;Denny*150,000}}
+|-
+! All {{Icon|Objective Rank B}}-Grade
+|-
+| {{Card List|Polychrome*260;Hi-Fi Master Copy*5;Denny*50,000}}
+|}
+
+==Other Languages==
+{{Other Languages
+|en     = Critical Node
+|zhs      = 剧变节点
+|zhs_rm   = Jùbiàn Jiédiǎn
+|zht      = 劇變節點
+|zht_rm   = Jùbiàn Jiédiǎn
+|ja       = 激変ノード
+|ja_rm    = Gekihen Nōdo
+|ko       = {{tt|격변|激變}} {{tt|구간|區間}}
+|es       = Nodo inestable
+|fr       = Nœud critique
+|ru       = Критический узел
+|th       = Critical Node
+|vi       = {{tt|Điểm|點}} {{tt|Biến Động|變動}}
+|de       = Turbulente Knoten
+|id       = Critical Node
+|pt       = Nódulo Crítico
+}}
+
+==Change History==
+{{Change History|1.0}}
+
+==Navigation==
+{{Challenge Navbox|Challenges}}
+
+[[vi:Bảo Vệ Trụ Shiyu/Điểm Biến Động]]
+icon gi com.miHoYo.GenshinImpact: Genshin Impact - Apps on Google Play | https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O=s0-br30
+icon zzz com.HoYoverse.Nap: Zenless Zone Zero - Apps on Google Play | https://play-lh.googleusercontent.com/N8j-t_IXvDvqFzN3U_19OJPIyAHHgljwVa7TMyCYpdRXRykalU3HKq9u9oPnzDXEkUOX1yyuX16yuWNDrUC_Uw=s0-br30
+icon ww com.kurogame.wutheringwaves.global: Wuthering Waves - Apps on Google Play | https://play-lh.googleusercontent.com/S4HjezIFmL17FpPu7Z8VzxZvFMABYUjfLkcrDSEKxpjCYIL3tWLQK76_16SDOTiZlVHm_KeoMawvC7BPcyW_=s0-br30
+icon idv com.netease.idv.googleplay: Identity V - Apps on Google Play | https://play-lh.googleusercontent.com/TInj0KYJu5pubhK7iEaUAGIzxavLzjFT76Ei6okqcnQw-njQUnQkp9Vkz70aWf6-NA0PixqEGKs0RFBa4XyglZ4=s0-br30
+icon tft com.riotgames.league.teamfighttactics: TFT: Teamfight Tactics - Apps on Google Play | https://play-lh.googleusercontent.com/pcsb/AEecphasm_390golcDm_VbBA02oJtUIyhwN3iHulxqEwIrcWa8w1dMEyhH9UAMuBtRf7VK3r4bSH6ZFG5PtlrMBGK0Q25WzRiV7n=s0-br30
+icon LỖI HTTP 404 https://play.google.com/store/apps/details?id=com.HoYoverse.PetitPlanet&hl=en
+pp search: com.HoYoverse.Planet, com.HoYoverse.hkrpgoversea, com.miHoYo.GenshinImpact, com.hoyoverse.cloudgames.GenshinImpact, com.mihoyo.hoyolab, com.farlightgames.igame.gp
+ww Patch Notes for Version 3.8: Lilies in a Dying Dream | cover  | 
+ww Wuthering Waves Update Content | Version 3.8 "Lilies in a Dying Dream" Planned for Release on November 12th (UTC+8) | cover  | 
+ww Wuthering Waves Version Preview | Version 3.8 "Lilies in a Dying Dream" Scheduled for Release on November 12th (UTC+8) | cover  | 
+pp vi CATALOG HÀNH TINH | Xây Căn Nhà Đông Ấm Của Tôi | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/a1bc0eedcf33842d245266b5e51fd076_5182068283238922176.jpg
+pp vi Hướng Dẫn Cộng Đồng Của Nhà Ươm Sao:
+ Gặp Gỡ Bạn Mới Tại Biển Sao | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/05/3fa2303c27dbfb1af62860f2728c9926_9024225269696246879.jpg
+pp vi Hướng Dẫn Du Hành Biển Sao: 
+Xuất Phát, Khám Phá Biển Sao Rộng Lớn Hơn | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/4b51f8fc9a92132b14e14f28ea00d7a7_1951665859594744429.jpg
+pp vi Petit Planet phiên bản 1.0 Discord Quest hiện đã mở! | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/42237815837aa47fb2835438b4a29e81_434084716342393468.jpg
+pp vi Hướng Dẫn Ươm Sao Cơ Bản:
+Bắt đầu ươm sao từ hôm nay | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/fe9432ee167cf23b30e28840f57194b3_2132119969129247985.jpg
+pp vi Nhà Ươm Sao ơi, mau tới nhận phúc lợi! Điểm danh hằng ngày HoYoLab "Petit Planet" đã chính thức ra mắt~ | https://upload-os-bbs.hoyolab.com/upload/2026/12/04/08bd9d198a7b2cc4905e71ae859a0497_6546682778567813524.jpg
+pp vi PV Ra Mắt Petit Planet | Chào Mừng Nhà Ươm Sao! | https://upload-os-bbs.hoyolab.com/upload/2026/12/03/2a77c96875fabb2a569326075d85e075_2676591805834127453.jpg
+pp vi Danh sách tổng hợp phúc lợi và sự kiện ra mắt đã tới đây✉️ | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/03/784de5af7ee1cd86ff8ae0c5dec360e0_2358418697207533797.jpg
+pp vi Trưng Bày Thời Trang Petit Planet | Ngôi Sao Tìm Mộng & Ngân Hà Tìm Mộng | https://upload-os-bbs.hoyolab.com/upload/2026/12/02/6b874a2f1c7a99b5846006a8796827a0_2349739129407483419.png
+pp vi PV Thời Trang Petit Planet | Ngôi Sao Tìm Mộng & Ngân Hà Tìm Mộng | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/02/b51497fc0f08899b6a1f4c56207bfe80_666996376627271063.jpg
+pp vi PV Petit Planet Quà Mùa Này | Mầm Luca Chớm Nở, Nắng Mưa Có Khi | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/01/829cc892ce3219e3413c1cf1b51a3138_4030595941636487793.png
+pp vi PV Nội Thất Chủ Đề Petit Planet | Miền Hoa Nở | https://upload-os-bbs.hoyolab.com/upload/community/2026/12/01/23425a65063c98c5c950b4a1309a5351_6918414625370623603.jpg
+idv season art: {"source":"https://static.wikia.nocookie.net/id5/images/6/6c/S45E1Poster.jpg/revision/latest?cb=20261102105914","width":3000,"height":1710} | File:AfternoonTea.png, File:BedsideMonster.png, File:BellCollar.png, File:BlankATierCard.png, File:BlankBTierCard.png, File:BlankLimitedSTierCard.png, File:BlankSTierCard.png, File:Essence1.png, File:Essence2.png, File:Hideaway.png, File:Identity V ｜ Season 45 Essence 1 Background Story, File:Identity V ｜ Season 45 Essence 2 Background Story, File:InkRoller.png, File:LionPlush.png, File:LostBoy.png, File:MonsterExpress.png, File:MothFairy.png, File:Nightling.png, File:PhantomEyespot.png, File:S45E1Poster.jpg, File:S45E2Poster.jpg, File:ScentStrip.png, File:TheInnocentClient.png, File:TheSecludedWitch.png
+tft imgs: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/dd3cb71804eae400eb69fa6560254878beb1417f-2105x2190.png
+https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg
+https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg
+https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/750d19cb359f0ad94a198d739f0a57d068535df4-960x540.jpg
+https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2046b94758c3bd0f1bf5b07f9969e62611002326-1920x1080.jpg
+https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/df767559486a2338879ccd96134fea0805423d1c-960x540.jpg
