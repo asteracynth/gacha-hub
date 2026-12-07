@@ -1,0 +1,14 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import { http, htmlToText } from '../lib/util.mjs';
+const K = 'https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/en/';
+const list = await http(K + 'ArticleMenu.json');
+let s = '';
+const hits = list.filter(x => /Hiyuki|Thousand Futures/i.test(x.articleTitle || '')).map(x => `${x.articleId} ${x.createTime} ${x.articleTitle}`);
+s += 'Bài có tên Hiyuki:\n' + hits.join('\n') + '\n';
+const a = list.find(x => /Convene: Phase Ⅱ/.test(x.articleTitle || ''));
+const d = await http(`${K}article/${a.articleId}.json`);
+const t = htmlToText(d.articleContent || '');
+s += `\n=== toàn văn ${a.articleTitle} (${t.length} ký tự), có "Hiyuki": ${/Hiyuki/.test(t)}\n` + t.split('\n').filter(l => /Convene|5-Star|Hiyuki|Duration|\d{4}-\d{2}/.test(l)).join('\n');
+await mkdir(new URL('../../reports/step5/', import.meta.url), { recursive: true });
+await writeFile(new URL('../../reports/step5/step5d.txt', import.meta.url), s);
+console.log(s.length);
