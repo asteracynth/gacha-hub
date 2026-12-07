@@ -16,6 +16,8 @@ import { endgameItems, livestreamItems } from './rules.mjs';
 import { aiAvailable } from './ai/claude.mjs';
 import { extractPictures, keyOf } from './ai/extract.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
+import { suggestGames } from './sources/suggest.mjs';
+import { notify } from './notify.mjs';
 let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
@@ -171,15 +173,21 @@ try {
   log('OK   steam', s.prices.length, 'giá,', s.news.length, 'tin', s.errors.length ? 'lỗi: ' + s.errors.join('; ') : '');
 } catch (e) { health.steam = { status: 'error', lastRun: now.toISOString(), note: e.message }; log('LỖI  steam', e.message); }
 
+// weekly suggestions (AI proposes, Steam confirms)
+if (aiAvailable() && (!state.suggestAt || now - new Date(state.suggestAt) > 7 * 864e5 || !(offline.suggestions || []).some(x => x.appid))) {
+  try { offline.suggestions = await suggestGames(prefs, offline.suggestions || []); state.suggestAt = now.toISOString(); log('gợi ý game:', offline.suggestions.map(x => x.name).join(', ')); }
+  catch (e) { log('LỖI  gợi ý game', e.message); }
+}
+
 // images: official art and Steam headers, stored once
 for (const i of items) i.imgW = i.kind === 'patch' || i.kind === 'banner' || i.kind === 'event' ? 1280 : 720;
 for (const u of feed.upcoming || []) u.imgW = 640;
 const faceRecs = (feed.upcoming || []).filter(u => u.imgSrc).map(u => [u, { game: u.game, imgSrc: u.imgSrc, referer: u.referer, faceCrop: true }]);
-const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)]);
+const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...(offline.suggestions || []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)]);
 for (const [u, r] of faceRecs) u.face = r.img || undefined;
 for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
 for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
-const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || [])]);
+const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || [])]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
 feed.items = items.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));
@@ -188,6 +196,11 @@ feed.updatedAt = isoVN(now);
 health.updatedAt = now.toISOString();
 state.lastRun = now.toISOString();
 state.articles = articles.length;
+
+// Web Push: one summary of what is new since the last run
+const push = await read('push.json', { subscriptions: [] });
+try { const n = await notify({ feed, offline, prefs, health, push, state, now }); health.push = { ...n, lastRun: now.toISOString() }; log('thông báo:', JSON.stringify(n)); if (n.sent || n.subs !== (push.subscriptions || []).length) await write('push.json', push); }
+catch (e) { health.push = { error: e.message, lastRun: now.toISOString() }; log('LỖI  thông báo', e.message); }
 
 await write('feed.json', feed);
 await write('offline.json', offline);

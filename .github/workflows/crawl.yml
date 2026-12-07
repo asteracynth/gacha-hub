@@ -34,6 +34,7 @@ jobs:
       - name: Lấy dữ liệu từ nguồn
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
         run: node crawler/run.mjs
       - name: Kiểm tra dữ liệu
         run: node scripts/check-data.mjs

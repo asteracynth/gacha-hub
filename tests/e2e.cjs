@@ -1,0 +1,78 @@
+// End-to-end test of the PWA with a mocked GitHub API.
+// Run: node scripts/check-data.mjs && mkdir -p _site && cp -r web/. _site/ && cp -r data _site/data && python3 -m http.server -d _site 8765 &
+//      BASE=http://localhost:8765 node tests/e2e.cjs
+const {chromium}=require("playwright");
+const BASE=process.env.BASE||"http://localhost:8765";
+(async()=>{
+const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:412,height:915},timezoneId:'Asia/Ho_Chi_Minh'});const p=await ctx.newPage();
+const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error'&&!/fonts|ERR_|status of 4/.test(m.text()))errs.push(m.text())});
+// fake GitHub: a prefs file in memory
+let prefs={starred:[],wishlist:[{name:'inZOI',threshold:30}],newsGames:['Stardew Valley','Graveyard Keeper 2'],taste:'x'},push={subscriptions:[]},sha=1,puts=[];
+const enc=o=>Buffer.from(JSON.stringify(o)).toString('base64');
+await ctx.route('https://api.github.com/**',async r=>{const u=r.request().url(),m=r.request().method();
+ if(/\/repos\/asteracynth\/gacha-hub$/.test(u))return r.fulfill({json:{permissions:{push:true}}});
+ const isPush=u.includes('push.json');
+ if(m==='GET')return r.fulfill({json:{content:enc(isPush?push:prefs),sha:String(sha)}});
+ if(m==='PUT'){const body=JSON.parse(r.request().postData());const d=JSON.parse(Buffer.from(body.content,'base64').toString());if(isPush)push=d;else prefs=d;sha++;puts.push(body.message);return r.fulfill({json:{content:{sha:String(sha)}}})}
+ r.fulfill({status:404,json:{}})});
+const ok=(name,cond)=>console.log((cond?'ĐẠT ':'LỖI ')+name);
+const tabs=['today','calendar','chars','games','offline'];
+for(const t of tabs){await p.goto(BASE+'/#'+t);await p.waitForTimeout(700);ok(`tab ${t} hiển thị, không tràn ngang`,await p.evaluate(()=>document.documentElement.scrollWidth<=412)&&(await p.textContent('main')).length>200);}
+// no token: editing hidden
+await p.goto(BASE+'/#offline');await p.waitForTimeout(500);
+ok('chưa có token: hiện lời nhắc, ẩn nút sửa',(await p.locator('.offline-note').count())===1&&(await p.locator('#wadd').count())===0);
+// settings: save token
+await p.click('[data-settings]');await p.fill('#tok','github_pat_test');await p.click('[data-toksave]');await p.waitForTimeout(400);
+ok('lưu token và kiểm tra quyền',(await p.textContent('#tokmsg')).includes('dùng được'));
+ok('bảng cài đặt có phần thông báo',(await p.locator('[data-pushon]').count())===1);
+await p.click('[data-close]');await p.waitForTimeout(300);
+// wishlist add
+await p.fill('#waddn','Hades II');await p.click('#wadd button');await p.waitForTimeout(600);
+ok('thêm wishlist ghi vào prefs.json',prefs.wishlist.some(w=>w.name==='Hades II'));
+ok('màn hình hiện thông báo đã lưu',(await p.textContent('main')).includes('Đã thêm Hades II'));
+// threshold
+await p.selectOption('#th0','50');await p.waitForTimeout(600);
+ok('đổi ngưỡng giảm giá inZOI thành 50%',prefs.wishlist.find(w=>w.name==='inZOI').threshold===50);
+// remove
+await p.click('[data-wrm="1"]');await p.waitForTimeout(600);
+ok('bỏ Hades II khỏi wishlist',!prefs.wishlist.some(w=>w.name==='Hades II'));
+// news games
+await p.click('[data-nrm="0"]');await p.waitForTimeout(600);
+ok('bỏ theo dõi tin Stardew Valley',!prefs.newsGames.includes('Stardew Valley'));
+await p.click('[data-nadd]');await p.fill('#nadd','Hollow Knight: Silksong');await p.click('[data-naddok]');await p.waitForTimeout(600);
+ok('thêm theo dõi tin game mới',prefs.newsGames.includes('Hollow Knight: Silksong'));
+// star a character -> shared prefs
+await p.goto(BASE+'/#chars');await p.waitForTimeout(700);
+const first=await p.locator('.ch .nm').first().textContent();
+await p.locator('[data-star]').first().click();await p.waitForTimeout(700);
+ok(`theo dõi "${first}" ghi vào prefs.starred`,prefs.starred.includes(first.trim()));
+await p.goto(BASE+'/#today');await p.waitForTimeout(700);
+ok('nhân vật hiện ở "Nhân vật đang chờ"',(await p.locator('.wait').count())>=1);
+await p.locator('.wait').first().click();await p.waitForTimeout(400);
+ok('bảng kế hoạch tích lượt mở, có ước tính',(await p.textContent('#plb')).includes('lượt'));
+await p.click('[data-spend^="gi:card"]').catch(()=>{});await p.waitForTimeout(300);
+await p.locator('#sheet [data-star]').click();await p.waitForTimeout(700);
+ok('bỏ theo dõi xoá khỏi prefs.starred',!prefs.starred.includes(first.trim()));
+// calendar sticky header + label follow
+await p.goto(BASE+'/#calendar');await p.waitForTimeout(800);
+await p.evaluate(()=>{window.scrollBy(0,1200);const g=document.getElementById('gw');g.scrollLeft=400;g.dispatchEvent(new Event('scroll'))});await p.waitForTimeout(300);
+ok('hàng ngày tháng dính trên cùng khi kéo xuống',await p.evaluate(()=>Math.abs(document.querySelector('.thwrap').getBoundingClientRect().top)<2));
+ok('hàng ngày tháng chạy theo khi kéo ngang',await p.evaluate(()=>document.getElementById('th').style.transform.includes('-400')));
+// item sheet
+await p.locator('.gbar').first().click();await p.waitForTimeout(300);
+ok('chạm thanh lịch mở chi tiết',await p.evaluate(()=>document.getElementById('dlg').open));
+await p.click('[data-close]');
+// daily check, claim, copy
+await p.goto(BASE+'/#today');await p.waitForTimeout(600);
+const dchk=p.locator('[data-daily]').first();await dchk.click();await p.waitForTimeout(200);
+ok('đánh dấu điểm danh',(await p.locator('[data-daily]').first().getAttribute('aria-pressed'))==='true');
+if(await p.locator('[data-claim]').count()){await p.locator('[data-claim]').first().click();await p.waitForTimeout(200);ok('đánh dấu đã nhận quà',(await p.locator('.ticket.done').count())>=1);}
+// push without push service (headless): clear error, no crash
+await p.goto(BASE+'/#games');await p.waitForTimeout(500);await p.click('[data-settings]');await p.click('[data-pushon]');await p.waitForTimeout(1500);
+ok('bật thông báo khi trình duyệt không hỗ trợ: báo lỗi rõ ràng',/Chưa bật được|không hỗ trợ|Đã bật/.test(await p.textContent('#pushmsg')));
+// offline mode
+await p.reload();await p.waitForTimeout(800);await ctx.setOffline(true);await p.goto(BASE+'/#today').catch(()=>{});await p.waitForTimeout(800);
+ok('mất mạng vẫn mở được app với dữ liệu đã lưu',(await p.textContent('body')).includes('Hôm nay'));
+await ctx.setOffline(false);
+console.log('Ghi lên GitHub:',puts.length,'lần');console.log('Lỗi JS:',errs.length?errs:'không có');
+await b.close();})();

@@ -28,6 +28,27 @@ mkdir -p _site && cp -r web/. _site/ && cp -r data _site/data
 python3 -m http.server -d _site 8000   # mở http://localhost:8000
 ```
 
+## Cài đặt trên app
+
+Tab Game hoặc Offline → **Cài đặt**:
+- **GitHub token** (fine-grained, chỉ repo `gacha-hub`, Contents: Read and write) để sửa wishlist, ngưỡng giảm giá, game theo dõi tin và nhân vật đang chờ ngay trên app. Thay đổi ghi vào `data/prefs.json`, mọi máy và crawler dùng chung. Token chỉ lưu trên máy.
+- **Thông báo**: bật Web Push cho máy đang dùng (mã đăng ký lưu ở `data/push.json`). Mỗi sáng sau 05:17, nếu có tin mới, máy nhận một thông báo tổng hợp.
+
+## Secrets của repo
+
+| Secret | Dùng cho |
+|---|---|
+| `CLAUDE_CODE_OAUTH_TOKEN` | AI đọc ảnh lịch event, gợi ý game (từ `claude setup-token`) |
+| `VAPID_PRIVATE_KEY` | ký thông báo đẩy (khoá công khai nằm trong `web/app.js` và `crawler/notify.mjs`) |
+
+## Kiểm thử
+
+```sh
+node scripts/check-data.mjs
+mkdir -p _site && cp -r web/. _site/ && cp -r data _site/data && python3 -m http.server -d _site 8765 &
+BASE=http://localhost:8765 node tests/e2e.cjs   # cần Playwright
+```
+
 ## Deploy
 
 Mỗi lần push lên `main` có thay đổi trong `web/` hoặc `data/`, workflow `pages.yml` sẽ kiểm tra dữ liệu rồi deploy lên GitHub Pages. Lần đầu cần bật: Settings → Pages → Source: **GitHub Actions**.
