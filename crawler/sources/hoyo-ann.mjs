@@ -1,7 +1,7 @@
 // In-game announcement API (Genshin, ZZZ). Gives version, banner and event announcements with
 // banner art. The list's start_time is when the notice appears, not when the event opens, so the
 // real start comes from the "Duration" text in the content. Times are server time (UTC+8).
-import { http, htmlToText, parseServer, findRange, isoVN, uniq } from '../lib/util.mjs';
+import { http, htmlToText, parseServer, findRange, isoVN, uniq, picturesWithText } from '../lib/util.mjs';
 
 const API = {
   gi: { base: 'https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/', q: 'game=hk4e&game_biz=hk4e_global&lang=en&bundle_id=hk4e_global&platform=pc&region=os_asia&level=60&uid=800000000', maint: 5 },
@@ -48,6 +48,15 @@ function featuredZZZ(text) {
   return { featured: uniq(s), fourStar: uniq(a), weapon: '' };
 }
 
+// a web event notice carries the event page (act.hoyoverse.com …); tracking parameters are dropped
+function webLink(html) {
+  const u = (String(html || '').replace(/&amp;/g, '&').match(/https:\/\/(?:act|webstatic)\.hoyoverse\.com\/[^\s"'<>)]+/) || [])[0];
+  if (!u) return '';
+  try { const x = new URL(u); for (const k of [...x.searchParams.keys()]) if (/^utm_|^hyl_/.test(k)) x.searchParams.delete(k); return x.toString(); } catch { return ''; }
+}
+
+const noticeText = t => { t = String(t || '').replace(/\n{3,}/g, '\n\n').trim(); return t.length > 6000 ? t.slice(0, 6000).replace(/\s+\S*$/, '') + ' …' : t; };
+
 export async function crawlAnn(game) {
   const cfg = API[game];
   const [list, content] = await Promise.all([http(`${cfg.base}getAnnList?${cfg.q}`), http(`${cfg.base}getAnnContent?${cfg.q}`)]);
@@ -56,7 +65,7 @@ export async function crawlAnn(game) {
   const [viList, viContent] = await Promise.all([http(`${cfg.base}getAnnList?${qvi}`).catch(() => null), http(`${cfg.base}getAnnContent?${qvi}`).catch(() => null)]);
   const VI = {};
   for (const a of [...(viList?.data?.list || []).flatMap(g => g.list || []), ...(viList?.data?.pic_list || []).flatMap(p => (p.type_list || []).flatMap(t => t.list || []))]) VI[a.ann_id] = { title: clean(a.title), banner: a.banner || '' };
-  for (const c of [...(viContent?.data?.list || []), ...(viContent?.data?.pic_list || [])]) VI[c.ann_id] = { ...(VI[c.ann_id] || {}), text: htmlToText(c.content), banner: VI[c.ann_id]?.banner || c.banner || '' };
+  for (const c of [...(viContent?.data?.list || []), ...(viContent?.data?.pic_list || [])]) VI[c.ann_id] = { ...(VI[c.ann_id] || {}), html: c.content || '', text: htmlToText(c.content), banner: VI[c.ann_id]?.banner || c.banner || '' };
   const viTitle = id => VI[id]?.title || '';
   // Vietnamese art first (text on the banner is in Vietnamese), English art otherwise
   const art = a => VI[a.ann_id]?.banner || a.banner || body[a.ann_id]?.banner || '';
@@ -93,13 +102,17 @@ export async function crawlAnn(game) {
     const out = [], parts = text.split(/"([^"]+)" Signal Search Details/);
     // Vietnamese channel names appear in the same order in the Vietnamese notice
     const viNames = [...(VI[a.ann_id]?.text || '').matchAll(/Sự Kiện Chỉnh Kênh ["“]([^"”]+)["”]/gi)].map(m => m[1]);
+    // each channel's banner picture sits right above its section (Vietnamese notice first: its pictures carry Vietnamese text)
+    const viPics = picturesWithText(VI[a.ann_id]?.html), enPics = picturesWithText(body[a.ann_id]?.content);
+    const picOf = (en, vi, idx, total) => (vi && viPics.find(p => p.after.slice(0, 200).includes(vi)))?.src || enPics.find(p => p.after.slice(0, 200).includes(en))?.src
+      || (viPics.length === total ? viPics[idx].src : enPics.length === total ? enPics[idx].src : '');
     for (let k = 1; k < parts.length; k += 2) {
       const name = parts[k], body = parts[k + 1] || '';
       const m = body.match(/S-Rank (Agent|W-Engine) ([A-Z][\w' .:-]+?) \(/);
       if (!m) continue;
       const agent = m[1] === 'Agent';
-      const vn = viNames.length === (parts.length - 1) / 2 ? viNames[(k - 1) / 2] : '';
-      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: vn || name, titleEn: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: art(a) });
+      const total = (parts.length - 1) / 2, vn = viNames.length === total ? viNames[(k - 1) / 2] : '';
+      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: vn || name, titleEn: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: picOf(name, vn, (k - 1) / 2, total) || '' });
     }
     return out;
   };
@@ -123,6 +136,10 @@ export async function crawlAnn(game) {
     if (!start || !(start < end)) continue;
     const isWish = game === 'gi' ? /^Event Wish/i.test(title) : /Signal Search|Exclusive Channel|W-Engine Channel|Bangboo Channel|An Outstanding Partner|Channels?\b/i.test(title);
     const base = { id: `${game}-ann-${a.ann_id}`, game, start: isoVN(start), end: isoVN(end), src: 'official', img: art(a) };
+    const web = webLink(VI[a.ann_id]?.html || html) || webLink(html);
+    if (web) base.url = web;
+    // the in-game notice has no public web page: its official text goes with the item instead
+    else base.notice = noticeText(VI[a.ann_id]?.text || text);
     if (approx) base.approxStart = true;
     if (isWish) {
       const f = game === 'gi' ? featuredGI(text, title) : featuredZZZ(text);

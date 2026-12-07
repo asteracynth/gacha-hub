@@ -2,7 +2,7 @@
 // - version: "Patch Notes for Version X" (maintenance start) and "Version Preview ... Scheduled for Release on …"
 // - banners: "[Version X Featured Resonator/Weapon Convene: Phase N]" (plain text with exact times)
 // - events: "Upcoming Events in Wuthering Waves Version X" is one long picture, read by the AI step
-import { http, htmlToText, findRange, isoVN, parseServer, fromServer, uniq } from '../lib/util.mjs';
+import { http, htmlToText, findRange, isoVN, parseServer, fromServer, uniq, picturesWithText } from '../lib/util.mjs';
 
 const BASE = 'https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/en/';
 const MONTHS = { january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12 };
@@ -47,7 +47,9 @@ export async function crawlKuro() {
 
   // ---- banners: the two latest Convene notices ----
   for (const a of list.filter(x => /Featured Resonator\/Weapon Convene: Phase/i.test(x.articleTitle || '')).slice(0, 2)) {
-    const { text } = await article(a);
+    const { text, html } = await article(a);
+    // each banner picture sits right above the '[Name] Featured … Convene' section it shows
+    const pics = picturesWithText(html), picOf = n => (pics.find(p => p.after.trim().startsWith(`[${n}]`)) || pics.find(p => p.after.includes(`[${n}]`)) || {}).src;
     // one section per "During the event, 5-Star …" line; a section header can be an image, so the
     // banner name comes from "[Name] is a Featured Resonator Convene event banner"
     for (const seg of text.split(/(?=During the event, 5-Star (?:Resonator|Weapon):)/).slice(1)) {
@@ -62,8 +64,8 @@ export async function crawlKuro() {
       if (!start || r.end < now - 2 * 864e5) continue;
       const id = `ww-ann-${a.articleId}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
       items.push(kind === 'Resonator'
-        ? { id, game: 'ww', kind: 'banner', bannerType: 'character', title: name, featured: [five], fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId) }
-        : { id, game: 'ww', kind: 'banner', bannerType: 'weapon', title: name, featured: [], weapon: five, fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId) });
+        ? { id, game: 'ww', kind: 'banner', bannerType: 'character', title: name, featured: [five], fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId), img: picOf(name) || '' }
+        : { id, game: 'ww', kind: 'banner', bannerType: 'weapon', title: name, featured: [], weapon: five, fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId), img: picOf(name) || '' });
     }
   }
 

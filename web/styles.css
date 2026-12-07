@@ -105,9 +105,8 @@ nav.tabs a[aria-current=page] span{display:inline}
 .gbar .gl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px;line-height:1.2;flex:none;max-width:100%}
 .gbar.ev{color:var(--ink)}
 .gbar.pt .gl{background:color-mix(in srgb,var(--card) 82%,transparent);border-radius:5px;margin-left:3px;padding:1px 6px}
-.dia{position:absolute;top:8px;width:16px;height:16px;transform:rotate(45deg);border:1.5px solid #1E1B3A;border-radius:3px;z-index:2;pointer-events:none}
 .glab{position:absolute;top:4px;height:24px;display:flex;align-items:center;padding:0 4px;white-space:nowrap;font-size:12px;font-weight:600;color:var(--ink);background:none;border:0;z-index:1}
-.mk{position:absolute;top:3px;height:26px;display:flex;align-items:center;gap:4px;border:0;background:var(--card);border-radius:13px;padding:0 8px 0 0;box-shadow:0 1px 3px rgba(30,27,58,.25);font-size:12px;font-weight:600;white-space:nowrap;z-index:3;color:var(--ink)}
+.mk{position:absolute;top:3px;height:26px;display:flex;align-items:center;gap:4px;border:0;background:var(--card);border-radius:13px;padding:0 4px;box-shadow:0 1px 3px rgba(30,27,58,.25);font-size:12px;font-weight:600;white-space:nowrap;z-index:3;color:var(--ink)}
 .mk svg{flex:none}
 .legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--mut)}
 .legend span{display:flex;align-items:center;gap:6px}
@@ -174,7 +173,6 @@ input[type=text]{height:44px;border-radius:12px;border:1px solid var(--line);bac
 .usedc summary{cursor:pointer;font-size:13px;color:var(--mut);padding:6px 0;min-height:32px}
 /* ---- calendar: short events drawn wide enough for their name ---- */
 .gbar.grown{overflow:hidden}
-.realend{position:absolute;top:-2px;bottom:-2px;width:3px;border-radius:2px;opacity:.9}
 .gbar.grown .gl{position:relative;z-index:1}
 /* ---- banners: whole art, never cropped ---- */
 .bgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
@@ -225,3 +223,7 @@ input[type=text]{height:44px;border-radius:12px;border:1px solid var(--line);bac
   dialog{max-width:560px}
 }
 @media (min-width:1300px){ .wrap{max-width:1320px} }
+
+.notice{border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--bg)}
+.notice summary{cursor:pointer;font-weight:600}
+.notice div{white-space:pre-line;font-size:13px;line-height:1.5;margin-top:8px;max-height:50vh;overflow:auto}

@@ -59,6 +59,11 @@ const isStar = u => L.starred.includes(u.id) || (D().prefs.starred || []).includ
 function normalize(feed, offline, prefs, health, income, daily, games) {
   // Identity V: seasons and events only, no essence banners or character tracking
   const its = (feed.items || []).filter(i => !(NO_BANNER.includes(i.game) && i.kind === 'banner')).map(i => Object.assign({}, i, {s:P(i.start), e:P(i.end)})).filter(i => i.s && i.e && i.e > i.s);
+  // an endgame mode runs without a break: the next rounds follow on from the current one (about 2 months ahead)
+  const horizon = Date.now() + 70 * 864e5, nextOf = (d, every) => every >= 28 ? new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate(), d.getUTCHours(), d.getUTCMinutes())) : new Date(+d + every * 864e5);
+  for (const i of its.filter(i => i.kind === 'endgame' && i.every > 0)) {
+    for (let s = i.e, k = 0; +s < horizon && k < 12; k++) { const e = nextOf(s, i.every); its.push(Object.assign({}, i, {id:i.id + '~' + s.toISOString().slice(0, 10), s, e, start:s.toISOString(), end:e.toISOString(), cycle:true, summary:undefined})); s = e; }
+  }
   const codes = (feed.codes || []).map(c => Object.assign({}, c, {e:P(c.expires), id:'code-' + c.game + '-' + c.code}));
   const upcoming = (feed.upcoming || []).filter(u => !NO_BANNER.includes(u.game)).map(u => Object.assign({}, u, {d:P(u.date)}));
   return {updatedAt:P(feed.updatedAt), items:its, codes, upcoming, offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[]}, prefs), health:(health && health.games) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}};
@@ -76,7 +81,7 @@ async function loadData() {
     S.D = normalize(feed, offline, prefs, health, income, daily, games);
     S.err = null;
     // "Mới": ids not present the last time the app was opened
-    const ids = [...S.D.items.map(i => i.id), ...S.D.codes.map(c => c.id), ...S.D.upcoming.map(u => u.id)];
+    const ids = [...S.D.items.filter(i => !i.cycle).map(i => i.id), ...S.D.codes.map(c => c.id), ...S.D.upcoming.map(u => u.id)];
     if (Array.isArray(L.seen)) { const old = new Set(L.seen); S.fresh = new Set(ids.filter(id => !old.has(id))); }
     L.seen = ids; save();
   } catch (e) {
@@ -99,7 +104,7 @@ function plan(u) {
   const ev = items().filter(i => i.game === u.game && i.kind === 'event' && i.free && i.s < u.d && !L.claimed.includes(i.id)).reduce((a, i) => a + amt(i.reward), 0);
   parts.push(['Quà event chưa nhận', ev]);
   let eg = 0;
-  for (const i of items().filter(i => i.game === u.game && i.kind === 'endgame' && i.s < u.d)) {
+  for (const i of items().filter(i => i.game === u.game && i.kind === 'endgame' && !i.cycle && i.s < u.d)) {
     const r = amt(i.reward); if (!L.claimed.includes(i.id)) eg += r;
     if (i.every > 0) for (let st = +i.e; st < +u.d; st += i.every * 864e5) eg += r;
   }
@@ -121,7 +126,7 @@ function viewToday() {
   for (const i of items()) { if (!inG(i.game) || i.s <= NOW || hrs(i.s) > 7*24) continue; const k = dd(i.s); (days[k] = days[k] || {d:i.s, l:[]}).l.push(i); }
   let h = `<div class="top"><div><div class="sub">${WD[vw(NOW)]} ${dd(NOW)}</div><h1>Hôm nay có gì?</h1></div>${S.fresh.size ? `<span class="new">${S.fresh.size} mới</span>` : ''}</div>`;
   h += `<div class="reset"><span>Ngày mới trong game sau</span><b class="num" id="rclock">${clock(nextReset() - NOW)}</b><span class="small">03:00 giờ VN · Genshin, ZZZ, WuWa, Petit Planet</span></div>${chips()}`;
-  let colA = `<section><div class="sechead"><h2>Nhận trước khi hết hạn</h2><span class="small">${due.filter(d => !L.claimed.includes(d.id)).length} việc</span></div>` + (due.length ? `<div class="tickets">${due.map(i => { const g = gm(i.game), [n,u] = left(i.e), done = L.claimed.includes(i.id); return `<article class="ticket${done?' done':''}" style="background:${g.c}"><div class="kind"><span>${esc(g.n)}</span><span>${i.kind === 'endgame' ? 'Endgame sắp reset' : 'Quà sắp hết hạn'}</span></div><div class="row" style="gap:5px;align-items:baseline"><span class="num">${n}</span><span style="font-weight:600">${u} nữa</span></div><div class="tear">${esc(i.title)}</div>${i.reward ? `<div class="rw">${esc(i.reward)}</div>` : ''}<button class="claim" data-claim="${esc(i.id)}" aria-pressed="${done}">${done ? tick + ' Đã nhận' : 'Đánh dấu đã nhận'}</button></article>`; }).join('')}</div>` : `<div class="empty">Không có quà nào hết hạn trong 3 ngày tới.</div>`) + `</section>`;
+  let colA = `<section><div class="sechead"><h2>Nhận trước khi hết hạn</h2><span class="small">${due.filter(d => !L.claimed.includes(d.id)).length} việc</span></div>` + (due.length ? `<div class="tickets">${due.map(i => { const g = gm(i.game), [n,u] = left(i.e), done = L.claimed.includes(i.id); return `<article class="ticket${done?' done':''}" style="background:${g.c}"><div class="kind"><span>${esc(g.n)}</span><span>${i.kind === 'endgame' ? 'Endgame sắp kết thúc' : 'Quà sắp hết hạn'}</span></div><div class="row" style="gap:5px;align-items:baseline"><span class="num">${n}</span><span style="font-weight:600">${u} nữa</span></div><div class="tear">${esc(i.title)}</div>${i.reward ? `<div class="rw">${esc(i.reward)}</div>` : ''}<button class="claim" data-claim="${esc(i.id)}" aria-pressed="${done}">${done ? tick + ' Đã nhận' : 'Đánh dấu đã nhận'}</button></article>`; }).join('')}</div>` : `<div class="empty">Không có quà nào hết hạn trong 3 ngày tới.</div>`) + `</section>`;
   colA += `<section><div class="sechead"><h2>Nhân vật đang chờ</h2><a href="#chars" class="small">Chọn thêm</a></div>` + (stars.length ? `<div class="list">${stars.map(waitCard).join('')}</div>` : `<div class="empty">Chưa theo dõi nhân vật nào. Vào tab Nhân vật và chạm ngôi sao.</div>`) + `</section>`;
   const dk = Object.values(days).sort((a,b) => a.d - b.d);
   let colB = dk.length ? `<section><h2 style="margin-bottom:6px">7 ngày tới</h2><div class="card">${dk.map(x => `<div class="day"><div class="d"><b>${vd(x.d)}</b><span class="small">${['CN','T2','T3','T4','T5','T6','T7'][vw(x.d)]}</span></div><div>${x.l.sort((a,b) => a.s - b.s).map(i => `<button class="ag" data-item="${esc(i.id)}"><span class="dot" style="background:${gm(i.game).c}"></span><span class="grow"><b style="font-weight:600">${esc(gm(i.game).n)}</b> ${KIND[i.kind]}: ${esc((i.featured || []).length ? i.featured.join(' & ') : i.title)}${i.predicted ? ' <span class="small">(dự kiến)</span>' : ''}</span><span class="small">${hm(i.s)}</span></button>`).join('')}</div></div>`).join('')}</div></section>` : '';
@@ -163,20 +168,19 @@ function viewCalendar() {
       const grp = list.filter(i => kinds.includes(i.kind)).sort((a,b) => a.s - b.s), lanes = [];
       for (const i of grp) {
         const a0 = x(i.s), point = i.kind === 'livestream', b0 = point ? a0 : Math.max(a0 + 18, x(i.e)), w = b0 - a0;
-        const lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? 'Vũ khí ' + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.kind === 'endgame' ? i.title + ' reset' : i.title) + (i.predicted ? ' (dự kiến)' : '');
-        const tw = textW(lab) + 18, inside = true, bw = point ? 0 : Math.max(w, tw);
+        const lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? 'Vũ khí ' + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.title) + (i.predicted ? ' (dự kiến)' : '');
+        const tw = point ? 4 : textW(lab) + 18, bw = point ? 0 : Math.max(w, tw);
         const occ = point ? a0 + tw + 14 : a0 + bw;
         // livestreams sit on the version bar itself instead of taking a row
         let li = point && lanes.length ? 0 : lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0, html:''}); li = lanes.length - 1; }
         const id = esc(i.id), pred = i.predicted ? ';border-style:dashed;opacity:.8' : '';
         let el;
-        if (point) el = `<button class="mk" data-item="${id}" style="left:${a0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${g.c}"/><path d="M10 8l6 4-6 4z" fill="#1E1B3A"/></svg>${esc(lab)}</button>`;
+        if (point) el = `<button class="mk" data-item="${id}" aria-label="${esc(lab)}" title="${esc(lab)}" style="left:${a0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${g.c}"/><path d="M10 8l6 4-6 4z" fill="#1E1B3A"/></svg></button>`;
         else {
           const st = i.kind === 'banner' ? `background:${g.c};border-color:${g.c}` : i.kind === 'event' ? `background:var(--card);border-color:${g.c}` : i.kind === 'endgame' ? `background:repeating-linear-gradient(90deg,${g.t} 0 10px,var(--card) 10px 14px);border-color:${g.c};border-style:dotted` : `background:repeating-linear-gradient(135deg,${g.c} 0 5px,${g.t} 5px 10px);border-color:${g.c}`;
           const cls = i.kind === 'event' ? ' ev' : i.kind === 'patch' ? ' pt' : '';
-          // a short event is drawn wide enough for its name; the tick marks where it really ends
-          el = `<button class="gbar${cls}${bw > w ? ' grown' : ''}" data-item="${id}" data-x="${a0}" data-w="${bw}" aria-label="${esc(lab)}" style="left:${a0}px;width:${bw}px;${st}${pred}"><span class="gl">${esc(lab)}</span>${bw > w ? `<i class="realend" style="left:${w - 3}px;background:${g.c}"></i>` : ''}</button>`;
-          if (i.kind === 'endgame') el += `<i class="dia" style="left:${b0-8}px;background:${g.c}"></i>`;
+          // a short event is drawn wide enough for its name
+          el = `<button class="gbar${cls}${bw > w ? ' grown' : ''}" data-item="${id}" data-x="${a0}" data-w="${bw}" aria-label="${esc(lab)}" style="left:${a0}px;width:${bw}px;${st}${pred}"><span class="gl">${esc(lab)}</span></button>`;
         }
         lanes[li].html += el; if (!(point && li === 0 && lanes[0].end > a0)) lanes[li].end = Math.max(lanes[li].end, occ);
       }
@@ -186,7 +190,7 @@ function viewCalendar() {
   }).join('');
   return `<div class="top"><h1>Lịch game</h1></div>${chips()}
   <div class="thwrap" aria-hidden="true"><div class="thead" id="th" style="width:${W}px">${head}</div></div><div class="gwrap" id="gw"><div class="gin" style="width:${W}px"><div class="gbody">${grid}<i class="nowl" style="left:${x(NOW)}px"></i>${rows}</div></div></div>
-  <div class="legend"><span><i style="width:18px;height:12px;border-radius:4px;background:#9C88F0"></i>Banner</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px solid #9C88F0"></i>Sự kiện</span><span><i style="width:18px;height:12px;border-radius:4px;background:repeating-linear-gradient(135deg,#9C88F0 0 3px,#E2DCFA 3px 6px)"></i>Phiên bản</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 10-9 10-9-10z" fill="#9C88F0"/></svg>Endgame reset</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#9C88F0"/></svg>Livestream</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px dashed #9C88F0"></i>Dự kiến</span></div>`;
+  <div class="legend"><span><i style="width:18px;height:12px;border-radius:4px;background:#9C88F0"></i>Banner</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px solid #9C88F0"></i>Sự kiện</span><span><i style="width:18px;height:12px;border-radius:4px;background:repeating-linear-gradient(135deg,#9C88F0 0 3px,#E2DCFA 3px 6px)"></i>Phiên bản</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 10-9 10-9-10z" fill="#9C88F0"/></svg>Endgame</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#9C88F0"/></svg>Livestream</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px dashed #9C88F0"></i>Dự kiến</span></div>`;
 }
 
 // ---------- Nhân vật ----------
@@ -220,7 +224,7 @@ function viewGames() {
   if (ls || eg.length) h += `<section class="card"><h2 style="margin-bottom:8px">Mốc quan trọng</h2><div class="kv">${ls ? `<span>${esc(ls.title)}${ls.predicted ? ' (dự kiến)' : ''}</span><b>${dd(ls.s)} ${hm(ls.s)}</b>` : ''}${eg.map(i => `<span>${esc(i.title)} kết thúc<br><span class="small">${esc(i.recur || '')}${i.reward ? ', ' + esc(i.reward) : ''}</span></span><b>${dd(i.e)}</b>`).join('')}</div></section>`;
   // every event of the game: running now, then coming
   const evs = all.filter(i => (i.kind === 'event' || i.kind === 'endgame') && i.e > NOW).sort((a,b) => a.s - b.s);
-  const evRow = i => `<button class="evr" data-item="${esc(i.id)}"><span class="evd"><b>${dd(i.s)}</b><span>${dd(i.e)}</span></span><span class="grow"><span class="evt">${esc(i.title)}${i.kind === 'endgame' ? ' <span class="tag st-beta">Endgame</span>' : ''}</span>${i.reward ? `<span class="small">Quà: ${esc(i.reward)}</span>` : ''}${i.summary ? `<span class="small evs">${esc(i.summary)}</span>` : ''}</span><span class="small" style="flex:none">${i.s <= NOW ? `còn ${left(i.e).join(' ')}` : `${left(i.s).join(' ')} nữa`}</span></button>`;
+  const evRow = i => `<button class="evr" data-item="${esc(i.id)}"><span class="evd"><b>${dd(i.s)}</b><span>${dd(i.e)}</span></span><span class="grow"><span class="evt">${esc(i.title)}${i.kind === 'endgame' ? ' <span class="tag st-beta">Endgame</span>' : ''}</span>${i.reward ? `<span class="small">Quà: ${esc(i.reward)}</span>` : ''}${i.summary && i.kind !== 'endgame' ? `<span class="small evs">${esc(i.summary)}</span>` : ''}</span><span class="small" style="flex:none">${i.s <= NOW ? `còn ${left(i.e).join(' ')}` : `${left(i.s).join(' ')} nữa`}</span></button>`;
   const runEv = evs.filter(i => i.s <= NOW), soonEv = evs.filter(i => i.s > NOW);
   let side = evs.length ? `<section><h2 style="margin-bottom:8px">Sự kiện</h2>${runEv.length ? `<div class="small" style="margin:0 0 6px">Đang diễn ra (${runEv.length})</div><div class="card evl">${runEv.map(evRow).join('')}</div>` : ''}${soonEv.length ? `<div class="small" style="margin:12px 0 6px">Sắp tới (${soonEv.length})</div><div class="card evl">${soonEv.map(evRow).join('')}</div>` : ''}</section>` : '';
   if (bn.length) side += `<section><h2 style="margin-bottom:10px">Banner đang chạy</h2><div class="bgrid">${bn.map(bannerCard).join('')}</div></section>`;
@@ -298,7 +302,7 @@ function openSheet(html) {
 }
 function openItem(id) {
   const i = D().items.find(x => x.id === id); if (!i) return; const g = gm(i.game), nm = (i.featured || []).length ? i.featured.join(' & ') : i.title;
-  openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.kind === 'banner' ? BT[i.bannerType] || 'Banner' : KIND[i.kind])}</span></div>${safeImg(i.img) && !String(i.imgSrc || '').includes('nocookie') ? `<img class="sart" src="${esc(safeImg(i.img))}" alt="" loading="lazy">` : i.kind === 'banner' && (i.featured || []).length ? por(i.game, nm, '100%', 180) : ''}<h2>${esc(nm)}</h2>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}${i.predicted ? '<div class="small" style="color:var(--warn)">Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.</div>' : ''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.weapon ? `<div>Vũ khí: ${esc(i.weapon)}</div>` : ''}${(i.fourStar || []).length ? `<div>4★: ${esc(i.fourStar.join(', '))}</div>` : ''}${i.summary ? `<p class="sum">${esc(i.summary)}</p>` : ''}${i.reward ? `<div>Quà: ${esc(i.reward)}</div>` : ''}${i.recur ? `<div class="small">${esc(i.recur)}</div>` : ''}${i.note ? `<div class="small">${esc(i.note)}</div>` : ''}<div class="small">Nguồn: ${esc(SRC[i.src] || i.src || 'chưa rõ')}</div>${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener" style="font-weight:600">Đọc thông báo gốc</a>` : ''}`);
+  openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.kind === 'banner' ? BT[i.bannerType] || 'Banner' : KIND[i.kind])}</span></div>${safeImg(i.img) && !String(i.imgSrc || '').includes('nocookie') ? `<img class="sart" src="${esc(safeImg(i.img))}" alt="" loading="lazy">` : i.kind === 'banner' && (i.featured || []).length ? por(i.game, nm, '100%', 180) : ''}<h2>${esc(nm)}</h2>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}${i.predicted ? '<div class="small" style="color:var(--warn)">Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.</div>' : ''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.weapon ? `<div>Vũ khí: ${esc(i.weapon)}</div>` : ''}${(i.fourStar || []).length ? `<div>4★: ${esc(i.fourStar.join(', '))}</div>` : ''}${i.summary && i.kind !== 'endgame' ? `<p class="sum">${esc(i.summary)}</p>` : ''}${i.reward ? `<div>Quà: ${esc(i.reward)}</div>` : ''}${i.recur ? `<div class="small">${esc(i.recur)}</div>` : ''}${i.note ? `<div class="small">${esc(i.note)}</div>` : ''}<div class="small">Nguồn: ${esc(SRC[i.src] || i.src || 'chưa rõ')}</div>${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener" style="font-weight:600">${/act\.hoyoverse|webstatic\.hoyoverse/.test(i.url) ? 'Mở trang sự kiện web' : 'Đọc thông báo gốc'}</a>` : ''}${i.notice ? `<details class="notice"><summary>Thông báo gốc trong game</summary><div>${esc(i.notice)}</div></details>` : ''}`);
 }
 function planBox(u) {
   const r = plan(u), f = v => (Math.round(v * 10) / 10).toLocaleString('vi-VN');

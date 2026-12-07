@@ -129,21 +129,25 @@ else {
 // short Vietnamese summaries of events (official Vietnamese text first)
 if (ai.status === 'ok') {
   const text = Object.fromEntries(articles.map(a => [a.id, a.vi || a.text]));
-  const entries = items.filter(i => (i.kind === 'event' || i.kind === 'endgame') && new Date(i.end) > now).map(i => ({ id: i.id, title: i.title, text: i._text || text[i.id] || '' })).filter(e => e.text);
+  const entries = items.filter(i => i.kind === 'event' && new Date(i.end) > now).map(i => ({ id: i.id, title: i.title, text: i._text || text[i.id] || '' })).filter(e => e.text);
   try { const r = await summarize(entries, aiCache); for (const i of items) if (r.summaries[i.id]) i.summary = r.summaries[i.id]; ai.summaries = `${Object.keys(r.summaries).length} event có tóm tắt, mới ${r.done} (Sonnet ${r.sonnet}), lỗi ${r.failed}, chờ ${r.waiting}`; log('AI tóm tắt:', ai.summaries); }
   catch (e) { ai.failed.push('tóm tắt: ' + e.message); }
 }
-for (const i of items) delete i._text;
+for (const i of items) { delete i._text; if (i.kind === 'endgame') delete i.summary; }
 health.ai = { ...ai, lastRun: now.toISOString() };
 await write('ai-cache.json', aiCache);
 const codes = mergeCodes(feed.codes, codeRes, now);
 
 // version key art: the update notice banner, else the cover of an official post about that version
+for (const p of items.filter(i => i.kind === 'patch' && i.game !== 'pp' && /upload-os-bbs\.hoyolab\.com/.test(i.imgSrc || ''))) { delete p.img; delete p.imgSrc; } // re-chosen every run
 for (const p of items.filter(i => i.kind === 'patch' && !i.img && !i.imgSrc)) {
   const v = (p.title.match(/\d+\.\d+/) || [])[0];
   if (!v) continue;
-  const hit = (covers[p.game] || []).filter(c => new RegExp(`(Version |V)${v.replace('.', '\\.')}\\b`, 'i').test(c.title))
-    .sort((a, b) => /overview|calendar|preview|update/i.test(b.title) - /overview|calendar|preview|update/i.test(a.title))[0];
+  // only the version's own key art (update overview, trailer); a discussion or giveaway post cover is not it:
+  // no art is better than a wrong one
+  const hit = (covers[p.game] || []).filter(c => new RegExp(`(Version |V|Phiên Bản )${v.replace('.', '\\.')}\\b`, 'i').test(c.title)
+    && /Update (Overview|Details|Introduction)|Version Update|Giới Thiệu Cập Nhật|Trailer|\bPV\b/i.test(c.title)
+    && !/discussion|thảo luận|giveaway|Mối Duyên|Intertwined|share|chia sẻ|event|sự kiện/i.test(c.title))[0];
   if (hit) p.imgSrc = hit.cover;
 }
 
