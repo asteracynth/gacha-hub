@@ -22,11 +22,11 @@ export async function localizeImages(records, { width = 720, quality = 82, refer
     r.imgSrc = src;
     // face crops: one located by Claude is kept for good; a guessed one (cascade or fallback) is kept
     // too, but tried again with Claude on later runs (a few per run) until Claude finds the face
-    let name = r.faceCrop ? h(`${src}|face-v4`) : h(`${src}|${w}|${quality}`);
+    let name = r.faceCrop ? h(`${src}|face-v5`) : h(`${src}|${w}|${quality}`);
     if (await exists(new URL(name, dir))) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
     let kept = '';
     if (r.faceCrop) {
-      const guess = h(`${src}|face-v4|guess`);
+      const guess = h(`${src}|face-v5|guess`);
       if (await exists(new URL(guess, dir))) { kept = `img/${r.game || 'misc'}/${guess}`; if (!(ask && retries-- > 0)) { r.img = kept; continue; } }
     }
     try {
@@ -37,9 +37,9 @@ export async function localizeImages(records, { width = 720, quality = 82, refer
       let out;
       if (!sharp) out = buf;
       else if (r.faceCrop) {
-        const c = await faceCrop(sharp, buf, 480, ask);
+        const c = await faceCrop(sharp, buf, 480, /Weapon_|Sword|W-Engine/i.test(src) ? null : ask);
         out = c.out;
-        if (!/^claude/.test(c.by)) name = h(`${src}|face-v4|guess`);
+        if (!/^claude/.test(c.by)) name = h(`${src}|face-v5|guess`);
         log('ảnh mặt', src.split('/').filter(x => /\.(png|jpe?g|webp)$/i.test(x))[0] || src.slice(-40), '→', c.by);
       } else out = await sharp(buf).resize({ width: w, withoutEnlargement: true }).webp({ quality, alphaQuality: 90 }).toBuffer();
       await writeFile(new URL(name, dir), out);

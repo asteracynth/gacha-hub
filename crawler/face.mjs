@@ -36,14 +36,20 @@ async function aiFace(sharp, buf, ask) {
   const { mkdtemp, writeFile, rm } = await import('node:fs/promises'), { tmpdir } = await import('node:os'), { join } = await import('node:path');
   const dir = await mkdtemp(join(tmpdir(), 'face-'));
   try {
-    const meta = await sharp(buf).metadata(), asp = meta.height / meta.width;
-    await writeFile(join(dir, 'face.jpg'), await sharp(buf).flatten({ background: '#ffffff' }).resize({ width: 900, withoutEnlargement: true }).jpeg({ quality: 85 }).toBuffer());
+    const meta = await sharp(buf).metadata();
+    // a tall card (standing figure): the head is in the top part, so the model looks at that part only,
+    // enlarged. Positions are measured much better on a near-square picture than on a very long one.
+    const rh = meta.height / meta.width > 1.4 ? Math.round(meta.width * 1.15) : meta.height;
+    const view = await sharp(buf).flatten({ background: '#ffffff' }).extract({ left: 0, top: 0, width: meta.width, height: rh }).resize({ width: 900, withoutEnlargement: true }).jpeg({ quality: 85 }).toBuffer();
+    await writeFile(join(dir, 'face.jpg'), view);
+    const asp = rh / meta.width;
     for (const model of ['claude-haiku-5-5', 'claude-sonnet-5-5']) {
       try {
         const { data } = await ask(model, FACE_PROMPT('face.jpg'), dir);
         const [l, t, r, b] = [data.left, data.top, data.right, data.bottom].map(Number);
         const w = r - l, h = b - t, ratio = (h * asp) / w; // face height / width in pixels
-        if ([l, t, r, b].every(Number.isFinite) && l >= 0 && t >= 0 && r <= 1 && b <= 1 && w > 0.03 && w < 0.6 && ratio > 0.6 && ratio < 2.2) return { x: l, y: t, w, h, ai: model };
+        if ([l, t, r, b].every(Number.isFinite) && l >= 0 && t >= 0 && r <= 1 && b <= 1 && w > 0.03 && w < 0.6 && ratio > 0.6 && ratio < 2.2)
+          return { x: l, y: (t * rh) / meta.height, w, h: (h * rh) / meta.height, ai: model }; // back to the whole picture
         console.log(`mặt (${model}): câu trả lời không hợp lệ ${JSON.stringify(data)}`);
       } catch (e) { console.log(`mặt (${model}) lỗi: ${String(e.message).slice(0, 160)}`); }
     }
