@@ -55,7 +55,8 @@ export async function crawlKuro() {
       if (!r || !r.end) continue;
       const start = r.start || (r.afterVersion && current && r.afterVersion === current.v ? new Date(+current.start + 7 * 36e5) : null);
       if (!start || r.end < now - 2 * 864e5) continue;
-      const five = (body.match(/5-Star (?:Resonator|Weapon):\s*([^,\n]+?)(?:,|\s+receive|\n)/) || [])[1]?.trim();
+      const five = (body.match(/5-Star (?:Resonator|Weapon)s?[:：]?\s*([^,\n]+?)(?:,|\s+(?:and|receive)|\n)/) || body.match(/Featured (?:Resonator|Weapon) ([A-Z][\w' :.-]+?) is exclusive/) || body.match(/guaranteed to be ([A-Z][\w' :.-]+?)\./) || [])[1]?.trim();
+      if (!five) console.log(`[ww banner] không đọc được tên 5★ của [${name}]:\n${body.slice(0, 400)}`);
       const four = (body.match(/4-Star (?:Resonators|Weapons):\s*([^\n]+?)\s+receive/) || [])[1];
       const fourStar = four ? uniq(four.split(/,\s*|\s+and\s+/).map(s => s.replace(/^and\s+/, '').trim())) : [];
       const id = `ww-ann-${a.articleId}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
