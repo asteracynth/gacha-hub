@@ -12,25 +12,40 @@ try { sharp = (await import('sharp')).default; } catch { log('sharp không có, 
 const exists = p => access(p).then(() => true, () => false);
 
 export async function localizeImages(records, { width = 720, quality = 82, referer = {}, ask = null } = {}) {
-  let fetched = 0, failed = 0;
+  let fetched = 0, failed = 0, retries = 6;
   for (const r of records) {
     const src = r.imgSrc || (typeof r.img === 'string' && r.img.startsWith('https://') ? r.img : '');
     if (!src) continue;
     const w = r.imgW || width;
-    const name = createHash('sha1').update(r.faceCrop ? `${src}|face-v2` : `${src}|${w}|${quality}`).digest('hex').slice(0, 14) + (sharp ? '.webp' : '');
-    const dir = new URL(`${r.game || 'misc'}/`, ROOT), file = new URL(name, dir);
+    const h = k => createHash('sha1').update(k).digest('hex').slice(0, 14) + (sharp ? '.webp' : '');
+    const dir = new URL(`${r.game || 'misc'}/`, ROOT);
     r.imgSrc = src;
-    if (await exists(file)) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
+    // face crops: one located by Claude is kept for good; a guessed one (cascade or fallback) is kept
+    // too, but tried again with Claude on later runs (a few per run) until Claude finds the face
+    let name = r.faceCrop ? h(`${src}|face-v3|ai`) : h(`${src}|${w}|${quality}`);
+    if (await exists(new URL(name, dir))) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
+    let kept = '';
+    if (r.faceCrop) {
+      const guess = h(`${src}|face-v3|guess`);
+      if (await exists(new URL(guess, dir))) { kept = `img/${r.game || 'misc'}/${guess}`; if (!(ask && retries-- > 0)) { r.img = kept; continue; } }
+    }
     try {
       const host = new URL(src).hostname;
       const ref = r.referer || referer[host];
       const { buf } = await http(src, { as: 'buf', headers: ref ? { Referer: ref, Accept: 'image/avif,image/webp,image/*,*/*' } : {}, timeout: 30000 });
       await mkdir(dir, { recursive: true });
-      const out = !sharp ? buf : r.faceCrop ? (await faceCrop(sharp, buf, 480, ask)).out : await sharp(buf).resize({ width: w, withoutEnlargement: true }).webp({ quality, alphaQuality: 90 }).toBuffer();
-      await writeFile(file, out);
+      let out;
+      if (!sharp) out = buf;
+      else if (r.faceCrop) {
+        const c = await faceCrop(sharp, buf, 480, ask);
+        out = c.out;
+        if (!/^claude/.test(c.by)) name = h(`${src}|face-v3|guess`);
+        log('ảnh mặt', src.split('/').filter(x => /\.(png|jpe?g|webp)$/i.test(x))[0] || src.slice(-40), '→', c.by);
+      } else out = await sharp(buf).resize({ width: w, withoutEnlargement: true }).webp({ quality, alphaQuality: 90 }).toBuffer();
+      await writeFile(new URL(name, dir), out);
       r.img = `img/${r.game || 'misc'}/${name}`;
       fetched++;
-    } catch (e) { failed++; log('ảnh lỗi', src, e.message); r.img = ''; }
+    } catch (e) { failed++; log('ảnh lỗi', src, e.message); r.img = kept; }
   }
   return { fetched, failed };
 }

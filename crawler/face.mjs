@@ -41,7 +41,8 @@ async function aiFace(sharp, buf, ask) {
         const { data } = await ask(model, FACE_PROMPT('face.jpg'), dir);
         const x = +data.x, y = +data.y, w = +data.w;
         if ([x, y, w].every(Number.isFinite) && x > 0.05 && x < 0.95 && y > 0.02 && y < 0.9 && w > 0.04 && w < 0.7) return { x: x - w / 2, y: y - w / 2, w, h: w, ai: model };
-      } catch {}
+        console.log(`mặt (${model}): câu trả lời không hợp lệ ${JSON.stringify(data)}`);
+      } catch (e) { console.log(`mặt (${model}) lỗi: ${String(e.message).slice(0, 160)}`); }
     }
     return null;
   } finally { await rm(dir, { recursive: true, force: true }); }
@@ -55,9 +56,10 @@ export async function faceCrop(sharp, buf, size = 480, ask = null) {
   let S, cx, top;
   // head and shoulders: about three face widths, face a little above the middle
   if (f) { S = Math.min(W, H, Math.max(f.w * W * 3, Math.min(W, H) * 0.3)); cx = (f.x + f.w / 2) * W; top = (f.y + f.h / 2) * H - S * 0.42; }
-  else { S = Math.min(W, H) * 0.72; cx = W / 2; top = H * 0.06; }
+  // no face found: the head of a standing figure sits near the top; a tall card shows it higher still
+  else { S = Math.min(W, H) * 0.72; cx = W / 2; top = H > W * 1.25 ? H * 0.02 : H * 0.06; }
   const left = Math.round(Math.max(0, Math.min(W - S, cx - S / 2)));
   top = Math.round(Math.max(0, Math.min(H - S, top)));
   const out = await sharp(buf).extract({ left, top, width: Math.round(S), height: Math.round(S) }).resize(size, size).webp({ quality: 84, alphaQuality: 90 }).toBuffer();
-  return { out, face: !!f };
+  return { out, face: !!f, by: f ? (f.ai || 'cascade') : 'none' };
 }
