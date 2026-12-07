@@ -44,7 +44,9 @@ jobs:
           git add data
           git diff --cached --quiet && { echo "Không có thay đổi"; exit 0; }
           git commit -m "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M') [skip ci]"
-          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+          # this run's data is the newest: on a conflict with an earlier run's data commit, it wins
+          for i in 1 2 3; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          echo "::error::Không ghi được dữ liệu lên nhánh"; exit 1
 
   deploy:
     needs: crawl
