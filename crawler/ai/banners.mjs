@@ -77,7 +77,11 @@ export async function extractBanners({ key, title, urls, ctx, sharp, cache }) {
 
 // Banners from the summary fill what the banner notices do not have yet (second half, reruns).
 // A banner notice, when out, always wins: it has the exact Vietnamese channel name and picture.
-export function applySummaryBanners(items, { game, ver, banners, url }) {
+// names printed in capitals ('THẬP PHƯƠNG RÈN TINH TÚ') are written as in game text
+const nameCase = s => s === s.toUpperCase() ? s.toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (m, a, c) => a + c.toUpperCase()) : s;
+
+export function applySummaryBanners(items, { game, ver, banners: raw, url }) {
+  const banners = raw.map(b => ({ ...b, featured: nameCase(b.featured) }));
   let added = 0;
   const fresh = [];
   // channel names known from the version notice (expected channels), by S-Rank name
