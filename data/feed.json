@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:09:00+07:00",
+ "updatedAt": "2026-12-07T12:30:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -91,6 +91,7 @@
    "fullTitle": "Giới Thiệu Sự Kiện \"Nhật Ký Hành Trình Linh Thánh\"",
    "titleEn": "Sacred Spirit Chronicle",
    "free": false,
+   "summary": "Sự kiện Nhật Ký Hành Trình Linh Thánh cho phép Nhà Lữ Hành nhận thêm phần thưởng trong Nhật Ký Hành Trình bằng cách mở khóa Nhật Ký Hành Trình Trân Châu hoặc Bài Ca Trân Châu, từ đó nhận Mối Duyên Vương Vấn và vũ khí 4 sao chỉ định. Yêu cầu tham gia là Hạng mạo hiểm từ 20 trở lên, và mua trực tiếp Bài Ca Trân Châu sẽ nhận danh thiếp “Nhật Ký Hành Trình - Linh Thánh”, bản vẽ đồ trang trí “Máy Oẳn Tù Tì Đồng Hành” và Bụi Khai Sáng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/880508051a01361813562aeb56d16298_8650097175919101069_transformed.png"
   },
   {
@@ -122,8 +123,8 @@
    "titleEn": "Stygian Onslaught",
    "free": true,
    "reward": "450 Primogem",
-   "recur": "Mở theo từng phiên bản",
    "summary": "Ảo Cảnh Hiểm Ác là chế độ khiêu chiến gồm sáu độ khó từ Thường đến Tuyệt Cảnh, người chơi phải liên tiếp hoàn thành 3 trận chiến có giới hạn thời gian. Người chơi cần hạng mạo hiểm ≥20 và đã hoàn thành Nhiệm Vụ Ma Thần Mở Đầu Màn 3. Trong giai đoạn Bùng Nổ Nhiễu Loạn, hạng mạo hiểm ≥45 có thể tiêu hao Nhựa để nhận Bí Cảnh Chúc Phúc tự chọn, tích lũy Uy Danh Kịch Chiến để nhận thêm Thánh Di Vật và Bụi Khai Sáng; khiêu chiến tối đa 4 người.",
+   "recur": "Mở theo từng phiên bản",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/6f9df0129c86401d4d357fd2cc162ef0_3064364988507720403_transformed.jpg"
   },
   {
@@ -1181,6 +1182,7 @@
    "titleEn": "Lost in a Theatrical Dream",
    "free": true,
    "reward": "Polychrome, Pom-Pom, Hamster Cage Pass",
+   "summary": "Lạc Lối Trong Mộng Kịch là sự kiện trong đó Người Kết Nối cùng Kafka và Robin quay bộ phim “Trước Khi Lời Tiên Tri Hạ Màn”. Người chơi cần đạt Cấp Inter-Knot từ 20 và hoàn thành chính tuyến Chương 1 - Giữa Giờ để tham gia. Hoàn thành các nhiệm vụ thưởng hạn giờ trong sự kiện sẽ nhận Bangboo hợp tác Pom-Pom, Chìa Khóa Chuồng Hamster, danh hiệu “Khi Cuộc Săn Sắp Bắt Đầu”, Film Màu và các nguyên liệu bồi dưỡng khác.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/6b06a2aabff0fa6d96252529d045316c_6732370761037310500.jpg"
   },
   {
@@ -1200,8 +1202,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-07T04:00:00+07:00",
-   "end": "2027-01-03T19:59:00+07:00",
+   "start": "2026-12-07T11:00:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "approxStart": true,
@@ -1211,7 +1213,6 @@
    "titleEn": "Speak Your Mind Tea Party!",
    "free": true,
    "reward": "Polychrome, namecard",
-   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
    "summary": "Tiệc Trà Trải Lòng! là sự kiện ủy thác tại Cuppa Moment, nơi Người Kết Nối cùng ba vị Sunbringer mở tiệc trà với bạn bè ở Roscaelifer để hiểu nhau hơn. Điều kiện tham gia là Cấp Inter-Knot từ 20 trở lên và đã hoàn thành chính tuyến Chương 1; sự kiện gồm 5 ủy thác, hoàn thành ủy thác trước sẽ mở khóa ủy thác sau. Phần thưởng chính là danh thiếp độc quyền \"Người Chủ Trì Tiệc Trà\", Film Màu và các nguyên liệu bồi dưỡng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png"
   },
