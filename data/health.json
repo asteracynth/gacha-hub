@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T05:37:46.895Z",
+ "updatedAt": "2026-12-07T05:38:55.395Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-07T05:37:46.895Z",
-   "lastRun": "2026-12-07T05:37:46.895Z",
+   "lastOk": "2026-12-07T05:38:55.395Z",
+   "lastRun": "2026-12-07T05:38:55.395Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 34 thông báo, 15 mục lịch",
@@ -16,8 +16,8 @@
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-07T05:37:46.895Z",
-   "lastRun": "2026-12-07T05:37:46.895Z",
+   "lastOk": "2026-12-07T05:38:55.395Z",
+   "lastRun": "2026-12-07T05:38:55.395Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 20 thông báo, 12 mục lịch",
@@ -28,8 +28,8 @@
   "pp": {
    "source": "HoYoLAB",
    "status": "ok",
-   "lastOk": "2026-12-07T05:37:46.895Z",
-   "lastRun": "2026-12-07T05:37:46.895Z",
+   "lastOk": "2026-12-07T05:38:55.395Z",
+   "lastRun": "2026-12-07T05:38:55.395Z",
    "note": "",
    "detail": [
     "HoYoLAB: 45 bài, đọc mới 8"
@@ -38,8 +38,8 @@
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-07T05:37:46.895Z",
-   "lastRun": "2026-12-07T05:37:46.895Z",
+   "lastOk": "2026-12-07T05:38:55.395Z",
+   "lastRun": "2026-12-07T05:38:55.395Z",
    "note": "",
    "detail": [
     "Kuro Games: 731 bài, 6 banner, 1 trang event"
@@ -48,8 +48,8 @@
   "idv": {
    "source": "Wiki Identity V",
    "status": "ok",
-   "lastOk": "2026-12-07T05:37:46.895Z",
-   "lastRun": "2026-12-07T05:37:46.895Z",
+   "lastOk": "2026-12-07T05:38:55.395Z",
+   "lastRun": "2026-12-07T05:38:55.395Z",
    "note": "",
    "detail": [
     "Wiki Identity V: 2 mùa, 1 event"
@@ -58,8 +58,8 @@
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-07T05:37:46.895Z",
-   "lastRun": "2026-12-07T05:37:46.895Z",
+   "lastOk": "2026-12-07T05:38:55.395Z",
+   "lastRun": "2026-12-07T05:38:55.395Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -68,7 +68,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-07T05:37:46.895Z",
+  "lastRun": "2026-12-07T05:38:55.395Z",
   "note": ""
  },
  "ai": {
@@ -79,6 +79,6 @@
   ],
   "failed": [],
   "summaries": "20 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
-  "lastRun": "2026-12-07T05:37:46.895Z"
+  "lastRun": "2026-12-07T05:38:55.395Z"
  }
 }
