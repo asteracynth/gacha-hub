@@ -30,7 +30,8 @@ export function applyAiEvents(items, { game, ver, events, url, by }) {
     if (!e.timed) item.approxStart = true;
     if (reward) { item.reward = reward; item.free = e.rewards.some(r => CUR.test(r.name)); }
     const old = items.findIndex(i => i.id === id);
-    if (old >= 0) items[old] = { ...items[old], ...item }; else { items.push(item); added++; }
+    // replaced whole (keeps only the downloaded art), so an old reward never lingers
+    if (old >= 0) items[old] = { ...item, img: items[old].img, imgSrc: items[old].imgSrc }; else { items.push(item); added++; }
   }
   return { added, filled };
 }
