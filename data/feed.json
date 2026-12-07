@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:17:00+07:00",
+ "updatedAt": "2026-12-07T07:19:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -521,8 +521,7 @@
    "url": "https://id5.fandom.com/wiki/Thanksgiving%2F2026",
    "approxStart": true,
    "reward": "Thẻ giảm giá 40% trang phục/phụ kiện miễn phí",
-   "free": true,
-   "note": "Hết 23:59 UTC+8"
+   "free": true
   },
   {
    "end": "2026-12-26T22:59:00+07:00",
@@ -716,8 +715,7 @@
    "end": "2026-12-22T03:00:00+07:00",
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5783",
-   "img": "",
-   "note": "Kéo dài tới khi ra bản 4.0 ngày 22/12"
+   "img": ""
   },
   {
    "end": "2026-12-21T10:59:00+07:00",
@@ -790,7 +788,6 @@
    "end": "2026-12-21T10:59:00+07:00",
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
-   "note": "Giờ server UTC+8 đổi sang VN",
    "img": "img/ww/7ec54a53ed8d7d.webp",
    "portrait": "img/ww/afe03374014a3c.webp"
   },
@@ -811,9 +808,6 @@
    "end": "2026-12-21T10:59:00+07:00",
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
-   "note": "Dùng Forging Tide; bảo hiểm riêng cho vũ khí",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/2/20/Weapon_Azure_Oath.png/revision/latest?cb=20260710081109",
-   "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/d22ea5775eb835.webp",
    "portrait": "img/ww/f5d8a7b12371c5.webp"
   },
@@ -835,7 +829,6 @@
    "end": "2026-12-21T10:59:00+07:00",
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
-   "note": "Giờ server UTC+8 đổi sang VN",
    "img": "img/ww/0a05c395f925e9.webp",
    "portrait": "img/ww/05498e13502ef4.webp"
   },
@@ -856,8 +849,6 @@
    "end": "2026-12-21T10:59:00+07:00",
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/3/3d/Weapon_Firstlight%27s_Herald.png/revision/latest?cb=20260711160127",
-   "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/65f9e476481968.webp",
    "portrait": "img/ww/9f9d1ec68997d2.webp"
   },
@@ -878,8 +869,6 @@
    "end": "2026-12-21T10:59:00+07:00",
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
-   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/2/21/Weapon_Frostburn.png/revision/latest?cb=20260430134825",
-   "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/90b90a70b51052.webp",
    "portrait": "img/ww/12702a7cdfaaa2.webp"
   },
