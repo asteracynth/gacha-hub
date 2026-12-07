@@ -132,10 +132,10 @@
     1605018
    ],
    "view_status": 1,
-   "max_floor": 1267,
+   "max_floor": 1322,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-06 15:24:55",
+   "reply_time": "2026-12-07 04:55:23",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -170,14 +170,14 @@
     ],
     "future_post_id": "25283",
     "lang_subject": {
+     "th-th": "🎁 กิจกรรมฉลองการเปิดตัว Void Hunter & Agent ต้นตอแห่งพันธนาการ \"Sunbringer\"",
+     "es-es": "🎁 Evento conmemorativo por la llegada de la Agonista de la Vacuidad y agente encadenadora, la Dama del Albor",
      "ko-kr": "🎁공허 사냥꾼&결사 에이전트 「태양을 가져온 자」 출시 기념 이벤트",
      "vi-vn": "🎁Sự Kiện Kỷ Niệm Ra Mắt Thợ Săn Lỗ Hổng & Người Đại Diện Kết Sứ - Sunbringer",
      "ja-jp": "🎁虚狩り＆結使エージェント「サンブリンガー」実装記念キャンペーン",
      "zh-tw": "🎁虛狩&結使代理人「挽晝」實裝紀念活動 ",
      "en-us": "🎁Void Hunter & Enchainer Agent Sunbringer Release Celebration",
-     "id-id": "🎁 Event Perilisan Void Hunter & Agen \"Sunbringer\"",
-     "th-th": "🎁 กิจกรรมฉลองการเปิดตัว Void Hunter & Agent ต้นตอแห่งพันธนาการ \"Sunbringer\"",
-     "es-es": "🎁 Evento conmemorativo por la llegada de la Agonista de la Vacuidad y agente encadenadora, la Dama del Albor"
+     "id-id": "🎁 Event Perilisan Void Hunter & Agen \"Sunbringer\""
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -272,11 +272,11 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 23809,
-   "reply_num": 1191,
-   "like_num": 737,
-   "bookmark_num": 89,
-   "share_num": 11,
+   "view_num": 25838,
+   "reply_num": 1244,
+   "like_num": 756,
+   "bookmark_num": 92,
+   "share_num": 12,
    "view_num_unit": "",
    "reply_num_unit": "",
    "like_num_unit": "",
@@ -288,7 +288,7 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 687
+     "upvote_num": 706
     },
     {
      "upvote_id": "2",
@@ -335,17 +335,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1200,
-       "y": 674
-      }
-     },
-     {
       "ratio": 1,
       "lt_point": {
        "x": 346,
@@ -376,6 +365,17 @@
       "rb_point": {
        "x": 937,
        "y": 675
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 0,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1200,
+       "y": 674
       }
      }
     ],
@@ -420,17 +420,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1200,
-       "y": 674
-      }
-     },
-     {
       "ratio": 1,
       "lt_point": {
        "x": 346,
@@ -461,6 +450,17 @@
       "rb_point": {
        "x": 937,
        "y": 675
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 0,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1200,
+       "y": 674
       }
      }
     ],

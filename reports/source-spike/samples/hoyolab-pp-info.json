@@ -129,10 +129,10 @@
    },
    "topic_ids": [],
    "view_status": 1,
-   "max_floor": 15,
+   "max_floor": 29,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-06 15:27:30",
+   "reply_time": "2026-12-07 05:25:20",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -167,16 +167,16 @@
     ],
     "future_post_id": "25352",
     "lang_subject": {
-     "zh-tw": "PLANET CATALOG | 打造我的暖冬小屋",
-     "fr-fr": "CATALOGUE DE LA PLANÈTE | Créer mon cocon douillet pour l'hiver",
-     "id-id": "KATALOG PLANET | Menciptakan Rumah Musim Dinginku yang Hangat",
-     "ru-ru": "Планетный каталог | Создаём уютный зимний уголок",
      "ko-kr": "플래닛 카탈로그 | 나만의 포근한 겨울 오두막 만들기",
      "vi-vn": "CATALOG HÀNH TINH | Xây Căn Nhà Đông Ấm Của Tôi",
      "ja-jp": "星のプチカタログ⛄冬のぬくぬくお部屋づくり",
+     "id-id": "KATALOG PLANET | Menciptakan Rumah Musim Dinginku yang Hangat",
+     "th-th": "แคตตาล็อกดาว | สร้างกระท่อมฤดูหนาวที่แสนอบอุ่น",
+     "ru-ru": "Планетный каталог | Создаём уютный зимний уголок",
+     "fr-fr": "CATALOGUE DE LA PLANÈTE | Créer mon cocon douillet pour l'hiver",
      "es-es": "Catálogo planetario | Crear mi acogedora cabaña invernal",
      "en-us": "PLANET CATALOG | Crafting My Cozy Winter Haven",
-     "th-th": "แคตตาล็อกดาว | สร้างกระท่อมฤดูหนาวที่แสนอบอุ่น"
+     "zh-tw": "PLANET CATALOG | 打造我的暖冬小屋"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -242,10 +242,10 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 1773,
-   "reply_num": 15,
-   "like_num": 117,
-   "bookmark_num": 9,
+   "view_num": 5202,
+   "reply_num": 27,
+   "like_num": 255,
+   "bookmark_num": 14,
    "share_num": 1,
    "view_num_unit": "",
    "reply_num_unit": "",
@@ -258,11 +258,11 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 107
+     "upvote_num": 236
     },
     {
      "upvote_id": "2",
-     "upvote_num": 6
+     "upvote_num": 15
     },
     {
      "upvote_id": "5",
@@ -301,6 +301,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 4,
+      "lt_point": {
+       "x": 0,
+       "y": 417
+      },
+      "rb_point": {
+       "x": 1080,
+       "y": 1022
+      }
+     },
+     {
       "ratio": 1,
       "lt_point": {
        "x": 0,
@@ -332,17 +343,6 @@
        "x": 1080,
        "y": 1259
       }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 417
-      },
-      "rb_point": {
-       "x": 1080,
-       "y": 1022
-      }
      }
     ],
     "tag_info": {
@@ -359,28 +359,6 @@
     "size": "166994",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 79,
-       "y": 174
-      },
-      "rb_point": {
-       "x": 1036,
-       "y": 1130
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 79,
-       "y": 538
-      },
-      "rb_point": {
-       "x": 1036,
-       "y": 1076
-      }
-     },
      {
       "ratio": 1,
       "lt_point": {
@@ -402,6 +380,28 @@
        "x": 1036,
        "y": 1255
       }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 79,
+       "y": 174
+      },
+      "rb_point": {
+       "x": 1036,
+       "y": 1130
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 79,
+       "y": 538
+      },
+      "rb_point": {
+       "x": 1036,
+       "y": 1076
+      }
      }
     ],
     "tag_info": {
@@ -418,17 +418,6 @@
     "size": "162702",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 0,
-       "y": 180
-      },
-      "rb_point": {
-       "x": 1080,
-       "y": 1259
-      }
-     },
      {
       "ratio": 4,
       "lt_point": {
@@ -460,6 +449,17 @@
       "rb_point": {
        "x": 1080,
        "y": 1124
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 0,
+       "y": 180
+      },
+      "rb_point": {
+       "x": 1080,
+       "y": 1259
       }
      }
     ],
@@ -478,28 +478,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 315
-      },
-      "rb_point": {
-       "x": 1080,
-       "y": 1124
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 0,
-       "y": 180
-      },
-      "rb_point": {
-       "x": 1080,
-       "y": 1259
-      }
-     },
-     {
       "ratio": 4,
       "lt_point": {
        "x": 0,
@@ -519,6 +497,28 @@
       "rb_point": {
        "x": 1080,
        "y": 1439
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 0,
+       "y": 315
+      },
+      "rb_point": {
+       "x": 1080,
+       "y": 1124
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 0,
+       "y": 180
+      },
+      "rb_point": {
+       "x": 1080,
+       "y": 1259
       }
      }
     ],

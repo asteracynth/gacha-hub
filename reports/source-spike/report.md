@@ -1,6 +1,6 @@
 # Báo cáo kiểm tra nguồn (bước 0b)
 
-Chạy lúc 2026-12-06T15:38:56.029Z trên GitHub Actions. 31/35 nguồn truy cập được.
+Chạy lúc 2026-12-07T05:31:30.483Z trên GitHub Actions. 31/35 nguồn truy cập được.
 
 ## Genshin
 
@@ -10,7 +10,7 @@ Chạy lúc 2026-12-06T15:38:56.029Z trên GitHub Actions. 31/35 nguồn truy c�
 | HoYoLAB events (gid 2) `hoyolab-gi-events` | OK | 15 | 15 | 15 | image/jpeg 116 KB | retcode 0 |
 | HoYoLAB info (gid 2) `hoyolab-gi-info` | OK | 15 | 15 | 15 | image/jpeg 117 KB | retcode 0 |
 | HoYoLAB nội dung đầy đủ 1 bài `hoyolab-gi-postfull` | OK | 1 | 1 | 1 | image/webp 23 KB | nội dung 5853 ký tự |
-| Thông báo trong game (API announcement) `ann-gi` | OK | 36 | 36 | 35 | image/jpeg 366 KB | từ sg-hk4e-api.hoyoverse.com, retcode 0 |
+| Thông báo trong game (API announcement) `ann-gi` | OK | 34 | 34 | 33 | image/jpeg 366 KB | từ sg-hk4e-api.hoyoverse.com, retcode 0 |
 | Wiki genshin-impact.fandom.com: tìm trang code/event `wiki-gi-search` | OK | 10 | 0 | 0 |  |  |
 | Wiki Genshin: trang Promotional Code (có hạn code?) `wiki-gi-codes` | OK | 15 | 0 | 0 |  | wikitext 4921 ký tự |
 | Wiki Genshin: Category:Current Events `wiki-gi-events` | OK | 0 | 0 | 0 |  |  |
@@ -47,14 +47,14 @@ Chạy lúc 2026-12-06T15:38:56.029Z trên GitHub Actions. 31/35 nguồn truy c�
 
 <details><summary>hoyolab-gi-info: ví dụ</summary>
 
+- Character Skill Showcase — "Winter Palace's Attendant Shadow" Danica | 2026-12-07T04:00:09.000Z
+- Version 7.3 - Event Ode Legendary Cosmetics | 2026-12-07T04:00:04.000Z
+- Genshin Impact's Official Amazon Store Launches a Variety of New Merch for December! | 2026-12-07T02:00:05.000Z
 - Character Skill Showcase — "Frostcrown Revival" Anastasya | 2026-12-06T04:00:09.000Z
 - "Team Cryo Archon" Offline Event is coming soon! ❄️ | 2026-12-05T11:00:04.000Z
 - Her Chains, Her Love — Anecdotes of Anastasya | 2026-12-05T10:00:04.000Z
 - Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades | 2026-12-05T04:00:05.000Z
 - The "Miliastra Wonderland Creator Contest: Where Stars Meet" Event Is Coming Soon | 2026-12-04T13:35:01.000Z
-- Version 7.3 Event Calendar | 2026-12-04T13:30:03.000Z
-- "Winter Funfair Frolic" Is Coming Soon! | 2026-12-04T13:30:01.000Z
-- Version 7.3 "The World She Loves" Events Overview | Genshin Impact | 2026-12-04T12:55:07.000Z
 
 </details>
 
@@ -121,15 +121,16 @@ Chạy lúc 2026-12-06T15:38:56.029Z trên GitHub Actions. 31/35 nguồn truy c�
 
 | Nguồn | Kết quả | Mục | Có ngày | Có ảnh | Tải ảnh | Ghi chú |
 |---|---|---|---|---|---|---|
-| HoYoLAB notices (gid 8) `hoyolab-zzz-notices` | OK | 15 | 15 | 15 | image/png 233 KB | retcode 0 |
+| HoYoLAB notices (gid 8) `hoyolab-zzz-notices` | OK | 15 | 15 | 15 | image/png 1890 KB | retcode 0 |
 | HoYoLAB events (gid 8) `hoyolab-zzz-events` | OK | 15 | 15 | 15 | image/jpeg 153 KB | retcode 0 |
 | HoYoLAB info (gid 8) `hoyolab-zzz-info` | OK | 15 | 15 | 15 | image/png 1258 KB | retcode 0 |
-| Thông báo trong game (API announcement) `ann-zzz` | OK | 14 | 14 | 14 | image/jpeg 116 KB | từ sg-announcement-static.hoyoverse.com, retcode 0 |
+| Thông báo trong game (API announcement) `ann-zzz` | OK | 15 | 15 | 15 | image/jpeg 116 KB | từ sg-announcement-static.hoyoverse.com, retcode 0 |
 | Wiki zenless-zone-zero.fandom.com: tìm trang code/event `wiki-zzz-search` | OK | 10 | 0 | 0 |  |  |
 | Hakush.in (datamine, cộng đồng) `hakushin-zzz` | Lỗi | 0 | 0 | 0 |  | fetch failed |
 
 <details><summary>hoyolab-zzz-notices: ví dụ</summary>
 
+- "Speak Your Mind Tea Party!" Event Details | 2026-12-07T04:00:07.000Z
 - Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit | 2026-12-02T09:22:01.000Z
 - Known Issues & Game Optimizations in Version 3.4 (Updating) | 2026-12-02T00:21:46.000Z
 - Version 3.4 "The Finality of the Day" Update Announcement | 2026-12-01T23:00:05.000Z
@@ -137,7 +138,6 @@ Chạy lúc 2026-12-06T15:38:56.029Z trên GitHub Actions. 31/35 nguồn truy c�
 - Version 3.4 New Eridu City Fund Details | 2026-12-01T08:20:04.000Z
 - "All-New Program" Event Details | 2026-12-01T08:10:03.000Z
 - "Special Visitor" Event Details | 2026-12-01T08:00:08.000Z
-- "Lost in a Theatrical Dream" Event Details | 2026-11-30T11:30:07.000Z
 
 </details>
 
@@ -171,12 +171,12 @@ Chạy lúc 2026-12-06T15:38:56.029Z trên GitHub Actions. 31/35 nguồn truy c�
 
 - <p style="white-space: pre-wrap;">Version 3.4 "The Finality of the Day" Update Announcement</p> | 2026-12-02 06:00:00 | 2027-01-13 06:00:00
 - <p style="white-space: pre-wrap;">Known Issues & Game Optimizations</p> | 2026-12-02 06:00:00 | 2027-01-13 06:00:00
+- <p style="white-space: pre-wrap;">"Speak Your Mind Tea Party!" Event Details</p> | 2026-12-07 12:00:00 | 2027-01-04 03:59:59
 - <p style="white-space: pre-wrap;">Notice &amp; Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit</p> | 2026-12-02 00:00:00 | 2027-01-13 06:00:00
 - <p style="white-space: pre-wrap;">Note on Renaming a Certain Bond in "Opening Act: Enter the Knight"</p> | 2026-12-03 00:00:00 | 2026-12-24 23:59:00
 - <p style="white-space: pre-wrap;">"Special Visitor" Event Details</p> | 2026-12-01 16:00:00 | 2027-02-24 05:59:59
 - <p style="white-space: pre-wrap;">"Return to Ridu: Dreams Reborn" Event Details</p> | 2026-12-02 10:00:00 | 2027-01-13 05:59:59
 - <p style="white-space: pre-wrap;">"Potential Hypothesis: Thundering Feather" Event Details</p> | 2026-12-01 16:40:00 | 2027-01-13 05:59:59
-- <p style="white-space: pre-wrap;">New Arrival in "An Outstanding Partner"</p> | 2026-12-01 16:30:00 | 2027-01-13 05:59:59
 
 </details>
 
@@ -245,8 +245,8 @@ Chạy lúc 2026-12-06T15:38:56.029Z trên GitHub Actions. 31/35 nguồn truy c�
 
 - Inspo Card: Harvestsong Tea Table
 - Inspo Card: Wildwinds Reedgrass Flooring
-- Isaki
 - Yunguo
+- Isaki
 - Yellow Beret
 
 </details>
