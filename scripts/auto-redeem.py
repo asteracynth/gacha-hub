@@ -10,6 +10,7 @@ import os
 import re
 import sys
 import urllib.request
+import warnings
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -310,6 +311,9 @@ async def run_live(
     force_manual: bool,
 ) -> tuple[list[str], bool]:
     import genshin
+    import genshin.errors as gerr
+
+    warnings.filterwarnings("ignore", message="Failed to recognize server")
 
     summary_lines: list[str] = []
     changed = False
@@ -319,10 +323,12 @@ async def run_live(
 
     refreshed_cache: dict[str, str] = {}
     clients_by_cookie: dict[str, Any] = {}
-    accounts_by_cookie: dict[str, dict[Any, int]] = {}
+    accounts_by_cookie: dict[str, dict[Any, tuple[int, str | None]]] = {}
     cookie_expired = False
 
-    async def get_client_and_uids(raw_cookie: str, *, force_refresh: bool = False) -> tuple[Any, dict[Any, int]]:
+    async def get_client_and_uids(
+        raw_cookie: str, *, force_refresh: bool = False
+    ) -> tuple[Any, dict[Any, tuple[int, str | None]]]:
         if force_refresh or raw_cookie not in refreshed_cache:
             refreshed_cache[raw_cookie] = await maybe_refresh_cookie(genshin, raw_cookie)
             clients_by_cookie.pop(raw_cookie, None)
@@ -332,7 +338,7 @@ async def run_live(
         if raw_cookie not in clients_by_cookie:
             client = genshin.Client(eff_cookie)
             clients_by_cookie[raw_cookie] = client
-            uid_map: dict[Any, int] = {}
+            uid_map: dict[Any, tuple[int, str | None]] = {}
             try:
                 accs = await client.get_game_accounts()
                 best_level: dict[Any, int] = {}
@@ -340,8 +346,8 @@ async def run_live(
                     lvl = getattr(acc, "level", 0) or 0
                     if acc.game not in best_level or lvl > best_level[acc.game]:
                         best_level[acc.game] = lvl
-                        uid_map[acc.game] = int(acc.uid)
-            except genshin.InvalidCookies:
+                        uid_map[acc.game] = (int(acc.uid), getattr(acc, "server", None) or None)
+            except gerr.InvalidCookies:
                 raise
             except Exception as exc:
                 print(f"[WARN] Could not auto-discover UIDs: {type(exc).__name__}")
@@ -366,10 +372,10 @@ async def run_live(
 
         try:
             client, uid_map = await get_client_and_uids(raw_cookie)
-        except genshin.InvalidCookies:
+        except gerr.InvalidCookies:
             try:
                 client, uid_map = await get_client_and_uids(raw_cookie, force_refresh=True)
-            except genshin.InvalidCookies:
+            except gerr.InvalidCookies:
                 cookie_expired = True
                 if redeemed.get("cookieStatus") != "expired":
                     redeemed["cookieStatus"] = "expired"
@@ -397,22 +403,22 @@ async def run_live(
                         reward_str = f"{r_name} ×{r_amt}" if (r_name and r_amt) else r_name
                         daily_status = "claimed"
                         break
-                    except genshin.AlreadyClaimed:
+                    except gerr.AlreadyClaimed:
                         daily_status = "claimed"
                         reward_str = prev_daily.get("reward") or ""
                         break
-                    except genshin.DailyGeetestTriggered:
+                    except gerr.DailyGeetestTriggered:
                         daily_status = "geetest"
                         break
-                    except genshin.AccountNotFound:
+                    except gerr.AccountNotFound:
                         daily_status = "no_account"
                         break
-                    except genshin.InvalidCookies:
+                    except gerr.InvalidCookies:
                         if attempt == 0:
                             try:
                                 client, uid_map = await get_client_and_uids(raw_cookie, force_refresh=True)
                                 continue
-                            except genshin.InvalidCookies:
+                            except gerr.InvalidCookies:
                                 pass
                         cookie_expired = True
                         redeemed["cookieStatus"] = "expired"
@@ -442,7 +448,9 @@ async def run_live(
                 )
 
         # 2. Code redemption
-        uid = uid_overrides.get(game) or uid_map.get(gpy_game)
+        auto_uid, auto_region = uid_map.get(gpy_game, (None, None))
+        uid = uid_overrides.get(game) or auto_uid
+        region = None if uid_overrides.get(game) else auto_region
         if not uid:
             summary_lines.append(f"- **{game.upper()} Code**: Không tìm thấy tài khoản game")
             continue
@@ -461,43 +469,46 @@ async def run_live(
             status: str | None = None
             for attempt in range(2):
                 try:
-                    await client.redeem_code(code, game=gpy_game, uid=uid)
+                    await client.redeem_code(code, game=gpy_game, uid=uid, region=region)
                     status = "claimed"
                     break
-                except genshin.RedemptionClaimed:
+                except gerr.RedemptionClaimed:
                     status = "already_claimed"
                     break
-                except genshin.RedemptionCooldown:
+                except gerr.RedemptionCooldown:
                     if attempt == 0:
                         await asyncio.sleep(COOLDOWN_RETRY_SEC)
                         continue
                     status = None
                     summary_lines.append(f"- `{game}:{code}`: `cooldown` (sẽ thử lại)")
                     break
-                except genshin.RedemptionRegionLock:
+                except gerr.RedemptionRegionLock:
                     status = "region_locked"
                     break
-                except genshin.RedemptionException as exc:
+                except gerr.RedemptionException as exc:
                     msg = str(exc).lower()
                     if any(w in msg for w in ("region", "server", "area")):
                         status = "region_locked"
                     else:
                         status = "expired"
                     break
-                except genshin.InvalidCookies:
+                except gerr.InvalidCookies:
                     if attempt == 0:
                         try:
                             client, uid_map = await get_client_and_uids(raw_cookie, force_refresh=True)
-                            uid = uid_overrides.get(game) or uid_map.get(gpy_game) or uid
+                            ref_uid, ref_region = uid_map.get(gpy_game, (None, None))
+                            if not uid_overrides.get(game):
+                                uid = ref_uid or uid
+                                region = ref_region or region
                             continue
-                        except genshin.InvalidCookies:
+                        except gerr.InvalidCookies:
                             pass
                     cookie_expired = True
                     redeemed["cookieStatus"] = "expired"
                     changed = True
                     summary_lines.append("- **Cookie HoYoLAB hết hạn** khi nhập code")
                     break
-                except genshin.GenshinException as exc:
+                except gerr.GenshinException as exc:
                     if getattr(exc, "retcode", None) == -2024:
                         status = "in_game_only"
                     else:
