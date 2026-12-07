@@ -16,49 +16,10 @@
   "alert": false,
   "alert_id": 0,
   "timezone": 8,
-  "t": "1796637854_28ff88d67d1bcee448bbd6254dbc0c0e_fdedf14cc162daf7783c4fa976f6ea82",
+  "t": "1796637854_28ff88d67d1bcee448bbd6254dbc0c0e_42b37150b898702a5acd8253ff642d4e",
   "pic_list": [
    {
     "type_list": [
-     {
-      "list": [
-       {
-        "ann_id": 277,
-        "title": "",
-        "subtitle": "",
-        "banner": "",
-        "content": "",
-        "type_label": "Ridu Newsletter",
-        "tag_label": "",
-        "tag_icon": "",
-        "login_alert": 1,
-        "lang": "en-us",
-        "start_time": "2026-12-01 11:00:00",
-        "end_time": "2027-01-12 23:00:00",
-        "type": 1,
-        "remind": 1,
-        "alert": 0,
-        "tag_start_time": "2000-01-02 02:04:05",
-        "tag_end_time": "2030-01-02 02:04:05",
-        "remind_ver": 1,
-        "has_content": true,
-        "pic_type": 1,
-        "content_type": 0,
-        "img": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/74ccbdabb7f4ed38e7147f204f33077a_2131580675088204737.jpg",
-        "href_type": 1,
-        "href": "",
-        "pic_list": [],
-        "extra_remind": 1,
-        "need_remind_text": 0,
-        "remind_text": "",
-        "weak_remind": 1,
-        "remind_consumption_type": 0,
-        "logout_remind": 0,
-        "logout_remind_ver": 1
-       }
-      ],
-      "pic_type": 1
-     },
      {
       "list": [
        {
@@ -72,7 +33,7 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-11-30 05:10:00",
+        "start_time": "2026-11-30 12:10:00",
         "end_time": "2027-01-12 14:59:59",
         "type": 1,
         "remind": 1,
@@ -106,8 +67,8 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-11-30 12:10:00",
-        "end_time": "2027-01-12 22:59:59",
+        "start_time": "2026-11-30 19:10:00",
+        "end_time": "2027-01-13 05:59:59",
         "type": 1,
         "remind": 0,
         "alert": 0,
@@ -140,7 +101,7 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-11-30 12:30:00",
+        "start_time": "2026-11-30 19:30:00",
         "end_time": "2027-01-12 03:59:59",
         "type": 1,
         "remind": 1,
@@ -174,8 +135,8 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-11-30 07:00:00",
-        "end_time": "2027-01-12 22:59:59",
+        "start_time": "2026-11-30 14:00:00",
+        "end_time": "2027-01-13 05:59:59",
         "type": 1,
         "remind": 1,
         "alert": 0,
@@ -199,6 +160,45 @@
        }
       ],
       "pic_type": 2
+     },
+     {
+      "list": [
+       {
+        "ann_id": 277,
+        "title": "",
+        "subtitle": "",
+        "banner": "",
+        "content": "",
+        "type_label": "Ridu Newsletter",
+        "tag_label": "",
+        "tag_icon": "",
+        "login_alert": 1,
+        "lang": "en-us",
+        "start_time": "2026-12-01 18:00:00",
+        "end_time": "2027-01-13 06:00:00",
+        "type": 1,
+        "remind": 1,
+        "alert": 0,
+        "tag_start_time": "2000-01-02 02:04:05",
+        "tag_end_time": "2030-01-02 02:04:05",
+        "remind_ver": 1,
+        "has_content": true,
+        "pic_type": 1,
+        "content_type": 0,
+        "img": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/74ccbdabb7f4ed38e7147f204f33077a_2131580675088204737.jpg",
+        "href_type": 1,
+        "href": "",
+        "pic_list": [],
+        "extra_remind": 1,
+        "need_remind_text": 0,
+        "remind_text": "",
+        "weak_remind": 1,
+        "remind_consumption_type": 0,
+        "logout_remind": 0,
+        "logout_remind_ver": 1
+       }
+      ],
+      "pic_type": 1
      }
     ],
     "type_id": 1,

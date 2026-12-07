@@ -1,6 +1,6 @@
 # Báo cáo kiểm tra nguồn (bước 0b)
 
-Chạy lúc 2026-12-07T05:38:38.120Z trên GitHub Actions. 30/35 nguồn truy cập được.
+Chạy lúc 2026-12-07T06:16:18.481Z trên GitHub Actions. 31/35 nguồn truy cập được.
 
 ## Genshin
 
@@ -8,7 +8,7 @@ Chạy lúc 2026-12-07T05:38:38.120Z trên GitHub Actions. 30/35 nguồn truy c�
 |---|---|---|---|---|---|---|
 | HoYoLAB notices (gid 2) `hoyolab-gi-notices` | OK | 15 | 15 | 15 | image/webp 23 KB | retcode 0 |
 | HoYoLAB events (gid 2) `hoyolab-gi-events` | OK | 15 | 15 | 15 | image/jpeg 116 KB | retcode 0 |
-| HoYoLAB info (gid 2) `hoyolab-gi-info` | OK | 15 | 15 | 15 | image/jpeg 117 KB | retcode 0 |
+| HoYoLAB info (gid 2) `hoyolab-gi-info` | OK | 15 | 15 | 15 | image/jpeg 142 KB | retcode 0 |
 | HoYoLAB nội dung đầy đủ 1 bài `hoyolab-gi-postfull` | OK | 1 | 1 | 1 | image/webp 23 KB | nội dung 5853 ký tự |
 | Thông báo trong game (API announcement) `ann-gi` | OK | 34 | 34 | 33 | image/jpeg 366 KB | từ sg-hk4e-api.hoyoverse.com, retcode 0 |
 | Wiki genshin-impact.fandom.com: tìm trang code/event `wiki-gi-search` | OK | 10 | 0 | 0 |  |  |
@@ -47,6 +47,7 @@ Chạy lúc 2026-12-07T05:38:38.120Z trên GitHub Actions. 30/35 nguồn truy c�
 
 <details><summary>hoyolab-gi-info: ví dụ</summary>
 
+- Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics | 2026-12-07T06:00:03.000Z
 - Character Skill Showcase — "Winter Palace's Attendant Shadow" Danica | 2026-12-07T04:00:09.000Z
 - Version 7.3 - Event Ode Legendary Cosmetics | 2026-12-07T04:00:04.000Z
 - Genshin Impact's Official Amazon Store Launches a Variety of New Merch for December! | 2026-12-07T02:00:05.000Z
@@ -54,7 +55,6 @@ Chạy lúc 2026-12-07T05:38:38.120Z trên GitHub Actions. 30/35 nguồn truy c�
 - "Team Cryo Archon" Offline Event is coming soon! ❄️ | 2026-12-05T11:00:04.000Z
 - Her Chains, Her Love — Anecdotes of Anastasya | 2026-12-05T10:00:04.000Z
 - Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades | 2026-12-05T04:00:05.000Z
-- The "Miliastra Wonderland Creator Contest: Where Stars Meet" Event Is Coming Soon | 2026-12-04T13:35:01.000Z
 
 </details>
 
@@ -256,7 +256,7 @@ Chạy lúc 2026-12-07T05:38:38.120Z trên GitHub Actions. 30/35 nguồn truy c�
 | Nguồn | Kết quả | Mục | Có ngày | Có ảnh | Tải ảnh | Ghi chú |
 |---|---|---|---|---|---|---|
 | Kuro JSON chính thức (ArticleMenu) `kuro-ww-menu` | OK | 30 | 30 | 0 |  | bài 1858: 12165 ký tự nội dung |
-| Mirror TheLovinator1/wutheringwaves `kuro-ww-mirror` | Lỗi | 0 | 0 | 0 |  | HTTP 403 https://api.github.com/repos/TheLovinator1/wutheringwaves/contents/ |
+| Mirror TheLovinator1/wutheringwaves `kuro-ww-mirror` | OK | 12 | 0 | 0 |  | liệt kê file của repo mirror |
 | Wiki wutheringwaves.fandom.com: tìm trang code/event `wiki-ww-search` | OK | 10 | 0 | 0 |  |  |
 | Hakush.in (datamine, cộng đồng) `hakushin-ww` | Lỗi | 0 | 0 | 0 |  | fetch failed |
 
@@ -270,6 +270,19 @@ Chạy lúc 2026-12-07T05:38:38.120Z trên GitHub Actions. 30/35 nguồn truy c�
 - Resonator Review | Host of Harmony — Suisui | 2026-11-24 16:44:08
 - Resonator Review | Voices of Azure Plume — Yangyang: Xuanling | 2026-11-24 16:31:26
 - Version 3.8 Story Cinematics Wallpaper | 2026-11-23 10:50:58
+
+</details>
+
+<details><summary>kuro-ww-mirror: ví dụ</summary>
+
+- .gitattributes
+- .github
+- .gitignore
+- .vscode
+- README.md
+- articles
+- articles_all.xml
+- articles_latest.xml
 
 </details>
 

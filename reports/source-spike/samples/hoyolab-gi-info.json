@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "title": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics",
+   "date": "2026-12-07T06:00:03.000Z",
+   "url": "https://www.hoyolab.com/article/47711261",
+   "img": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/048ee1f1df7a6e8e2f3802c89b41e93a_8357665252771626774.jpg",
+   "id": "47711261"
+  },
+  {
    "title": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
    "date": "2026-12-07T04:00:09.000Z",
    "url": "https://www.hoyolab.com/article/47710161",
@@ -97,26 +104,19 @@
    "url": "https://www.hoyolab.com/article/47643019",
    "img": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/1c278dcc2846c4546b50be320514a426_5895642631992529382.jpg",
    "id": "47643019"
-  },
-  {
-   "title": "Genshin Impact Version 7.3 Special Program Preview",
-   "date": "2026-12-02T04:00:02.000Z",
-   "url": "https://www.hoyolab.com/article/47629506",
-   "img": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/0/11a2083eed6c98ba458eb94b4223f5a9_3639366094075494541.jpeg",
-   "id": "47629506"
   }
  ],
  "raw": {
   "post": {
    "game_id": 2,
-   "post_id": "47710161",
+   "post_id": "47711261",
    "f_forum_id": 0,
-   "uid": "1015537",
-   "subject": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
-   "content": "Danica, the ever-dutiful Head Maid of the palace, tends to her companions with great care. Yet when danger arises, she is just as ready to show her formidable side and sweep away whatever stands in their way.",
+   "uid": "469692228",
+   "subject": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics",
+   "content": "★Elite Cosmetics | Gallant Maneuvers A crisp, sharply tailored uniform with neat rows of buttons and a striking crimson collar. The refined military cap and adorable bear accessories complement each other, giving this special uniform a disciplined yet lively charm that conceals the guards' fiercer side...",
    "cover": "",
    "view_type": 1,
-   "created_at": 1796616009,
+   "created_at": 1796623203,
    "images": [],
    "post_status": {
     "is_top": false,
@@ -129,10 +129,10 @@
    },
    "topic_ids": [],
    "view_status": 1,
-   "max_floor": 71,
+   "max_floor": 1,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-07 05:35:14",
+   "reply_time": "2026-12-07 06:02:21",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -159,29 +159,13 @@
    "last_modify_time": 0,
    "multi_language_info": {
     "langs": [
-     "zh-cn",
-     "zh-tw",
      "en-us",
-     "id-id",
-     "th-th"
+     "ja-jp"
     ],
-    "future_post_id": "25354",
+    "future_post_id": "25342",
     "lang_subject": {
-     "ko-kr": "캐릭터 스킬 쇼케이스——「여왕의 그림자」·다니카",
-     "de-de": "Vorführung der Fähigkeiten der Figuren – „Danica: Schattendienerin des Winterpalastes“",
-     "fr-fr": "Démo des compétences de personnage – Danica · Ombre au service du Palais d'hiver",
-     "ja-jp": "キャラクター能力紹介——「スネージナヤパレスに侍る影」ダニカ",
-     "it-it": "Presentazione abilità personaggio - Danica \"Assistente ombra del Palazzo d'Inverno\"",
-     "vi-vn": "Giới Thiệu Kỹ Năng Nhân Vật: Hầu Cận Băng Cung - Danica",
-     "ru-ru": "Демонстрация навыков персонажа: «Тень Зимнего дворца» Даника",
-     "zh-tw": "角色技能展示——「冬宮侍影」·達妮卡",
-     "tr-tr": "Karakter Beceri Tanıtımı - \"Kış Sarayının Gölge Hizmetkarı\" Danica",
-     "en-us": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
-     "id-id": "Demo Skill Karakter — \"Winter Palace's Attendant Shadow\" Danica",
-     "zh-cn": "角色技能演示——「冬宫侍影」·达妮卡",
-     "es-es": "Demo de habilidades de personaje - Dánica, \"la Sombra del Palacio Invernal\"",
-     "pt-pt": "Apresentação das Habilidades de Personagem — \"Sombra Guardiã do Palácio Invernal\" - Danica",
-     "th-th": "ตัวอย่างสกิลตัวละคร: \"เงาบริพารวังเหมันต์\" - Danica"
+     "ja-jp": "Ver.7.3 エピックセット ― 千界遊記/千界の詩",
+     "en-us": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -198,15 +182,15 @@
   },
   "topics": [],
   "user": {
-   "uid": "1015537",
-   "nickname": "Genshin Impact Official",
-   "introduce": "Grand Master of Genshin Impact Forum",
-   "avatar": "100236",
+   "uid": "469692228",
+   "nickname": "Miliastra Wonderland",
+   "introduce": "Wander the Thousand Stars, Shape Myriads of Wonderlands. Click to explore >>>https://genshin.hoyoverse.com/miliastra_wonderland/",
+   "avatar": "100973",
    "gender": 0,
    "certification": {
     "type": 1,
     "icon_url": "https://hyl-static-res-prod.hoyolab.com/upload/static-resource/2022/02/23/f5a37763f0f2080c0c43cca8638af024_5295925290813405198.webp",
-    "desc": "Official Big Boss"
+    "desc": "Genshin Impact - Miliastra Wonderland"
    },
    "level_exp": {
     "level": 0,
@@ -214,7 +198,7 @@
    },
    "is_following": false,
    "is_followed": false,
-   "avatar_url": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/04/10/71a62b9a993534f3db7896fc6f725ff8_4436020059642725994.webp",
+   "avatar_url": "https://upload-os-bbs.hoyolab.com/upload/2025/08/26/d2bc45d6c8d7261e439c7bbfe99e1bea_6059013718529071044.png?x-oss-process=image/auto-orient,0/interlace,1/format,webp/quality,q_70",
    "auth": null,
    "is_logoff": false,
    "pendant": "",
@@ -247,11 +231,11 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 10701,
-   "reply_num": 67,
-   "like_num": 506,
-   "bookmark_num": 77,
-   "share_num": 10,
+   "view_num": 130,
+   "reply_num": 1,
+   "like_num": 6,
+   "bookmark_num": 1,
+   "share_num": 0,
    "view_num_unit": "",
    "reply_num_unit": "",
    "like_num_unit": "",
@@ -263,23 +247,7 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 464
-    },
-    {
-     "upvote_id": "2",
-     "upvote_num": 31
-    },
-    {
-     "upvote_id": "4",
-     "upvote_num": 7
-    },
-    {
-     "upvote_id": "3",
-     "upvote_num": 2
-    },
-    {
-     "upvote_id": "5",
-     "upvote_num": 1
+     "upvote_num": 6
     }
    ],
    "self_operation": null,
@@ -302,114 +270,55 @@
   },
   "image_list": [
    {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/44dc5d815c7b3412ffd3f8ab226b72f0_2794918758521668759.jpeg",
-    "height": 675,
-    "width": 1200,
-    "format": "JPEG",
-    "size": "120089",
-    "spoiler": false,
-    "cuts": [
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 412,
-       "y": 20
-      },
-      "rb_point": {
-       "x": 1199,
-       "y": 462
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 571,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1077,
-       "y": 674
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 412,
-       "y": 20
-      },
-      "rb_point": {
-       "x": 1199,
-       "y": 610
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 487,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1161,
-       "y": 674
-      }
-     }
-    ],
-    "tag_info": {
-     "is_long_picture": false
-    },
-    "template_info": null,
-    "image_id": "147655957"
-   },
-   {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/abd70802618f003b1ed1380cf850f165_7227572047318847710.jpeg",
-    "height": 1419,
+    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/048ee1f1df7a6e8e2f3802c89b41e93a_8357665252771626774.jpg",
+    "height": 1244,
     "width": 700,
     "format": "JPEG",
-    "size": "190051",
+    "size": "145549",
     "spoiler": false,
     "cuts": [
      {
       "ratio": 4,
       "lt_point": {
-       "x": 26,
-       "y": 137
+       "x": 66,
+       "y": 156
       },
       "rb_point": {
-       "x": 690,
-       "y": 510
+       "x": 642,
+       "y": 480
       }
      },
      {
       "ratio": 1,
       "lt_point": {
-       "x": 26,
-       "y": 137
+       "x": 66,
+       "y": 156
       },
       "rb_point": {
-       "x": 690,
-       "y": 1022
+       "x": 642,
+       "y": 924
       }
      },
      {
       "ratio": 2,
       "lt_point": {
-       "x": 26,
-       "y": 137
+       "x": 66,
+       "y": 156
       },
       "rb_point": {
-       "x": 690,
-       "y": 635
+       "x": 642,
+       "y": 588
       }
      },
      {
       "ratio": 3,
       "lt_point": {
-       "x": 26,
-       "y": 137
+       "x": 66,
+       "y": 156
       },
       "rb_point": {
-       "x": 690,
-       "y": 801
+       "x": 642,
+       "y": 732
       }
      }
     ],
@@ -417,58 +326,58 @@
      "is_long_picture": false
     },
     "template_info": null,
-    "image_id": "147655958"
+    "image_id": "147503301"
    },
    {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/0fa4e14aecf28183b09212ce62b37ea5_7676756524795118150.jpeg",
-    "height": 1003,
+    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/cb3aa0e62a1c28279262268d3e557452_5802308111568514971.jpg",
+    "height": 1244,
     "width": 700,
     "format": "JPEG",
-    "size": "116452",
+    "size": "143364",
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 4,
+      "ratio": 3,
       "lt_point": {
-       "x": 69,
-       "y": 102
+       "x": 67,
+       "y": 138
       },
       "rb_point": {
-       "x": 659,
-       "y": 434
+       "x": 649,
+       "y": 721
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 67,
+       "y": 138
+      },
+      "rb_point": {
+       "x": 649,
+       "y": 466
       }
      },
      {
       "ratio": 1,
       "lt_point": {
-       "x": 69,
-       "y": 102
+       "x": 67,
+       "y": 138
       },
       "rb_point": {
-       "x": 511,
-       "y": 692
+       "x": 649,
+       "y": 916
       }
      },
      {
       "ratio": 2,
       "lt_point": {
-       "x": 69,
-       "y": 102
+       "x": 67,
+       "y": 138
       },
       "rb_point": {
-       "x": 659,
-       "y": 544
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 69,
-       "y": 102
-      },
-      "rb_point": {
-       "x": 659,
-       "y": 692
+       "x": 649,
+       "y": 575
       }
      }
     ],
@@ -476,125 +385,7 @@
      "is_long_picture": false
     },
     "template_info": null,
-    "image_id": "147655959"
-   },
-   {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/a9e52db253ed1b04d57142a4a9171c0f_2846396381271659132.gif",
-    "height": 2125,
-    "width": 700,
-    "format": "GIF",
-    "size": "10797651",
-    "spoiler": false,
-    "cuts": [
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 0,
-       "y": 595
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1529
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 800
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1324
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 0,
-       "y": 712
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1412
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 866
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1258
-      }
-     }
-    ],
-    "tag_info": {
-     "is_long_picture": true
-    },
-    "template_info": null,
-    "image_id": "147655960"
-   },
-   {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/ab3860d15ce34a345939e0caa804005f_4973108774016863019.gif",
-    "height": 1406,
-    "width": 700,
-    "format": "GIF",
-    "size": "15204398",
-    "spoiler": false,
-    "cuts": [
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 0,
-       "y": 236
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1169
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 440
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 965
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 0,
-       "y": 353
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1053
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 506
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 899
-      }
-     }
-    ],
-    "tag_info": {
-     "is_long_picture": false
-    },
-    "template_info": null,
-    "image_id": "147656097"
+    "image_id": "147503306"
    }
   ],
   "is_official_master": false,
@@ -610,7 +401,7 @@
   "is_top_icon": false,
   "tags": {
    "is_user_top": false,
-   "is_qualified_post": true,
+   "is_qualified_post": false,
    "is_hot_entry_post": false,
    "hot_topic_idx": 0,
    "is_doujin_force_post": false,
@@ -623,114 +414,55 @@
   "catalog_style_hint": 0,
   "cover_list": [
    {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/44dc5d815c7b3412ffd3f8ab226b72f0_2794918758521668759.jpeg",
-    "height": 675,
-    "width": 1200,
-    "format": "JPEG",
-    "size": "120089",
-    "spoiler": false,
-    "cuts": [
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 412,
-       "y": 20
-      },
-      "rb_point": {
-       "x": 1199,
-       "y": 462
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 571,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1077,
-       "y": 674
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 412,
-       "y": 20
-      },
-      "rb_point": {
-       "x": 1199,
-       "y": 610
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 487,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1161,
-       "y": 674
-      }
-     }
-    ],
-    "tag_info": {
-     "is_long_picture": false
-    },
-    "template_info": null,
-    "image_id": "147655957"
-   },
-   {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/abd70802618f003b1ed1380cf850f165_7227572047318847710.jpeg",
-    "height": 1419,
+    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/048ee1f1df7a6e8e2f3802c89b41e93a_8357665252771626774.jpg",
+    "height": 1244,
     "width": 700,
     "format": "JPEG",
-    "size": "190051",
+    "size": "145549",
     "spoiler": false,
     "cuts": [
      {
       "ratio": 4,
       "lt_point": {
-       "x": 26,
-       "y": 137
+       "x": 66,
+       "y": 156
       },
       "rb_point": {
-       "x": 690,
-       "y": 510
+       "x": 642,
+       "y": 480
       }
      },
      {
       "ratio": 1,
       "lt_point": {
-       "x": 26,
-       "y": 137
+       "x": 66,
+       "y": 156
       },
       "rb_point": {
-       "x": 690,
-       "y": 1022
+       "x": 642,
+       "y": 924
       }
      },
      {
       "ratio": 2,
       "lt_point": {
-       "x": 26,
-       "y": 137
+       "x": 66,
+       "y": 156
       },
       "rb_point": {
-       "x": 690,
-       "y": 635
+       "x": 642,
+       "y": 588
       }
      },
      {
       "ratio": 3,
       "lt_point": {
-       "x": 26,
-       "y": 137
+       "x": 66,
+       "y": 156
       },
       "rb_point": {
-       "x": 690,
-       "y": 801
+       "x": 642,
+       "y": 732
       }
      }
     ],
@@ -738,58 +470,58 @@
      "is_long_picture": false
     },
     "template_info": null,
-    "image_id": "147655958"
+    "image_id": "147503301"
    },
    {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/0fa4e14aecf28183b09212ce62b37ea5_7676756524795118150.jpeg",
-    "height": 1003,
+    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/cb3aa0e62a1c28279262268d3e557452_5802308111568514971.jpg",
+    "height": 1244,
     "width": 700,
     "format": "JPEG",
-    "size": "116452",
+    "size": "143364",
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 4,
+      "ratio": 3,
       "lt_point": {
-       "x": 69,
-       "y": 102
+       "x": 67,
+       "y": 138
       },
       "rb_point": {
-       "x": 659,
-       "y": 434
+       "x": 649,
+       "y": 721
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 67,
+       "y": 138
+      },
+      "rb_point": {
+       "x": 649,
+       "y": 466
       }
      },
      {
       "ratio": 1,
       "lt_point": {
-       "x": 69,
-       "y": 102
+       "x": 67,
+       "y": 138
       },
       "rb_point": {
-       "x": 511,
-       "y": 692
+       "x": 649,
+       "y": 916
       }
      },
      {
       "ratio": 2,
       "lt_point": {
-       "x": 69,
-       "y": 102
+       "x": 67,
+       "y": 138
       },
       "rb_point": {
-       "x": 659,
-       "y": 544
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 69,
-       "y": 102
-      },
-      "rb_point": {
-       "x": 659,
-       "y": 692
+       "x": 649,
+       "y": 575
       }
      }
     ],
@@ -797,125 +529,7 @@
      "is_long_picture": false
     },
     "template_info": null,
-    "image_id": "147655959"
-   },
-   {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/a9e52db253ed1b04d57142a4a9171c0f_2846396381271659132.gif",
-    "height": 2125,
-    "width": 700,
-    "format": "GIF",
-    "size": "10797651",
-    "spoiler": false,
-    "cuts": [
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 0,
-       "y": 595
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1529
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 800
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1324
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 0,
-       "y": 712
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1412
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 866
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1258
-      }
-     }
-    ],
-    "tag_info": {
-     "is_long_picture": true
-    },
-    "template_info": null,
-    "image_id": "147655960"
-   },
-   {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/07/ab3860d15ce34a345939e0caa804005f_4973108774016863019.gif",
-    "height": 1406,
-    "width": 700,
-    "format": "GIF",
-    "size": "15204398",
-    "spoiler": false,
-    "cuts": [
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 0,
-       "y": 236
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1169
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 440
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 965
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 0,
-       "y": 353
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1053
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 506
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 899
-      }
-     }
-    ],
-    "tag_info": {
-     "is_long_picture": false
-    },
-    "template_info": null,
-    "image_id": "147656097"
+    "image_id": "147503306"
    }
   ],
   "cut_type": 3,

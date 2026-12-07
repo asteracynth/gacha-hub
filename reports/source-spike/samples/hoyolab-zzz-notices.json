@@ -131,10 +131,10 @@
     25010
    ],
    "view_status": 1,
-   "max_floor": 5,
+   "max_floor": 6,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-07 05:30:40",
+   "reply_time": "2026-12-07 06:05:29",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -169,21 +169,21 @@
     ],
     "future_post_id": "25349",
     "lang_subject": {
-     "fr-fr": "Détails de l'événement « Goûter de la franchise ! »",
-     "ja-jp": "「おしゃべりはお茶会で！」イベント詳細",
-     "vi-vn": "Giới Thiệu Sự Kiện \"Tiệc Trà Trải Lòng!\"",
-     "id-id": "\"Ngobrol Sambil Minum Teh!\" | Penjelasan Event",
-     "ru-ru": "О событии «Чай без церемоний!»",
-     "zh-cn": "「畅所欲言茶话会!」活动说明",
-     "de-de": "Aktionsbeschreibung zu „Teeparty des Meinungsaustauschs!“",
+     "it-it": "\"Speak Your Mind Tea Party!\" Event Details ",
      "ko-kr": "「다과회에선 마음껏 털어놓자!」 이벤트 설명",
+     "th-th": "คำอธิบายกิจกรรม \"งานเลี้ยงน้ำชาเปิดใจ!\"",
+     "vi-vn": "Giới Thiệu Sự Kiện \"Tiệc Trà Trải Lòng!\"",
+     "de-de": "Aktionsbeschreibung zu „Teeparty des Meinungsaustauschs!“",
+     "ru-ru": "О событии «Чай без церемоний!»",
+     "ja-jp": "「おしゃべりはお茶会で！」イベント詳細",
+     "tr-tr": "\"Speak Your Mind Tea Party!\" Event Details",
+     "en-us": "\"Speak Your Mind Tea Party!\" Event Details",
      "es-es": "Detalles del evento «¡Té y charla sin reservas!»",
      "pt-pt": "Detalhes do Evento \"Chá e Fale o que Pensa!\"",
-     "zh-tw": "「暢所欲言茶話會！」活動說明",
-     "it-it": "\"Speak Your Mind Tea Party!\" Event Details ",
-     "tr-tr": "\"Speak Your Mind Tea Party!\" Event Details",
-     "th-th": "คำอธิบายกิจกรรม \"งานเลี้ยงน้ำชาเปิดใจ!\"",
-     "en-us": "\"Speak Your Mind Tea Party!\" Event Details"
+     "fr-fr": "Détails de l'événement « Goûter de la franchise ! »",
+     "zh-cn": "「畅所欲言茶话会!」活动说明",
+     "id-id": "\"Ngobrol Sambil Minum Teh!\" | Penjelasan Event",
+     "zh-tw": "「暢所欲言茶話會！」活動說明"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -264,10 +264,10 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 574,
-   "reply_num": 5,
-   "like_num": 121,
-   "bookmark_num": 1,
+   "view_num": 678,
+   "reply_num": 6,
+   "like_num": 146,
+   "bookmark_num": 2,
    "share_num": 0,
    "view_num_unit": "",
    "reply_num_unit": "",
@@ -280,15 +280,15 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 116
+     "upvote_num": 139
     },
     {
      "upvote_id": "2",
-     "upvote_num": 4
+     "upvote_num": 5
     },
     {
      "upvote_id": "5",
-     "upvote_num": 1
+     "upvote_num": 2
     }
    ],
    "self_operation": null,
@@ -319,6 +319,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 1,
+      "lt_point": {
+       "x": 136,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 946,
+       "y": 1079
+      }
+     },
+     {
       "ratio": 2,
       "lt_point": {
        "x": 136,
@@ -348,17 +359,6 @@
       },
       "rb_point": {
        "x": 1755,
-       "y": 1079
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 136,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 946,
        "y": 1079
       }
      }
@@ -404,6 +404,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 2,
+      "lt_point": {
+       "x": 77,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 977,
+       "y": 674
+      }
+     },
+     {
       "ratio": 3,
       "lt_point": {
        "x": 77,
@@ -433,17 +444,6 @@
       },
       "rb_point": {
        "x": 583,
-       "y": 674
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 77,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 977,
        "y": 674
       }
      }

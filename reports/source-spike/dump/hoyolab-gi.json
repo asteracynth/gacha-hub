@@ -146,6 +146,19 @@
  },
  {
   "type": 3,
+  "id": "47711261",
+  "subject": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics",
+  "created_at": "2026-12-07T06:00:03.000Z",
+  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/048ee1f1df7a6e8e2f3802c89b41e93a_8357665252771626774.jpg",
+  "images": [
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/048ee1f1df7a6e8e2f3802c89b41e93a_8357665252771626774.jpg",
+   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/cb3aa0e62a1c28279262268d3e557452_5802308111568514971.jpg"
+  ],
+  "text": "★Elite Cosmetics | Gallant Maneuvers\nA crisp, sharply tailored uniform with neat rows of buttons and a striking crimson collar. The refined military cap and adorable bear accessories complement each other, giving this special uniform a disciplined yet lively charm that conceals the guards' fiercer side...\n\nHow to Obtain: During the event, Travelers can obtain the corresponding Elite (4-star) Cosmetic by unlocking \"Chronicles of the Realms\" or \"Epic of the Realms.\"\n*Manekin cosmetics and actions are for reference only. Please refer to the actual in-game appearance.",
+  "structured": "[{\"insert\":\"★Elite Cosmetics | Gallant Maneuvers\\nA crisp, sharply tailored uniform with neat rows of buttons and a striking crimson collar. The refined military cap and adorable bear accessories complement each other, giving this special uniform a disciplined yet lively charm that conceals the guar"
+ },
+ {
+  "type": 3,
   "id": "47710161",
   "subject": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
   "created_at": "2026-12-07T04:00:09.000Z",
@@ -212,19 +225,5 @@
   ],
   "text": "Dear Travelers,\n\nAn invitation from Snezhnaya has arrived! ❄️\n\nThe #TeamCryoArchon Offline Event is coming soon! We can't wait to meet you all at the event~\n\n〓Event Details〓Klang Valley \n📆 December 18—20, 2026, 10:00—22:00 \n📍Sunway Pyramid, LG1 Oasis Foyer \n\nPerak\n📆 December 18—20, 2026, 10:00—22:00 \n📍 AEON Mall Kinta City, 1F Interaction Hub\n\nJohor\n📆 December 25—27, 2026, 10:00—22:00 \n 📍Sutera Mall, GF Atrium D\n\nSabah\n📆 December 25—27, 2026, 10:00—22:00 \n📍 Suria Sabah, 2F Jesselton Wing\n\nPenang\n📆 January 1—3, 2027, 10:00—22:00 \n📍 Gurney Plaza Penang, GF Extension Wing\n\nSarawak\n📆 January 1—3, 2027, 10:00—22:00 \n📍 AEON Mall Kuching Central, GF South Court\n\nJoin us for a special winter gathering, Travelers! ✨",
   "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/04/fa9bfe19f837f9eac8125b1500152100_7658235823939681328.png\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"1580161\"}},{\"insert\":\"Dear Travelers,\\n\\nAn invitation from Snezhnaya has arrived! "
- },
- {
-  "type": 3,
-  "id": "47682678",
-  "subject": "Her Chains, Her Love — Anecdotes of Anastasya",
-  "created_at": "2026-12-05T10:00:04.000Z",
-  "cover": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg",
-  "images": [
-   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg",
-   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/c77c0879575bee9ee9fc9abc5dd3cb50_7326687234576840222.jpg",
-   "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/4544a2ae52e8bda78bfade624f571a53_3749126585801675086.jpg"
-  ],
-  "text": "en-us",
-  "structured": "[{\"insert\":\"\\n\"},{\"insert\":{\"image\":\"https://upload-os-bbs.hoyolab.com/upload/2026/12/04/e15402777a6bd5bd2e750516a8e9d0a1_3056150819230536420.jpg\"},\"attributes\":{\"align\":\"img-center\",\"height\":675,\"width\":1200,\"size\":\"157478\"}},{\"insert\":\"Some say every bitter, frozen corner of Snezhnaya is reflected"
  }
 ]

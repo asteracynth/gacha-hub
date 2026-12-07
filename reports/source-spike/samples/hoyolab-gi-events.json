@@ -129,10 +129,10 @@
    },
    "topic_ids": [],
    "view_status": 1,
-   "max_floor": 1383,
+   "max_floor": 1385,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-07 04:46:30",
+   "reply_time": "2026-12-07 06:10:31",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -167,21 +167,21 @@
     ],
     "future_post_id": "25304",
     "lang_subject": {
-     "it-it": "Il sito Genshin Impact - Ricordi di Teyvat è ora online!",
-     "zh-tw": "《原神》·提瓦特紀念站現已上線！",
      "zh-cn": "原神·提瓦特纪念站现已上线！",
-     "th-th": "Genshin Impact - สถานีความทรงจำแห่ง Teyvat เปิดแล้ว!",
-     "en-us": "Genshin Impact · Memories of Teyvat is now live!",
+     "it-it": "Il sito Genshin Impact - Ricordi di Teyvat è ora online!",
      "ru-ru": "Сайт Genshin Impact: Воспоминания о Тейвате уже доступен!",
-     "vi-vn": "Genshin Impact - Trạm Kỷ Niệm Teyvat đã chính thức ra mắt!",
-     "de-de": "„Genshin Impact – Erinnerungen an Teyvat“ ist jetzt verfügbar!",
-     "es-es": "¡«Genshin Impact: Memorias de Teyvat» ya está disponible!",
-     "id-id": "Genshin Impact · Kenangan di Teyvat kini telah hadir!",
      "pt-pt": "Genshin Impact: Memórias de Teyvat já está disponível!",
-     "ko-kr": "원신·티바트 메모리얼 스테이션 오픈!",
+     "zh-tw": "《原神》·提瓦特紀念站現已上線！",
      "tr-tr": "Genshin Impact Teyvat Hatıraları yayınlandı!",
      "ja-jp": "原神-テイワットメモリアル-がリリース！",
-     "fr-fr": "« Genshin Impact · Souvenirs de Teyvat » est disponible !"
+     "vi-vn": "Genshin Impact - Trạm Kỷ Niệm Teyvat đã chính thức ra mắt!",
+     "th-th": "Genshin Impact - สถานีความทรงจำแห่ง Teyvat เปิดแล้ว!",
+     "de-de": "„Genshin Impact – Erinnerungen an Teyvat“ ist jetzt verfügbar!",
+     "ko-kr": "원신·티바트 메모리얼 스테이션 오픈!",
+     "id-id": "Genshin Impact · Kenangan di Teyvat kini telah hadir!",
+     "en-us": "Genshin Impact · Memories of Teyvat is now live!",
+     "fr-fr": "« Genshin Impact · Souvenirs de Teyvat » est disponible !",
+     "es-es": "¡«Genshin Impact: Memorias de Teyvat» ya está disponible!"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -247,10 +247,10 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 126276,
-   "reply_num": 1436,
-   "like_num": 3654,
-   "bookmark_num": 1498,
+   "view_num": 126901,
+   "reply_num": 1438,
+   "like_num": 3660,
+   "bookmark_num": 1500,
    "share_num": 53,
    "view_num_unit": "",
    "reply_num_unit": "",
@@ -263,11 +263,11 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 3380
+     "upvote_num": 3385
     },
     {
      "upvote_id": "2",
-     "upvote_num": 156
+     "upvote_num": 157
     },
     {
      "upvote_id": "4",
@@ -310,6 +310,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 2,
+      "lt_point": {
+       "x": 227,
+       "y": 159
+      },
+      "rb_point": {
+       "x": 721,
+       "y": 529
+      }
+     },
+     {
       "ratio": 3,
       "lt_point": {
        "x": 227,
@@ -340,17 +351,6 @@
       "rb_point": {
        "x": 597,
        "y": 653
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 227,
-       "y": 159
-      },
-      "rb_point": {
-       "x": 721,
-       "y": 529
       }
      }
     ],
@@ -395,6 +395,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 2,
+      "lt_point": {
+       "x": 227,
+       "y": 159
+      },
+      "rb_point": {
+       "x": 721,
+       "y": 529
+      }
+     },
+     {
       "ratio": 3,
       "lt_point": {
        "x": 227,
@@ -425,17 +436,6 @@
       "rb_point": {
        "x": 597,
        "y": 653
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 227,
-       "y": 159
-      },
-      "rb_point": {
-       "x": 721,
-       "y": 529
       }
      }
     ],
