@@ -29,7 +29,11 @@ jobs:
       - name: Cài thư viện crawler
         working-directory: crawler
         run: npm install --no-audit --no-fund
+      - name: Cài Claude Code CLI (AI đọc ảnh lịch event)
+        run: npm i -g @anthropic-ai/claude-code >/dev/null 2>&1 || echo "không cài được Claude CLI, bỏ qua bước AI"
       - name: Lấy dữ liệu từ nguồn
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: node crawler/run.mjs
       - name: Kiểm tra dữ liệu
         run: node scripts/check-data.mjs

@@ -9,6 +9,11 @@ import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN } from './lib/util.mjs';
+import { crawlKuro } from './sources/kuro.mjs';
+import { aiAvailable } from './ai/claude.mjs';
+import { extractPictures, keyOf } from './ai/extract.mjs';
+import { applyAiEvents } from './ai/apply.mjs';
+let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
 const read = async (p, fb) => { try { return JSON.parse(await readFile(D(p), 'utf8')); } catch { return fb; } };
@@ -27,7 +32,7 @@ const SOURCES = {
   pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })]]
 };
 
-const itemRes = {}, codeRes = {}, articles = [], covers = {};
+const itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {};
 for (const [game, list] of Object.entries(SOURCES)) {
   const ok = [], bad = [], notes = [];
   let items = [], codes = null;
@@ -39,6 +44,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
       if (r.codes) codes = r.codes;
       if (r.articles) articles.push(...r.articles);
       if (r.covers) covers[game] = r.covers;
+      if (r.calendars) calendars[game] = r.calendars;
       if (r.seenIds) state.hoyolabSeen[game] = r.seenIds.slice(-300);
       notes.push(`${name}: ${r.note}`);
       log('OK  ', game, name, r.note);
@@ -63,13 +69,43 @@ for (const [game, list] of Object.entries(SOURCES)) {
   };
 }
 // games without a crawler yet keep the migrated data, marked as such
-for (const g of ['ww', 'idv', 'tft']) health.games[g] = { ...(health.games[g] || {}), status: 'migrated', note: 'Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ' };
+for (const g of ['idv', 'tft']) health.games[g] = { ...(health.games[g] || {}), status: 'migrated', note: 'Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ' };
 
 let items = mergeItems(feed.items, itemRes, now);
 // Identity V: only seasons and events are tracked (essence banners run all season)
 items = items.filter(i => !(i.game === 'idv' && i.kind === 'banner'));
 feed.upcoming = (feed.upcoming || []).filter(u => u.game !== 'idv');
 items = predictVersions(items, { gi: 42, zzz: 42 }, now);
+
+// ---- AI: version event calendars (gi, zzz) and the WuWa event page; Haiku x2, Sonnet as referee ----
+const aiCache = await read('ai-cache.json', {});
+const ai = { status: 'off', done: [], failed: [] };
+const jobs = [];
+for (const [game, list] of Object.entries(calendars)) for (const c of list) if (c.images.length) jobs.push({ game, ...c });
+try { const k = await crawlKuro(); for (const p of k.pages) if (p.images.length) jobs.push({ game: 'ww', ...p }); health.games.ww = { ...(health.games.ww || {}), source: 'Kuro Games (trang tin chính thức) + AI đọc ảnh', lastRun: now.toISOString() }; }
+catch (e) { log('LỖI  ww Kuro', e.message); }
+if (!aiAvailable() || !sharp) ai.status = !sharp ? 'thiếu sharp' : 'chưa có CLAUDE_CODE_OAUTH_TOKEN';
+else {
+  ai.status = 'ok';
+  let fresh = 0;
+  for (const j of jobs) {
+    const key = keyOf(j.images);
+    if (!aiCache[key] && fresh >= 4) continue; // keep each run small: plan quota is shared with chat
+    if (!aiCache[key]) fresh++;
+    const patch = items.find(i => i.game === j.game && i.kind === 'patch' && j.ver && (i.title.match(/\d+\.\d+/) || [])[0] === j.ver);
+    const anchor = patch ? new Date(patch.start) : new Date(j.created || now);
+    const ctx = { anchor: new Date(+anchor + 20 * 864e5), window: patch ? [new Date(+new Date(patch.start) - 20 * 864e5), new Date(+new Date(patch.end) + 20 * 864e5)] : [new Date(+anchor - 30 * 864e5), new Date(+anchor + 90 * 864e5)] };
+    try {
+      const res = await extractPictures({ key, title: j.title, urls: j.images, ctx, sharp, cache: aiCache });
+      if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}`); continue; }
+      const r = applyAiEvents(items, { game: j.game, ver: j.ver, events: res.events, url: j.url, by: res.by });
+      ai.done.push(`${j.title}: ${res.events.length} event, thêm ${r.added}, điền quà ${r.filled} (${res.cached ? 'đã đọc trước đó' : res.by})`);
+      log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.events.length} event, +${r.added}, quà ${r.filled}`);
+    } catch (e) { ai.failed.push(`${j.title}: ${e.message}`); log('LỖI  AI', j.title, e.message); }
+  }
+}
+health.ai = { ...ai, lastRun: now.toISOString() };
+await write('ai-cache.json', aiCache);
 const codes = mergeCodes(feed.codes, codeRes, now);
 
 // version key art: the update notice banner, else the cover of an official post about that version

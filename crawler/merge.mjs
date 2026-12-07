@@ -22,8 +22,9 @@ function covers(n, o) {
     if (nf.length && of.length) return of.some(x => nf.some(y => x && y && (x.includes(y) || y.includes(x))));
     return n.bannerType === o.bannerType && n.bannerType === 'weapon';
   }
-  const a = norm(n.title), b = norm(o.title.replace(/\(.*?\)/g, ''));
-  return !!b && b.length >= 6 && (a.includes(b.slice(0, 14)) || b.includes(a.slice(0, 14)));
+  const same = (x, y) => { const a = norm(x), b = norm(String(y || '').replace(/\(.*?\)/g, '')); return !!a && !!b && b.length >= 6 && (a.includes(b.slice(0, 14)) || b.includes(a.slice(0, 14))); };
+  // Vietnamese title or the English one (events read from a calendar picture only have English)
+  return same(n.title, o.title) || same(n.titleEn, o.titleEn || o.title) || same(n.titleEn, o.title);
 }
 
 export function mergeItems(oldItems, results, now = new Date()) {

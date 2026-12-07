@@ -1,0 +1,34 @@
+// Puts AI-read events into the feed. AI only adds what the notices lack: reward amounts for events
+// that already exist (matched by English name and dates) and events not announced yet.
+// Official Vietnamese names and exact times from the notices always win.
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
+const slug = s => norm(s).slice(0, 40);
+const near = (a, b, days) => Math.abs(new Date(a) - new Date(b)) <= days * 864e5;
+const CUR = /primogem|polychrome|astrite/i;
+
+const rewardText = rs => rs.map(r => `${r.name}${r.qty ? ' ×' + r.qty : ''}`).join(', ');
+
+export function applyAiEvents(items, { game, ver, events, url, by }) {
+  let added = 0, filled = 0;
+  for (const e of events) {
+    const t = norm(e.title);
+    const match = items.find(i => i.game === game && i.kind === 'event' && !String(i.id).includes('-cal-') &&
+      (norm(i.titleEn || '').includes(t.slice(0, 12)) || t.includes(norm(i.titleEn || '').slice(0, 12)) || norm(i.title).includes(t.slice(0, 12))) &&
+      near(i.start, e.start, 4));
+    const reward = rewardText(e.rewards);
+    if (match) {
+      const hasAmount = /\d/.test(match.reward || '') && CUR.test(match.reward || '');
+      if (reward && !hasAmount) { match.reward = reward; match.free = e.rewards.some(r => CUR.test(r.name)) || match.free; match.rewardBy = by; filled++; }
+      if (match.src !== 'official') { match.start = e.start; if (e.end) match.end = e.end; match.titleEn = e.title; match.src = 'official'; match.url = url; }
+      continue;
+    }
+    if (!e.end) continue;
+    const id = `${game}-cal-${ver || 'x'}-${slug(e.title)}`;
+    const item = { id, game, kind: 'event', title: e.title, titleEn: e.title, start: e.start, end: e.end, src: 'official', url, rewardBy: by };
+    if (!e.timed) item.approxStart = true;
+    if (reward) { item.reward = reward; item.free = e.rewards.some(r => CUR.test(r.name)); }
+    const old = items.findIndex(i => i.id === id);
+    if (old >= 0) items[old] = { ...items[old], ...item }; else { items.push(item); added++; }
+  }
+  return { added, filled };
+}

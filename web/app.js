@@ -88,7 +88,8 @@ async function loadData() {
 }
 
 // ---------- pull planner ----------
-const amt = r => { const m = String(r || '').match(/([\d.]+)\s*(Primogem|Polychrome|Astrite)/); return m ? +m[1].replace(/\./g, '') : 0; };
+// '450 Primogem' or 'Primogem ×450' (several entries are summed)
+const amt = r => [...String(r || '').matchAll(/([\d.,]+)\s*(?:Primogem|Polychrome|Astrite)|(?:Primogem|Polychrome|Astrite)s?\s*[×x]\s*([\d.,]+)/gi)].reduce((a, m) => a + +(m[1] || m[2]).replace(/[.,]/g, ''), 0);
 const spend = g => Object.assign({card:false, bp:false}, L.spend[g]);
 function plan(u) {
   const inc = D().income.games[u.game], have = L.pulls[u.id] ?? 0;

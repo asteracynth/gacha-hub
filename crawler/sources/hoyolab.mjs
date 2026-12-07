@@ -59,6 +59,18 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   }
   const articles = posts.filter(p => p.text).map(p => ({ id: `${game}-post-${p.id}`, title: p.title, text: p.text, img: p.cover, url: `https://www.hoyolab.com/article/${p.id}`, date: p.created.toISOString() }));
   // Vietnamese covers first: art for versions that have no update notice yet
+  // version event calendars: the picture lists every event of the version with its dates and rewards
+  const calendars = [];
+  for (const p of posts.filter(p => /Event Calendar/i.test(p.title)).slice(0, 2)) {
+    try {
+      const full = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: hdr() })).data?.post || {};
+      const html = String(full.post?.content || '').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+      const imgs = [...new Set([...html.matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map(m => m[1]).concat((full.image_list || []).map(i => i.url)).filter(u => /^https:/.test(u)))];
+      // the calendar itself is the large landscape picture; skip small icons
+      const big = (full.image_list || []).filter(i => +i.width >= 1200).map(i => i.url);
+      calendars.push({ id: p.id, title: p.title, ver: (p.title.match(/\d+\.\d+/) || [])[0], created: p.created, images: big.length ? big : imgs.slice(0, 2), url: `https://www.hoyolab.com/article/${p.id}` });
+    } catch (e) { console.log('lịch phiên bản lỗi', p.title, e.message); }
+  }
   const covers = [...posts.filter(p => p.cover).map(p => { const t = twin(p); return { title: p.title, cover: t?.cover || p.cover, created: p.created.toISOString() }; })];
-  return { items, articles, covers, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
+  return { items, articles, covers, calendars, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
 }
