@@ -79,7 +79,8 @@ function clean(data, ctx) {
     const s = resolve(e.start, ctx, false), en = resolve(e.end, ctx, true);
     if (!s) { problems.push(`"${title}": ngày bắt đầu không đọc được (${e.start})`); continue; }
     if (en && !(s.d < en.d)) problems.push(`"${title}": bắt đầu không trước kết thúc`);
-    if (ctx.window && (s.d < ctx.window[0] || s.d > ctx.window[1])) problems.push(`"${title}": ngày ${e.start} nằm ngoài khung phiên bản`);
+    // an event only has to overlap the version (long events start in the previous one); one that does not is dropped, not fatal
+    if (ctx.window && (s.d > ctx.window[1] || (en ? en.d : s.d) < ctx.window[0])) { log(`AI: bỏ "${title}" (${e.start} – ${e.end}) vì không giao với phiên bản`); continue; }
     const rewards = [];
     for (const r of Array.isArray(e.rewards) ? e.rewards : []) {
       const name = String(r.name || '').trim();
