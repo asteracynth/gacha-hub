@@ -29,18 +29,21 @@ export async function findFace(sharp, buf) {
   return faces.filter(f => f.y + f.h / 2 < 0.6 && f.w > 0.06 && f.w < 0.45).sort((a, b) => b.w - a.w)[0] || null;
 }
 
-// Claude locates the face (more reliable than the cascade on busy art); the answer is validated.
-const FACE_PROMPT = f => `Read the image file ${f}. It shows an anime game character. Return ONLY JSON {"x":0,"y":0,"w":0}: the centre (x, y) and the width (w) of the main character's face, each as a fraction 0..1 of the image width/height (w of the image width). No prose.`;
+// Claude locates the face (more reliable than the cascade on busy art). A bounding box is asked for,
+// not a centre: boxes are measured far more accurately by the model. The answer is validated.
+const FACE_PROMPT = f => `Read the image file ${f}. It shows an anime game character. Return ONLY JSON {"left":0,"top":0,"right":0,"bottom":0}: the tight bounding box of the main character's FACE (from the hairline on the forehead down to the chin, and from the left edge to the right edge of the face; not the hair, hat or body). Each number is a fraction between 0 and 1 of the image width (left, right) or of the image height (top, bottom). No prose.`;
 async function aiFace(sharp, buf, ask) {
   const { mkdtemp, writeFile, rm } = await import('node:fs/promises'), { tmpdir } = await import('node:os'), { join } = await import('node:path');
   const dir = await mkdtemp(join(tmpdir(), 'face-'));
   try {
+    const meta = await sharp(buf).metadata(), asp = meta.height / meta.width;
     await writeFile(join(dir, 'face.jpg'), await sharp(buf).flatten({ background: '#ffffff' }).resize({ width: 900, withoutEnlargement: true }).jpeg({ quality: 85 }).toBuffer());
     for (const model of ['claude-haiku-5-5', 'claude-sonnet-5-5']) {
       try {
         const { data } = await ask(model, FACE_PROMPT('face.jpg'), dir);
-        const x = +data.x, y = +data.y, w = +data.w;
-        if ([x, y, w].every(Number.isFinite) && x > 0.05 && x < 0.95 && y > 0.02 && y < 0.9 && w > 0.04 && w < 0.7) return { x: x - w / 2, y: y - w / 2, w, h: w, ai: model };
+        const [l, t, r, b] = [data.left, data.top, data.right, data.bottom].map(Number);
+        const w = r - l, h = b - t, ratio = (h * asp) / w; // face height / width in pixels
+        if ([l, t, r, b].every(Number.isFinite) && l >= 0 && t >= 0 && r <= 1 && b <= 1 && w > 0.03 && w < 0.6 && ratio > 0.6 && ratio < 2.2) return { x: l, y: t, w, h, ai: model };
         console.log(`mặt (${model}): câu trả lời không hợp lệ ${JSON.stringify(data)}`);
       } catch (e) { console.log(`mặt (${model}) lỗi: ${String(e.message).slice(0, 160)}`); }
     }
