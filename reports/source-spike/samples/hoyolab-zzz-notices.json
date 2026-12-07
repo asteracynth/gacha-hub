@@ -169,21 +169,21 @@
     ],
     "future_post_id": "25349",
     "lang_subject": {
+     "fr-fr": "Détails de l'événement « Goûter de la franchise ! »",
+     "ja-jp": "「おしゃべりはお茶会で！」イベント詳細",
+     "vi-vn": "Giới Thiệu Sự Kiện \"Tiệc Trà Trải Lòng!\"",
+     "id-id": "\"Ngobrol Sambil Minum Teh!\" | Penjelasan Event",
      "ru-ru": "О событии «Чай без церемоний!»",
      "zh-cn": "「畅所欲言茶话会!」活动说明",
-     "id-id": "\"Ngobrol Sambil Minum Teh!\" | Penjelasan Event",
-     "es-es": "Detalles del evento «¡Té y charla sin reservas!»",
-     "fr-fr": "Détails de l'événement « Goûter de la franchise ! »",
      "de-de": "Aktionsbeschreibung zu „Teeparty des Meinungsaustauschs!“",
      "ko-kr": "「다과회에선 마음껏 털어놓자!」 이벤트 설명",
-     "ja-jp": "「おしゃべりはお茶会で！」イベント詳細",
-     "tr-tr": "\"Speak Your Mind Tea Party!\" Event Details",
-     "vi-vn": "Giới Thiệu Sự Kiện \"Tiệc Trà Trải Lòng!\"",
+     "es-es": "Detalles del evento «¡Té y charla sin reservas!»",
      "pt-pt": "Detalhes do Evento \"Chá e Fale o que Pensa!\"",
-     "th-th": "คำอธิบายกิจกรรม \"งานเลี้ยงน้ำชาเปิดใจ!\"",
      "zh-tw": "「暢所欲言茶話會！」活動說明",
-     "en-us": "\"Speak Your Mind Tea Party!\" Event Details",
-     "it-it": "\"Speak Your Mind Tea Party!\" Event Details "
+     "it-it": "\"Speak Your Mind Tea Party!\" Event Details ",
+     "tr-tr": "\"Speak Your Mind Tea Party!\" Event Details",
+     "th-th": "คำอธิบายกิจกรรม \"งานเลี้ยงน้ำชาเปิดใจ!\"",
+     "en-us": "\"Speak Your Mind Tea Party!\" Event Details"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -264,9 +264,9 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 555,
+   "view_num": 574,
    "reply_num": 5,
-   "like_num": 118,
+   "like_num": 121,
    "bookmark_num": 1,
    "share_num": 0,
    "view_num_unit": "",
@@ -280,7 +280,7 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 113
+     "upvote_num": 116
     },
     {
      "upvote_id": "2",
@@ -319,28 +319,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 4,
-      "lt_point": {
-       "x": 136,
-       "y": 168
-      },
-      "rb_point": {
-       "x": 1755,
-       "y": 1079
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 136,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 946,
-       "y": 1079
-      }
-     },
-     {
       "ratio": 2,
       "lt_point": {
        "x": 136,
@@ -359,6 +337,28 @@
       },
       "rb_point": {
        "x": 1216,
+       "y": 1079
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 136,
+       "y": 168
+      },
+      "rb_point": {
+       "x": 1755,
+       "y": 1079
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 136,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 946,
        "y": 1079
       }
      }

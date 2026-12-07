@@ -129,10 +129,10 @@
    },
    "topic_ids": [],
    "view_status": 1,
-   "max_floor": 70,
+   "max_floor": 71,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-07 05:33:08",
+   "reply_time": "2026-12-07 05:35:14",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -167,21 +167,21 @@
     ],
     "future_post_id": "25354",
     "lang_subject": {
-     "es-es": "Demo de habilidades de personaje - Dánica, \"la Sombra del Palacio Invernal\"",
-     "th-th": "ตัวอย่างสกิลตัวละคร: \"เงาบริพารวังเหมันต์\" - Danica",
-     "tr-tr": "Karakter Beceri Tanıtımı - \"Kış Sarayının Gölge Hizmetkarı\" Danica",
-     "it-it": "Presentazione abilità personaggio - Danica \"Assistente ombra del Palazzo d'Inverno\"",
-     "zh-tw": "角色技能展示——「冬宮侍影」·達妮卡",
-     "pt-pt": "Apresentação das Habilidades de Personagem — \"Sombra Guardiã do Palácio Invernal\" - Danica",
-     "id-id": "Demo Skill Karakter — \"Winter Palace's Attendant Shadow\" Danica",
-     "en-us": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
-     "vi-vn": "Giới Thiệu Kỹ Năng Nhân Vật: Hầu Cận Băng Cung - Danica",
+     "ko-kr": "캐릭터 스킬 쇼케이스——「여왕의 그림자」·다니카",
+     "de-de": "Vorführung der Fähigkeiten der Figuren – „Danica: Schattendienerin des Winterpalastes“",
      "fr-fr": "Démo des compétences de personnage – Danica · Ombre au service du Palais d'hiver",
      "ja-jp": "キャラクター能力紹介——「スネージナヤパレスに侍る影」ダニカ",
+     "it-it": "Presentazione abilità personaggio - Danica \"Assistente ombra del Palazzo d'Inverno\"",
+     "vi-vn": "Giới Thiệu Kỹ Năng Nhân Vật: Hầu Cận Băng Cung - Danica",
      "ru-ru": "Демонстрация навыков персонажа: «Тень Зимнего дворца» Даника",
-     "de-de": "Vorführung der Fähigkeiten der Figuren – „Danica: Schattendienerin des Winterpalastes“",
-     "ko-kr": "캐릭터 스킬 쇼케이스——「여왕의 그림자」·다니카",
-     "zh-cn": "角色技能演示——「冬宫侍影」·达妮卡"
+     "zh-tw": "角色技能展示——「冬宮侍影」·達妮卡",
+     "tr-tr": "Karakter Beceri Tanıtımı - \"Kış Sarayının Gölge Hizmetkarı\" Danica",
+     "en-us": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
+     "id-id": "Demo Skill Karakter — \"Winter Palace's Attendant Shadow\" Danica",
+     "zh-cn": "角色技能演示——「冬宫侍影」·达妮卡",
+     "es-es": "Demo de habilidades de personaje - Dánica, \"la Sombra del Palacio Invernal\"",
+     "pt-pt": "Apresentação das Habilidades de Personagem — \"Sombra Guardiã do Palácio Invernal\" - Danica",
+     "th-th": "ตัวอย่างสกิลตัวละคร: \"เงาบริพารวังเหมันต์\" - Danica"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -247,10 +247,10 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 10410,
-   "reply_num": 65,
-   "like_num": 488,
-   "bookmark_num": 76,
+   "view_num": 10701,
+   "reply_num": 67,
+   "like_num": 506,
+   "bookmark_num": 77,
    "share_num": 10,
    "view_num_unit": "",
    "reply_num_unit": "",
@@ -263,11 +263,11 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 447
+     "upvote_num": 464
     },
     {
      "upvote_id": "2",
-     "upvote_num": 30
+     "upvote_num": 31
     },
     {
      "upvote_id": "4",
@@ -310,6 +310,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 4,
+      "lt_point": {
+       "x": 412,
+       "y": 20
+      },
+      "rb_point": {
+       "x": 1199,
+       "y": 462
+      }
+     },
+     {
       "ratio": 1,
       "lt_point": {
        "x": 571,
@@ -340,17 +351,6 @@
       "rb_point": {
        "x": 1161,
        "y": 674
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 412,
-       "y": 20
-      },
-      "rb_point": {
-       "x": 1199,
-       "y": 462
       }
      }
     ],
@@ -428,6 +428,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 4,
+      "lt_point": {
+       "x": 69,
+       "y": 102
+      },
+      "rb_point": {
+       "x": 659,
+       "y": 434
+      }
+     },
+     {
       "ratio": 1,
       "lt_point": {
        "x": 69,
@@ -459,17 +470,6 @@
        "x": 659,
        "y": 692
       }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 69,
-       "y": 102
-      },
-      "rb_point": {
-       "x": 659,
-       "y": 434
-      }
      }
     ],
     "tag_info": {
@@ -486,28 +486,6 @@
     "size": "10797651",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 0,
-       "y": 712
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1412
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 866
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1258
-      }
-     },
      {
       "ratio": 1,
       "lt_point": {
@@ -528,6 +506,28 @@
       "rb_point": {
        "x": 700,
        "y": 1324
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 0,
+       "y": 712
+      },
+      "rb_point": {
+       "x": 700,
+       "y": 1412
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 0,
+       "y": 866
+      },
+      "rb_point": {
+       "x": 700,
+       "y": 1258
       }
      }
     ],
@@ -631,6 +631,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 4,
+      "lt_point": {
+       "x": 412,
+       "y": 20
+      },
+      "rb_point": {
+       "x": 1199,
+       "y": 462
+      }
+     },
+     {
       "ratio": 1,
       "lt_point": {
        "x": 571,
@@ -661,17 +672,6 @@
       "rb_point": {
        "x": 1161,
        "y": 674
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 412,
-       "y": 20
-      },
-      "rb_point": {
-       "x": 1199,
-       "y": 462
       }
      }
     ],
@@ -749,6 +749,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 4,
+      "lt_point": {
+       "x": 69,
+       "y": 102
+      },
+      "rb_point": {
+       "x": 659,
+       "y": 434
+      }
+     },
+     {
       "ratio": 1,
       "lt_point": {
        "x": 69,
@@ -780,17 +791,6 @@
        "x": 659,
        "y": 692
       }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 69,
-       "y": 102
-      },
-      "rb_point": {
-       "x": 659,
-       "y": 434
-      }
      }
     ],
     "tag_info": {
@@ -807,28 +807,6 @@
     "size": "10797651",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 0,
-       "y": 712
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1412
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 866
-      },
-      "rb_point": {
-       "x": 700,
-       "y": 1258
-      }
-     },
      {
       "ratio": 1,
       "lt_point": {
@@ -849,6 +827,28 @@
       "rb_point": {
        "x": 700,
        "y": 1324
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 0,
+       "y": 712
+      },
+      "rb_point": {
+       "x": 700,
+       "y": 1412
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 0,
+       "y": 866
+      },
+      "rb_point": {
+       "x": 700,
+       "y": 1258
       }
      }
     ],

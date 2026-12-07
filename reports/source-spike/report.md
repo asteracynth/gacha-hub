@@ -1,6 +1,6 @@
 # Báo cáo kiểm tra nguồn (bước 0b)
 
-Chạy lúc 2026-12-07T05:33:53.960Z trên GitHub Actions. 31/35 nguồn truy cập được.
+Chạy lúc 2026-12-07T05:38:38.120Z trên GitHub Actions. 30/35 nguồn truy cập được.
 
 ## Genshin
 
@@ -256,7 +256,7 @@ Chạy lúc 2026-12-07T05:33:53.960Z trên GitHub Actions. 31/35 nguồn truy c�
 | Nguồn | Kết quả | Mục | Có ngày | Có ảnh | Tải ảnh | Ghi chú |
 |---|---|---|---|---|---|---|
 | Kuro JSON chính thức (ArticleMenu) `kuro-ww-menu` | OK | 30 | 30 | 0 |  | bài 1858: 12165 ký tự nội dung |
-| Mirror TheLovinator1/wutheringwaves `kuro-ww-mirror` | OK | 12 | 0 | 0 |  | liệt kê file của repo mirror |
+| Mirror TheLovinator1/wutheringwaves `kuro-ww-mirror` | Lỗi | 0 | 0 | 0 |  | HTTP 403 https://api.github.com/repos/TheLovinator1/wutheringwaves/contents/ |
 | Wiki wutheringwaves.fandom.com: tìm trang code/event `wiki-ww-search` | OK | 10 | 0 | 0 |  |  |
 | Hakush.in (datamine, cộng đồng) `hakushin-ww` | Lỗi | 0 | 0 | 0 |  | fetch failed |
 
@@ -270,19 +270,6 @@ Chạy lúc 2026-12-07T05:33:53.960Z trên GitHub Actions. 31/35 nguồn truy c�
 - Resonator Review | Host of Harmony — Suisui | 2026-11-24 16:44:08
 - Resonator Review | Voices of Azure Plume — Yangyang: Xuanling | 2026-11-24 16:31:26
 - Version 3.8 Story Cinematics Wallpaper | 2026-11-23 10:50:58
-
-</details>
-
-<details><summary>kuro-ww-mirror: ví dụ</summary>
-
-- .gitattributes
-- .github
-- .gitignore
-- .vscode
-- README.md
-- articles
-- articles_all.xml
-- articles_latest.xml
 
 </details>
 

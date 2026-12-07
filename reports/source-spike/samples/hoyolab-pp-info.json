@@ -167,16 +167,16 @@
     ],
     "future_post_id": "25352",
     "lang_subject": {
-     "zh-tw": "PLANET CATALOG | 打造我的暖冬小屋",
-     "ko-kr": "플래닛 카탈로그 | 나만의 포근한 겨울 오두막 만들기",
-     "id-id": "KATALOG PLANET | Menciptakan Rumah Musim Dinginku yang Hangat",
-     "fr-fr": "CATALOGUE DE LA PLANÈTE | Créer mon cocon douillet pour l'hiver",
-     "es-es": "Catálogo planetario | Crear mi acogedora cabaña invernal",
-     "vi-vn": "CATALOG HÀNH TINH | Xây Căn Nhà Đông Ấm Của Tôi",
-     "ja-jp": "星のプチカタログ⛄冬のぬくぬくお部屋づくり",
      "ru-ru": "Планетный каталог | Создаём уютный зимний уголок",
+     "es-es": "Catálogo planetario | Crear mi acogedora cabaña invernal",
+     "zh-tw": "PLANET CATALOG | 打造我的暖冬小屋",
+     "id-id": "KATALOG PLANET | Menciptakan Rumah Musim Dinginku yang Hangat",
+     "ja-jp": "星のプチカタログ⛄冬のぬくぬくお部屋づくり",
      "en-us": "PLANET CATALOG | Crafting My Cozy Winter Haven",
-     "th-th": "แคตตาล็อกดาว | สร้างกระท่อมฤดูหนาวที่แสนอบอุ่น"
+     "fr-fr": "CATALOGUE DE LA PLANÈTE | Créer mon cocon douillet pour l'hiver",
+     "th-th": "แคตตาล็อกดาว | สร้างกระท่อมฤดูหนาวที่แสนอบอุ่น",
+     "ko-kr": "플래닛 카탈로그 | 나만의 포근한 겨울 오두막 만들기",
+     "vi-vn": "CATALOG HÀNH TINH | Xây Căn Nhà Đông Ấm Của Tôi"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -242,9 +242,9 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 5207,
+   "view_num": 5229,
    "reply_num": 27,
-   "like_num": 255,
+   "like_num": 258,
    "bookmark_num": 14,
    "share_num": 1,
    "view_num_unit": "",
@@ -258,7 +258,7 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 236
+     "upvote_num": 239
     },
     {
      "upvote_id": "2",
@@ -419,6 +419,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 2,
+      "lt_point": {
+       "x": 0,
+       "y": 315
+      },
+      "rb_point": {
+       "x": 1080,
+       "y": 1124
+      }
+     },
+     {
       "ratio": 3,
       "lt_point": {
        "x": 0,
@@ -449,17 +460,6 @@
       "rb_point": {
        "x": 1080,
        "y": 1439
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 0,
-       "y": 315
-      },
-      "rb_point": {
-       "x": 1080,
-       "y": 1124
       }
      }
     ],
@@ -563,17 +563,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 1,
-      "lt_point": {
-       "x": 346,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 853,
-       "y": 675
-      }
-     },
-     {
       "ratio": 2,
       "lt_point": {
        "x": 149,
@@ -604,6 +593,17 @@
       "rb_point": {
        "x": 1200,
        "y": 674
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 346,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 853,
+       "y": 675
       }
      }
     ],

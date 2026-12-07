@@ -169,21 +169,21 @@
     ],
     "future_post_id": "25348",
     "lang_subject": {
-     "it-it": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "zh-cn": "Fairy独家情报丨「带来太阳的人」 ",
-     "en-us": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "es-es": "Exclusiva de información de Hada | Aquella que trae el sol ",
-     "ru-ru": "Эксклюзивная инфосводка от Феи | «Те, кто принёс солнце» ",
-     "th-th": "ข่าวกรองพิเศษจาก Fairy | \"ผู้นำพาดวงอาทิตย์\" ",
-     "de-de": "Exklusive Informationen von Fairy | Jene, die die Sonne mit sich bringt ",
-     "tr-tr": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "id-id": "Intel Eksklusif Fairy | \"Sang Pembawa Matahari\" ",
      "vi-vn": "Tin Độc Quyền Từ Fairy | Người Mang Mặt Trời Đến ",
-     "ko-kr": "Fairy 독점 정보 | 「태양을 가져온 자」 ",
+     "zh-cn": "Fairy独家情报丨「带来太阳的人」 ",
      "pt-pt": "Informações exclusivas da Fada | \"Aquela que traz o sol\" ",
-     "ja-jp": "Fairy独占情報｜「太陽をもたらす者」 ",
+     "th-th": "ข่าวกรองพิเศษจาก Fairy | \"ผู้นำพาดวงอาทิตย์\" ",
+     "en-us": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
+     "de-de": "Exklusive Informationen von Fairy | Jene, die die Sonne mit sich bringt ",
+     "id-id": "Intel Eksklusif Fairy | \"Sang Pembawa Matahari\" ",
+     "ru-ru": "Эксклюзивная инфосводка от Феи | «Те, кто принёс солнце» ",
+     "es-es": "Exclusiva de información de Hada | Aquella que trae el sol ",
+     "it-it": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
+     "zh-tw": "Fairy獨家情報｜「帶來太陽的人」 ",
      "fr-fr": "Renseignements exclusifs de Fairy | Celle qui apporte le soleil ",
-     "zh-tw": "Fairy獨家情報｜「帶來太陽的人」 "
+     "tr-tr": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
+     "ja-jp": "Fairy独占情報｜「太陽をもたらす者」 ",
+     "ko-kr": "Fairy 독점 정보 | 「태양을 가져온 자」 "
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -264,7 +264,7 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 37377,
+   "view_num": 37446,
    "reply_num": 42,
    "like_num": 878,
    "bookmark_num": 142,
@@ -327,17 +327,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 2,
-      "lt_point": {
-       "x": 203,
-       "y": 1062
-      },
-      "rb_point": {
-       "x": 1034,
-       "y": 1684
-      }
-     },
-     {
       "ratio": 3,
       "lt_point": {
        "x": 203,
@@ -369,6 +358,17 @@
        "x": 826,
        "y": 1699
       }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 203,
+       "y": 1062
+      },
+      "rb_point": {
+       "x": 1034,
+       "y": 1684
+      }
      }
     ],
     "tag_info": {
@@ -385,6 +385,17 @@
     "size": "342244",
     "spoiler": false,
     "cuts": [
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 60,
+       "y": 55
+      },
+      "rb_point": {
+       "x": 874,
+       "y": 665
+      }
+     },
      {
       "ratio": 3,
       "lt_point": {
@@ -417,17 +428,6 @@
        "x": 670,
        "y": 869
       }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 60,
-       "y": 55
-      },
-      "rb_point": {
-       "x": 874,
-       "y": 665
-      }
      }
     ],
     "tag_info": {
@@ -444,28 +444,6 @@
     "size": "328351",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 75,
-       "y": 59
-      },
-      "rb_point": {
-       "x": 862,
-       "y": 501
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 75,
-       "y": 59
-      },
-      "rb_point": {
-       "x": 665,
-       "y": 846
-      }
-     },
      {
       "ratio": 2,
       "lt_point": {
@@ -487,6 +465,28 @@
        "x": 862,
        "y": 846
       }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 75,
+       "y": 59
+      },
+      "rb_point": {
+       "x": 862,
+       "y": 501
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 75,
+       "y": 59
+      },
+      "rb_point": {
+       "x": 665,
+       "y": 846
+      }
      }
     ],
     "tag_info": {
@@ -503,28 +503,6 @@
     "size": "305654",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 65,
-       "y": 56
-      },
-      "rb_point": {
-       "x": 659,
-       "y": 848
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 65,
-       "y": 56
-      },
-      "rb_point": {
-       "x": 857,
-       "y": 650
-      }
-     },
      {
       "ratio": 3,
       "lt_point": {
@@ -545,6 +523,28 @@
       "rb_point": {
        "x": 857,
        "y": 501
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 65,
+       "y": 56
+      },
+      "rb_point": {
+       "x": 659,
+       "y": 848
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 65,
+       "y": 56
+      },
+      "rb_point": {
+       "x": 857,
+       "y": 650
       }
      }
     ],
@@ -589,17 +589,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 4,
-      "lt_point": {
-       "x": 0,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1200,
-       "y": 674
-      }
-     },
-     {
       "ratio": 1,
       "lt_point": {
        "x": 346,
@@ -630,6 +619,17 @@
       "rb_point": {
        "x": 937,
        "y": 675
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 0,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1200,
+       "y": 674
       }
      }
     ],
