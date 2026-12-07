@@ -107,5 +107,159 @@
     "problems": []
    }
   ]
+ },
+ "3fd8ce69aae8e588": {
+  "ok": true,
+  "by": "sonnet",
+  "title": "Version 7.3 Event Calendar",
+  "at": "2026-12-07T00:04:48.901Z",
+  "events": [
+   {
+    "title": "Strategic Planning: Insightful Inquiry",
+    "start": "2027-01-08T09:00:00+07:00",
+    "end": "2027-01-18T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 420
+     }
+    ]
+   },
+   {
+    "title": "Winter Nears Its End",
+    "start": "2026-12-16T09:00:00+07:00",
+    "end": "2026-12-29T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": null
+     },
+     {
+      "name": "Item",
+      "qty": null
+     },
+     {
+      "name": "Book",
+      "qty": null
+     }
+    ]
+   },
+   {
+    "title": "The Wind's Refrain, the Flower's Name",
+    "start": "2026-12-31T09:00:00+07:00",
+    "end": "2027-01-18T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 920
+     },
+     {
+      "name": "Weapon",
+      "qty": null
+     }
+    ]
+   },
+   {
+    "title": "A Study in Divergence",
+    "start": "2026-12-18T09:00:00+07:00",
+    "end": "2026-12-28T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 420
+     }
+    ]
+   },
+   {
+    "title": "New Year's Blessings From the Land of Snow",
+    "start": "2026-12-28T09:00:00+07:00",
+    "end": "2027-01-04T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Book",
+      "qty": null
+     },
+     {
+      "name": "Dish",
+      "qty": null
+     },
+     {
+      "name": "Dish",
+      "qty": null
+     }
+    ]
+   },
+   {
+    "title": "Overflowing Favor",
+    "start": "2027-01-18T09:00:00+07:00",
+    "end": "2027-01-25T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Item",
+      "qty": null
+     }
+    ]
+   },
+   {
+    "title": "Tsaritsa's Call to Arms",
+    "start": "2026-12-16T09:00:00+07:00",
+    "end": "2026-12-21T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 40
+     }
+    ]
+   },
+   {
+    "title": "Stygian Onslaught",
+    "start": "2026-12-23T09:00:00+07:00",
+    "end": "2027-01-26T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Primogem",
+      "qty": 450
+     }
+    ]
+   },
+   {
+    "title": "Sixth Cycle of \"To Temper Thyself and Journey Far\"",
+    "start": "2026-11-02T09:00:00+07:00",
+    "end": "2027-01-25T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Item",
+      "qty": null
+     },
+     {
+      "name": "Chest",
+      "qty": null
+     }
+    ]
+   }
+  ],
+  "tries": [
+   {
+    "model": "haiku-1",
+    "problems": []
+   },
+   {
+    "model": "haiku-2",
+    "problems": []
+   },
+   {
+    "model": "sonnet",
+    "problems": []
+   }
+  ]
  }
 }

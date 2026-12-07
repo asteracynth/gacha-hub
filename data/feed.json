@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:02:00+07:00",
+ "updatedAt": "2026-12-07T07:04:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -13,6 +13,8 @@
    "fullTitle": "Rèn Luyện Tiến Bước: Phần Thưởng Chăm Chỉ",
    "titleEn": "To Temper Thyself and Journey Far",
    "free": false,
+   "reward": "Item, Chest",
+   "rewardBy": "sonnet",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/08/21/be6c48ad0c3f3151bdaab9a2323daecf_7613300173022304985_transformed.png"
   },
   {
@@ -295,6 +297,36 @@
    "img": "img/gi/df701ffc81974d.webp"
   },
   {
+   "id": "gi-cal-7.3-winternearsitsend",
+   "game": "gi",
+   "kind": "event",
+   "title": "Winter Nears Its End",
+   "titleEn": "Winter Nears Its End",
+   "start": "2026-12-16T09:00:00+07:00",
+   "end": "2026-12-29T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47665080",
+   "rewardBy": "sonnet",
+   "approxStart": true,
+   "reward": "Primogem, Item, Book",
+   "free": true
+  },
+  {
+   "id": "gi-cal-7.3-tsaritsascalltoarms",
+   "game": "gi",
+   "kind": "event",
+   "title": "Tsaritsa's Call to Arms",
+   "titleEn": "Tsaritsa's Call to Arms",
+   "start": "2026-12-16T09:00:00+07:00",
+   "end": "2026-12-21T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47665080",
+   "rewardBy": "sonnet",
+   "approxStart": true,
+   "reward": "Primogem ×40",
+   "free": true
+  },
+  {
    "bannerType": "character",
    "end": "2027-01-05T13:59:00+07:00",
    "featured": [
@@ -331,6 +363,66 @@
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/fa52ccbf2fdb24.webp",
    "portrait": "img/gi/933ffad07dbd0d.webp"
+  },
+  {
+   "id": "gi-cal-7.3-astudyindivergence",
+   "game": "gi",
+   "kind": "event",
+   "title": "A Study in Divergence",
+   "titleEn": "A Study in Divergence",
+   "start": "2026-12-18T09:00:00+07:00",
+   "end": "2026-12-28T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47665080",
+   "rewardBy": "sonnet",
+   "approxStart": true,
+   "reward": "Primogem ×420",
+   "free": true
+  },
+  {
+   "id": "gi-cal-7.3-stygianonslaught",
+   "game": "gi",
+   "kind": "event",
+   "title": "Stygian Onslaught",
+   "titleEn": "Stygian Onslaught",
+   "start": "2026-12-23T09:00:00+07:00",
+   "end": "2027-01-26T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47665080",
+   "rewardBy": "sonnet",
+   "approxStart": true,
+   "reward": "Primogem ×450",
+   "free": true
+  },
+  {
+   "id": "gi-cal-7.3-newyearsblessingsfromthelandofsnow",
+   "game": "gi",
+   "kind": "event",
+   "title": "New Year's Blessings From the Land of Snow",
+   "titleEn": "New Year's Blessings From the Land of Snow",
+   "start": "2026-12-28T09:00:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47665080",
+   "rewardBy": "sonnet",
+   "approxStart": true,
+   "reward": "Book, Dish, Dish",
+   "free": false
+  },
+  {
+   "id": "gi-cal-7.3-thewindsrefraintheflowersname",
+   "game": "gi",
+   "kind": "event",
+   "title": "The Wind's Refrain, the Flower's Name",
+   "titleEn": "The Wind's Refrain, the Flower's Name",
+   "start": "2026-12-31T09:00:00+07:00",
+   "end": "2027-01-18T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47665080",
+   "rewardBy": "sonnet",
+   "approxStart": true,
+   "reward": "Primogem ×920, Weapon",
+   "free": true
   },
   {
    "bannerType": "character",
@@ -373,6 +465,21 @@
    "portrait": "img/gi/6aa0985ceda427.webp"
   },
   {
+   "id": "gi-cal-7.3-strategicplanninginsightfulinquiry",
+   "game": "gi",
+   "kind": "event",
+   "title": "Strategic Planning: Insightful Inquiry",
+   "titleEn": "Strategic Planning: Insightful Inquiry",
+   "start": "2027-01-08T09:00:00+07:00",
+   "end": "2027-01-18T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47665080",
+   "rewardBy": "sonnet",
+   "approxStart": true,
+   "reward": "Primogem ×420",
+   "free": true
+  },
+  {
    "id": "gi-live-7.4",
    "game": "gi",
    "kind": "livestream",
@@ -382,6 +489,21 @@
    "predicted": true,
    "src": "sample",
    "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
+  },
+  {
+   "id": "gi-cal-7.3-overflowingfavor",
+   "game": "gi",
+   "kind": "event",
+   "title": "Overflowing Favor",
+   "titleEn": "Overflowing Favor",
+   "start": "2027-01-18T09:00:00+07:00",
+   "end": "2027-01-25T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47665080",
+   "rewardBy": "sonnet",
+   "approxStart": true,
+   "reward": "Item",
+   "free": false
   },
   {
    "end": "2027-01-28T07:00:00+07:00",
