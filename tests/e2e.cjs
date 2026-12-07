@@ -11,7 +11,7 @@ let prefs={starred:[],wishlist:[{name:'inZOI',threshold:30}],newsGames:['Stardew
 const enc=o=>Buffer.from(JSON.stringify(o)).toString('base64');
 await ctx.route('https://api.github.com/**',async r=>{const u=r.request().url(),m=r.request().method();
  if(/\/repos\/asteracynth\/gacha-hub$/.test(u))return r.fulfill({json:{permissions:{push:true}}});
- const isPush=u.includes('push.json');
+ const isPush=false;
  if(m==='GET')return r.fulfill({json:{content:enc(isPush?push:prefs),sha:String(sha)}});
  if(m==='PUT'){const body=JSON.parse(r.request().postData());const d=JSON.parse(Buffer.from(body.content,'base64').toString());if(isPush)push=d;else prefs=d;sha++;puts.push(body.message);return r.fulfill({json:{content:{sha:String(sha)}}})}
  r.fulfill({status:404,json:{}})});
@@ -24,7 +24,6 @@ ok('chưa có token: hiện lời nhắc, ẩn nút sửa',(await p.locator('.of
 // settings: save token
 await p.click('[data-settings]');await p.fill('#tok','github_pat_test');await p.click('[data-toksave]');await p.waitForTimeout(400);
 ok('lưu token và kiểm tra quyền',(await p.textContent('#tokmsg')).includes('dùng được'));
-ok('bảng cài đặt có phần thông báo',(await p.locator('[data-pushon]').count())===1);
 await p.click('[data-close]');await p.waitForTimeout(300);
 // wishlist add
 await p.fill('#waddn','Hades II');await p.click('#wadd button');await p.waitForTimeout(600);
@@ -67,9 +66,6 @@ await p.goto(BASE+'/#today');await p.waitForTimeout(600);
 const dchk=p.locator('[data-daily]').first();await dchk.click();await p.waitForTimeout(200);
 ok('đánh dấu điểm danh',(await p.locator('[data-daily]').first().getAttribute('aria-pressed'))==='true');
 if(await p.locator('[data-claim]').count()){await p.locator('[data-claim]').first().click();await p.waitForTimeout(200);ok('đánh dấu đã nhận quà',(await p.locator('.ticket.done').count())>=1);}
-// push without push service (headless): clear error, no crash
-await p.goto(BASE+'/#games');await p.waitForTimeout(500);await p.click('[data-settings]');await p.click('[data-pushon]');await p.waitForTimeout(1500);
-ok('bật thông báo khi trình duyệt không hỗ trợ: báo lỗi rõ ràng',/Chưa bật được|không hỗ trợ|Đã bật/.test(await p.textContent('#pushmsg')));
 // offline mode
 await p.reload();await p.waitForTimeout(800);await ctx.setOffline(true);await p.goto(BASE+'/#today').catch(()=>{});await p.waitForTimeout(800);
 ok('mất mạng vẫn mở được app với dữ liệu đã lưu',(await p.textContent('body')).includes('Hôm nay'));

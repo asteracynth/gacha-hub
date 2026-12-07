@@ -7,7 +7,6 @@
   },
   "dependencies": {
     "sharp": "0.33.5",
-    "@techstark/opencv-js": "4.12.0-release.1",
-    "web-push": "3.6.7"
+    "@techstark/opencv-js": "4.12.0-release.1"
   }
 }

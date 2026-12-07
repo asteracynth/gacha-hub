@@ -241,7 +241,7 @@ async function ghJson(path, change) {
     if (!cur.ok) throw new Error(cur.status === 401 ? 'token không hợp lệ' : cur.status === 404 ? 'token không có quyền với repo' : 'GitHub ' + cur.status);
     const j = await cur.json(), prefs = JSON.parse(unb64(j.content));
     change(prefs);
-    const put = await fetch(url, {method:'PUT', headers, body: JSON.stringify({message: path.endsWith('push.json') ? 'Cập nhật thiết bị nhận thông báo' : 'Cập nhật cài đặt từ app', content:b64(JSON.stringify(prefs, null, 1) + '\n'), sha:j.sha, branch:GH.branch})});
+    const put = await fetch(url, {method:'PUT', headers, body: JSON.stringify({message: 'Cập nhật cài đặt từ app', content:b64(JSON.stringify(prefs, null, 1) + '\n'), sha:j.sha, branch:GH.branch})});
     if (put.ok) return prefs;
     if (put.status !== 409) throw new Error(put.status === 403 ? 'token chỉ có quyền đọc' : 'GitHub ' + put.status);
   }
@@ -260,34 +260,7 @@ function openSettings() {
   openSheet(`<h2>Cài đặt</h2><p class="small" style="margin:0">Để sửa wishlist, game theo dõi và nhân vật đang chờ ngay trên app, app cần một GitHub token chỉ có quyền với repo này. Token chỉ lưu trên máy này.</p>
   <ol class="small" style="margin:0;padding-left:18px"><li>Mở GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li><li>Repository access: chỉ chọn <b>asteracynth/gacha-hub</b>. Permissions → Contents: <b>Read and write</b>.</li><li>Dán token vào ô dưới.</li></ol>
   <label class="f" for="tok">GitHub token<input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(t)}" style="height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px"></label>
-  <div class="row" style="gap:8px"><button class="btn ink" data-toksave>Lưu và kiểm tra</button>${t ? '<button class="btn soft" data-tokclear>Xoá token</button>' : ''}</div><div class="small" id="tokmsg">${t ? 'Đã có token trên máy này.' : 'Chưa có token.'}</div>
-  <h2 style="margin-top:8px">Thông báo</h2><p class="small" style="margin:0">Một thông báo mỗi sáng khi có: quà sắp hết hạn trong 48 giờ, banner nhân vật đang chờ sắp mở, code mới, nhân vật mới, wishlist giảm giá, nguồn dữ liệu lỗi.</p>
-  <div class="row" style="gap:8px"><button class="btn teal" data-pushon>Bật trên máy này</button><button class="btn soft" data-pushoff>Tắt</button></div><div class="small" id="pushmsg">Đang kiểm tra…</div>`);
-  currentSub().then(sub => { const m = document.getElementById('pushmsg'); if (m) m.textContent = !pushOk() ? 'Trình duyệt này không hỗ trợ thông báo đẩy.' : sub ? 'Máy này đang nhận thông báo.' : 'Máy này chưa bật thông báo.'; }).catch(() => {});
-}
-// ---------- Web Push ----------
-// public key published by the crawler from the repository variable VAPID_PUBLIC_KEY
-const vapidKey = async () => { try { const r = await fetch('data/vapid.json', {cache:'no-cache'}); return r.ok ? (await r.json()).publicKey : ''; } catch (e) { return ''; } };
-const pushOk = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
-const keyBytes = k => { const p = '='.repeat((4 - k.length % 4) % 4), b = atob((k + p).replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(b, c => c.charCodeAt(0)); };
-async function currentSub() { if (!pushOk()) return null; const r = await navigator.serviceWorker.ready; return r.pushManager.getSubscription(); }
-async function enablePush(msg) {
-  if (!pushOk()) throw new Error('trình duyệt này không hỗ trợ (trên iPhone cần thêm app vào màn hình chính trước)');
-  if (!token()) throw new Error('cần GitHub token để lưu thiết bị');
-  const perm = await Notification.requestPermission();
-  if (perm !== 'granted') throw new Error('chưa cho phép thông báo');
-  const key = await vapidKey();
-  if (!key) throw new Error('repo chưa có khoá thông báo (biến VAPID_PUBLIC_KEY), xem README');
-  const reg = await navigator.serviceWorker.ready;
-  const sub = await reg.pushManager.subscribe({userVisibleOnly:true, applicationServerKey:keyBytes(key)});
-  const j = sub.toJSON();
-  await ghJson('data/push.json', d => { d.subscriptions = (d.subscriptions || []).filter(x => x.endpoint !== j.endpoint); d.subscriptions.push({endpoint:j.endpoint, keys:j.keys, device:navigator.userAgent.replace(/^.*?\(([^;)]+).*$/, '$1').slice(0, 40), addedAt:new Date().toISOString()}); });
-  msg.textContent = 'Đã bật. Mỗi sáng sau 05:17, nếu có tin mới, máy này nhận một thông báo tổng hợp.';
-}
-async function disablePush(msg) {
-  const sub = await currentSub();
-  if (sub) { const ep = sub.endpoint; await sub.unsubscribe(); if (token()) await ghJson('data/push.json', d => { d.subscriptions = (d.subscriptions || []).filter(x => x.endpoint !== ep); }); }
-  msg.textContent = 'Đã tắt thông báo trên máy này.';
+  <div class="row" style="gap:8px"><button class="btn ink" data-toksave>Lưu và kiểm tra</button>${t ? '<button class="btn soft" data-tokclear>Xoá token</button>' : ''}</div><div class="small" id="tokmsg">${t ? 'Đã có token trên máy này.' : 'Chưa có token.'}</div>`);
 }
 async function checkToken(t) {
   const r = await fetch(`https://api.github.com/repos/${GH.repo}`, {headers:{Authorization:`Bearer ${t}`, Accept:'application/vnd.github+json'}});
@@ -362,8 +335,6 @@ document.addEventListener('click', e => {
   }
   else if (ds.settings !== undefined) { openSettings(); return; }
   else if (ds.toksave !== undefined) { const t = document.getElementById('tok').value.trim(), m = document.getElementById('tokmsg'); m.textContent = 'Đang kiểm tra…'; checkToken(t).then(() => { try { localStorage.setItem(TK, t); } catch (e) {} m.textContent = 'Token dùng được. Đã lưu trên máy này.'; render(); }).catch(e => { m.textContent = 'Không dùng được: ' + e.message; }); return; }
-  else if (ds.pushon !== undefined) { const m = document.getElementById('pushmsg'); m.textContent = 'Đang bật…'; enablePush(m).catch(e => { m.textContent = 'Chưa bật được: ' + e.message; }); return; }
-  else if (ds.pushoff !== undefined) { const m = document.getElementById('pushmsg'); disablePush(m).catch(e => { m.textContent = 'Lỗi: ' + e.message; }); return; }
   else if (ds.tokclear !== undefined) { try { localStorage.removeItem(TK); } catch (e) {} document.getElementById('dlg').close(); }
   else if (ds.wrm !== undefined) { const w = (D().prefs.wishlist || [])[+ds.wrm]; if (w) changePrefs(p => { p.wishlist = (p.wishlist || []).filter(x => x.name !== w.name); }, `Đã bỏ ${w.name} khỏi wishlist`); return; }
   else if (ds.wsug !== undefined) { const g = (D().offline.suggestions || [])[+ds.wsug]; if (g) changePrefs(p => { if (!(p.wishlist || []).some(x => x.name.toLowerCase() === g.name.toLowerCase())) p.wishlist = [...(p.wishlist || []), {name:g.name, threshold:30}]; }, `Đã thêm ${g.name} vào wishlist`); return; }

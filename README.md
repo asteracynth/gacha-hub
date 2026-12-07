@@ -32,16 +32,13 @@ python3 -m http.server -d _site 8000   # mở http://localhost:8000
 
 Tab Game hoặc Offline → **Cài đặt**:
 - **GitHub token** (fine-grained, chỉ repo `gacha-hub`, Contents: Read and write) để sửa wishlist, ngưỡng giảm giá, game theo dõi tin và nhân vật đang chờ ngay trên app. Thay đổi ghi vào `data/prefs.json`, mọi máy và crawler dùng chung. Token chỉ lưu trên máy.
-- **Thông báo**: bật Web Push cho máy đang dùng (mã đăng ký lưu ở `data/push.json`). Mỗi sáng sau 05:17, nếu có tin mới, máy nhận một thông báo tổng hợp.
 
 ## Secrets của repo
 
 | Secret | Dùng cho |
 |---|---|
 | `CLAUDE_CODE_OAUTH_TOKEN` | AI đọc ảnh lịch event, gợi ý game (từ `claude setup-token`) |
-| `VAPID_PRIVATE_KEY` | ký thông báo đẩy |
 
-Biến (Settings → Secrets and variables → Actions → **Variables**): `VAPID_PUBLIC_KEY`, khoá công khai đi cùng. Tạo cặp khoá trên máy: `npx web-push generate-vapid-keys`. Crawler ghi khoá công khai ra `data/vapid.json` cho app.
 
 ## Kiểm thử
 

@@ -17,7 +17,6 @@ import { aiAvailable } from './ai/claude.mjs';
 import { extractPictures, keyOf } from './ai/extract.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
 import { suggestGames } from './sources/suggest.mjs';
-import { notify } from './notify.mjs';
 let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
@@ -196,12 +195,6 @@ feed.updatedAt = isoVN(now);
 health.updatedAt = now.toISOString();
 state.lastRun = now.toISOString();
 state.articles = articles.length;
-
-// Web Push: one summary of what is new since the last run. The app reads the public key from data/vapid.json.
-if (process.env.VAPID_PUBLIC_KEY) await write('vapid.json', { publicKey: process.env.VAPID_PUBLIC_KEY });
-const push = await read('push.json', { subscriptions: [] });
-try { const n = await notify({ feed, offline, prefs, health, push, state, now }); health.push = { ...n, lastRun: now.toISOString() }; log('thông báo:', JSON.stringify(n)); if (n.sent || n.subs !== (push.subscriptions || []).length) await write('push.json', push); }
-catch (e) { health.push = { error: e.message, lastRun: now.toISOString() }; log('LỖI  thông báo', e.message); }
 
 await write('feed.json', feed);
 await write('offline.json', offline);
