@@ -81,10 +81,10 @@ export const sleep = ms => new Promise(r => setTimeout(r, ms));
 export const uniq = a => [...new Set(a.filter(Boolean))];
 export function log(...a) { console.log(new Date().toISOString().slice(11, 19), ...a); }
 
-// Pictures of a notice paired with the text that follows each one (a banner picture sits right above
-// its section): [{ src, after }]
+// Pictures of a notice with the text around each one: [{ src, before, after }]
 export function picturesWithText(html) {
   const parts = String(html || '').replace(/&quot;/g, '"').replace(/&amp;/g, '&').split(/(<img[^>]+>)/i), out = [];
-  parts.forEach((p, k) => { const m = p.match(/<img[^>]+src=["'](https:[^"']+)["']/i); if (m) out.push({ src: m[1], after: htmlToText(parts[k + 1] || '').slice(0, 400) }); });
+  let since = 0; // text between the previous picture and this one
+  parts.forEach((p, k) => { const m = p.match(/<img[^>]+src=["'](https:[^"']+)["']/i); if (m) { out.push({ src: m[1], before: htmlToText(parts.slice(since, k).join('')), after: htmlToText(parts[k + 1] || '').slice(0, 400) }); since = k + 1; } });
   return out;
 }

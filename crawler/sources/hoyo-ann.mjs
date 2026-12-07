@@ -92,7 +92,7 @@ export async function crawlAnn(game) {
     if (startTxt && !endTxt) end = new Date(+start + PATCH_DAYS * 864e5);
     patch = { ver, start, end };
     const viName = (viTitle(a.ann_id).match(/["“]([^"”]+)["”]/) || [])[1];
-    items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${viName || name ? ` "${viName || name}"` : ''}`, titleEn: name || undefined, start: isoVN(start), end: isoVN(end), src: 'official', img: art(a), version: ver });
+    items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${viName || name ? ` "${viName || name}"` : ''}`, titleEn: name || undefined, start: isoVN(start), end: isoVN(end), src: 'official', img: art(a), version: ver, notice: noticeText(VI[a.ann_id]?.text || text) });
   }
   // ZZZ: one notice lists every Signal Search channel of the version with a shared period
   const zzzChannels = (a, text, title) => {
@@ -104,7 +104,9 @@ export async function crawlAnn(game) {
     const viNames = [...(VI[a.ann_id]?.text || '').matchAll(/Sự Kiện Chỉnh Kênh ["“]([^"”]+)["”]/gi)].map(m => m[1]);
     // each channel's banner picture sits right above its section (Vietnamese notice first: its pictures carry Vietnamese text)
     const viPics = picturesWithText(VI[a.ann_id]?.html), enPics = picturesWithText(body[a.ann_id]?.content);
-    const picOf = (en, vi, idx, total) => (vi && viPics.find(p => p.after.slice(0, 200).includes(vi)))?.src || enPics.find(p => p.after.slice(0, 200).includes(en))?.src
+    // a channel's picture sits under its header, above the line naming its S-Rank (the next header follows)
+    const head = p => p.after.split(/Sự Kiện Chỉnh Kênh|Signal Search Details/i)[0];
+    const picOf = (featured, vi, idx, total) => viPics.find(p => head(p).includes(featured) || (vi && head(p).includes(vi)))?.src || enPics.find(p => head(p).includes(featured))?.src
       || (viPics.length === total ? viPics[idx].src : enPics.length === total ? enPics[idx].src : '');
     for (let k = 1; k < parts.length; k += 2) {
       const name = parts[k], body = parts[k + 1] || '';
@@ -112,7 +114,7 @@ export async function crawlAnn(game) {
       if (!m) continue;
       const agent = m[1] === 'Agent';
       const total = (parts.length - 1) / 2, vn = viNames.length === total ? viNames[(k - 1) / 2] : '';
-      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: vn || name, titleEn: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: picOf(name, vn, (k - 1) / 2, total) || '' });
+      out.push({ id: `zzz-ann-${a.ann_id}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: vn || name, titleEn: name, featured: agent ? [m[2].trim()] : [], weapon: agent ? undefined : m[2].trim(), start: isoVN(start), end: isoVN(end), src: 'official', img: picOf(m[2].trim(), vn, (k - 1) / 2, total) || '', notice: noticeText(VI[a.ann_id]?.text || text) });
     }
     return out;
   };

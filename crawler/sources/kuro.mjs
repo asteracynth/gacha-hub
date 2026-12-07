@@ -48,8 +48,8 @@ export async function crawlKuro() {
   // ---- banners: the two latest Convene notices ----
   for (const a of list.filter(x => /Featured Resonator\/Weapon Convene: Phase/i.test(x.articleTitle || '')).slice(0, 2)) {
     const { text, html } = await article(a);
-    // each banner picture sits right above the '[Name] Featured … Convene' section it shows
-    const pics = picturesWithText(html), picOf = n => (pics.find(p => p.after.trim().startsWith(`[${n}]`)) || pics.find(p => p.after.includes(`[${n}]`)) || {}).src;
+    // each banner picture closes its own '[Name] Featured … Convene' section
+    const pics = picturesWithText(html), picOf = n => (pics.find(p => p.before.includes(`[${n}]`)) || {}).src;
     // one section per "During the event, 5-Star …" line; a section header can be an image, so the
     // banner name comes from "[Name] is a Featured Resonator Convene event banner"
     for (const seg of text.split(/(?=During the event, 5-Star (?:Resonator|Weapon):)/).slice(1)) {

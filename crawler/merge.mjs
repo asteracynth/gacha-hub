@@ -55,7 +55,7 @@ function carry(n, o) {
   if (!n.reward && o.reward) { n.reward = o.reward; n.free = o.free ?? true; }
   if (!n.note && o.note && !CRAWLER_ID.test(o.id)) n.note = o.note;
   if (!n.featured?.length && o.featured?.length) n.featured = o.featured;
-  if (!n.img && o.img) n.img = o.img;
+  if (!n.img && o.img) { n.img = o.img; if (o.imgSrc) n.imgSrc = o.imgSrc; }
   if (!n.summary && o.summary) n.summary = o.summary;
 }
 
