@@ -40,7 +40,7 @@ Tab Game hoặc Offline → **Cài đặt**:
 | Secret | Dùng cho |
 |---|---|
 | `CLAUDE_CODE_OAUTH_TOKEN` | AI đọc ảnh lịch event, gợi ý game (từ `claude setup-token`) |
-| `HOYO_COOKIES` | Cookie HoYoLAB (`ltuid_v2=...; ltoken_v2=...; cookie_token_v2=...; stoken_v2=...`) hoặc JSON `{"default": "...", "pp": "...", "gi": "...", "zzz": "..."}` để chạy `redeem.yml` |
+| `HOYO_COOKIES` | Gồm 6 cookie lấy từ Application → Cookies trên trình duyệt: `ltuid_v2`, `ltoken_v2`, `ltmid_v2` (từ `hoyolab.com`) + `cookie_token_v2`, `account_id_v2`, `account_mid_v2` (từ `planet.hoyoverse.com/en-us/redeem`) ghép dạng `k1=v1; k2=v2; ...` (hoặc JSON `{"default": "...", "pp": "...", "gi": "...", "zzz": "..."}`; `stoken_v2` là tuỳ chọn) |
 | `HOYO_UIDS` | *(Tuỳ chọn)* JSON `{"pp": 123, "gi": 456, "zzz": 789}` nếu muốn ép UID thay vì tự nhận diện |
 
 
