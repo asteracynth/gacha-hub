@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:35:00+07:00",
+ "updatedAt": "2026-12-07T12:36:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -415,8 +415,8 @@
   {
    "id": "gi-cal-7.3-stygianonslaught",
    "game": "gi",
-   "kind": "event",
-   "title": "Stygian Onslaught",
+   "kind": "endgame",
+   "title": "Ảo Cảnh Hiểm Ác",
    "titleEn": "Stygian Onslaught",
    "start": "2026-12-23T09:00:00+07:00",
    "end": "2027-01-26T02:59:00+07:00",
@@ -425,7 +425,8 @@
    "rewardBy": "sonnet",
    "approxStart": true,
    "reward": "Primogem ×450",
-   "free": true
+   "free": true,
+   "recur": "Mở theo từng phiên bản"
   },
   {
    "id": "gi-cal-7.3-newyearsblessingsfromthelandofsnow",
