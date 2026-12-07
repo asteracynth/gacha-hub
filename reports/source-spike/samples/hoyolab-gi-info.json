@@ -129,10 +129,10 @@
    },
    "topic_ids": [],
    "view_status": 1,
-   "max_floor": 69,
+   "max_floor": 70,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-07 05:28:46",
+   "reply_time": "2026-12-07 05:33:08",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -167,21 +167,21 @@
     ],
     "future_post_id": "25354",
     "lang_subject": {
-     "ko-kr": "캐릭터 스킬 쇼케이스——「여왕의 그림자」·다니카",
+     "es-es": "Demo de habilidades de personaje - Dánica, \"la Sombra del Palacio Invernal\"",
+     "th-th": "ตัวอย่างสกิลตัวละคร: \"เงาบริพารวังเหมันต์\" - Danica",
      "tr-tr": "Karakter Beceri Tanıtımı - \"Kış Sarayının Gölge Hizmetkarı\" Danica",
      "it-it": "Presentazione abilità personaggio - Danica \"Assistente ombra del Palazzo d'Inverno\"",
      "zh-tw": "角色技能展示——「冬宮侍影」·達妮卡",
+     "pt-pt": "Apresentação das Habilidades de Personagem — \"Sombra Guardiã do Palácio Invernal\" - Danica",
+     "id-id": "Demo Skill Karakter — \"Winter Palace's Attendant Shadow\" Danica",
+     "en-us": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
+     "vi-vn": "Giới Thiệu Kỹ Năng Nhân Vật: Hầu Cận Băng Cung - Danica",
      "fr-fr": "Démo des compétences de personnage – Danica · Ombre au service du Palais d'hiver",
      "ja-jp": "キャラクター能力紹介——「スネージナヤパレスに侍る影」ダニカ",
-     "de-de": "Vorführung der Fähigkeiten der Figuren – „Danica: Schattendienerin des Winterpalastes“",
-     "id-id": "Demo Skill Karakter — \"Winter Palace's Attendant Shadow\" Danica",
-     "es-es": "Demo de habilidades de personaje - Dánica, \"la Sombra del Palacio Invernal\"",
      "ru-ru": "Демонстрация навыков персонажа: «Тень Зимнего дворца» Даника",
-     "zh-cn": "角色技能演示——「冬宫侍影」·达妮卡",
-     "vi-vn": "Giới Thiệu Kỹ Năng Nhân Vật: Hầu Cận Băng Cung - Danica",
-     "en-us": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
-     "pt-pt": "Apresentação das Habilidades de Personagem — \"Sombra Guardiã do Palácio Invernal\" - Danica",
-     "th-th": "ตัวอย่างสกิลตัวละคร: \"เงาบริพารวังเหมันต์\" - Danica"
+     "de-de": "Vorführung der Fähigkeiten der Figuren – „Danica: Schattendienerin des Winterpalastes“",
+     "ko-kr": "캐릭터 스킬 쇼케이스——「여왕의 그림자」·다니카",
+     "zh-cn": "角色技能演示——「冬宫侍影」·达妮卡"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -247,10 +247,10 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 10279,
-   "reply_num": 64,
-   "like_num": 481,
-   "bookmark_num": 75,
+   "view_num": 10410,
+   "reply_num": 65,
+   "like_num": 488,
+   "bookmark_num": 76,
    "share_num": 10,
    "view_num_unit": "",
    "reply_num_unit": "",
@@ -263,11 +263,11 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 441
+     "upvote_num": 447
     },
     {
      "upvote_id": "2",
-     "upvote_num": 29
+     "upvote_num": 30
     },
     {
      "upvote_id": "4",
@@ -310,6 +310,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 1,
+      "lt_point": {
+       "x": 571,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1077,
+       "y": 674
+      }
+     },
+     {
       "ratio": 2,
       "lt_point": {
        "x": 412,
@@ -340,17 +351,6 @@
       "rb_point": {
        "x": 1199,
        "y": 462
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 571,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1077,
-       "y": 674
       }
      }
     ],
@@ -631,6 +631,17 @@
     "spoiler": false,
     "cuts": [
      {
+      "ratio": 1,
+      "lt_point": {
+       "x": 571,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1077,
+       "y": 674
+      }
+     },
+     {
       "ratio": 2,
       "lt_point": {
        "x": 412,
@@ -661,17 +672,6 @@
       "rb_point": {
        "x": 1199,
        "y": 462
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 571,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1077,
-       "y": 674
       }
      }
     ],

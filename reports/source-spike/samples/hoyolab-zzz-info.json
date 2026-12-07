@@ -169,21 +169,21 @@
     ],
     "future_post_id": "25348",
     "lang_subject": {
-     "ru-ru": "Эксклюзивная инфосводка от Феи | «Те, кто принёс солнце» ",
-     "de-de": "Exklusive Informationen von Fairy | Jene, die die Sonne mit sich bringt ",
-     "zh-tw": "Fairy獨家情報｜「帶來太陽的人」 ",
-     "th-th": "ข่าวกรองพิเศษจาก Fairy | \"ผู้นำพาดวงอาทิตย์\" ",
-     "tr-tr": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
      "it-it": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "ja-jp": "Fairy独占情報｜「太陽をもたらす者」 ",
      "zh-cn": "Fairy独家情报丨「带来太阳的人」 ",
-     "fr-fr": "Renseignements exclusifs de Fairy | Celle qui apporte le soleil ",
      "en-us": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
      "es-es": "Exclusiva de información de Hada | Aquella que trae el sol ",
+     "ru-ru": "Эксклюзивная инфосводка от Феи | «Те, кто принёс солнце» ",
+     "th-th": "ข่าวกรองพิเศษจาก Fairy | \"ผู้นำพาดวงอาทิตย์\" ",
+     "de-de": "Exklusive Informationen von Fairy | Jene, die die Sonne mit sich bringt ",
+     "tr-tr": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
      "id-id": "Intel Eksklusif Fairy | \"Sang Pembawa Matahari\" ",
-     "pt-pt": "Informações exclusivas da Fada | \"Aquela que traz o sol\" ",
+     "vi-vn": "Tin Độc Quyền Từ Fairy | Người Mang Mặt Trời Đến ",
      "ko-kr": "Fairy 독점 정보 | 「태양을 가져온 자」 ",
-     "vi-vn": "Tin Độc Quyền Từ Fairy | Người Mang Mặt Trời Đến "
+     "pt-pt": "Informações exclusivas da Fada | \"Aquela que traz o sol\" ",
+     "ja-jp": "Fairy独占情報｜「太陽をもたらす者」 ",
+     "fr-fr": "Renseignements exclusifs de Fairy | Celle qui apporte le soleil ",
+     "zh-tw": "Fairy獨家情報｜「帶來太陽的人」 "
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -264,7 +264,7 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 37366,
+   "view_num": 37377,
    "reply_num": 42,
    "like_num": 878,
    "bookmark_num": 142,
@@ -386,28 +386,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 1,
-      "lt_point": {
-       "x": 60,
-       "y": 55
-      },
-      "rb_point": {
-       "x": 670,
-       "y": 869
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 60,
-       "y": 55
-      },
-      "rb_point": {
-       "x": 874,
-       "y": 665
-      }
-     },
-     {
       "ratio": 3,
       "lt_point": {
        "x": 60,
@@ -428,6 +406,28 @@
        "x": 874,
        "y": 512
       }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 60,
+       "y": 55
+      },
+      "rb_point": {
+       "x": 670,
+       "y": 869
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 60,
+       "y": 55
+      },
+      "rb_point": {
+       "x": 874,
+       "y": 665
+      }
      }
     ],
     "tag_info": {
@@ -444,28 +444,6 @@
     "size": "328351",
     "spoiler": false,
     "cuts": [
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 75,
-       "y": 59
-      },
-      "rb_point": {
-       "x": 862,
-       "y": 649
-      }
-     },
-     {
-      "ratio": 3,
-      "lt_point": {
-       "x": 75,
-       "y": 59
-      },
-      "rb_point": {
-       "x": 862,
-       "y": 846
-      }
-     },
      {
       "ratio": 4,
       "lt_point": {
@@ -485,6 +463,28 @@
       },
       "rb_point": {
        "x": 665,
+       "y": 846
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 75,
+       "y": 59
+      },
+      "rb_point": {
+       "x": 862,
+       "y": 649
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 75,
+       "y": 59
+      },
+      "rb_point": {
+       "x": 862,
        "y": 846
       }
      }
@@ -589,17 +589,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 3,
-      "lt_point": {
-       "x": 262,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 937,
-       "y": 675
-      }
-     },
-     {
       "ratio": 4,
       "lt_point": {
        "x": 0,
@@ -629,6 +618,17 @@
       },
       "rb_point": {
        "x": 1050,
+       "y": 675
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 262,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 937,
        "y": 675
       }
      }

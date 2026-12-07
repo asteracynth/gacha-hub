@@ -167,21 +167,21 @@
     ],
     "future_post_id": "25353",
     "lang_subject": {
-     "th-th": "[เปิดตัวเครื่องมือ] ตลาดสหายดวงดาว... เครื่องมือเทียบราคาขายพืชผลในทะเลดาวของคุณ!",
-     "es-es": "[Nueva herramienta] Mercado de amigos planetarios: ¡tu herramienta definitiva para vender cultivos y comparar precios en el Mar de Estrellas!",
-     "it-it": "Nuovo strumento | Mercato degli amici stellari: confronta i prezzi dei raccolti in tutto il Mare Stellare!",
-     "zh-cn": "【工具上线】好星友市集——你的星海卖菜比价神器！",
-     "vi-vn": "[Công Cụ Ra Mắt] Hội Chợ Bạn Sao - công cụ thần kỳ so sánh giá bán nông sản tại Biển Sao của bạn!",
-     "en-us": "[New Tool] Starmigo Market: Your Go-To Tool for Comparing Crop Prices Across the Starsea!",
-     "id-id": "[Fitur Baru] Starmigo Market: Fitur untuk Membandingkan Harga Jual Hasil Panen di Starsea!",
      "ja-jp": "【新ツール公開】星トモ市場——星の海での作物販売をもっとお得に！",
-     "tr-tr": "[Yeni Araç] Yıldız Dostları Pazarı: Yıldız Denizi'nde mahsul satarken kullanacağın fiyat karşılaştırma harikası!",
-     "ko-kr": "[도구 오픈] 별친구 장터——별바다 채소 가격 비교를 위한 필수 도구!",
-     "de-de": "[Werkzeug verfügbar] Sternenfreunde-Markt: Dein ultimatives Preisvergleichswerkzeug für den Ernteverkauf im Sternenmeer!",
-     "pt-pt": "[Nova ferramenta] Feira da Amizade Estelar: sua ferramenta ideal para comparar preços na hora de vender a colheita no Mar Estelar!",
      "zh-tw": "【工具上線】好星友市集──你的星海賣菜比價神器！",
+     "pt-pt": "[Nova ferramenta] Feira da Amizade Estelar: sua ferramenta ideal para comparar preços na hora de vender a colheita no Mar Estelar!",
+     "es-es": "[Nueva herramienta] Mercado de amigos planetarios: ¡tu herramienta definitiva para vender cultivos y comparar precios en el Mar de Estrellas!",
+     "en-us": "[New Tool] Starmigo Market: Your Go-To Tool for Comparing Crop Prices Across the Starsea!",
+     "ko-kr": "[도구 오픈] 별친구 장터——별바다 채소 가격 비교를 위한 필수 도구!",
+     "vi-vn": "[Công Cụ Ra Mắt] Hội Chợ Bạn Sao - công cụ thần kỳ so sánh giá bán nông sản tại Biển Sao của bạn!",
+     "it-it": "Nuovo strumento | Mercato degli amici stellari: confronta i prezzi dei raccolti in tutto il Mare Stellare!",
      "ru-ru": "[Новый инструмент] Ярмарка звёздных друзей — ваш незаменимый помощник для сравнения цен на урожай по всему Звёздному морю!",
-     "fr-fr": "Nouvel outil | Marché des stellamis : Trouvez les meilleurs prix de la Mer stellaire pour vos cultures !"
+     "tr-tr": "[Yeni Araç] Yıldız Dostları Pazarı: Yıldız Denizi'nde mahsul satarken kullanacağın fiyat karşılaştırma harikası!",
+     "fr-fr": "Nouvel outil | Marché des stellamis : Trouvez les meilleurs prix de la Mer stellaire pour vos cultures !",
+     "zh-cn": "【工具上线】好星友市集——你的星海卖菜比价神器！",
+     "th-th": "[เปิดตัวเครื่องมือ] ตลาดสหายดวงดาว... เครื่องมือเทียบราคาขายพืชผลในทะเลดาวของคุณ!",
+     "id-id": "[Fitur Baru] Starmigo Market: Fitur untuk Membandingkan Harga Jual Hasil Panen di Starsea!",
+     "de-de": "[Werkzeug verfügbar] Sternenfreunde-Markt: Dein ultimatives Preisvergleichswerkzeug für den Ernteverkauf im Sternenmeer!"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -247,7 +247,7 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 2090,
+   "view_num": 2094,
    "reply_num": 13,
    "like_num": 185,
    "bookmark_num": 15,

@@ -167,21 +167,21 @@
     ],
     "future_post_id": "25304",
     "lang_subject": {
-     "ko-kr": "원신·티바트 메모리얼 스테이션 오픈!",
-     "de-de": "„Genshin Impact – Erinnerungen an Teyvat“ ist jetzt verfügbar!",
-     "id-id": "Genshin Impact · Kenangan di Teyvat kini telah hadir!",
-     "es-es": "¡«Genshin Impact: Memorias de Teyvat» ya está disponible!",
-     "fr-fr": "« Genshin Impact · Souvenirs de Teyvat » est disponible !",
-     "vi-vn": "Genshin Impact - Trạm Kỷ Niệm Teyvat đã chính thức ra mắt!",
-     "it-it": "Il sito Genshin Impact - Ricordi di Teyvat è ora online!",
-     "tr-tr": "Genshin Impact Teyvat Hatıraları yayınlandı!",
-     "zh-tw": "《原神》·提瓦特紀念站現已上線！",
-     "zh-cn": "原神·提瓦特纪念站现已上线！",
-     "ja-jp": "原神-テイワットメモリアル-がリリース！",
-     "en-us": "Genshin Impact · Memories of Teyvat is now live!",
-     "th-th": "Genshin Impact - สถานีความทรงจำแห่ง Teyvat เปิดแล้ว!",
      "pt-pt": "Genshin Impact: Memórias de Teyvat já está disponível!",
-     "ru-ru": "Сайт Genshin Impact: Воспоминания о Тейвате уже доступен!"
+     "th-th": "Genshin Impact - สถานีความทรงจำแห่ง Teyvat เปิดแล้ว!",
+     "de-de": "„Genshin Impact – Erinnerungen an Teyvat“ ist jetzt verfügbar!",
+     "es-es": "¡«Genshin Impact: Memorias de Teyvat» ya está disponible!",
+     "tr-tr": "Genshin Impact Teyvat Hatıraları yayınlandı!",
+     "vi-vn": "Genshin Impact - Trạm Kỷ Niệm Teyvat đã chính thức ra mắt!",
+     "fr-fr": "« Genshin Impact · Souvenirs de Teyvat » est disponible !",
+     "zh-tw": "《原神》·提瓦特紀念站現已上線！",
+     "id-id": "Genshin Impact · Kenangan di Teyvat kini telah hadir!",
+     "it-it": "Il sito Genshin Impact - Ricordi di Teyvat è ora online!",
+     "ko-kr": "원신·티바트 메모리얼 스테이션 오픈!",
+     "ru-ru": "Сайт Genshin Impact: Воспоминания о Тейвате уже доступен!",
+     "ja-jp": "原神-テイワットメモリアル-がリリース！",
+     "zh-cn": "原神·提瓦特纪念站现已上线！",
+     "en-us": "Genshin Impact · Memories of Teyvat is now live!"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -247,7 +247,7 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 126181,
+   "view_num": 126222,
    "reply_num": 1436,
    "like_num": 3653,
    "bookmark_num": 1498,
@@ -310,17 +310,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 1,
-      "lt_point": {
-       "x": 227,
-       "y": 159
-      },
-      "rb_point": {
-       "x": 597,
-       "y": 653
-      }
-     },
-     {
       "ratio": 2,
       "lt_point": {
        "x": 227,
@@ -351,6 +340,17 @@
       "rb_point": {
        "x": 721,
        "y": 437
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 227,
+       "y": 159
+      },
+      "rb_point": {
+       "x": 597,
+       "y": 653
       }
      }
     ],
@@ -395,17 +395,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 1,
-      "lt_point": {
-       "x": 227,
-       "y": 159
-      },
-      "rb_point": {
-       "x": 597,
-       "y": 653
-      }
-     },
-     {
       "ratio": 2,
       "lt_point": {
        "x": 227,
@@ -436,6 +425,17 @@
       "rb_point": {
        "x": 721,
        "y": 437
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 227,
+       "y": 159
+      },
+      "rb_point": {
+       "x": 597,
+       "y": 653
       }
      }
     ],

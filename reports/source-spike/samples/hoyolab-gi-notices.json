@@ -167,21 +167,21 @@
     ],
     "future_post_id": "24994",
     "lang_subject": {
-     "vi-vn": "7.2 Vấn đề đã biết và cập nhật",
-     "ja-jp": "Ver.7.2アップデートと調整",
+     "zh-tw": "V7.2遊戲更新修復與優化說明 ",
      "de-de": "V7.2 Bekannte Probleme und Aktualisierung ",
+     "ru-ru": "V7.2 Известные проблемы и обновления",
+     "ko-kr": "7.2 버전 발견한 오류 & 업데이트 공지 ",
+     "es-es": "V7.2 Actualización y optimizaciones",
      "pt-pt": "V7.2 Atualização e Otimizações",
      "th-th": "V7.2 ปัญหาที่รับทราบแล้ว & เนื้อหาการอัปเดต ",
+     "ja-jp": "Ver.7.2アップデートと調整",
      "en-us": "V7.2 Known Issues & Update",
-     "fr-fr": "Version 7.2 : Problèmes connus & Mise à jour du",
-     "ru-ru": "V7.2 Известные проблемы и обновления",
      "it-it": "Ver.7.2 Miglioramenti e modifiche apportate",
-     "zh-tw": "V7.2遊戲更新修復與優化說明 ",
-     "zh-cn": "V7.2游戏更新修复与优化说明",
-     "tr-tr": "Ver.7.2 Oyunun güncelleme düzeltmeleri ve iyileştirme notları",
-     "ko-kr": "7.2 버전 발견한 오류 & 업데이트 공지 ",
      "id-id": "V7.2 Perbaikan dan Optimalisasi Versi ",
-     "es-es": "V7.2 Actualización y optimizaciones"
+     "fr-fr": "Version 7.2 : Problèmes connus & Mise à jour du",
+     "zh-cn": "V7.2游戏更新修复与优化说明",
+     "vi-vn": "7.2 Vấn đề đã biết và cập nhật",
+     "tr-tr": "Ver.7.2 Oyunun güncelleme düzeltmeleri ve iyileştirme notları"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -247,7 +247,7 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 94938,
+   "view_num": 94943,
    "reply_num": 2016,
    "like_num": 1896,
    "bookmark_num": 74,
@@ -310,28 +310,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 3,
-      "lt_point": {
-       "x": 27,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 417,
-       "y": 389
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 27,
-       "y": 29
-      },
-      "rb_point": {
-       "x": 603,
-       "y": 353
-      }
-     },
-     {
       "ratio": 1,
       "lt_point": {
        "x": 27,
@@ -351,6 +329,28 @@
       "rb_point": {
        "x": 547,
        "y": 389
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 27,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 417,
+       "y": 389
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 27,
+       "y": 29
+      },
+      "rb_point": {
+       "x": 603,
+       "y": 353
       }
      }
     ],
@@ -395,28 +395,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 3,
-      "lt_point": {
-       "x": 27,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 417,
-       "y": 389
-      }
-     },
-     {
-      "ratio": 4,
-      "lt_point": {
-       "x": 27,
-       "y": 29
-      },
-      "rb_point": {
-       "x": 603,
-       "y": 353
-      }
-     },
-     {
       "ratio": 1,
       "lt_point": {
        "x": 27,
@@ -436,6 +414,28 @@
       "rb_point": {
        "x": 547,
        "y": 389
+      }
+     },
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 27,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 417,
+       "y": 389
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 27,
+       "y": 29
+      },
+      "rb_point": {
+       "x": 603,
+       "y": 353
       }
      }
     ],
