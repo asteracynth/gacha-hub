@@ -1,0 +1,93 @@
+
+=== zenless-zone-zero.fandom.com | Shiyu Defense/Critical Node (5981)
+'''[Critical Node]'''<br />The current operation focuses on defending the Shiyu at the {{Color|Buzz|Critical Nodes}}. The combat zone is affected by Ether activity, which generates various special effects.<br />{{Color|Buzz|Every 14 days}} at 04:00, Ether activity cycles will cause changes to special effects and enemy setups. Players still challenging Critical Node during the update will fail the stage.<br />Each Frontier contains different types of enemies. You can check the enemies' {{Color|Buzz|weakness and resistance}} types in Details. Please arrange your Agents correspondingly.
+'''[Quick Sweep]'''<br />Achieving an S rating on the fifth Frontier allows you to automatically receive an S rating on the first three Frontiers during the next season. If you achieve an S on the fourth Frontier, you can skip the first two and start from the third Frontier next time.
+'''[Introduction]'''<br />· This Frontier challenge is divided into {{Color|Buzz|3 separate rooms}}, where Agents for each individual room must be different.<br />· In each room, accumulate combat score by having Agents perform combat actions against enemies. The final rating for the Frontier depends on the scores earned in each room.
+
+=== zenless-zone-zero.fandom.com | Deadly Assault (5572)
+'''Deadly Assault''' is a permanent high-risk combat mode in [[Zenless Zone Zero]] added in [[Version 1.4]]. It features rotating boss challenges that refresh every two weeks, alternating with [[Shiyu Defense/Critical Node|Shiyu Defense: Critical Node]].
+'''[Exclusive Rewards]'''<br />In Adversity Mode, obtaining 2 stars/3 stars will {{Color|Buzz|immediately grant time-limited namecard and dynamic avatar}} rewards after the finalization. The validity period of these time-limited items is equal to the total duration of the current season of Deadly Assault. For example, if the current season of Deadly Assault lasts for 14 days, the obtained dynamic avatar will be valid for 14 days. If the item is obtained while it is still valid, its duration will be {{Color|Buzz|extended}} by 14 days.
+
+=== zenless-zone-zero.fandom.com | Shiyu Defense/History (0)
+
+
+=== wutheringwaves.fandom.com | Tower of Adversity (5505)
+
+
+=== wutheringwaves.fandom.com | Whimpering Wastes (5599)
+|region       = Penitent's End
+Upon starting a challenge, every team must equip a Token, which grants special effects during combat. Completing a challenge consumes one Token use. Token use can be restored by [Resetting] the challenge. Some tokens have infinite uses.
+Rewards for Forbidden Waters can only be claimed once. However, the challenges and rewards of Respawning Waters: Chasm and Respawning Waters: Torrents will reset periodically with varied content and effects. When the cycle resets, the player's progress will be cleared, and they can clear each challenge again to claim rewards.
+
+=== wutheringwaves.fandom.com | Tower of Adversity/History (0)
+
+
+=== genshin-impact.fandom.com | Imaginarium Theater/Seasons (361)
+
+
+=== id5.fandom.com | Season 45 (19907)
+Season 45 of Identity V started on November 19th, 2026, and will end on January TBA, 2027. While this [[Season]] is ongoing, players can continue down the [[Logic Path]] by rolling dice, and open Essences which contain Costumes, Accessories, Images (Graffiti and Portraits), and Character actions (such as Emotes and Standby Motions) for [[Survivors]] and [[Hunters]].
+At the end of the [[Season]], the Essences are combined into a [[Memory Spheres|Memory Sphere]], which can be redeemed using [[Clues]] or [[Inspirations]]. However, S-Tier costumes will no longer be available.
+This is the nineteenth season ongoing during Identity V Version 2.0.
+Season 45 Essence 1 was released on November 19th, 2026. This essence is themed after TBA. It is a continuation of the [[Season 39 Essence 2]] lore.
+S45E1Poster.jpg|"Welcome to a mysterious store where humans and monsters coexist!" - Season 45 Essence 1 Poster ([https://twitter.com/GameIdentityV/status/2113574289949749559 Twitter]) <!--October 23rd, 2026-->
+Identity V ｜ Season 45 Essence 1 Background Story|"A mysterious agency, a peculiar little "family", and countless strange tales waiting to unfold... ✨Step into a world where humans and monsters live side by side, and discover the heartwarming story behind!" - Season 45 Essence 1 Trailer <!--November 16th, 2026-->
+| style="padding:10px;" |At last, he found the culprits behind the nightly pranks. The little monsters huddled together, looking almost sorry. They had recovered the crayons and treasures he'd lost as a child, and that's how they became friends.
+Season 45 Essence 2 will be released on December 10th, 2026. and introduced the new Survivor, the [[Chief Editor|Chief Editor, Roy Kafe]]. This essence was tied to the [[Point of Divergence]] storyline. It is a continuation of the [[Season 43 Essence 3]] lore.
+S45E2Poster.jpg|"This tale follows magical vessels whose stories unfold through books." - Season 45 Essence 2 Poster ([https://twitter.com/GameIdentityV/status/2113572647267405959 Twitter]) <!--October 23rd, 2026-->
+Identity V ｜ Season 45 Essence 2 Background Story|"Heaven or hell...Shall we begin the next chapter?" - Season 45 Essence 2 Trailer <!--November 28th, 2026-->
+Season 40 Essence 3, more commonly known as the [[Call of the Abyss X]] Essence, will be added on December 31st, 2026. It is the tenth installment of the [[Call of the Abyss]] series of costumes.
+<!--COAXPoster.jpg|[[Call of the Abyss X]] Poster ([ Twitter]) <!--December 18th, 2026-->-->
+<!--COAXEssencePoster.jpg|[[Call of the Abyss X]] Abyss Treasure Poster ([ Twitter]) <!--December 18th, 2026-->-->
+<!--COAXAbyssTreasureInGamePoster.png|[[Call of the Abyss IX]] Abyss Treasure In-Game Poster <!--December 31st, 2026-->-->
+<!--Identity V - Call of the Abyss X|"TBA" - [[Call of the Abyss X]] Trailer <!--December TBA, 2026-->-->
+| style="padding:10px;" |Sunshine, a soft little breeze, and a tiny friend arriving just in time, all gathering together for a delightfully sweet afternoon tea.
+
+=== id5.fandom.com | Thanksgiving/2026 (3988)
+| width="20%" style="text-align:left;" |< [[Thanksgiving/2025]]
+|image1=ThanksgivingBanner2026.png
+|date=November 19th - December 9th, 2026
+[Portrait Frame] [[Maple Wish]]}}'''Thanksgiving Festivities''' was the 2026 Thanksgiving Event. It took place from November 19th to December 9th, 2026.
+''Event Period: November 19th - December 2nd, 2026''<br>
+The following returning cosmetics were available in the [[Illusion Hall]] from November 26th to TBA, 2026.
+The following returning cosmetics were available in the [[Event Store]] from November 26th to TBA, 2026.
+Thanksgiving2026Rewards.jpg|Event Rewards ([https://twitter.com/GameIdentityV/status/2119723543713968464 Twitter]) <!--October 23rd, 2026-->
+Thanksgiving2026ReturningItems.jpg|Returning Cosmetics ([https://twitter.com/GameIdentityV/status/2113574678803681587 Twitter]) <!--October 23rd, 2026-->
+Thanksgiving2026GL.jpg|2026 [https://en.wikipedia.org/wiki/Thanksgiving Thanksgiving] Global Artwork ([https://twitter.com/GameIdentityV/status/2125815454270902595 Twitter]) <!--November 26th, 2026-->
+Thanksgiving2026CN.jpg|2026 [https://en.wikipedia.org/wiki/Thanksgiving Thanksgiving] Chinese Artwork ([https://weibo.com/6140485374/RtaSQ52R5 Weibo]) <!--November 26th, 2026-->
+[[Category:2026 Events]]
+
+=== id5 tìm event 2026
+
+
+=== id5 Category:Events mới nhất
+Thanksgiving/2026
+An Ordinary Day
+Nocturne Banquet
+Halloween/2026
+Cryptic Hoard
+Rustic Delights
+Mid-Autumn Festival/2026
+Celebration Gone Awry
+Chasing Light
+Shanghai Animation Film Studio Crossover
+White Cat Legend Crossover
+Polar Research Institute of China Crossover
+Ghost Festival/2026
+8th Anniversary Poster Generator
+Identity V Championship NA-EU/2026
+Qixi Festival/2026
+Beanie's Daily Crossover
+Time Raiders Crossover
+Misty Voyage
+B.Duck Crossover Part III
+B.Duck Crossover Part II
+B.Duck Crossover Part I
+Paper Bride Crossover Part II
+Midsummer Tidesong
+Stillewald's Banquet
+Dragon Boat Festival/2026
+Dragon Boat Festival/2025
+Dragon Boat Festival/2024
+Dragon Boat Festival/2023
+Dragon Boat Festival/2022
