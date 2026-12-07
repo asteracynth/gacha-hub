@@ -40,8 +40,14 @@ await p.click('[data-nrm="0"]');await p.waitForTimeout(600);
 ok('bỏ theo dõi tin Stardew Valley',!prefs.newsGames.includes('Stardew Valley'));
 await p.click('[data-nadd]');await p.fill('#nadd','Hollow Knight: Silksong');await p.click('[data-naddok]');await p.waitForTimeout(600);
 ok('thêm theo dõi tin game mới',prefs.newsGames.includes('Hollow Knight: Silksong'));
+// banners and game page
+await p.goto(BASE+'/#chars');await p.waitForTimeout(500);await p.click('[data-ctab=live]');await p.waitForTimeout(300);
+ok('banner đang chạy hiện trọn ảnh hoặc ảnh nhân vật',(await p.locator('.bcard').count())>0);
+await p.goto(BASE+'/#games');await p.waitForTimeout(500);
+ok('trang game có biểu tượng chọn game và danh sách sự kiện',(await p.locator('.gi').count())===6&&(await p.locator('.evr').count())>0);
 // star a character -> shared prefs
 await p.goto(BASE+'/#chars');await p.waitForTimeout(700);
+await p.click('[data-ctab=soon]');await p.waitForTimeout(300);
 const first=await p.locator('.ch .nm').first().textContent();
 await p.locator('[data-star]').first().click();await p.waitForTimeout(700);
 ok(`theo dõi "${first}" ghi vào prefs.starred`,prefs.starred.includes(first.trim()));
@@ -57,14 +63,17 @@ await p.goto(BASE+'/#calendar');await p.waitForTimeout(800);
 await p.evaluate(()=>{window.scrollBy(0,1200);const g=document.getElementById('gw');g.scrollLeft=400;g.dispatchEvent(new Event('scroll'))});await p.waitForTimeout(300);
 ok('hàng ngày tháng dính trên cùng khi kéo xuống',await p.evaluate(()=>Math.abs(document.querySelector('.thwrap').getBoundingClientRect().top)<2));
 ok('hàng ngày tháng chạy theo khi kéo ngang',await p.evaluate(()=>document.getElementById('th').style.transform.includes('-400')));
+// calendar: every bar keeps its name inside
+ok('tên event nằm trong thanh, không có nhãn rời',(await p.locator('.glab').count())===0);
 // item sheet
 await p.locator('.gbar').first().click();await p.waitForTimeout(300);
 ok('chạm thanh lịch mở chi tiết',await p.evaluate(()=>document.getElementById('dlg').open));
 await p.click('[data-close]');
 // daily check, claim, copy
 await p.goto(BASE+'/#today');await p.waitForTimeout(600);
-const dchk=p.locator('[data-daily]').first();await dchk.click();await p.waitForTimeout(200);
-ok('đánh dấu điểm danh',(await p.locator('[data-daily]').first().getAttribute('aria-pressed'))==='true');
+ok('đồng hồ reset ngày chạy',/^\d\d:\d\d:\d\d$/.test(await p.textContent('#rclock')));
+const c1=await p.locator('.codes .cc').count();await p.locator('.codes [data-used]').first().click();await p.waitForTimeout(200);
+ok('code đã nhập chuyển xuống mục gấp lại',(await p.locator('.usedc .cc').count())===1&&(await p.locator('.codes .cc').count())===c1);
 if(await p.locator('[data-claim]').count()){await p.locator('[data-claim]').first().click();await p.waitForTimeout(200);ok('đánh dấu đã nhận quà',(await p.locator('.ticket.done').count())>=1);}
 // offline mode
 await p.reload();await p.waitForTimeout(800);await ctx.setOffline(true);await p.goto(BASE+'/#today').catch(()=>{});await p.waitForTimeout(800);
