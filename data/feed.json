@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:41:00+07:00",
+ "updatedAt": "2026-12-07T13:13:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -1293,6 +1293,41 @@
    "free": true
   },
   {
+   "id": "zzz-ann-v3.4-later-da-khuc-huong-ve-hoi-ket",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Dạ Khúc Hướng Về Hồi Kết",
+   "featured": [
+    "Kafka"
+   ],
+   "start": "2026-12-23T11:00:00+07:00",
+   "end": "2027-01-12T13:59:00+07:00",
+   "src": "official",
+   "predicted": true,
+   "approxStart": true,
+   "note": "Có trong thông báo cập nhật 3.4; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "img": "img/zzz/b280ca87d71674.webp",
+   "portrait": "img/zzz/0eaf957c2106c0.webp"
+  },
+  {
+   "id": "zzz-ann-v3.4-later-di-ca-thoat-xac",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Di Ca Thoát Xác",
+   "featured": [],
+   "weapon": "Di Ca Thoát Xác",
+   "start": "2026-12-23T11:00:00+07:00",
+   "end": "2027-01-12T13:59:00+07:00",
+   "src": "official",
+   "predicted": true,
+   "approxStart": true,
+   "note": "Có trong thông báo cập nhật 3.4; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức"
+  },
+  {
    "end": "2027-01-12T02:59:00+07:00",
    "game": "zzz",
    "id": "zzz-3.4-ev-surprises",
@@ -1325,37 +1360,6 @@
    "predicted": true,
    "src": "rule",
    "note": "Dự đoán theo chu kỳ 42 ngày"
-  },
-  {
-   "id": "zzz-ann-v3.4-later-da-khuc-huong-ve-hoi-ket",
-   "game": "zzz",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Dạ Khúc Hướng Về Hồi Kết",
-   "featured": [
-    "Kafka"
-   ],
-   "start": "2026-12-23T11:00:00+07:00",
-   "end": "2027-01-12T13:59:00+07:00",
-   "src": "official",
-   "predicted": true,
-   "approxStart": true,
-   "note": "Có trong thông báo cập nhật 3.4; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức"
-  },
-  {
-   "id": "zzz-ann-v3.4-later-di-ca-thoat-xac",
-   "game": "zzz",
-   "kind": "banner",
-   "bannerType": "weapon",
-   "title": "Di Ca Thoát Xác",
-   "featured": [],
-   "weapon": "Di Ca Thoát Xác",
-   "start": "2026-12-23T11:00:00+07:00",
-   "end": "2027-01-12T13:59:00+07:00",
-   "src": "official",
-   "predicted": true,
-   "approxStart": true,
-   "note": "Có trong thông báo cập nhật 3.4; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức"
   }
  ],
  "codes": [

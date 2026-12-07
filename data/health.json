@@ -1,45 +1,45 @@
 {
- "updatedAt": "2026-12-07T05:41:15.623Z",
+ "updatedAt": "2026-12-07T06:13:37.637Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-07T05:41:15.623Z",
-   "lastRun": "2026-12-07T05:41:15.623Z",
+   "lastOk": "2026-12-07T06:13:37.637Z",
+   "lastRun": "2026-12-07T06:13:37.637Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 34 thông báo, 15 mục lịch",
-    "HoYoLAB: 45 bài, đọc mới 0",
+    "HoYoLAB: 120 bài, đọc mới 20",
     "Wiki (code): 10 code còn hiệu lực trên wiki"
    ]
   },
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-07T05:41:15.623Z",
-   "lastRun": "2026-12-07T05:41:15.623Z",
+   "lastOk": "2026-12-07T06:13:37.637Z",
+   "lastRun": "2026-12-07T06:13:37.637Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 20 thông báo, 12 mục lịch",
-    "HoYoLAB: 45 bài, đọc mới 0",
+    "Thông báo trong game: 20 thông báo, 14 mục lịch",
+    "HoYoLAB: 120 bài, đọc mới 20",
     "Wiki (code): 7 code còn hiệu lực trên wiki"
    ]
   },
   "pp": {
    "source": "HoYoLAB",
    "status": "ok",
-   "lastOk": "2026-12-07T05:41:15.623Z",
-   "lastRun": "2026-12-07T05:41:15.623Z",
+   "lastOk": "2026-12-07T06:13:37.637Z",
+   "lastRun": "2026-12-07T06:13:37.637Z",
    "note": "",
    "detail": [
-    "HoYoLAB: 45 bài, đọc mới 8"
+    "HoYoLAB: 98 bài, đọc mới 28"
    ]
   },
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-07T05:41:15.623Z",
-   "lastRun": "2026-12-07T05:41:15.623Z",
+   "lastOk": "2026-12-07T06:13:37.637Z",
+   "lastRun": "2026-12-07T06:13:37.637Z",
    "note": "",
    "detail": [
     "Kuro Games: 731 bài, 6 banner, 1 trang event"
@@ -48,8 +48,8 @@
   "idv": {
    "source": "Wiki Identity V",
    "status": "ok",
-   "lastOk": "2026-12-07T05:41:15.623Z",
-   "lastRun": "2026-12-07T05:41:15.623Z",
+   "lastOk": "2026-12-07T06:13:37.637Z",
+   "lastRun": "2026-12-07T06:13:37.637Z",
    "note": "",
    "detail": [
     "Wiki Identity V: 2 mùa, 1 event"
@@ -58,8 +58,8 @@
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-07T05:41:15.623Z",
-   "lastRun": "2026-12-07T05:41:15.623Z",
+   "lastOk": "2026-12-07T06:13:37.637Z",
+   "lastRun": "2026-12-07T06:13:37.637Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -68,7 +68,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-07T05:41:15.623Z",
+  "lastRun": "2026-12-07T06:13:37.637Z",
   "note": ""
  },
  "ai": {
@@ -79,6 +79,6 @@
   ],
   "failed": [],
   "summaries": "20 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
-  "lastRun": "2026-12-07T05:41:15.623Z"
+  "lastRun": "2026-12-07T06:13:37.637Z"
  }
 }
