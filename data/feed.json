@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:56:00+07:00",
+ "updatedAt": "2026-12-07T18:10:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -180,7 +180,7 @@
     "Ningguang"
    ],
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a93b26e80afbfd1155699504fe69d065_6392537083750121171_transformed.png",
-   "portrait": "img/gi/f61db396675647.webp"
+   "portrait": "img/gi/b6f728614cba9d.webp"
   },
   {
    "id": "gi-ann-21981",
@@ -203,7 +203,7 @@
     "Ningguang"
    ],
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d1b845b5d7464be2db4fb0d2d81e658e_6604684380523079272_transformed.png",
-   "portrait": "img/gi/0f3d7d026ff2ab.webp"
+   "portrait": "img/gi/0afc50f68765e0.webp"
   },
   {
    "id": "gi-ann-21982",
@@ -243,7 +243,7 @@
    ],
    "fourStar": [],
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/80d0aaaff06a22c0092aa076dee3ef8a_5928784594061479711_transformed.png",
-   "portrait": "img/gi/63c3d114e79662.webp"
+   "portrait": "img/gi/ce6eecfa1103c2.webp"
   },
   {
    "id": "gi-endgame-theater",
@@ -377,7 +377,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/e306563fab6419.webp",
-   "portrait": "img/gi/5842a4690ee6e8.webp"
+   "portrait": "img/gi/cb420e240487e4.webp"
   },
   {
    "bannerType": "character",
@@ -396,7 +396,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest?cb=20261107040144",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/fa52ccbf2fdb24.webp",
-   "portrait": "img/gi/26f9458807aa3e.webp"
+   "portrait": "img/gi/2623e666c2f83b.webp"
   },
   {
    "id": "gi-cal-7.3-astudyindivergence",
@@ -475,7 +475,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Character_Nicole_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260520033047",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/074d8baf634e01.webp",
-   "portrait": "img/gi/03aae3e05efa56.webp"
+   "portrait": "img/gi/1d040f5b421ed0.webp"
   },
   {
    "bannerType": "character",
@@ -495,7 +495,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/3/3e/Character_Varka_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260923150148",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/857e057f36cbd3.webp",
-   "portrait": "img/gi/2be32a0f2b7dcf.webp"
+   "portrait": "img/gi/65b61f0b454b6e.webp"
   },
   {
    "id": "gi-cal-7.3-strategicplanninginsightfulinquiry",
@@ -819,7 +819,7 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/d7421caef16df9.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/eo5beajldj5ct7edf2-1795662787982.jpg",
-   "portrait": "img/ww/0059aee565063f.webp"
+   "portrait": "img/ww/a1dbd62c5753bd.webp"
   },
   {
    "id": "ww-ann-5830-azure-oath",
@@ -840,7 +840,7 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/d39217f40daf82.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/sz4fsjwa1l44v2u92l-1795662878916.jpg",
-   "portrait": "img/ww/a3329e56eec89e.webp"
+   "portrait": "img/ww/053cfc52a146d0.webp"
   },
   {
    "id": "ww-ann-5830-blessings-from-dewy-winds",
@@ -862,7 +862,7 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/f69a224caf424f.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/4ox5nkxuwxde3fg0m1-1795662980719.jpg",
-   "portrait": "img/ww/b6054442209780.webp"
+   "portrait": "img/ww/cf699256850c84.webp"
   },
   {
    "id": "ww-ann-5830-firstlight-s-herald",
@@ -883,7 +883,7 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/c1a159e069942b.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/0zi7ilqm7fooj7vnkr-1795663040055.jpg",
-   "portrait": "img/ww/2b111a6f93a585.webp"
+   "portrait": "img/ww/c0892859b83f9a.webp"
   },
   {
    "id": "ww-ann-5830-thousand-futures-mirrored-in-snow",
@@ -905,7 +905,7 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/5c7fac37794ea1.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/0izz5dz8pdy6temu4z-1795663121527.jpg",
-   "portrait": "img/ww/25195b42124df4.webp"
+   "portrait": "img/ww/594e45a5c1bdf0.webp"
   },
   {
    "id": "ww-ann-5830-frostburn",
@@ -926,7 +926,7 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/4fc190b01dd65f.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/a5i69996210ktnnqlx-1795663179259.jpg",
-   "portrait": "img/ww/d73de907ce0533.webp"
+   "portrait": "img/ww/74b65413d22daf.webp"
   },
   {
    "end": "2026-12-21T02:59:00+07:00",
@@ -992,7 +992,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/2a3442ac6b52ff.webp",
-   "portrait": "img/ww/d179fc9c21263e.webp"
+   "portrait": "img/ww/a38a2ab62fe233.webp"
   },
   {
    "bannerType": "character",
@@ -1012,7 +1012,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118033501",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/65770c4e3e4c3a.webp",
-   "portrait": "img/ww/57b588dac760e4.webp"
+   "portrait": "img/ww/9e58db8655d666.webp"
   },
   {
    "id": "zzz-endgame-shiyu",
@@ -1139,7 +1139,7 @@
    "img": "img/zzz/cd92bb5974fb44.webp",
    "notice": "Người Kết Nối thân mến,\nThời gian sự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server), bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Thiêu Đêm Thành Ngày\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Sunbringer (Hỏa Nguyên - Ngự Kích) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Ảo Diệm Mộng Hỏa\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn \"Ảo Diệm Mộng Hỏa (Ngự Kích)\" sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thanh Âm Rực Rỡ\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Robin (Ether - Thủ Hộ) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Tinh Vận Lưu Quang\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Tinh Vận Lưu Quang (Thủ Hộ) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n• Thời Gian Sự Kiện: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Sunbringer (Hỏa Nguyên - Ngự Kích) và Robin (Ether - Thủ Hộ) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/79a2911d1939efe1e6ad03597e12cd8d_1208227316502164324.jpg",
-   "portrait": "img/zzz/c6961670a6b9e5.webp"
+   "portrait": "img/zzz/f6f46ecfd8d85b.webp"
   },
   {
    "id": "zzz-ann-266-dragonfire-mirage",
@@ -1157,7 +1157,7 @@
    "notice": "Người Kết Nối thân mến,\nThời gian sự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server), bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Thiêu Đêm Thành Ngày\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Sunbringer (Hỏa Nguyên - Ngự Kích) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Ảo Diệm Mộng Hỏa\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn \"Ảo Diệm Mộng Hỏa (Ngự Kích)\" sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thanh Âm Rực Rỡ\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Robin (Ether - Thủ Hộ) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Tinh Vận Lưu Quang\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Tinh Vận Lưu Quang (Thủ Hộ) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n• Thời Gian Sự Kiện: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Sunbringer (Hỏa Nguyên - Ngự Kích) và Robin (Ether - Thủ Hộ) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
    "note": "Theo bài tổng quan livestream chính thức; chờ thông báo kênh trong game",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/607e8c3b0d49ba5e9e7bae1661bd3fc8_6911245449064073075_transformed.png",
-   "portrait": "img/zzz/7e8f8a1fd4736d.webp"
+   "portrait": "img/zzz/a24ed6500f5637.webp"
   },
   {
    "id": "zzz-ann-266-radiant-timbre",
@@ -1175,7 +1175,7 @@
    "img": "img/zzz/2841cd12dc654b.webp",
    "notice": "Người Kết Nối thân mến,\nThời gian sự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server), bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Thiêu Đêm Thành Ngày\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Sunbringer (Hỏa Nguyên - Ngự Kích) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Ảo Diệm Mộng Hỏa\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn \"Ảo Diệm Mộng Hỏa (Ngự Kích)\" sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thanh Âm Rực Rỡ\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Robin (Ether - Thủ Hộ) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Tinh Vận Lưu Quang\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Tinh Vận Lưu Quang (Thủ Hộ) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n• Thời Gian Sự Kiện: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Sunbringer (Hỏa Nguyên - Ngự Kích) và Robin (Ether - Thủ Hộ) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/6246c797c2bf72865da4c500e997e82d_5326211137545060025_transformed.png",
-   "portrait": "img/zzz/7871d6e5e90448.webp"
+   "portrait": "img/zzz/c44c27a7caef7c.webp"
   },
   {
    "id": "zzz-ann-266-iridescent-starsong",
@@ -1192,7 +1192,7 @@
    "img": "img/zzz/e25228f4d3c281.webp",
    "notice": "Người Kết Nối thân mến,\nThời gian sự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server), bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Thiêu Đêm Thành Ngày\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Sunbringer (Hỏa Nguyên - Ngự Kích) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Ảo Diệm Mộng Hỏa\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn \"Ảo Diệm Mộng Hỏa (Ngự Kích)\" sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thanh Âm Rực Rỡ\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Robin (Ether - Thủ Hộ) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Tinh Vận Lưu Quang\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Tinh Vận Lưu Quang (Thủ Hộ) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n• Thời Gian Sự Kiện: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Sunbringer (Hỏa Nguyên - Ngự Kích) và Robin (Ether - Thủ Hộ) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/e220fc05b66a65e7c0aec5c2e4a9f965_6034891393415706039_transformed.png",
-   "portrait": "img/zzz/e3e21c06da2d99.webp"
+   "portrait": "img/zzz/1125677cb21ef0.webp"
   },
   {
    "id": "zzz-ann-267",
@@ -1230,8 +1230,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-07T11:00:00+07:00",
-   "end": "2027-01-04T02:59:00+07:00",
+   "start": "2026-12-06T22:00:00+07:00",
+   "end": "2027-01-03T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -1322,7 +1322,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
    "referer": "https://zenless-zone-zero.fandom.com/",
    "img": "img/zzz/b280ca87d71674.webp",
-   "portrait": "img/zzz/0eaf957c2106c0.webp"
+   "portrait": "img/zzz/3c712718d653a4.webp"
   },
   {
    "id": "zzz-sum-3.4-dicathoatxac",
@@ -1355,7 +1355,7 @@
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250716175906",
    "referer": "https://zenless-zone-zero.fandom.com/",
    "img": "img/zzz/628593c2f91975.webp",
-   "portrait": "img/zzz/060c557fb4478e.webp"
+   "portrait": "img/zzz/1c2b3c814d8c15.webp"
   },
   {
    "id": "zzz-sum-3.4-thapphuongrentinhtu",
@@ -1599,7 +1599,7 @@
    "img": "img/gi/2d6dbea1b64331.webp",
    "portraitV": 3,
    "imgFile": "File:Anastasya Card.png",
-   "face": "img/gi/5842a4690ee6e8.webp"
+   "face": "img/gi/cb420e240487e4.webp"
   },
   {
    "game": "gi",
@@ -1616,7 +1616,7 @@
    "img": "img/gi/54cffaebd4e6ed.webp",
    "portraitV": 3,
    "imgFile": "File:Danica Card.png",
-   "face": "img/gi/26f9458807aa3e.webp"
+   "face": "img/gi/2623e666c2f83b.webp"
   },
   {
    "game": "gi",
@@ -1644,7 +1644,7 @@
    "img": "img/zzz/5ac9fcf451c31b.webp",
    "portraitV": 3,
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
-   "face": "img/zzz/4652c5041de9db.webp"
+   "face": "img/zzz/850cbf59ef73c1.webp"
   },
   {
    "game": "zzz",
@@ -1661,7 +1661,7 @@
    "img": "img/zzz/6d5495e4b0c2c2.webp",
    "portraitV": 3,
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
-   "face": "img/zzz/1a9e4838865ea8.webp"
+   "face": "img/zzz/5a2cbdb42172d7.webp"
   },
   {
    "game": "zzz",
@@ -1678,7 +1678,7 @@
    "img": "img/zzz/6e8c64e2f79c21.webp",
    "portraitV": 3,
    "imgFile": "File:Agent Nicole Demara Portrait.png",
-   "face": "img/zzz/fa3c5dc5fae3e1.webp"
+   "face": "img/zzz/1a864a83f9c004.webp"
   },
   {
    "game": "ww",
@@ -1695,7 +1695,7 @@
    "img": "img/ww/4fc9139e9e8c33.webp",
    "portraitV": 3,
    "imgFile": "File:Anna Card.jpg",
-   "face": "img/ww/d179fc9c21263e.webp"
+   "face": "img/ww/a38a2ab62fe233.webp"
   },
   {
    "game": "ww",
@@ -1712,7 +1712,7 @@
    "img": "img/ww/8bd475ccc3d377.webp",
    "portraitV": 3,
    "imgFile": "File:Lucielle Card.jpg",
-   "face": "img/ww/57b588dac760e4.webp"
+   "face": "img/ww/9e58db8655d666.webp"
   },
   {
    "game": "ww",
@@ -1729,7 +1729,7 @@
    "img": "img/ww/dc50b235c9192f.webp",
    "portraitV": 3,
    "imgFile": "File:April Card.jpg",
-   "face": "img/ww/8f14ed7202d1b5.webp"
+   "face": "img/ww/51ce494c13a1d0.webp"
   },
   {
    "game": "ww",
@@ -1746,7 +1746,7 @@
    "img": "img/ww/be7d1efb7f2053.webp",
    "portraitV": 3,
    "imgFile": "File:Gordia Card.jpg",
-   "face": "img/ww/1785ff7eca9b15.webp"
+   "face": "img/ww/64a32e8aecc5e7.webp"
   },
   {
    "game": "ww",
@@ -1763,7 +1763,7 @@
    "img": "img/ww/f9014bddfab1f1.webp",
    "portraitV": 3,
    "imgFile": "File:Cairn Card.jpg",
-   "face": "img/ww/1e9eaf0322c6b0.webp"
+   "face": "img/ww/ae01b9b88630ec.webp"
   },
   {
    "game": "ww",
@@ -1780,7 +1780,7 @@
    "img": "img/ww/175dc58a433181.webp",
    "portraitV": 3,
    "imgFile": "File:I.YA Card.jpg",
-   "face": "img/ww/7791694cd0fe61.webp"
+   "face": "img/ww/5928bb139aeb56.webp"
   },
   {
    "game": "ww",
@@ -1797,7 +1797,7 @@
    "img": "img/ww/f03cab26d3afcc.webp",
    "portraitV": 3,
    "imgFile": "File:Simulsys Card.jpg",
-   "face": "img/ww/85df0459c71f79.webp"
+   "face": "img/ww/68fe0f5d3b2a92.webp"
   }
  ]
 }
