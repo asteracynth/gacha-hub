@@ -136,23 +136,49 @@
  ],
  "suggestions": [
   {
-   "name": "Fields of Mistria",
-   "price": "$13.99",
-   "url": "https://store.steampowered.com/app/2142790/Fields_of_Mistria/",
-   "why": "Game nông trại pixel art chi tiết, cùng chất với Stardew Valley."
+   "name": "Ooblets",
+   "appid": 593150,
+   "why": "Nông trại và làm vườn nhẹ nhàng, pixel art nhiều chi tiết, nhịp chơi thư giãn.",
+   "price": "385.000₫",
+   "discount": 0,
+   "url": "https://store.steampowered.com/app/593150",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/593150/header.jpg?t=1696517972",
+   "game": "steam",
+   "img": "img/steam/471cc406bc238a.webp"
   },
   {
-   "name": "Coral Island",
-   "price": "$29.99",
-   "url": "https://store.steampowered.com/app/1158160/Coral_Island/",
-   "why": "Làm nông kết hợp đời sống trên đảo, không khí thư giãn giống Stardew Valley."
+   "name": "Sun Haven",
+   "appid": 1432860,
+   "why": "Trang trại pixel art sinh động, kết hợp khám phá và các nhiệm vụ đời sống thường ngày.",
+   "price": "96.500₫",
+   "discount": 70,
+   "url": "https://store.steampowered.com/app/1432860",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/header.jpg?t=1741982676",
+   "game": "steam",
+   "img": "img/steam/6e6b084aa953ee.webp"
   },
   {
-   "name": "The Sisterhood Pasture: Cozy Folklore Farming",
-   "price": "Chưa phát hành, chưa có giá",
-   "url": "https://store.steampowered.com/app/3297080/The_Sisterhood_Pasture_Cozy_Folklore_Farming/",
-   "why": "Nông trại cozy mang màu sắc dân gian huyền bí."
+   "name": "Cozy Grove",
+   "appid": 1458100,
+   "why": "Không khí ấm áp pha lẫn bí ẩn về linh hồn và các cư dân ma quái trên đảo.",
+   "price": "205.000₫",
+   "discount": 0,
+   "url": "https://store.steampowered.com/app/1458100",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458100/header.jpg?t=1784219383",
+   "game": "steam",
+   "img": "img/steam/194d172ae6ac33.webp"
+  },
+  {
+   "name": "Graveyard Keeper",
+   "appid": 599140,
+   "why": "Quản lý nghĩa trang với giọng điệu u ám, tối màu và nhiều tình tiết bí ẩn.",
+   "price": "260.000₫",
+   "discount": 0,
+   "url": "https://store.steampowered.com/app/599140",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/07a4abf278d3029bec1bf7dcff9b2852bdde5250/header.jpg?t=1796125337",
+   "game": "steam",
+   "img": "img/steam/ecff66ea266f77.webp"
   }
  ],
- "updatedAt": "2026-12-07T07:20:00+07:00"
+ "updatedAt": "2026-12-07T08:04:00+07:00"
 }

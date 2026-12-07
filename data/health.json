@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T00:20:59.607Z",
+ "updatedAt": "2026-12-07T01:04:27.907Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-07T00:20:59.607Z",
-   "lastRun": "2026-12-07T00:20:59.607Z",
+   "lastOk": "2026-12-07T01:04:27.907Z",
+   "lastRun": "2026-12-07T01:04:27.907Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 34 thông báo, 15 mục lịch",
@@ -16,8 +16,8 @@
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-07T00:20:59.607Z",
-   "lastRun": "2026-12-07T00:20:59.607Z",
+   "lastOk": "2026-12-07T01:04:27.907Z",
+   "lastRun": "2026-12-07T01:04:27.907Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 19 thông báo, 11 mục lịch",
@@ -28,8 +28,8 @@
   "pp": {
    "source": "HoYoLAB",
    "status": "ok",
-   "lastOk": "2026-12-07T00:20:59.607Z",
-   "lastRun": "2026-12-07T00:20:59.607Z",
+   "lastOk": "2026-12-07T01:04:27.907Z",
+   "lastRun": "2026-12-07T01:04:27.907Z",
    "note": "",
    "detail": [
     "HoYoLAB: 45 bài, đọc mới 8"
@@ -38,8 +38,8 @@
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-07T00:20:59.607Z",
-   "lastRun": "2026-12-07T00:20:59.607Z",
+   "lastOk": "2026-12-07T01:04:27.907Z",
+   "lastRun": "2026-12-07T01:04:27.907Z",
    "note": "",
    "detail": [
     "Kuro Games: 731 bài, 6 banner, 1 trang event"
@@ -48,8 +48,8 @@
   "idv": {
    "source": "Wiki Identity V",
    "status": "ok",
-   "lastOk": "2026-12-07T00:20:59.607Z",
-   "lastRun": "2026-12-07T00:20:59.607Z",
+   "lastOk": "2026-12-07T01:04:27.907Z",
+   "lastRun": "2026-12-07T01:04:27.907Z",
    "note": "",
    "detail": [
     "Wiki Identity V: 2 mùa, 1 event"
@@ -58,8 +58,8 @@
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-07T00:20:59.607Z",
-   "lastRun": "2026-12-07T00:20:59.607Z",
+   "lastOk": "2026-12-07T01:04:27.907Z",
+   "lastRun": "2026-12-07T01:04:27.907Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -68,7 +68,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-07T00:20:59.607Z",
+  "lastRun": "2026-12-07T01:04:27.907Z",
   "note": ""
  },
  "ai": {
@@ -78,6 +78,13 @@
    "Upcoming Events in Wuthering Waves Version 3.8: 4 event, thêm 0, điền quà 0 (đã đọc trước đó)"
   ],
   "failed": [],
-  "lastRun": "2026-12-07T00:20:59.607Z"
+  "lastRun": "2026-12-07T01:04:27.907Z"
+ },
+ "push": {
+  "sent": 0,
+  "lines": 1,
+  "subs": 0,
+  "note": "chưa có máy nào bật thông báo",
+  "lastRun": "2026-12-07T01:04:27.907Z"
  }
 }
