@@ -172,7 +172,8 @@ function viewCalendar() {
         const tw = point ? 4 : textW(lab) + 18, bw = point ? 0 : Math.max(w, tw);
         const occ = point ? a0 + tw + 14 : a0 + bw;
         // livestreams sit on the version bar itself instead of taking a row
-        let li = point && lanes.length ? 0 : lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0, html:''}); li = lanes.length - 1; }
+        // each endgame mode keeps its own row, its rounds one after another
+        let li = point && lanes.length ? 0 : i.kind === 'endgame' ? lanes.findIndex(l => l.key === i.title) : lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0, html:'', key:i.title}); li = lanes.length - 1; }
         const id = esc(i.id), pred = i.predicted ? ';border-style:dashed;opacity:.8' : '';
         let el;
         if (point) el = `<button class="mk" data-item="${id}" aria-label="${esc(lab)}" title="${esc(lab)}" style="left:${a0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${g.c}"/><path d="M10 8l6 4-6 4z" fill="#1E1B3A"/></svg></button>`;
@@ -180,7 +181,9 @@ function viewCalendar() {
           const st = i.kind === 'banner' ? `background:${g.c};border-color:${g.c}` : i.kind === 'event' ? `background:var(--card);border-color:${g.c}` : i.kind === 'endgame' ? `background:repeating-linear-gradient(90deg,${g.t} 0 10px,var(--card) 10px 14px);border-color:${g.c};border-style:dotted` : `background:repeating-linear-gradient(135deg,${g.c} 0 5px,${g.t} 5px 10px);border-color:${g.c}`;
           const cls = i.kind === 'event' ? ' ev' : i.kind === 'patch' ? ' pt' : '';
           // a short event is drawn wide enough for its name
-          el = `<button class="gbar${cls}${bw > w ? ' grown' : ''}" data-item="${id}" data-x="${a0}" data-w="${bw}" aria-label="${esc(lab)}" style="left:${a0}px;width:${bw}px;${st}${pred}"><span class="gl">${esc(lab)}</span></button>`;
+          // a livestream mark over the start of a version name pushes the name past it
+          const lm = i.kind === 'patch' ? grp.filter(o => o.kind === 'livestream').map(o => x(o.s) - a0).filter(d => d > -12 && d < 40).sort((p, q) => q - p)[0] : undefined;
+          el = `<button class="gbar${cls}${bw > w ? ' grown' : ''}" data-item="${id}" data-x="${a0}" data-w="${bw}" aria-label="${esc(lab)}" style="left:${a0}px;width:${bw}px;${st}${pred}"><span class="gl"${lm !== undefined ? ` style="margin-left:${Math.max(3, lm + 14)}px"` : ''}>${esc(lab)}</span></button>`;
         }
         lanes[li].html += el; if (!(point && li === 0 && lanes[0].end > a0)) lanes[li].end = Math.max(lanes[li].end, occ);
       }

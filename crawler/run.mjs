@@ -91,8 +91,6 @@ items.push(...endgameItems(now));
 // ZZZ endgame from the wiki cycle pages, corrected by the version notice
 try { const notice = articles.filter(a => a.id.startsWith('zzz-ann-')).map(a => a.text).join('\n'); items = items.filter(i => !(i.game === 'zzz' && i.kind === 'endgame')); items.push(...await zzzEndgame(notice, now)); }
 catch (e) { log('LỖI  endgame ZZZ', e.message); }
-// Genshin: Stygian Onslaught is an endgame mode, not an ordinary event
-for (const i of items) if (i.game === 'gi' && /Stygian Onslaught|Ảo Cảnh Hiểm Ác/i.test(`${i.title} ${i.titleEn || ''}`)) { i.kind = 'endgame'; i.title = 'Ảo Cảnh Hiểm Ác'; i.titleEn = 'Stygian Onslaught'; i.recur = i.recur || 'Mở theo từng phiên bản'; }
 for (const [game, list] of Object.entries(livestreams)) for (const l of list) {
   const id = `${game}-live-${l.ver}`;
   items = items.filter(i => i.id !== id);
@@ -133,6 +131,8 @@ if (ai.status === 'ok') {
   try { const r = await summarize(entries, aiCache); for (const i of items) if (r.summaries[i.id]) i.summary = r.summaries[i.id]; ai.summaries = `${Object.keys(r.summaries).length} event có tóm tắt, mới ${r.done} (Sonnet ${r.sonnet}), lỗi ${r.failed}, chờ ${r.waiting}`; log('AI tóm tắt:', ai.summaries); }
   catch (e) { ai.failed.push('tóm tắt: ' + e.message); }
 }
+// Genshin: Stygian Onslaught is an endgame mode, not an ordinary event (also when read from a calendar picture)
+for (const i of items) if (i.game === 'gi' && /Stygian Onslaught|Ảo Cảnh Hiểm Ác/i.test(`${i.title} ${i.titleEn || ''}`)) { i.kind = 'endgame'; i.title = 'Ảo Cảnh Hiểm Ác'; i.titleEn = 'Stygian Onslaught'; i.recur = i.recur || 'Mở theo từng phiên bản'; }
 for (const i of items) { delete i._text; if (i.kind === 'endgame') delete i.summary; }
 health.ai = { ...ai, lastRun: now.toISOString() };
 await write('ai-cache.json', aiCache);
