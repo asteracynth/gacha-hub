@@ -1,7 +1,7 @@
 // Step 8b: cut the tall livestream summary pictures (vi) into readable tiles
 import { mkdir } from 'node:fs/promises';
 import { execSync } from 'node:child_process';
-execSync('npm ci --prefix crawler --omit=dev --no-audit --no-fund', { stdio: 'inherit' });
+execSync('npm i --prefix crawler --no-audit --no-fund sharp@0.33.5', { stdio: 'inherit' });
 const sharp = (await import(new URL('../node_modules/sharp/lib/index.js', import.meta.url))).default;
 const H = { Referer: 'https://www.hoyolab.com/', 'User-Agent': 'Mozilla/5.0' };
 const urls = ['https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/0d608dc24516864291d2c5087dd65e82_560622971593110408.jpeg', 'https://upload-os-bbs.hoyolab.com/upload/2026/11/20/0/6abe010e67bc9a633efc1a4093ae52fa_780404882067707070.jpeg'];
