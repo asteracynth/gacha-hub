@@ -26,6 +26,21 @@
    "44512349",
    "44474988",
    "43970902",
+   "43935248",
+   "43911547",
+   "43222182",
+   "43220659",
+   "43194715",
+   "42595144",
+   "42588332",
+   "42563529",
+   "42217517",
+   "41878073",
+   "41877654",
+   "41874586",
+   "41852048",
+   "41850966",
+   "41847776",
    "47663312",
    "47662629",
    "47660807",
@@ -173,6 +188,21 @@
    "46056246",
    "46039426",
    "46038839",
+   "46038142",
+   "45901070",
+   "45889420",
+   "45889282",
+   "45884637",
+   "45612985",
+   "45594249",
+   "45503520",
+   "45490823",
+   "45489552",
+   "45443736",
+   "45353991",
+   "45349825",
+   "45225869",
+   "44960221",
    "47695381",
    "47677689",
    "47655485",
@@ -273,6 +303,7 @@
    "41904334",
    "41427456",
    "41341254",
+   "47712948",
    "47699460",
    "47698802",
    "47681819",
@@ -311,8 +342,7 @@
    "46450621",
    "46450508",
    "46450427",
-   "46448043",
-   "46211772"
+   "46448043"
   ]
  },
  "steamIds": {
@@ -320,8 +350,8 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-07T06:21:09.903Z",
- "articles": 113,
+ "lastRun": "2026-12-07T10:56:58.553Z",
+ "articles": 91,
  "portraits": {
   "gi:Anastasya (Tsaritsa)": {
    "src": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
@@ -455,6 +485,12 @@
    "referer": "https://zenless-zone-zero.fandom.com/"
   },
   "zzz:ALICE": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250716175906",
+   "file": "File:Agent Alice Thymefield Portrait.png",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Alice_Thymefield",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Alice": {
    "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250716175906",
    "file": "File:Agent Alice Thymefield Portrait.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Alice_Thymefield",
