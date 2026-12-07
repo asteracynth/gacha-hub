@@ -168,4 +168,8 @@ Mới trong v2:
 - **Tên tiếng Việt chính thức (06/12):** gi/zzz lấy tên từ API thông báo `lang=vi` (cùng `ann_id` với bản tiếng Anh; cấu trúc vẫn đọc từ bản tiếng Anh). pp ghép bài tiếng Anh (lấy ngày) với bài tiếng Việt cùng giờ đăng (lấy tên). Tên tiếng Anh giữ trong `titleEn`.
 - **Lịch:** hàng ngày tháng dính ở đầu màn hình khi kéo xuống; tên thanh dài trượt theo khi kéo ngang.
 - **Token AI:** `CLAUDE_CODE_OAUTH_TOKEN` đã có và gọi được Haiku 5.5 trong Actions (workflow `check.yml`).
-- **Tiếp theo:** bước 3, eval Haiku/Sonnet trên bài thật, Astera chốt model.
+- **Bước 3 (07/12/2026):** eval trên 8 bài thật (`reports/eval/report.md`): Haiku 96%, Sonnet 99%, đúng như nhau ở ngày giờ và số lượng quà; Haiku rẻ hơn ~14 lần. **Chốt: Haiku chính, Sonnet dự phòng.**
+  - Phát hiện: thông báo trong game chỉ có icon quà, không có số lượng. Số Nguyên Thạch/Astrite lấy từ ảnh "Version X.Y Event Calendar" (HoYoLAB) và ảnh "Upcoming Events" (Kuro).
+  - Hạn chế lỗi của Haiku: prompt chặt; Haiku chạy 2 lần độc lập, phải qua kiểm tra và khớp nhau ở tên, ngày, tiền tệ; không khớp thì Sonnet làm trọng tài; Sonnet cũng lỗi thì bỏ ảnh và báo trong `health.json`. Năm và giờ do code tính. Kết quả lưu theo mã băm ảnh (`data/ai-cache.json`), tối đa 4 ảnh mới mỗi lần chạy.
+  - AI chỉ bổ sung: số lượng quà cho event đã có, và event chưa công bố (event bản sau). Tên tiếng Việt và giờ chính xác từ thông báo luôn thay mục do AI đọc.
+- **Tiếp theo:** bước 5 (WuWa đầy đủ, TFT, IDV), luật endgame và livestream thật.

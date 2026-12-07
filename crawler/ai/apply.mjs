@@ -6,7 +6,9 @@ const slug = s => norm(s).slice(0, 40);
 const near = (a, b, days) => Math.abs(new Date(a) - new Date(b)) <= days * 864e5;
 const CUR = /primogem|polychrome|astrite/i;
 
-const rewardText = rs => rs.map(r => `${r.name}${r.qty ? ' ×' + r.qty : ''}`).join(', ');
+// icons without a printed name come back as 'Item', 'Book', 'Dish'…: not worth showing
+const GENERIC = /^(items?|books?|dish(es)?|chests?|weapons?|materials?|box(es)?|icons?|rewards?|food|potion|unknown)$/i;
+const rewardText = rs => rs.filter(r => !GENERIC.test(r.name.trim())).map(r => `${r.name}${r.qty ? ' ×' + r.qty : ''}`).join(', ');
 
 export function applyAiEvents(items, { game, ver, events, url, by }) {
   let added = 0, filled = 0;
