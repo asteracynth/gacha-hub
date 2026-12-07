@@ -80,7 +80,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
 }
 // games without a crawler yet keep the migrated data, marked as such
 
-let items = mergeItems(feed.items, itemRes, now);
+let items = mergeItems(feed.items, itemRes, now).filter(i => !/^tft-v\d/.test(i.id)); // TFT is tracked by Set now, not by patch
 // Identity V: only seasons and events are tracked (essence banners run all season)
 items = items.filter(i => !(i.game === 'idv' && i.kind === 'banner'));
 feed.upcoming = (feed.upcoming || []).filter(u => u.game !== 'idv');

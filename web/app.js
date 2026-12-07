@@ -218,7 +218,7 @@ function viewGames() {
   const k = G[L.gamePage] ? L.gamePage : 'gi', g = G[k], all = D().items.filter(i => i.game === k), hl = D().health;
   const cur = all.filter(i => i.kind === 'patch' && i.s <= NOW && i.e > NOW).sort((a,b) => b.s - a.s)[0], next = all.filter(i => i.kind === 'patch' && i.s > NOW).sort((a,b) => a.s - b.s)[0];
   const pct = cur ? Math.round((NOW - cur.s) / (cur.e - cur.s) * 100) : 0;
-  const eg = all.filter(i => i.kind === 'endgame' && i.e > NOW), ls = all.filter(i => i.kind === 'livestream' && i.e > NOW).sort((a,b) => a.s - b.s)[0];
+  const eg = all.filter(i => i.kind === 'endgame' && !i.cycle && i.e > NOW), ls = all.filter(i => i.kind === 'livestream' && i.e > NOW).sort((a,b) => a.s - b.s)[0];
   const bn = items().filter(i => i.game === k && i.kind === 'banner' && i.s <= NOW), codes = D().codes.filter(c => c.game === k && (!c.e || c.e > NOW));
   const hg = hl[k] || {}, ok = hg.status === 'ok' || hg.status === 'migrated';
   let h = `<div class="top"><h1>Game</h1><button class="btn ink" data-settings style="height:40px">Cài đặt</button></div><div class="gicons" role="group" aria-label="Chọn game">${Object.entries(G).map(([kk,gg]) => { const ic = safeImg((D().games[kk] || {}).icon); return `<button class="gi" data-gp="${kk}" aria-pressed="${kk === k}" style="--gc:${gg.c}">${ic ? `<img src="${esc(ic)}" alt="" width="56" height="56">` : `<span class="gi-f" style="background:${gg.c}">${esc(gg.n.slice(0, 2))}</span>`}<span>${esc(gg.n)}</span></button>`; }).join('')}</div>`;
