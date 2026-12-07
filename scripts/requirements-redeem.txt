@@ -1,0 +1,2 @@
+genshin @ git+https://github.com/seriaati/genshin.py.git@d397d51
+aiohttp>=3.9

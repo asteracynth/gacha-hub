@@ -55,8 +55,10 @@ const chips = () => `<div class="chips" role="group" aria-label="Lọc theo game
 const D = () => S.D;
 const items = () => D().items.filter(i => i.e > NOW);
 const isStar = u => L.starred.includes(u.id) || (D().prefs.starred || []).includes(u.name);
+const autoCode = c => (D().redeemed?.codes || {})[c.game + ':' + c.code] || null;
+const isUsed = c => L.used.includes(c.id) || ['claimed', 'already_claimed'].includes(autoCode(c)?.status);
 
-function normalize(feed, offline, prefs, health, income, daily, games) {
+function normalize(feed, offline, prefs, health, income, daily, games, redeemed) {
   // Identity V: seasons and events only, no essence banners or character tracking
   const its = (feed.items || []).filter(i => !(NO_BANNER.includes(i.game) && i.kind === 'banner')).map(i => Object.assign({}, i, {s:P(i.start), e:P(i.end)})).filter(i => i.s && i.e && i.e > i.s);
   // an endgame mode runs without a break: the next rounds follow on from the current one (about 2 months ahead)
@@ -66,7 +68,7 @@ function normalize(feed, offline, prefs, health, income, daily, games) {
   }
   const codes = (feed.codes || []).map(c => Object.assign({}, c, {e:P(c.expires), id:'code-' + c.game + '-' + c.code}));
   const upcoming = (feed.upcoming || []).filter(u => !NO_BANNER.includes(u.game)).map(u => Object.assign({}, u, {d:P(u.date)}));
-  return {updatedAt:P(feed.updatedAt), items:its, codes, upcoming, offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[]}, prefs), health:(health && health.games) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}};
+  return {updatedAt:P(feed.updatedAt), items:its, codes, upcoming, offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[]}, prefs), health:(health && health.games) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
 }
 
 async function fetchJson(path) {
@@ -77,8 +79,8 @@ async function fetchJson(path) {
 
 async function loadData() {
   try {
-    const [feed, offline, prefs, health, income, daily, games] = await Promise.all(['feed','offline','prefs','health','rules/income','rules/daily','games'].map(p => fetchJson('data/' + p + '.json').catch(e => p === 'feed' ? Promise.reject(e) : null)));
-    S.D = normalize(feed, offline, prefs, health, income, daily, games);
+    const [feed, offline, prefs, health, income, daily, games, redeemed] = await Promise.all(['feed','offline','prefs','health','rules/income','rules/daily','games','redeemed'].map(p => fetchJson('data/' + p + '.json').catch(e => p === 'feed' ? Promise.reject(e) : null)));
+    S.D = normalize(feed, offline, prefs, health, income, daily, games, redeemed);
     S.err = null;
     // "Mới": ids not present the last time the app was opened
     const ids = [...S.D.items.filter(i => !i.cycle).map(i => i.id), ...S.D.codes.map(c => c.id), ...S.D.upcoming.map(u => u.id)];
@@ -120,7 +122,7 @@ const clock = ms => { const t = Math.max(0, Math.floor(ms / 1000)); return [Math
 function viewToday() {
   const due = items().filter(i => (i.kind === 'event' && i.free || i.kind === 'endgame') && i.s <= NOW && hrs(i.e) <= 72 && inG(i.game)).sort((a,b) => a.e - b.e);
   const codes = D().codes.filter(c => (!c.e || c.e > NOW) && inG(c.game)).sort((a,b) => (a.e || Infinity) - (b.e || Infinity));
-  const open = codes.filter(c => !L.used.includes(c.id)), used = codes.filter(c => L.used.includes(c.id));
+  const open = codes.filter(c => !isUsed(c)), used = codes.filter(c => isUsed(c));
   const stars = D().upcoming.filter(u => isStar(u) && inG(u.game)).sort((a,b) => (a.d || Infinity) - (b.d || Infinity));
   const days = {};
   for (const i of items()) { if (!inG(i.game) || i.s <= NOW || hrs(i.s) > 7*24) continue; const k = dd(i.s); (days[k] = days[k] || {d:i.s, l:[]}).l.push(i); }
@@ -131,7 +133,8 @@ function viewToday() {
   const dk = Object.values(days).sort((a,b) => a.d - b.d);
   let colB = dk.length ? `<section><h2 style="margin-bottom:6px">7 ngày tới</h2><div class="card">${dk.map(x => `<div class="day"><div class="d"><b>${vd(x.d)}</b><span class="small">${['CN','T2','T3','T4','T5','T6','T7'][vw(x.d)]}</span></div><div>${x.l.sort((a,b) => a.s - b.s).map(i => `<button class="ag" data-item="${esc(i.id)}"><span class="dot" style="background:${gm(i.game).c}"></span><span class="grow"><b style="font-weight:600">${esc(gm(i.game).n)}</b> ${KIND[i.kind]}: ${esc((i.featured || []).length ? i.featured.join(' & ') : i.title)}${i.predicted ? ' <span class="small">(dự kiến)</span>' : ''}</span><span class="small">${hm(i.s)}</span></button>`).join('')}</div></div>`).join('')}</div></section>` : '';
   // codes last: compact two-column cards, used ones folded away
-  if (codes.length) colB += `<section><div class="sechead"><h2>Code đổi quà</h2><span class="small">${open.length} chưa nhập</span></div>${open.length ? `<div class="codes">${open.map(codeCard).join('')}</div>` : '<div class="empty">Đã nhập hết code.</div>'}${used.length ? `<details class="usedc"><summary>Đã nhập (${used.length})</summary><div class="codes">${used.map(codeCard).join('')}</div></details>` : ''}</section>`;
+  const ab = autoBar();
+  if (codes.length || ab) colB += `<section><div class="sechead"><h2>Code đổi quà</h2><span class="small">${open.length} chưa nhập</span></div>${ab}${codes.length ? (open.length ? `<div class="codes">${open.map(codeCard).join('')}</div>` : '<div class="empty">Đã nhập hết code.</div>') + (used.length ? `<details class="usedc"><summary>Đã nhập (${used.length})</summary><div class="codes">${used.map(codeCard).join('')}</div></details>` : '') : '<div class="empty">Chưa có code mới.</div>'}</section>`;
   return h + `<div class="split"><div class="col">${colA}</div><div class="col">${colB}</div></div>`;
 }
 const ICON = {
@@ -139,10 +142,29 @@ const ICON = {
   done: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   undo: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>'
 };
+function autoBar(onlyGame) {
+  const rd = D().redeemed || {}, daily = rd.daily || {};
+  const list = onlyGame ? (['pp','gi','zzz'].includes(onlyGame) ? [onlyGame] : []) : ['pp','gi','zzz'].filter(g => inG(g));
+  const pills = list.map(g => {
+    const d = daily[g]; if (!d) return '';
+    const lb = g.toUpperCase();
+    if (d.status === 'claimed') return `<span class="auto-pill auto-ok" title="${esc((d.reward ? d.reward + ' · ' : '') + (d.date || ''))}">${esc(lb)} ✓</span>`;
+    if (d.status === 'geetest') return `<span class="auto-pill auto-warn" title="Cần xác minh captcha trên HoYoLAB">${esc(lb)} ⚠ Captcha</span>`;
+    if (d.status === 'error') return `<span class="auto-pill auto-warn">${esc(lb)} ⚠ Lỗi</span>`;
+    return '';
+  }).filter(Boolean).join('');
+  const exp = rd.cookieStatus === 'expired' ? `<div class="offline-note" style="margin:0">Cookie HoYoLAB đã hết hạn — cập nhật secret HOYO_COOKIES trên GitHub.</div>` : '';
+  const btn = token() && list.length ? `<button class="btn soft auto-btn" data-redeem-open>Nhập code ngay</button>` : '';
+  if (!pills && !exp && !btn) return '';
+  return `<div class="auto-bar">${pills || btn ? `<div class="row" style="gap:6px;flex-wrap:wrap;justify-content:space-between">${pills ? `<div class="row" style="gap:6px;flex-wrap:wrap"><span class="small">Điểm danh:</span>${pills}</div>` : '<span></span>'}${btn}</div>` : ''}${exp}</div>`;
+}
 function codeCard(c) {
-  const used = L.used.includes(c.id);
+  const a = autoCode(c), autoDone = !!(a && ['claimed', 'already_claimed'].includes(a.status)), used = L.used.includes(c.id) || autoDone;
   const exp = c.e ? `<span style="color:${hrs(c.e) < 48 ? 'var(--warn)' : 'inherit'}">hết hạn ${dd(c.e)}</span>` : 'chưa rõ hạn';
-  return `<div class="cc${used ? ' used' : ''}"><div class="code">${esc(c.code)}</div><div class="cc-t"><div class="small">${esc(gm(c.game).n)} · ${exp}</div>${c.reward ? `<div class="small cc-r">${esc(c.reward)}</div>` : ''}</div><div class="cc-b"><button class="ib" data-copy="${esc(c.code)}" aria-label="Copy code ${esc(c.code)}" title="Copy">${ICON.copy}</button><button class="ib" data-used="${esc(c.id)}" aria-label="${used ? 'Bỏ đánh dấu đã nhập' : 'Đánh dấu đã nhập'}" title="${used ? 'Bỏ đánh dấu' : 'Đã nhập'}">${used ? ICON.undo : ICON.done}</button></div></div>`;
+  const badge = autoDone ? `<span class="cc-tag auto-ok">Tự động${P(a.at) ? ' · ' + dd(P(a.at)) : ''}</span>`
+    : a?.status === 'in_game_only' ? `<span class="cc-tag auto-warn">Chỉ nhập trong game</span>`
+    : a?.status === 'region_locked' ? `<span class="cc-tag auto-warn">Khác server</span>` : '';
+  return `<div class="cc${used ? ' used' : ''}"><div class="code">${esc(c.code)}</div><div class="cc-t"><div class="small">${esc(gm(c.game).n)} · ${exp}</div>${c.reward ? `<div class="small cc-r">${esc(c.reward)}</div>` : ''}${badge}</div><div class="cc-b"><button class="ib" data-copy="${esc(c.code)}" aria-label="Copy code ${esc(c.code)}" title="Copy">${ICON.copy}</button><button class="ib" data-used="${esc(c.id)}" aria-label="${used ? 'Bỏ đánh dấu đã nhập' : 'Đánh dấu đã nhập'}" title="${used ? 'Bỏ đánh dấu' : 'Đã nhập'}">${used ? ICON.undo : ICON.done}</button></div></div>`;
 }
 function waitCard(u) {
   const g = gm(u.game), p = plan(u).total, on = u.d && u.d <= NOW, [n,un] = u.d ? left(u.d) : ['?',''];
@@ -231,7 +253,8 @@ function viewGames() {
   const runEv = evs.filter(i => i.s <= NOW), soonEv = evs.filter(i => i.s > NOW);
   let side = evs.length ? `<section><h2 style="margin-bottom:8px">Sự kiện</h2>${runEv.length ? `<div class="small" style="margin:0 0 6px">Đang diễn ra (${runEv.length})</div><div class="card evl">${runEv.map(evRow).join('')}</div>` : ''}${soonEv.length ? `<div class="small" style="margin:12px 0 6px">Sắp tới (${soonEv.length})</div><div class="card evl">${soonEv.map(evRow).join('')}</div>` : ''}</section>` : '';
   if (bn.length) side += `<section><h2 style="margin-bottom:10px">Banner đang chạy</h2><div class="bgrid">${bn.map(bannerCard).join('')}</div></section>`;
-  if (codes.length) side += `<section><h2 style="margin-bottom:10px">Code còn hạn</h2><div class="codes">${codes.map(codeCard).join('')}</div></section>`;
+  const gab = ['pp','gi','zzz'].includes(k) ? autoBar(k) : '';
+  if (codes.length || gab) side += `<section><h2 style="margin-bottom:10px">Code còn hạn</h2>${gab}${codes.length ? `<div class="codes">${codes.map(codeCard).join('')}</div>` : '<div class="empty">Chưa có code mới.</div>'}</section>`;
   const lastOk = P(hg.lastOk);
   const mainCol = h.slice(h.indexOf('<section class="hero"'));
   h = h.slice(0, h.indexOf('<section class="hero"'));
@@ -286,7 +309,7 @@ function changePrefs(change, okMsg) {
 function openSettings() {
   const t = token();
   openSheet(`<h2>Cài đặt</h2><p class="small" style="margin:0">Để sửa wishlist, game theo dõi và nhân vật đang chờ ngay trên app, app cần một GitHub token chỉ có quyền với repo này. Token chỉ lưu trên máy này.</p>
-  <ol class="small" style="margin:0;padding-left:18px"><li>Mở GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li><li>Repository access: chỉ chọn <b>asteracynth/gacha-hub</b>. Permissions → Contents: <b>Read and write</b>.</li><li>Dán token vào ô dưới.</li></ol>
+  <ol class="small" style="margin:0;padding-left:18px"><li>Mở GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li><li>Repository access: chỉ chọn <b>asteracynth/gacha-hub</b>. Permissions → Contents: <b>Read and write</b> (thêm <b>Actions: Read and write</b> nếu muốn dùng nút Nhập code ngay).</li><li>Dán token vào ô dưới.</li></ol>
   <label class="f" for="tok">GitHub token<input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(t)}" style="height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px"></label>
   <div class="row" style="gap:8px"><button class="btn ink" data-toksave>Lưu và kiểm tra</button>${t ? '<button class="btn soft" data-tokclear>Xoá token</button>' : ''}</div><div class="small" id="tokmsg">${t ? 'Đã có token trên máy này.' : 'Chưa có token.'}</div>`);
 }
@@ -297,6 +320,34 @@ async function checkToken(t) {
   if (!j.permissions || !j.permissions.push) throw new Error('token chưa có quyền ghi (Contents: Read and write)');
 }
 
+async function dispatchRedeem(games, code, runDaily) {
+  const m = document.getElementById('rdmsg');
+  if (m) m.textContent = 'Đang gửi lệnh tới GitHub Actions…';
+  try {
+    const r = await fetch(`https://api.github.com/repos/${GH.repo}/actions/workflows/redeem.yml/dispatches`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token()}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ref: GH.branch, inputs: { games, code: code || '', run_daily: String(!!runDaily) } })
+    });
+    if (r.status === 204 || r.ok) {
+      if (m) m.textContent = 'Đã gửi lệnh chạy trên GitHub Actions, kết quả cập nhật sau khoảng 1–2 phút.';
+      return;
+    }
+    throw new Error(r.status === 403 ? 'Token chưa có quyền Actions: Read and write' : r.status === 404 ? 'Chưa có workflow redeem.yml trên nhánh main' : 'GitHub ' + r.status);
+  } catch (e) {
+    if (m) m.textContent = 'Không gửi được: ' + e.message;
+  }
+}
+function openRedeemSheet() {
+  const def = ['pp','gi','zzz'].includes(S.game) ? S.game : (['pp','gi','zzz'].includes(L.gamePage) ? L.gamePage : 'pp');
+  openSheet(`<h2>Nhập code & điểm danh HoYo</h2>
+  <p class="small" style="margin:0">Chạy workflow trên GitHub Actions để tự động nhận code mới và điểm danh HoYoLAB.</p>
+  <button class="btn teal" data-redeem-run>Chạy tự động ngay (tất cả game)</button>
+  <div style="border-top:1px solid var(--line);margin:4px 0"></div>
+  <label class="f" for="rdg">Hoặc nhập 1 code thủ công<select id="rdg"><option value="pp"${def==='pp'?' selected':''}>Petit Planet</option><option value="gi"${def==='gi'?' selected':''}>Genshin Impact</option><option value="zzz"${def==='zzz'?' selected':''}>ZZZ</option></select></label>
+  <div class="row" style="gap:8px"><input id="rdc" type="text" class="grow" placeholder="Ví dụ PTPL1204" autocomplete="off" style="text-transform:uppercase"><button class="btn ink" data-redeem-one>Nhập code này</button></div>
+  <div class="small" id="rdmsg"></div>`);
+}
 // ---------- sheets ----------
 function openSheet(html) {
   document.getElementById('sheet').innerHTML = html + `<button class="btn ink" data-close style="align-self:flex-end">Đóng</button>`;
@@ -361,6 +412,9 @@ document.addEventListener('click', e => {
     if (document.getElementById('dlg').open) document.getElementById('dlg').close();
   }
   else if (ds.settings !== undefined) { openSettings(); return; }
+  else if (ds.redeemOpen !== undefined) { openRedeemSheet(); return; }
+  else if (ds.redeemRun !== undefined) { dispatchRedeem('pp,gi,zzz', '', true); return; }
+  else if (ds.redeemOne !== undefined) { const g = document.getElementById('rdg').value, c = document.getElementById('rdc').value.trim().toUpperCase(); if (!c) { document.getElementById('rdmsg').textContent = 'Nhập mã code trước.'; return; } dispatchRedeem(g, c, false); return; }
   else if (ds.toksave !== undefined) { const t = document.getElementById('tok').value.trim(), m = document.getElementById('tokmsg'); m.textContent = 'Đang kiểm tra…'; checkToken(t).then(() => { try { localStorage.setItem(TK, t); } catch (e) {} m.textContent = 'Token dùng được. Đã lưu trên máy này.'; render(); }).catch(e => { m.textContent = 'Không dùng được: ' + e.message; }); return; }
   else if (ds.tokclear !== undefined) { try { localStorage.removeItem(TK); } catch (e) {} document.getElementById('dlg').close(); }
   else if (ds.wrm !== undefined) { const w = (D().prefs.wishlist || [])[+ds.wrm]; if (w) changePrefs(p => { p.wishlist = (p.wishlist || []).filter(x => x.name !== w.name); }, `Đã bỏ ${w.name} khỏi wishlist`); return; }
