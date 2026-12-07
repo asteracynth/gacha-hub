@@ -8,15 +8,16 @@ import { crawlSteam } from './sources/steam.mjs';
 import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
-import { log, isoVN } from './lib/util.mjs';
+import { log, isoVN, http } from './lib/util.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
 import { crawlIdv } from './sources/idv.mjs';
-import { endgameItems, livestreamItems } from './rules.mjs';
-import { aiAvailable } from './ai/claude.mjs';
+import { endgameItems, livestreamItems, zzzEndgame } from './rules.mjs';
+import { aiAvailable, askJson } from './ai/claude.mjs';
 import { extractPictures, keyOf } from './ai/extract.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
 import { suggestGames } from './sources/suggest.mjs';
+import { summarize } from './ai/summarize.mjs';
 let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
@@ -87,6 +88,11 @@ items = predictVersions(items, { gi: 42, zzz: 42, ww: 42 }, now);
 // sample data from the old artifact is replaced by rules and real sources
 items = items.filter(i => i.src !== 'sample');
 items.push(...endgameItems(now));
+// ZZZ endgame from the wiki cycle pages, corrected by the version notice
+try { const notice = articles.filter(a => a.id.startsWith('zzz-ann-')).map(a => a.text).join('\n'); items = items.filter(i => !(i.game === 'zzz' && i.kind === 'endgame')); items.push(...await zzzEndgame(notice, now)); }
+catch (e) { log('LỖI  endgame ZZZ', e.message); }
+// Genshin: Stygian Onslaught is an endgame mode, not an ordinary event
+for (const i of items) if (i.game === 'gi' && /Stygian Onslaught|Ảo Cảnh Hiểm Ác/i.test(`${i.title} ${i.titleEn || ''}`)) { i.kind = 'endgame'; i.title = 'Ảo Cảnh Hiểm Ác'; i.titleEn = 'Stygian Onslaught'; i.recur = i.recur || 'Mở theo từng phiên bản'; }
 for (const [game, list] of Object.entries(livestreams)) for (const l of list) {
   const id = `${game}-live-${l.ver}`;
   items = items.filter(i => i.id !== id);
@@ -120,6 +126,14 @@ else {
     } catch (e) { ai.failed.push(`${j.title}: ${e.message}`); log('LỖI  AI', j.title, e.message); }
   }
 }
+// short Vietnamese summaries of events (official Vietnamese text first)
+if (ai.status === 'ok') {
+  const text = Object.fromEntries(articles.map(a => [a.id, a.vi || a.text]));
+  const entries = items.filter(i => (i.kind === 'event' || i.kind === 'endgame') && new Date(i.end) > now).map(i => ({ id: i.id, title: i.title, text: i._text || text[i.id] || '' })).filter(e => e.text);
+  try { const r = await summarize(entries, aiCache); for (const i of items) if (r.summaries[i.id]) i.summary = r.summaries[i.id]; ai.summaries = `${Object.keys(r.summaries).length} event có tóm tắt, mới ${r.done} (Sonnet ${r.sonnet}), lỗi ${r.failed}, chờ ${r.waiting}`; log('AI tóm tắt:', ai.summaries); }
+  catch (e) { ai.failed.push('tóm tắt: ' + e.message); }
+}
+for (const i of items) delete i._text;
 health.ai = { ...ai, lastRun: now.toISOString() };
 await write('ai-cache.json', aiCache);
 const codes = mergeCodes(feed.codes, codeRes, now);
@@ -132,6 +146,22 @@ for (const p of items.filter(i => i.kind === 'patch' && !i.img && !i.imgSrc)) {
     .sort((a, b) => /overview|calendar|preview|update/i.test(b.title) - /overview|calendar|preview|update/i.test(a.title))[0];
   if (hit) p.imgSrc = hit.cover;
 }
+
+// Petit Planet: the launch / season trailer cover is the version art
+for (const p of items.filter(i => i.game === 'pp' && i.kind === 'patch' && !i.img && !i.imgSrc)) {
+  const hit = (covers.pp || []).find(c => /PV Ra Mắt|Launch Trailer|Ra Mắt|Mùa \d|Season/i.test(c.title));
+  if (hit) p.imgSrc = hit.cover;
+}
+
+// game icons (Google Play), refreshed monthly
+const PLAY = { gi: 'com.miHoYo.GenshinImpact', zzz: 'com.HoYoverse.Nap', ww: 'com.kurogame.wutheringwaves.global', idv: 'com.netease.idv.googleplay', pp: 'com.HoYoverse.Planet', tft: 'com.riotgames.league.teamfighttactics' };
+const games = await read('games.json', {});
+for (const [g, id] of Object.entries(PLAY)) {
+  if (games[g]?.iconSrc && now - new Date(games[g].at || 0) < 30 * 864e5) continue;
+  try { const h = await http(`https://play.google.com/store/apps/details?id=${id}&hl=en`, { as: 'text' }); const og = (h.match(/<meta property="og:image" content="([^"]+)"/) || [])[1]; if (og) games[g] = { iconSrc: og.replace(/=s\d+.*$/, '=s256'), at: now.toISOString() }; }
+  catch (e) { log('icon lỗi', g, e.message); }
+}
+const iconRecs = Object.entries(games).map(([g, v]) => ({ game: 'icons', imgSrc: v.iconSrc, imgW: 192, _g: g }));
 
 // character portraits from the wikis for upcoming characters
 let portraits = 0;
@@ -182,11 +212,14 @@ if (aiAvailable() && (!state.suggestAt || now - new Date(state.suggestAt) > 7 * 
 for (const i of items) i.imgW = i.kind === 'patch' || i.kind === 'banner' || i.kind === 'event' ? 1280 : 720;
 for (const u of feed.upcoming || []) u.imgW = 640;
 const faceRecs = (feed.upcoming || []).filter(u => u.imgSrc).map(u => [u, { game: u.game, imgSrc: u.imgSrc, referer: u.referer, faceCrop: true }]);
-const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...(offline.suggestions || []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)]);
+const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...(offline.suggestions || []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)], { ask: aiAvailable() ? askJson : null });
 for (const [u, r] of faceRecs) u.face = r.img || undefined;
+const icons = await localizeImages(iconRecs);
+for (const r of iconRecs) if (r.img) games[r._g] = { ...games[r._g], icon: r.img };
+await write('games.json', games);
 for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
 for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
-const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || [])]);
+const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
 feed.items = items.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));

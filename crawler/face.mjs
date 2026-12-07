@@ -29,12 +29,32 @@ export async function findFace(sharp, buf) {
   return faces.filter(f => f.y + f.h / 2 < 0.6 && f.w > 0.06 && f.w < 0.45).sort((a, b) => b.w - a.w)[0] || null;
 }
 
-export async function faceCrop(sharp, buf, size = 480) {
+// Claude locates the face (more reliable than the cascade on busy art); the answer is validated.
+const FACE_PROMPT = f => `Read the image file ${f}. It shows an anime game character. Return ONLY JSON {"x":0,"y":0,"w":0}: the centre (x, y) and the width (w) of the main character's face, each as a fraction 0..1 of the image width/height (w of the image width). No prose.`;
+async function aiFace(sharp, buf, ask) {
+  const { mkdtemp, writeFile, rm } = await import('node:fs/promises'), { tmpdir } = await import('node:os'), { join } = await import('node:path');
+  const dir = await mkdtemp(join(tmpdir(), 'face-'));
+  try {
+    await writeFile(join(dir, 'face.jpg'), await sharp(buf).flatten({ background: '#ffffff' }).resize({ width: 900, withoutEnlargement: true }).jpeg({ quality: 85 }).toBuffer());
+    for (const model of ['claude-haiku-5-5', 'claude-sonnet-5-5']) {
+      try {
+        const { data } = await ask(model, FACE_PROMPT('face.jpg'), dir);
+        const x = +data.x, y = +data.y, w = +data.w;
+        if ([x, y, w].every(Number.isFinite) && x > 0.05 && x < 0.95 && y > 0.02 && y < 0.9 && w > 0.04 && w < 0.7) return { x: x - w / 2, y: y - w / 2, w, h: w, ai: model };
+      } catch {}
+    }
+    return null;
+  } finally { await rm(dir, { recursive: true, force: true }); }
+}
+
+export async function faceCrop(sharp, buf, size = 480, ask = null) {
   const { width: W, height: H } = await sharp(buf).metadata();
   let f = null;
-  try { f = await findFace(sharp, buf); } catch (e) { console.log('dò mặt lỗi:', e.message); }
+  if (ask) f = await aiFace(sharp, buf, ask).catch(() => null);
+  if (!f) try { f = await findFace(sharp, buf); } catch (e) { console.log('dò mặt lỗi:', e.message); }
   let S, cx, top;
-  if (f) { S = Math.min(W, H, f.w * W * 2.6); cx = (f.x + f.w / 2) * W; top = (f.y + f.h / 2) * H - S * 0.42; }
+  // head and shoulders: about three face widths, face a little above the middle
+  if (f) { S = Math.min(W, H, Math.max(f.w * W * 3, Math.min(W, H) * 0.3)); cx = (f.x + f.w / 2) * W; top = (f.y + f.h / 2) * H - S * 0.42; }
   else { S = Math.min(W, H) * 0.72; cx = W / 2; top = H * 0.06; }
   const left = Math.round(Math.max(0, Math.min(W - S, cx - S / 2)));
   top = Math.round(Math.max(0, Math.min(H - S, top)));

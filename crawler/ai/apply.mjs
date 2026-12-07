@@ -19,6 +19,7 @@ export function applyAiEvents(items, { game, ver, events, url, by }) {
       near(i.start, e.start, 4));
     const reward = rewardText(e.rewards);
     if (match) {
+      if (!match.summary && e.summary) match.summary = e.summary;
       const hasAmount = /\d/.test(match.reward || '') && CUR.test(match.reward || '');
       if (reward && !hasAmount) { match.reward = reward; match.free = e.rewards.some(r => CUR.test(r.name)) || match.free; match.rewardBy = by; filled++; }
       if (match.src !== 'official') { match.start = e.start; if (e.end) match.end = e.end; match.titleEn = e.title; match.src = 'official'; match.url = url; }
@@ -26,7 +27,7 @@ export function applyAiEvents(items, { game, ver, events, url, by }) {
     }
     if (!e.end) continue;
     const id = `${game}-cal-${ver || 'x'}-${slug(e.title)}`;
-    const item = { id, game, kind: 'event', title: e.title, titleEn: e.title, start: e.start, end: e.end, src: 'official', url, rewardBy: by };
+    const item = { id, game, kind: 'event', title: e.title, titleEn: e.title, start: e.start, end: e.end, src: 'official', url, rewardBy: by, ...(e.summary ? { summary: e.summary } : {}) };
     if (!e.timed) item.approxStart = true;
     if (reward) { item.reward = reward; item.free = e.rewards.some(r => CUR.test(r.name)); }
     const old = items.findIndex(i => i.id === id);

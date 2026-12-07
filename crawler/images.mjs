@@ -11,13 +11,13 @@ try { sharp = (await import('sharp')).default; } catch { log('sharp không có, 
 
 const exists = p => access(p).then(() => true, () => false);
 
-export async function localizeImages(records, { width = 720, quality = 82, referer = {} } = {}) {
+export async function localizeImages(records, { width = 720, quality = 82, referer = {}, ask = null } = {}) {
   let fetched = 0, failed = 0;
   for (const r of records) {
     const src = r.imgSrc || (typeof r.img === 'string' && r.img.startsWith('https://') ? r.img : '');
     if (!src) continue;
     const w = r.imgW || width;
-    const name = createHash('sha1').update(r.faceCrop ? `${src}|face-v1` : `${src}|${w}|${quality}`).digest('hex').slice(0, 14) + (sharp ? '.webp' : '');
+    const name = createHash('sha1').update(r.faceCrop ? `${src}|face-v2` : `${src}|${w}|${quality}`).digest('hex').slice(0, 14) + (sharp ? '.webp' : '');
     const dir = new URL(`${r.game || 'misc'}/`, ROOT), file = new URL(name, dir);
     r.imgSrc = src;
     if (await exists(file)) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
@@ -26,7 +26,7 @@ export async function localizeImages(records, { width = 720, quality = 82, refer
       const ref = r.referer || referer[host];
       const { buf } = await http(src, { as: 'buf', headers: ref ? { Referer: ref, Accept: 'image/avif,image/webp,image/*,*/*' } : {}, timeout: 30000 });
       await mkdir(dir, { recursive: true });
-      const out = !sharp ? buf : r.faceCrop ? (await faceCrop(sharp, buf)).out : await sharp(buf).resize({ width: w, withoutEnlargement: true }).webp({ quality, alphaQuality: 90 }).toBuffer();
+      const out = !sharp ? buf : r.faceCrop ? (await faceCrop(sharp, buf, 480, ask)).out : await sharp(buf).resize({ width: w, withoutEnlargement: true }).webp({ quality, alphaQuality: 90 }).toBuffer();
       await writeFile(file, out);
       r.img = `img/${r.game || 'misc'}/${name}`;
       fetched++;

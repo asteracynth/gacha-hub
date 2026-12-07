@@ -110,7 +110,7 @@ export async function crawlAnn(game) {
     const title = clean(a.title) || clean(a.subtitle) || clean(body[a.ann_id]?.title) || (text.split('\n')[0] || '').slice(0, 120);
     if (!title) continue;
     if (game === 'zzz' && /Limited-Time Channels/i.test(title)) { items.push(...zzzChannels(a, text, title)); continue; }
-    articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, img: art(a) });
+    articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, vi: VI[a.ann_id]?.text || "", img: art(a) });
     if (/Update (Details|Announcement)/i.test(title) || SKIP.test(title)) continue;
     if (a.group === 'Miliastra Wonderland' || /permanently (?:join|available)|Limited-Time Channels|Outstanding Partner|Creator Contest|Submission/i.test(title + ' ' + text.slice(0, 400))) continue;
     const listEnd = listTime(a.end_time);

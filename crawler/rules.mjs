@@ -2,12 +2,12 @@
 // Only rules confirmed by a source are used. Genshin: Spiral Abyss resets on the 16th, Imaginarium
 // Theater on the 1st, at 04:00 server time. ZZZ and WuWa endgame cycles have no dated anchor in any
 // source we read, so they are not shown rather than guessed.
-import { fromServer, isoVN } from './lib/util.mjs';
+import { fromServer, isoVN, parseServer, http } from './lib/util.mjs';
 
 const ENDGAME = {
   gi: [
-    { key: 'abyss', title: 'Spiral Abyss', day: 16, reward: 'Tối đa 800 Primogem', recur: 'Reset ngày 16 hằng tháng, 04:00 giờ server' },
-    { key: 'theater', title: 'Imaginarium Theater', day: 1, reward: 'Primogem theo số sao', recur: 'Reset ngày 1 hằng tháng, 04:00 giờ server' }
+    { key: 'abyss', title: 'La Hoàn Thâm Cảnh', titleEn: 'Spiral Abyss', day: 16, reward: 'Tối đa 800 Primogem', recur: 'Reset ngày 16 hằng tháng, 04:00 giờ server' },
+    { key: 'theater', title: 'Nhà Hát Giả Tưởng', titleEn: 'Imaginarium Theater', day: 1, reward: 'Primogem theo số sao', recur: 'Reset ngày 1 hằng tháng, 04:00 giờ server' }
   ]
 };
 // livestream: days before the version and the usual hour (UTC+8)
@@ -24,7 +24,7 @@ export function endgameItems(now = new Date()) {
       if (start > now) { m -= 1; if (!m) { m = 12; y -= 1; } start = fromServer(y, m, r.day, 4, 0); }
       let ny = y, nm = m + 1; if (nm > 12) { nm = 1; ny += 1; }
       const end = new Date(+fromServer(ny, nm, r.day, 4, 0) - 60e3);
-      out.push({ id: `${game}-endgame-${r.key}`, game, kind: 'endgame', title: r.title, start: isoVN(start), end: isoVN(end), reward: r.reward, recur: r.recur, every: Math.round((end - start) / 864e5), src: 'rule' });
+      out.push({ id: `${game}-endgame-${r.key}`, game, kind: 'endgame', title: r.title, titleEn: r.titleEn, start: isoVN(start), end: isoVN(end), reward: r.reward, recur: r.recur, every: Math.round((end - start) / 864e5), src: 'rule' });
     }
   }
   return out;
@@ -42,6 +42,30 @@ export function livestreamItems(items, now = new Date()) {
       if (s < now - 864e5) continue;
       out.push({ id: `${game}-live-${v}`, game, kind: 'livestream', title: `Livestream ${v}`, start: isoVN(s), end: isoVN(new Date(+s + 2 * 36e5)), predicted: true, src: 'rule', note: `Dự đoán: thường ${rule.days} ngày trước phiên bản` });
     }
+  }
+  return out;
+}
+
+// ZZZ: the wiki keeps one page per cycle ("Shiyu Defense/Critical Node/2026-11-27"); the version notice
+// can move a cycle ("Phase I of Version 3.4's Deadly Assault will be updated on 2026/12/02 04:00").
+const ZZZ_MODES = [
+  { key: 'shiyu', prefix: 'Shiyu Defense/Critical Node/', title: 'Bảo Vệ Trụ Shiyu', titleEn: 'Shiyu Defense', reward: 'Tối đa 780 Polychrome', notice: /Shiyu Defense will be updated on (\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/i },
+  { key: 'assault', prefix: 'Deadly Assault/', title: 'Tập Kích Nguy Cấp', titleEn: 'Deadly Assault', reward: 'Tối đa 300 Polychrome', notice: /Deadly Assault will be updated on (\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/i }
+];
+export async function zzzEndgame(noticeText = '', now = new Date()) {
+  const out = [];
+  for (const m of ZZZ_MODES) {
+    const r = await http(`https://zenless-zone-zero.fandom.com/api.php?action=query&list=allpages&apprefix=${encodeURIComponent(m.prefix)}&aplimit=500&format=json`);
+    const starts = (r.query?.allpages || []).map(p => (p.title.slice(m.prefix.length).match(/^(\d{4})-(\d{2})-(\d{2})$/) || [])).filter(x => x[1]).map(x => fromServer(x[1], x[2], x[3], 4, 0));
+    const n = noticeText.match(m.notice);
+    if (n) starts.push(parseServer(n[1]));
+    starts.sort((a, b) => a - b);
+    let cur = starts.filter(d => d <= now).pop();
+    if (!cur) continue;
+    // cycles last two weeks; roll forward from the latest known start if the wiki is behind
+    while (+cur + 14 * 864e5 <= now) cur = new Date(+cur + 14 * 864e5);
+    const next = starts.find(d => d > cur && d - cur < 20 * 864e5) || new Date(+cur + 14 * 864e5);
+    out.push({ id: `zzz-endgame-${m.key}`, game: 'zzz', kind: 'endgame', title: m.title, titleEn: m.titleEn, start: isoVN(cur), end: isoVN(new Date(+next - 60e3)), reward: m.reward, recur: 'Đổi kỳ mỗi 2 tuần, 04:00 giờ server', every: 14, src: 'wiki', url: `https://zenless-zone-zero.fandom.com/wiki/${encodeURIComponent((m.prefix + isoVN(cur).slice(0, 10)).replace(/ /g, '_'))}` });
   }
   return out;
 }

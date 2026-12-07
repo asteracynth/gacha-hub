@@ -28,7 +28,7 @@ export async function crawlKuro() {
   const notes = list.find(a => /Patch Notes for (Wuthering Waves )?Version \d+\.\d+/i.test(a.articleTitle || ''));
   let current = null;
   if (notes) {
-    const { text } = await article(notes);
+    const { text, html: notesHtml } = await article(notes);
     const v = ver(notes.articleTitle);
     const maint = text.match(/Maintenance Time:\s*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})/);
     const endTxt = text.match(/conclusion of Version [\d.]+[\s\S]{0,300}?ends at:\s*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})/i);
@@ -37,7 +37,7 @@ export async function crawlKuro() {
     const end = endTxt ? new Date(+parseServer(endTxt[1]) + 60e3) : next && releaseOf(next) ? releaseOf(next) : null;
     if (start && end) {
       current = { v, start, end };
-      items.push({ id: `ww-v${v}`, game: 'ww', kind: 'patch', title: `Phiên bản ${v}${nameOf(notes.articleTitle) ? ` "${nameOf(notes.articleTitle)}"` : ''}`, start: isoVN(start), end: isoVN(end), src: 'official', url: page(notes.articleId), img: notes.suggestCover || '' });
+      items.push({ id: `ww-v${v}`, game: 'ww', kind: 'patch', title: `Phiên bản ${v}${nameOf(notes.articleTitle) ? ` "${nameOf(notes.articleTitle)}"` : ''}`, start: isoVN(start), end: isoVN(end), src: 'official', url: page(notes.articleId), img: notes.suggestCover || imagesOf(notesHtml)[0] || '' });
     }
     if (next && releaseOf(next) && releaseOf(next) > now) {
       const s = releaseOf(next);

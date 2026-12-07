@@ -56,6 +56,7 @@ function carry(n, o) {
   if (!n.note && o.note && !CRAWLER_ID.test(o.id)) n.note = o.note;
   if (!n.featured?.length && o.featured?.length) n.featured = o.featured;
   if (!n.img && o.img) n.img = o.img;
+  if (!n.summary && o.summary) n.summary = o.summary;
 }
 
 // Next version, predicted from the cycle when no announcement exists yet.

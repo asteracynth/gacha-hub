@@ -33,7 +33,9 @@ export async function crawlIdv() {
     const sd = s && dateRange(s[1]), ed = e && dateRange(e[1]);
     if (!sd) continue;
     const start = sd.start, end = ed ? ed.end : new Date(+start + 70 * 864e5);
-    items.push({ id: `idv-s${n}`, game: 'idv', kind: 'patch', title: `Mùa ${n}`, start: isoVN(start), end: isoVN(end), src: 'wiki', url: wiki(`Season ${n}`), ...(ed ? {} : { predicted: true, approxEnd: true, note: 'Ngày kết thúc dự đoán (mùa thường 60–70 ngày)' }) });
+    const pi = await http(`${API}?action=query&titles=${encodeURIComponent('Season ' + n)}&prop=pageimages&piprop=original&format=json`).catch(() => null);
+    const poster = Object.values(pi?.query?.pages || {})[0]?.original?.source || '';
+    items.push({ id: `idv-s${n}`, game: 'idv', kind: 'patch', imgSrc: poster || undefined, referer: poster ? 'https://id5.fandom.com/' : undefined, title: `Mùa ${n}`, start: isoVN(start), end: isoVN(end), src: 'wiki', url: wiki(`Season ${n}`), ...(ed ? {} : { predicted: true, approxEnd: true, note: 'Ngày kết thúc dự đoán (mùa thường 60–70 ngày)' }) });
   }
   // events of this year and the next: pages in "Category:<year> Events" with a date field
   for (const y of [now.getUTCFullYear(), now.getUTCFullYear() + 1]) {
@@ -44,7 +46,9 @@ export async function crawlIdv() {
         const d = dateRange((p.text.match(/\|\s*date\s*=\s*([^\n|]+)/) || [])[1]);
         if (!d || d.end < now - 2 * 864e5 || d.start - now > 120 * 864e5) continue;
         const title = p.title.replace(/\/\d{4}$/, '');
-        items.push({ id: `idv-wiki-${p.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'idv', kind: 'event', title, start: isoVN(d.start), end: isoVN(d.end), src: 'wiki', url: wiki(p.title), approxStart: true });
+        // plain text of the page for the summary step (markup removed)
+        const plain = p.text.replace(/\{\{[\s\S]*?\}\}/g, ' ').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/<[^>]+>|'''?|==+/g, ' ').replace(/\s+/g, ' ').trim();
+        items.push({ id: `idv-wiki-${p.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'idv', kind: 'event', title, start: isoVN(d.start), end: isoVN(d.end), src: 'wiki', url: wiki(p.title), approxStart: true, _text: plain.slice(0, 3000) });
       }
     }
   }

@@ -21,11 +21,12 @@ Read every one of these files first: ${files.join(', ')}.
 They are consecutive slices of one long picture when there are several.
 
 Return ONLY one JSON object, no prose:
-{"events":[{"title":"","start":"","end":"","rewards":[{"name":"","qty":null}]}]}
+{"events":[{"title":"","start":"","end":"","rewards":[{"name":"","qty":null}],"summary":""}]}
 Rules:
 - One entry per event shown. Do not list wishes / banners / Convene / Signal Search as events. Skip permanent modes with no dates.
 - title: copy the event name exactly as printed (the big name, not a subtitle or the event type).
 - start, end: copy exactly as printed ("12/16", "01/08", "2026-12-03 10:00"). If only one date is printed, put it in start and leave end "". Never invent a year or time.
+- summary: 2 short sentences in Vietnamese, neutral tone, saying what the event is and how to take part, only from what the picture shows (empty if the picture has no description).
 - rewards: each reward shown for that event with the number printed on or next to its icon; qty null when no number is printed. Use the printed English name, or the plain item name (Primogem, Astrite, Polychrome, Mora...).`;
 
 // ---- pictures: download, cut very tall ones into readable slices ----
@@ -90,7 +91,7 @@ function clean(data, ctx) {
       rewards.push({ name, qty: q });
     }
     if (events.some(x => norm(x.title) === norm(title))) continue;
-    events.push({ title, start: s.d, end: en ? en.d : null, timed: s.timed && (!en || en.timed), rewards });
+    events.push({ title, start: s.d, end: en ? en.d : null, timed: s.timed && (!en || en.timed), rewards, summary: typeof e.summary === 'string' ? e.summary.trim().slice(0, 400) : '' });
   }
   if (!events.length) problems.push('không đọc được event nào');
   return { problems, events };

@@ -11,7 +11,9 @@ const liveAt = (y, m, d) => new Date(Date.UTC(y, m - 1, d, 17, 0));
 export async function crawlRiot() {
   const sched = htmlToText(await http(SCHEDULE, { as: 'text' }));
   const days = [...sched.matchAll(/(\d{2}\.\d{2})\s*\|\s*(\w+) (\d{1,2}), (\d{4})/g)].map(m => ({ lol: m[1], at: liveAt(+m[4], MONTHS[m[2].toLowerCase()], +m[3]) })).filter(x => !isNaN(x.at));
-  const lines = htmlToText(await http(NEWS, { as: 'text' })).split('\n').map(s => s.trim()).filter(Boolean);
+  const newsHtml = await http(NEWS, { as: 'text' });
+  const art = (newsHtml.match(/https:\/\/cmsassets\.rgpub\.io\/[^"'\s\\]+?news_live\/[^"'\s\\]+?1920x1080\.jpg/) || [])[0] || '';
+  const lines = htmlToText(newsHtml).split('\n').map(s => s.trim()).filter(Boolean);
   const notes = [];
   for (let k = 1; k < lines.length; k++) {
     const m = lines[k].match(/^Teamfight Tactics patch (\d+\.\d+)$/i), d = lines[k - 1].match(/^\d{4}-\d{2}-\d{2}T/) ? new Date(lines[k - 1]) : null;
@@ -25,7 +27,7 @@ export async function crawlRiot() {
   const recent = notes.slice(-3);
   recent.forEach((n, k) => {
     const s = start(n), next = recent[k + 1] ? start(recent[k + 1]) : days.find(x => x.at - s > 6 * 864e5)?.at || new Date(+s + 14 * 864e5);
-    items.push({ id: `tft-v${n.v}`, game: 'tft', kind: 'patch', title: `Patch ${n.v}`, start: isoVN(s), end: isoVN(next), src: 'official', url: NEWS });
+    items.push({ id: `tft-v${n.v}`, game: 'tft', kind: 'patch', img: k === recent.length - 1 ? art : '', title: `Patch ${n.v}`, start: isoVN(s), end: isoVN(next), src: 'official', url: NEWS });
   });
   // the next patch, from the published schedule
   const last = recent[recent.length - 1], ls = start(last);
