@@ -1,6 +1,6 @@
 {
  "meta": {
-  "total": 14,
+  "total": 15,
   "type_list": [
    {
     "id": 3,
@@ -16,7 +16,7 @@
   "alert": false,
   "alert_id": 0,
   "timezone": 8,
-  "t": "1796580497_cd67bd0a1d4348589cda9d79fbe2a605_42b37150b898702a5acd8253ff642d4e",
+  "t": "1796637854_28ff88d67d1bcee448bbd6254dbc0c0e_fdedf14cc162daf7783c4fa976f6ea82",
   "pic_list": [
    {
     "type_list": [
@@ -33,8 +33,8 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-12-01 18:00:00",
-        "end_time": "2027-01-13 06:00:00",
+        "start_time": "2026-12-01 11:00:00",
+        "end_time": "2027-01-12 23:00:00",
         "type": 1,
         "remind": 1,
         "alert": 0,
@@ -72,7 +72,7 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-11-30 12:10:00",
+        "start_time": "2026-11-30 05:10:00",
         "end_time": "2027-01-12 14:59:59",
         "type": 1,
         "remind": 1,
@@ -106,8 +106,8 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-11-30 19:10:00",
-        "end_time": "2027-01-13 05:59:59",
+        "start_time": "2026-11-30 12:10:00",
+        "end_time": "2027-01-12 22:59:59",
         "type": 1,
         "remind": 0,
         "alert": 0,
@@ -140,7 +140,7 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-11-30 19:30:00",
+        "start_time": "2026-11-30 12:30:00",
         "end_time": "2027-01-12 03:59:59",
         "type": 1,
         "remind": 1,
@@ -174,8 +174,8 @@
         "tag_icon": "",
         "login_alert": 1,
         "lang": "en-us",
-        "start_time": "2026-11-30 14:00:00",
-        "end_time": "2027-01-13 05:59:59",
+        "start_time": "2026-11-30 07:00:00",
+        "end_time": "2027-01-12 22:59:59",
         "type": 1,
         "remind": 1,
         "alert": 0,
@@ -252,6 +252,18 @@
      "banner": "https://sdk.hoyoverse.com/upload/ann/2025/12/30/5ec8bdc39053abce65b4afc95899149a_457255027549651735_transformed.png",
      "content": "Dear Proxies,\nTo reduce the impact brought about by abnormal Hollow fluctuations and ensure Proxies can live happily in New Eridu, we will make sure to take everyone's feedback into account and promptly address any issues that arise.\n\n[Known Issues]\nDecember 2\n• There is a known issue that occurs on iPhone devices with 4GB of RAM and Android devices with 8GB of RAM, where Sunbringer's character model may be displayed abnormally during certain skills when entering combat with the outfit Moonlit Promenade equipped. This issue will be fixed in a future update.\n• There is a known issue where Sony Xperia 1 VIII, Sony Xperia 1 VII, and subsequent Sony devices equipped with Snapdragon 8 Elite or 5th Gen Snapdragon 8 Elite processors may experience intermittent lag and stuttering that disrupt normal gameplay. Proxies are advised to switch to a different device to experience the game.\n\n[Issue Fixes & Optimizations Summary]\nDecember 5 Update Details\n• Adds an Auction Missions entry to the \"Enigma of the Labyrinth: Auction Tycoon\" event. The new weekly mission requires completing Periodic Conquest once and rewards 1.5M Bid Coins.\n• Adds redeemable items to the Bid Limited section in Boojee's Store. After updating, Proxies can exchange Gear Coins for a limited supply of Bid Coins.\n• Increases the chance of higher-value surprise boxes appearing per match in the \"Rising Stars Auction\" and \"High Rollers Auction\" of the \"Enigma of the Labyrinth: Auction Tycoon\" event.\n\nDecember 4 Update Details\n• Fixes an issue where the game interface would freeze after completing the mission \"Purchase decorations at Sān-Z STUDIO\" when playing on certain devices.\n• Fixes an issue where crashes could occur during shader compilation when playing on certain devices.\n• Fixes an issue where, under certain circumstances, the tutorial interface in the \"Opening Act: Enter the Knight\" event would be displayed abnormally and become unresponsive.\n• Fixes an issue where, under certain circumstances in Enigma of the Labyrinth: Dark Dungeon Survival, the Agent Seed could not use Basic Attack: Falling Petals - Downfall while equipped with the Tactical Prism \"Ironclad Vow.\"\n• Fixes an issue where, in certain cases, items purchased from certain bundles and Monochrome packs in the Store would be delivered after a delay.\n• Fixes an issue where some effects of Agent Pyrois's Mindscape Cinema 06 \"Morning Star at Dawn\" would incorrectly take effect even when the Mindscape has not been awakened.\n\nDecember 3 Update Details\n• Adjusts the name and effect description of a bond in \"Opening Act: Enter the Knight.\"\n• Fixes an issue in the \"Opening Act: Enter the Knight\" event where Agent Severian could not activate Basic Attack: Azure Wind's Shadowhunt under certain circumstances.\n• Fixes an issue where, under certain circumstances, the missions \"Find and collect the lab's access card,\" \"Find Scummyboo's backup access card,\" and \"Find the access card for the hidden door\" could not be progressed properly in Enigma of the Labyrinth: Dark Dungeon Survival.\n• Fixes an issue where, under certain circumstances, Torn Picture Book Page \"10\" in Pixel Fairy Tale would not unlock properly after completing the mission \"Check the terminal containing Torn Picture Book Pages one last time.\"\n• Fixed an issue where the mission \"Seek an actor to play the reindeer on Gear Street\" could not be completed properly under certain circumstances.\n• Fixes an issue where, under certain circumstances, using an Alter Skill to attack the enemy Conqueror in stages of Enigma of the Labyrinth: Dark Dungeon Survival would cause the character to be displaced to an abnormal position.\n\nDecember 2 Update Details\n• Adds a pop-up prompt for Proxies confirming whether to redirect to the Starlit Stroll Limited Gift purchase screen when tapping the \"Buy\" button on Agent Sunbringer's Moonlit Promenade outfit screen.\n• Fixes an issue where, under certain circumstances, Agent Sunbringer's combat voice line volume was played abnormally when using certain skills.\n• Fixes an issue where, under certain circumstances, Agent Robin might fail to properly enter the Backstage Concerto state after using Special Attack: All Voices Sing With Me.\n• Fixes an issue where Proxies playing on PlayStation®5 may be unable to interact or move after launching the game.",
      "content_banner": "https://sdk.hoyoverse.com/upload/ann/2025/12/30/5ec8bdc39053abce65b4afc95899149a_457255027549651735_transformed.png"
+    },
+    {
+     "ann_id": 1363,
+     "title": "\"Speak Your Mind Tea Party!\" Event Details",
+     "subtitle": "\"Speak Your Mind Tea Party!\" Event Details",
+     "start": "2026-12-07 12:00:00",
+     "end": "2027-01-04 03:59:59",
+     "tag_label": "活动公告",
+     "type": 3,
+     "banner": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/33252264e0996d8428a33aa0df9219d2_2314672664636428626_transformed.png",
+     "content": "Event Duration\n2026/12/09 10:00 (server time) – 2027/01/04 03:59 (server time)\n\nEvent Rewards\n\nRequirements\nReach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate\n\nEvent Details\n• During the event, Proxies can head to Cuppa Moment and join the three Sunbringers in inviting your friends in Roscaelifer to a tea party, getting to know one another better.\n• The event features 5 commission events in total: \"To Be a Tea Party Master!\", \"Dracaene's Tea Party,\" \"Eldreda's Tea Party,\" \"Lindverne's Tea Party,\" and \"The Sunbringers' Tea Party.\" Complete the previous commission event and wait until the designated time to unlock the next one.\n• Complete the event commissions to obtain the event-exclusive namecard \"Tea Party Master\", Polychromes, and various upgrade materials as rewards.",
+     "content_banner": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/33252264e0996d8428a33aa0df9219d2_2314672664636428626_transformed.png"
     },
     {
      "ann_id": 1383,

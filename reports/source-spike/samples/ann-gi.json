@@ -97,14 +97,6 @@
    "id": 3364
   },
   {
-   "title": "\"Frames of Fierce Splendor\" Event: Photography Challenge",
-   "start": "2026-11-25 12:00:00",
-   "end": "2026-12-07 03:59:59",
-   "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/bd067e18ac1d6203eba38a07fc477863_6235007342202945544_transformed.png",
-   "kind": "Event",
-   "id": 21979
-  },
-  {
    "title": "Event Wish \"Harmonious Abundance\" - Boosted Drop Rate for \"White Horse's Fleeting Spring\" Zibai (Geo)!",
    "start": "2026-11-19 16:00:00",
    "end": "2026-12-15 14:59:59",
@@ -119,6 +111,14 @@
    "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/265a5b94d4bb4c579478a2af5074649c_574905966576030019_transformed.png",
    "kind": "Event",
    "id": 21981
+  },
+  {
+   "title": "Event Wish \"Epitome Invocation\" - Boosted Drop Rate for Lightbearing Moonshard (Sword) and Golden Frostbound Oath (Bow)!",
+   "start": "2026-11-19 16:00:00",
+   "end": "2026-12-15 14:59:59",
+   "img": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/15fb09b86109a9517beb9183e89e1906_4296343326285390127_transformed.png",
+   "kind": "Event",
+   "id": 21982
   }
  ],
  "raw": {

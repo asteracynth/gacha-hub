@@ -131,10 +131,10 @@
     25010
    ],
    "view_status": 1,
-   "max_floor": 31,
+   "max_floor": 38,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-06 15:22:36",
+   "reply_time": "2026-12-07 04:14:36",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -169,21 +169,21 @@
     ],
     "future_post_id": "25348",
     "lang_subject": {
-     "th-th": "ข่าวกรองพิเศษจาก Fairy | \"ผู้นำพาดวงอาทิตย์\" ",
      "ru-ru": "Эксклюзивная инфосводка от Феи | «Те, кто принёс солнце» ",
-     "ja-jp": "Fairy独占情報｜「太陽をもたらす者」 ",
-     "id-id": "Intel Eksklusif Fairy | \"Sang Pembawa Matahari\" ",
      "de-de": "Exklusive Informationen von Fairy | Jene, die die Sonne mit sich bringt ",
-     "pt-pt": "Informações exclusivas da Fada | \"Aquela que traz o sol\" ",
-     "it-it": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "fr-fr": "Renseignements exclusifs de Fairy | Celle qui apporte le soleil ",
      "zh-tw": "Fairy獨家情報｜「帶來太陽的人」 ",
+     "th-th": "ข่าวกรองพิเศษจาก Fairy | \"ผู้นำพาดวงอาทิตย์\" ",
      "tr-tr": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "es-es": "Exclusiva de información de Hada | Aquella que trae el sol ",
+     "it-it": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
+     "ja-jp": "Fairy独占情報｜「太陽をもたらす者」 ",
      "zh-cn": "Fairy独家情报丨「带来太阳的人」 ",
-     "vi-vn": "Tin Độc Quyền Từ Fairy | Người Mang Mặt Trời Đến ",
+     "fr-fr": "Renseignements exclusifs de Fairy | Celle qui apporte le soleil ",
      "en-us": "Fairy's Exclusive Intelligence | The One Who Brings the Sun ",
-     "ko-kr": "Fairy 독점 정보 | 「태양을 가져온 자」 "
+     "es-es": "Exclusiva de información de Hada | Aquella que trae el sol ",
+     "id-id": "Intel Eksklusif Fairy | \"Sang Pembawa Matahari\" ",
+     "pt-pt": "Informações exclusivas da Fada | \"Aquela que traz o sol\" ",
+     "ko-kr": "Fairy 독점 정보 | 「태양을 가져온 자」 ",
+     "vi-vn": "Tin Độc Quyền Từ Fairy | Người Mang Mặt Trời Đến "
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -264,11 +264,11 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 30290,
-   "reply_num": 35,
-   "like_num": 677,
-   "bookmark_num": 113,
-   "share_num": 2,
+   "view_num": 37366,
+   "reply_num": 42,
+   "like_num": 878,
+   "bookmark_num": 142,
+   "share_num": 4,
    "view_num_unit": "",
    "reply_num_unit": "",
    "like_num_unit": "",
@@ -280,23 +280,23 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 623
+     "upvote_num": 805
     },
     {
      "upvote_id": "2",
-     "upvote_num": 32
+     "upvote_num": 42
     },
     {
      "upvote_id": "7",
-     "upvote_num": 9
+     "upvote_num": 13
     },
     {
      "upvote_id": "3",
-     "upvote_num": 6
+     "upvote_num": 9
     },
     {
      "upvote_id": "4",
-     "upvote_num": 4
+     "upvote_num": 5
     }
    ],
    "self_operation": null,
@@ -326,6 +326,17 @@
     "size": "268697",
     "spoiler": false,
     "cuts": [
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 203,
+       "y": 1062
+      },
+      "rb_point": {
+       "x": 1034,
+       "y": 1684
+      }
+     },
      {
       "ratio": 3,
       "lt_point": {
@@ -358,17 +369,6 @@
        "x": 826,
        "y": 1699
       }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 203,
-       "y": 1062
-      },
-      "rb_point": {
-       "x": 1034,
-       "y": 1684
-      }
      }
     ],
     "tag_info": {
@@ -385,6 +385,17 @@
     "size": "342244",
     "spoiler": false,
     "cuts": [
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 60,
+       "y": 55
+      },
+      "rb_point": {
+       "x": 670,
+       "y": 869
+      }
+     },
      {
       "ratio": 2,
       "lt_point": {
@@ -416,17 +427,6 @@
       "rb_point": {
        "x": 874,
        "y": 512
-      }
-     },
-     {
-      "ratio": 1,
-      "lt_point": {
-       "x": 60,
-       "y": 55
-      },
-      "rb_point": {
-       "x": 670,
-       "y": 869
       }
      }
     ],
@@ -589,28 +589,6 @@
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 1,
-      "lt_point": {
-       "x": 346,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 853,
-       "y": 675
-      }
-     },
-     {
-      "ratio": 2,
-      "lt_point": {
-       "x": 149,
-       "y": 0
-      },
-      "rb_point": {
-       "x": 1050,
-       "y": 675
-      }
-     },
-     {
       "ratio": 3,
       "lt_point": {
        "x": 262,
@@ -630,6 +608,28 @@
       "rb_point": {
        "x": 1200,
        "y": 674
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 346,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 853,
+       "y": 675
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 149,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1050,
+       "y": 675
       }
      }
     ],

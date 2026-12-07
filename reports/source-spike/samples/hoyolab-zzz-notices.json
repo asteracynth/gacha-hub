@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "title": "\"Speak Your Mind Tea Party!\" Event Details",
+   "date": "2026-12-07T04:00:07.000Z",
+   "url": "https://www.hoyolab.com/article/47710159",
+   "img": "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/2f2a26cdc54107f9ebccdccfcf5d8ae6_925065338739552361.png",
+   "id": "47710159"
+  },
+  {
    "title": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
    "date": "2026-12-02T09:22:01.000Z",
    "url": "https://www.hoyolab.com/article/47633104",
@@ -97,26 +104,19 @@
    "url": "https://www.hoyolab.com/article/47537269",
    "img": "https://upload-os-bbs.hoyolab.com/upload/2026/11/21/d824455ce95fdb234359203ae02f7164_2474828965569825796.jpg",
    "id": "47537269"
-  },
-  {
-   "title": "\"Repair! Drifting Art\" Event Details",
-   "date": "2026-11-13T04:00:07.000Z",
-   "url": "https://www.hoyolab.com/article/47424979",
-   "img": "https://upload-os-bbs.hoyolab.com/upload/2026/11/10/6e58aaf6d20817863237fa635552622a_5187132191533579618.jpg",
-   "id": "47424979"
   }
  ],
  "raw": {
   "post": {
    "game_id": 8,
-   "post_id": "47633104",
+   "post_id": "47710159",
    "f_forum_id": 0,
    "uid": "219270333",
-   "subject": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-   "content": "There is a known issue where Proxies tapping the \"Buy\" button on Agent Sunbringer's Moonlit Promenade outfit screen were not correctly redirected to the Starlit Stroll Limited Gift purchase screen. Resolution: 1. During Version 3.4, a confirmation prompt has been added when purchasing the Moonlit Promenade outfit individually. 2. Proxies who purchased the Moonlit Promenade outfit (2,680 Monochrome…",
+   "subject": "\"Speak Your Mind Tea Party!\" Event Details",
+   "content": "Event Duration 2026/12/09 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • During the event, Proxies can head to Cuppa Moment and join the three Sunbringers in inviting your friends in Roscaelifer to a tea party, getting to know one another better. • The event features 5 commiss…",
    "cover": "",
    "view_type": 1,
-   "created_at": 1796203321,
+   "created_at": 1796616007,
    "images": [],
    "post_status": {
     "is_top": false,
@@ -131,10 +131,10 @@
     25010
    ],
    "view_status": 1,
-   "max_floor": 29,
+   "max_floor": 5,
    "is_original": 1,
    "republish_authorization": 2,
-   "reply_time": "2026-12-05 05:37:11",
+   "reply_time": "2026-12-07 05:30:40",
    "is_deleted": 0,
    "is_interactive": false,
    "structured_content": "",
@@ -167,23 +167,23 @@
      "id-id",
      "th-th"
     ],
-    "future_post_id": "25281",
+    "future_post_id": "25349",
     "lang_subject": {
-     "pt-pt": "Comunicado e solução sobre problemas relacionados à compra do figurino de Alvorada \"Passeio sob o Luar\"",
-     "ru-ru": "Проблема с покупкой костюма «Прогулка на закате» для Рассвет: разъяснения и способы решения",
-     "fr-fr": "Problème et solution concernant l'achat de la tenue de Dame de l'Aurore « Promenade au clair de lune ».",
-     "ja-jp": "サンブリンガーのコスチューム「星月夜の散策」の購入に関する不具合のお詫び&対応について",
-     "vi-vn": "Chi Tiết Lỗi & Phương Án Xử Lý Vấn Đề Liên Quan Đến Việc Mua Trang Phục \"Dạo Bước Đêm Quang\" Của Sunbringer",
-     "it-it": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-     "id-id": "Penjelasan & Solusi Terkait Masalah Pembelian Outfit Sunbringer \"Kelana Malam Berseri\"",
-     "de-de": "Erklärung & Lösung zum Problem beim Kauf von Morgenrots Outfit „Wandeln im Mondlicht“",
-     "zh-tw": "購買挽晝時裝「晴夜閒遊」相關問題說明&處理方案",
-     "zh-cn": "购买挽昼时装「晴夜闲游」相关问题说明&处理方案",
-     "ko-kr": "태양을 가져온 자 코스튬 「맑은 밤의 여유」 구매 관련 문제 안내 및 해결 방안",
-     "en-us": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-     "es-es": "Aclaración y solución de los problemas relacionados con la compra del aspecto «Paseo por el claro de luna» de la Dama del Albor",
-     "tr-tr": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-     "th-th": "คำอธิบายปัญหา & แนวทางการแก้ไขเกี่ยวกับการซื้อคอสตูม \"เดินเล่นในคืนฟ้าโปร่ง\" ของ Sunbringer"
+     "fr-fr": "Détails de l'événement « Goûter de la franchise ! »",
+     "id-id": "\"Ngobrol Sambil Minum Teh!\" | Penjelasan Event",
+     "zh-cn": "「畅所欲言茶话会!」活动说明",
+     "pt-pt": "Detalhes do Evento \"Chá e Fale o que Pensa!\"",
+     "de-de": "Aktionsbeschreibung zu „Teeparty des Meinungsaustauschs!“",
+     "ru-ru": "О событии «Чай без церемоний!»",
+     "tr-tr": "\"Speak Your Mind Tea Party!\" Event Details",
+     "th-th": "คำอธิบายกิจกรรม \"งานเลี้ยงน้ำชาเปิดใจ!\"",
+     "es-es": "Detalles del evento «¡Té y charla sin reservas!»",
+     "zh-tw": "「暢所欲言茶話會！」活動說明",
+     "ko-kr": "「다과회에선 마음껏 털어놓자!」 이벤트 설명",
+     "vi-vn": "Giới Thiệu Sự Kiện \"Tiệc Trà Trải Lòng!\"",
+     "it-it": "\"Speak Your Mind Tea Party!\" Event Details ",
+     "ja-jp": "「おしゃべりはお茶会で！」イベント詳細",
+     "en-us": "\"Speak Your Mind Tea Party!\" Event Details"
     },
     "lang_content": {},
     "lang_structured_content": {}
@@ -264,11 +264,11 @@
    "is_collected": false
   },
   "stat": {
-   "view_num": 11238,
-   "reply_num": 32,
-   "like_num": 513,
-   "bookmark_num": 9,
-   "share_num": 4,
+   "view_num": 545,
+   "reply_num": 5,
+   "like_num": 117,
+   "bookmark_num": 1,
+   "share_num": 0,
    "view_num_unit": "",
    "reply_num_unit": "",
    "like_num_unit": "",
@@ -280,23 +280,15 @@
    "multi_upvote_stats": [
     {
      "upvote_id": "1",
-     "upvote_num": 492
+     "upvote_num": 112
     },
     {
-     "upvote_id": "3",
-     "upvote_num": 5
-    },
-    {
-     "upvote_id": "4",
-     "upvote_num": 5
+     "upvote_id": "2",
+     "upvote_num": 4
     },
     {
      "upvote_id": "5",
-     "upvote_num": 4
-    },
-    {
-     "upvote_id": "7",
-     "upvote_num": 4
+     "upvote_num": 1
     }
    ],
    "self_operation": null,
@@ -317,7 +309,67 @@
    "template_info": null,
    "image_id": "0"
   },
-  "image_list": [],
+  "image_list": [
+   {
+    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/703f609a2d3be76a0fed6f7474b9af7a_4731408462860123518.png",
+    "height": 1080,
+    "width": 1920,
+    "format": "PNG",
+    "size": "4770114",
+    "spoiler": false,
+    "cuts": [
+     {
+      "ratio": 3,
+      "lt_point": {
+       "x": 136,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1216,
+       "y": 1079
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 136,
+       "y": 168
+      },
+      "rb_point": {
+       "x": 1755,
+       "y": 1079
+      }
+     },
+     {
+      "ratio": 1,
+      "lt_point": {
+       "x": 136,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 946,
+       "y": 1079
+      }
+     },
+     {
+      "ratio": 2,
+      "lt_point": {
+       "x": 136,
+       "y": 0
+      },
+      "rb_point": {
+       "x": 1576,
+       "y": 1079
+      }
+     }
+    ],
+    "tag_info": {
+     "is_long_picture": false
+    },
+    "template_info": null,
+    "image_id": "147554254"
+   }
+  ],
   "is_official_master": false,
   "is_user_master": false,
   "hot_reply_exist": false,
@@ -344,54 +396,54 @@
   "catalog_style_hint": 0,
   "cover_list": [
    {
-    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/7519fb11d551f379b7d9ebd34af0eca9_3888412369098851966.png",
+    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/05/2f2a26cdc54107f9ebccdccfcf5d8ae6_925065338739552361.png",
     "height": 675,
     "width": 1200,
     "format": "PNG",
-    "size": "238698",
+    "size": "1935052",
     "spoiler": false,
     "cuts": [
      {
-      "ratio": 4,
-      "lt_point": {
-       "x": 38,
-       "y": 166
-      },
-      "rb_point": {
-       "x": 726,
-       "y": 553
-      }
-     },
-     {
       "ratio": 1,
       "lt_point": {
-       "x": 38,
+       "x": 77,
        "y": 0
       },
       "rb_point": {
-       "x": 544,
+       "x": 583,
        "y": 674
       }
      },
      {
       "ratio": 2,
       "lt_point": {
-       "x": 38,
-       "y": 56
+       "x": 77,
+       "y": 0
       },
       "rb_point": {
-       "x": 726,
-       "y": 572
+       "x": 977,
+       "y": 674
       }
      },
      {
       "ratio": 3,
       "lt_point": {
-       "x": 38,
+       "x": 77,
        "y": 0
       },
       "rb_point": {
-       "x": 713,
+       "x": 752,
+       "y": 674
+      }
+     },
+     {
+      "ratio": 4,
+      "lt_point": {
+       "x": 77,
+       "y": 94
+      },
+      "rb_point": {
+       "x": 1109,
        "y": 674
       }
      }
@@ -403,7 +455,7 @@
     "image_id": "0"
    }
   ],
-  "cut_type": 0,
+  "cut_type": 1,
   "shows_game_classification": false,
   "vote": null,
   "hot_reply_v2": null,
