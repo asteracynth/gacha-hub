@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T23:46:00+07:00",
+ "updatedAt": "2026-12-07T07:02:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -132,20 +132,6 @@
    "note": "Chu kỳ mẫu, sẽ xác minh ở bước 0"
   },
   {
-   "id": "gi-ann-20663",
-   "game": "gi",
-   "start": "2026-11-21T09:00:00+07:00",
-   "end": "2026-12-07T02:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/d049bbe8c648cf.webp",
-   "kind": "event",
-   "title": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết",
-   "fullTitle": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết: Kế Sách Chạy Đua",
-   "titleEn": "Genius Invokation TCG",
-   "free": false,
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/614b64cc314bc6fee5900e9594e80779_2670699533281637017.jpg"
-  },
-  {
    "end": "2026-12-15T22:59:59+07:00",
    "game": "gi",
    "id": "gi-7.2-topup-share",
@@ -238,21 +224,6 @@
    "fourStar": [],
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/80d0aaaff06a22c0092aa076dee3ef8a_5928784594061479711_transformed.png",
    "portrait": "img/gi/facacf370e60e2.webp"
-  },
-  {
-   "id": "gi-ann-21979",
-   "game": "gi",
-   "start": "2026-11-27T09:00:00+07:00",
-   "end": "2026-12-07T02:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/5143488f5b418a.webp",
-   "kind": "event",
-   "title": "Khung Hình Uy Thế",
-   "fullTitle": "Sự Kiện \"Khung Hình Uy Thế\": Khiêu Chiến Chụp Ảnh",
-   "titleEn": "Frames of Fierce Splendor",
-   "free": true,
-   "reward": "420 Primogem",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/082d96619f72396dcf74a5557ec61f5a_358428033318881055_transformed.png"
   },
   {
    "id": "gi-endgame-theater",
@@ -772,12 +743,13 @@
    "id": "ww-3.8-ev-dreamfield",
    "kind": "event",
    "note": "Giờ UTC+8 đổi sang VN",
-   "reward": "Danh hiệu Beyond the Dreamfield",
+   "reward": "Astrite ×300, Beyond the Dreamfield (Title), Premium Tuner, Premium Sealed Tube, Forgery Premium Supply - Lahai-Roi",
    "start": "2026-12-03T09:00:00+07:00",
    "title": "Dreamfield Odyssey (sự kiện chiến đấu)",
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
    "free": true,
-   "src": "official"
+   "src": "official",
+   "rewardBy": "haiku"
   },
   {
    "end": "2026-12-17T02:59:00+07:00",
@@ -804,6 +776,18 @@
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
    "free": true,
    "src": "official"
+  },
+  {
+   "id": "ww-cal-3.8-chordcleansing",
+   "game": "ww",
+   "kind": "event",
+   "title": "Chord Cleansing",
+   "titleEn": "Chord Cleansing",
+   "start": "2026-12-14T03:00:00+07:00",
+   "end": "2026-12-21T02:59:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5813",
+   "rewardBy": "haiku"
   },
   {
    "id": "ww-live-4.0",
@@ -1247,6 +1231,17 @@
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "addedAt": "2026-12-06T15:05:39.750Z"
+  },
+  {
+   "game": "zzz",
+   "code": "SUNBRINGERCOMBAT34",
+   "reward": "Polychrome ×50",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-12-05",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-07T00:02:03.524Z"
   },
   {
    "game": "zzz",

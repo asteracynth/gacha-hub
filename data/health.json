@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-06T16:46:14.302Z",
+ "updatedAt": "2026-12-07T00:02:03.524Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-06T16:46:14.302Z",
-   "lastRun": "2026-12-06T16:46:14.302Z",
+   "lastOk": "2026-12-07T00:02:03.524Z",
+   "lastRun": "2026-12-07T00:02:03.524Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 36 thông báo, 17 mục lịch",
+    "Thông báo trong game: 34 thông báo, 15 mục lịch",
     "HoYoLAB: 45 bài, đọc mới 0",
     "Wiki (code): 10 code còn hiệu lực trên wiki"
    ]
@@ -16,30 +16,31 @@
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
    "status": "ok",
-   "lastOk": "2026-12-06T16:46:14.302Z",
-   "lastRun": "2026-12-06T16:46:14.302Z",
+   "lastOk": "2026-12-07T00:02:03.524Z",
+   "lastRun": "2026-12-07T00:02:03.524Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 19 thông báo, 11 mục lịch",
     "HoYoLAB: 45 bài, đọc mới 0",
-    "Wiki (code): 6 code còn hiệu lực trên wiki"
+    "Wiki (code): 7 code còn hiệu lực trên wiki"
    ]
   },
   "pp": {
    "source": "HoYoLAB",
    "status": "ok",
-   "lastOk": "2026-12-06T16:46:14.302Z",
-   "lastRun": "2026-12-06T16:46:14.302Z",
+   "lastOk": "2026-12-07T00:02:03.524Z",
+   "lastRun": "2026-12-07T00:02:03.524Z",
    "note": "",
    "detail": [
     "HoYoLAB: 45 bài, đọc mới 8"
    ]
   },
   "ww": {
-   "source": "Kuro Games",
+   "source": "Kuro Games (trang tin chính thức) + AI đọc ảnh",
    "status": "migrated",
    "lastOk": "2026-12-06T15:20:00+07:00",
-   "note": "Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ"
+   "note": "Chưa có crawler, đang dùng dữ liệu chuyển từ bản cũ",
+   "lastRun": "2026-12-07T00:02:03.524Z"
   },
   "idv": {
    "source": "idv.163.com",
@@ -56,7 +57,17 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-06T16:46:14.302Z",
+  "lastRun": "2026-12-07T00:02:03.524Z",
   "note": ""
+ },
+ "ai": {
+  "status": "ok",
+  "done": [
+   "Upcoming Events in Wuthering Waves Version 3.8: 4 event, thêm 1, điền quà 1 (haiku)"
+  ],
+  "failed": [
+   "Version 7.3 Event Calendar: haiku-1 \"Sixth Cycle of \"To Temper Thyself and Journey Far\"\": ngày 11/02 nằm ngoài khung phiên bản | haiku-2 \"Sixth Cycle of \"To Temper Thyself and Journey Far\"\": ngày 11/02 nằm ngoài khung phiên bản | sonnet \"Sixth Cycle of \"To Temper Thyself and Journey Far\"\": ngày 11/02 nằm ngoài khung phiên bản"
+  ],
+  "lastRun": "2026-12-07T00:02:03.524Z"
  }
 }
