@@ -90,7 +90,7 @@ export async function crawlAnn(game) {
     let end = endTxt ? parseServer(endTxt[1]) : listTime(a.end_time);
     const start = startTxt ? parseServer(startTxt[1]) : new Date(+end - PATCH_DAYS * 864e5);
     if (startTxt && !endTxt) end = new Date(+start + PATCH_DAYS * 864e5);
-    patch = { ver, start, end };
+    patch = { ver, start, end, noticeVi: VI[a.ann_id]?.text || '' };
     const viName = (viTitle(a.ann_id).match(/["“]([^"”]+)["”]/) || [])[1];
     items.push({ id: `${game}-v${ver}`, game, kind: 'patch', title: `Phiên bản ${ver}${viName || name ? ` "${viName || name}"` : ''}`, titleEn: name || undefined, start: isoVN(start), end: isoVN(end), src: 'official', img: art(a), version: ver, notice: noticeText(VI[a.ann_id]?.text || text) });
   }
@@ -159,5 +159,25 @@ export async function crawlAnn(game) {
       items.push(ev);
     }
   }
+  if (game === 'zzz') items.push(...laterChannels(patch, items));
   return { items, articles, patch, note: `${anns.length} thông báo, ${items.length} mục lịch` };
+}
+
+// ZZZ: the version notice names every channel of the version; the notice of a channel opening in the
+// second half comes out only shortly before. Until then that channel is shown as expected, from day 21.
+export const LATER_DAY = 21;
+export function laterChannels(patch, items) {
+  if (!patch?.noticeVi) return [];
+  const known = new Set(items.filter(i => i.game === 'zzz' && i.kind === 'banner').map(i => i.title.toLowerCase()));
+  const running = items.filter(i => i.game === 'zzz' && i.kind === 'banner' && i.src === 'official' && !i.predicted);
+  const end = running.length ? running.map(i => i.end).sort().pop() : isoVN(new Date(+patch.end - 15 * 6e4));
+  const start = new Date(+patch.start + LATER_DAY * 864e5 + 6 * 36e5); // 12:00 server time
+  const out = [], seen = new Set();
+  for (const m of patch.noticeVi.matchAll(/(Người Đại Diện|W-Engine) Cấp S (.+?) \([^)]*\)\s*\n?\s*Có thể nhận được thông qua Chỉnh Kênh ["“]([^"”]+)["”]/g)) {
+    const agent = m[1] === 'Người Đại Diện', name = m[2].trim(), ch = m[3].trim();
+    if (known.has(ch.toLowerCase()) || seen.has(ch)) continue;
+    seen.add(ch);
+    out.push({ id: `zzz-ann-v${patch.ver}-later-${ch.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: ch, featured: agent ? [name] : [], weapon: agent ? undefined : name, start: isoVN(start), end, src: 'official', predicted: true, approxStart: true, note: `Có trong thông báo cập nhật ${patch.ver}; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức` });
+  }
+  return out;
 }

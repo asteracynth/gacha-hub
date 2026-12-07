@@ -1325,6 +1325,37 @@
    "predicted": true,
    "src": "rule",
    "note": "Dự đoán theo chu kỳ 42 ngày"
+  },
+  {
+   "id": "zzz-ann-v3.4-later-da-khuc-huong-ve-hoi-ket",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Dạ Khúc Hướng Về Hồi Kết",
+   "featured": [
+    "Kafka"
+   ],
+   "start": "2026-12-23T11:00:00+07:00",
+   "end": "2027-01-12T13:59:00+07:00",
+   "src": "official",
+   "predicted": true,
+   "approxStart": true,
+   "note": "Có trong thông báo cập nhật 3.4; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức"
+  },
+  {
+   "id": "zzz-ann-v3.4-later-di-ca-thoat-xac",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Di Ca Thoát Xác",
+   "featured": [],
+   "weapon": "Di Ca Thoát Xác",
+   "start": "2026-12-23T11:00:00+07:00",
+   "end": "2027-01-12T13:59:00+07:00",
+   "src": "official",
+   "predicted": true,
+   "approxStart": true,
+   "note": "Có trong thông báo cập nhật 3.4; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức"
   }
  ],
  "codes": [
