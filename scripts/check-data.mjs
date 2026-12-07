@@ -30,7 +30,8 @@ if (feed) {
     if (s && e && !(s < e)) errors.push(`${w}: start phải trước end`);
     if (i.kind === 'banner' && i.bannerType !== 'weapon' && !(i.featured || []).length) warn.push(`${w}: banner chưa có featured`);
     if (i.kind === 'event' && !i.reward) warn.push(`${w}: event chưa có reward`);
-    if (i.kind === 'endgame' && !(i.every > 0)) errors.push(`${w}: endgame cần every (số ngày mỗi chu kỳ)`);
+    // a recurring endgame mode has a cycle in days; one opened per version (Stygian Onslaught) has none
+    if (i.kind === 'endgame' && i.every != null && !(i.every > 0)) errors.push(`${w}: every phải là số ngày dương`);
   }
   for (const c of feed.codes || []) {
     if (!GAMES.includes(c.game) || !c.code) errors.push(`code ${c.code}: thiếu game hoặc code`);
