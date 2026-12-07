@@ -1,0 +1,155 @@
+=== en: 731 bài; khoá: articleContent,articleDesc,articleId,articleTitle,articleType,createTime,sortingMark,startTime,suggestCover,top
+1858 | 2024-12-31 10:15:45 | type 58  | FAQ – PlayStation®5
+758 | 2024-05-22 19:56:35 | type 58  | Convene Details
+5830 | 2026-11-26 11:25:33 | type 58  | [Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]
+5828 | 2026-11-25 17:46:24 | type 58  | Resonator Review | Futures' Tithe — Hiyuki
+5813 | 2026-11-24 16:57:53 | type 58  | Upcoming Events in Wuthering Waves Version 3.8
+5811 | 2026-11-24 16:44:08 | type 58  | Resonator Review | Host of Harmony — Suisui
+5810 | 2026-11-24 16:31:26 | type 58  | Resonator Review | Voices of Azure Plume — Yangyang: Xuanling
+5799 | 2026-11-23 10:50:58 | type 58  | Version 3.8 Story Cinematics Wallpaper
+5788 | 2026-11-12 11:33:54 | type 58  | Wuthering Waves Fan Creation Event "Lilies in a Dying Dream" is now live!
+5786 | 2026-11-12 09:21:02 | type 58  | V3.8 Wuthering Waves Battle Rush
+5783 | 2026-11-11 18:04:37 | type 58  | Patch Notes for Version 3.8: Lilies in a Dying Dream
+5769 | 2026-11-10 20:59:16 | type 58  | Wuthering Waves Fan Creation Event Winners Reveal
+5757 | 2026-11-10 11:16:20 | type 58  | Resonator Review | Bambooscape — Qiuyuan
+5754 | 2026-11-09 17:49:24 | type 58  | [Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅰ]
+5741 | 2026-11-09 12:04:50 | type 58  | Event Preview | [Second Coming of Solaris: Unwritten Dreams] Leisure Event Coming Soon!
+5737 | 2026-11-09 10:42:22 | type 58  | Resonator Review | True Name Manifestation  — Sigrika
+5736 | 2026-11-09 08:55:58 | type 58  | Wuthering Waves Update Content | Version 3.8 "Lilies in a Dying Dream" Planned for Release on November 12th (UTC+8)
+5725 | 2026-11-07 10:06:05 | type 58  | Profile Reveal | Dream Weaving — Lily
+5710 | 2026-11-06 15:17:24 | type 58  | Post-Lament Anthropocene: Stars Intertwined | Lily
+5705 | 2026-11-06 14:47:51 | type 58  | Wuthering Waves Version 3.8 Update Maintenance Notice
+5698 | 2026-11-05 19:42:30 | type 58  | Hiyuki's Deluxe Outfit "Lune Noire" will be permanently available
+5689 | 2026-11-04 16:59:04 | type 58  | Wuthering Waves Version Preview | Version 3.8 "Lilies in a Dying Dream" Scheduled for Release on November 12th (UTC+8)
+5668 | 2026-10-20 18:18:40 | type 58  | [Version 3.7 Featured Resonator/Weapon Convene: Phase Ⅱ]
+5653 | 2026-10-20 09:40:28 | type 58  | Upcoming Events in Wuthering Waves Version 3.7
+5644 | 2026-10-16 16:19:24 | type 58  | Profile Reveal | Power of Ten — Suoming
+5626 | 2026-10-14 17:06:43 | type 58  | Resonator Review | Memory Palace — Lucilla
+5625 | 2026-10-13 19:10:35 | type 58  | Post-Lament Anthropocene: Stars Intertwined | Suoming
+5616 | 2026-10-12 20:08:28 | type 58  | Resonator Review | Radiant Spectrum — Lynae
+5608 | 2026-10-12 17:36:36 | type 58  | Post-Lament Anthropocene: Comprehensive Mirror for Historians — Records of the Huanglong Sentinels
+5607 | 2026-10-12 17:30:28 | type 58  | Post-Lament Anthropocene: Enemies — Suhsin the Inevitable
+5603 | 2026-10-05 22:00:30 | type 58  | Tidal Photography: Land of Xuanfang Photo Challenge | Winners Reveal
+5575 | 2026-09-30 12:43:43 | type 58  | Wuthering Waves Fan Creation Event Winners Reveal
+5574 | 2026-09-30 11:55:03 | type 58  | V3.7 Wuthering Waves Battle Rush
+5573 | 2026-09-30 11:51:44 | type 58  | Wuthering Waves Fan Creation Event "Prism's Illusion, Heart's Illumination" is now live!
+5571 | 2026-09-29 19:18:45 | type 58  | Patch Notes for Wuthering Waves Version 3.7: Prism's Illusion, Heart's Illumination
+5557 | 2026-09-29 14:41:51 | type 58  | Resonator Review | Stasis, Cycle, Renewal — Iuno
+5555 | 2026-09-29 14:17:05 | type 58  | Event Preview | [Cubie Wars] Leisure Event Coming Soon!
+5546 | 2026-09-28 20:51:59 | type 58  | [Version 3.7 Featured Resonator/Weapon Convene: Phase Ⅰ]
+5529 | 2026-09-28 14:54:24 | type 58  | Wuthering Waves Update Content | Version 3.7 "Prism's Illusion, Heart's Illumination" Planned for Release on September 30th (UTC+8)
+5532 | 2026-09-28 16:04:28 | type 58  | New Region Preview II | Simulacrum Nexus of Mengzhou, Coming Soon!
+5521 | 2026-09-26 13:08:39 | type 58  | New Region Preview I | Simulacrum Nexus of Mengzhou, Coming Soon!
+5513 | 2026-09-24 18:20:49 | type 58  | About Tiered Client Resource Downloads
+5498 | 2026-09-24 15:57:26 | type 58  | Resonator Review | Eye of Unraveling — Chisa
+5492 | 2026-09-24 15:31:12 | type 58  | Profile Reveal | Fractal Proliferation — Hsin
+5497 | 2026-09-24 15:52:40 | type 58  | Post-Lament Anthropocene: Stars Intertwined | Hsin
+--- en Convene Details (ảnh: 8)
+The following base drop rates represent the mathematical chance of obtaining related items with a single convene. The average drop rates (including guaranteed drops) are derived from base drop rates and the guarantee mechanism, based on extensive sample/user testing. These rates may differ from the convene records of an individual player. Please spend responsibly.
+
+Utterance of Marvels Convene Rules
+
+- [Utterance of Marvels] is an event banner available for new players.
+
+- Use [Lustrous Tide] to Convene. You are guaranteed to obtain at least one Resonator or Weapon of 4-star or higher rarity every 10 attempts.
+
+- You can Convene up to 50 times in the [Utterance of Marvels] event banner. The event banner is available until you have obtained a 5-star Resonator, after which it will be closed.
+
+- After the [Utterance of Marvels] event banner has closed, the [Beginner's Choice Convene] event banner will become available.
+
+- [Utterance of Marvels] has separate Guarantee counts from other Convene event banners.
+
+Rates
+
+- The base 5-star Resonator drop rate is 0.8%. The average drop rate (including the Guarantee) is 2.4%. You are guaranteed to obtain at least one 5-star Resonator every 50 Convenes.
+
+- The base 4-star Resonator or Weapon drop rate is 6.0%. The average drop rate (including the Guarantee) is 11.8%. You are guaranteed to obtain at least one Resonator or Weapon of 4-star or higher rarity every 10 Convenes.
+
+- The base 3-star Weapon drop rate is 93.2%.
+
+Extra Rewards
+
+- On obtaining a 5-star Resonator for the first time, you will get 15 Afterglow Corals. On obtaining a 5-star Resonator that you already own for the 2nd – 7th time, you will get 1 Waveband of that Resonator and 15 Afterglow Corals. From the 8th time onward, you will get 40 Afterglow Corals.
+
+- On obtaining a 4-star Resonator for the first time, you will get 3 Afterglow Corals. On obtaining a 4-star Resonator that you already own for the 2nd – 7th time, you will get 1 Waveband of that Resonator and 3 Afterglow Corals. From the 8th time onward, you will get 8 Afterglow Corals.
+
+- Whenever you obtain a 4-star Weapon, you will get 3 Afterglow Corals.
+
+- Whenever you obtain a 3-star Weapon, you will get 15 Oscillated Corals.
+
+Notes
+
+- You may redeem up to 2 limited stock Wavebands for each 5-star Resonator with Afterglow Corals.
+
+- You may redeem various items with Oscillate Corals. Please visit the in-game Store page for current options and redemption limits, reset with each version update.
+
+A
+--- en Patch Notes for Version 3.8: Lilies in a Dying Dream (ảnh: 1)
+Dear Rovers,
+
+Thank you for your continued support. The following is a summary of content that will become available in Version 3.8: Lilies in a Dying Dream.
+
+[Maintenance Time & Compensation Details]
+
+✦Maintenance Time: 2026-11-12 04:00 - 2026-11-12 11:00 (UTC+8)
+
+✦Maintenance Compensation: Astrite x300, Crystal Solvent x2
+
+✦Compensation Eligibility: Create a character and unlock the Mail feature before 2026-11-12 04:00 (UTC+8). The compensation will remain claimable until the next version update.
+
+※In the event that the maintenance is extended, the dev team will issue a follow-up notice and adjust the compensation accordingly.
+
+✦Bug Fixes Compensation: Astrite x300
+
+✦Compensation Eligibility: Create a character and unlock the Mail feature before 2026-11-12 04:00 (UTC+8). The compensation will remain claimable until the next version update.
+
+[Event Conclusion Time Reminder]
+
+The following currently available event is scheduled to end at the conclusion of Version 3.8. Please pay attention to the event duration and participate in time.
+
+✦Second Endstate Matrix Cycle - Adversity Vanguard ends at: 2026-12-22 03:59 (UTC+8)
+
+[Version Update Details]
+
+✦New Resonator✦
+
+5-Star Resonator: Lily (Spectro/Pistols)
+
+A young perfumer swept up in the Federated Cities' Resonator War, whose rare Resonance Ability made her a psychotherapist to the soldiers around her.
+
+She could not stop the war. What a gentle girl could do was save whoever stood in front of her, with everything she had.
+
+●Combat Roles: Support and Healer, Traction, DMG Amplification
+
+※Obtainable through the [Bloom of Yesterday's Dreamsoil] Featured Resonator Convene.
+
+✦New Weapon✦
+
+5-Star Weapon: Lullaby (Pistols)
+
+So close to crumbling, the flower gave itself to the softness of dreams. There, its thoughts froze and its hopes set, until it withered in the lovely dream cradle.
+
+It waits, and waits... It waits on for a prayer, an accident, a chance to bloom again and find its peace.
+
+※Obtainable through the [Lullaby] Featured Weapon Convene.
+
+✦New Location✦
+
+[Train of Souls]
+
+A wartime military train for transporting soldiers. Influenced by the Somnoire's power, its interior is now luxurious and warm and dream-like. The passengers have lost almost all of their memories. All they have is a common wish. They wish to go home.
+
+But they don't know where home is, nor when the train will stop. For them, home is the destination, a vaguely remembered place called happiness.
+
+※Reach the location during Main Quest Cha
+--- en [Fantasies of the Thousand Gateways] Maintenance Notice (ảnh: 1)
+Dear Rovers,
+
+To bring you a better experience in ""Fantasies of the Thousand Gateways,"" scheduled maintenance of the event will be conducted in Version 2.6. Please note that access to the event will be closed for the duration of the maintenance. We sincerely apologize for any inconvenience you may experience.
+During the maintenance, the rewards that would normally be obtainable from ""Fantasies of the Thousand Gateways"" over the corresponding period will be issued to the in-game mailboxes of eligible Rovers. The details are as follows:
+
+✦Maintenance Period: 2025-08-25 04:00 - 2025-09-01 04:00 (server time)
+✦Rewards Reissued: Astrite x160, Advanced Sealed Tube x5, Advanced Resonance Potion x5, Shell Credit x60000
+✦Mail Reception Period: 2025-08-25 04:00 - 2025-09-01 04:00 (server time)
+✦Eligibility: Reach Union Level 30 before the maintenance period ends. The mail containing the reissued rewards will remain valid for 30 days hence.
+LỖI HTTP 404 https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/vi/ArticleMenu.json
