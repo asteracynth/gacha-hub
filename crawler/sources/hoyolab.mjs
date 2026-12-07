@@ -6,7 +6,8 @@ import { http, htmlToText, findRange, isoVN, uniq } from '../lib/util.mjs';
 const GID = { gi: 2, zzz: 8, pp: 10 };
 const hdr = (lang = 'en-us') => ({ Origin: 'https://www.hoyolab.com', Referer: 'https://www.hoyolab.com/', 'x-rpc-language': lang, 'x-rpc-show-translated': 'false' });
 const API = 'https://bbs-api-os.hoyolab.com/community/post/wapi/';
-const SUMMARY = /Special Program.*\b(Intel Report|Summary|Recap|Highlights)\b|Livestream (Summary|Recap)/i;
+const SUMMARY = /^(Zenless Zone Zero )?Version \d+\.\d+.*Special Program \| Intel Report\s*$/i;
+const SEARCH = { zzz: 'Intel Report' };
 
 export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   const posts = [];
@@ -88,7 +89,13 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   // livestream summaries ("Special Program | Intel Report"): every banner of the version with its period.
   // The Vietnamese pictures are used (same post id, Vietnamese content).
   const summaries = [];
-  for (const p of posts.filter(p => SUMMARY.test(p.title)).sort((a, b) => b.created - a.created).slice(0, 1)) {
+  // they are not in the news lists: found through HoYoLAB search, official title pattern only
+  const found = [];
+  if (SEARCH[game]) try {
+    const r = await http(`https://bbs-api-os.hoyolab.com/community/search/wapi/search/post?keyword=${encodeURIComponent(SEARCH[game])}&size=10&gids=${GID[game]}`, { headers: hdr() });
+    for (const x of r.data?.list || []) { const title = String(x.post.subject || '').replace(/<\/?hoyolab>/g, '').trim(); if (SUMMARY.test(title)) found.push({ id: String(x.post.post_id), title, created: new Date(x.post.created_at * 1000) }); }
+  } catch (e) { console.log('tìm bài tổng quan lỗi', e.message); }
+  for (const p of [...found, ...posts.filter(p => SUMMARY.test(p.title))].sort((a, b) => b.created - a.created).slice(0, 1)) {
     try {
       const full = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: hdr('vi-vn') })).data?.post || {};
       const images = (full.image_list || []).filter(i => +i.width >= 600).map(i => i.url);
