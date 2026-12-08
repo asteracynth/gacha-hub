@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-07T21:01:12+07:00",
+ "updatedAt": "2026-12-08T11:30:26+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "status": "claimed",
-   "reward": "",
-   "at": "2026-12-07T20:58:00+07:00"
+   "reward": "Lucasprout ×5",
+   "at": "2026-12-08T11:30:24+07:00"
   },
   "gi": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "status": "claimed",
-   "reward": "",
-   "at": "2026-12-07T20:59:18+07:00"
+   "reward": "Fine Enhancement Ore ×3",
+   "at": "2026-12-08T11:30:25+07:00"
   },
   "zzz": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "status": "claimed",
-   "reward": "Dennies ×3000",
-   "at": "2026-12-07T21:00:22+07:00"
+   "reward": "Crystallized Plating Agents ×2",
+   "at": "2026-12-08T11:30:26+07:00"
   }
  },
  "codes": {
