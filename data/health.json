@@ -1,45 +1,48 @@
 {
- "updatedAt": "2026-12-07T11:15:59.763Z",
+ "updatedAt": "2026-12-08T07:44:05.985Z",
  "games": {
   "gi": {
-   "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
+   "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-07T11:15:59.763Z",
-   "lastRun": "2026-12-07T11:15:59.763Z",
+   "lastOk": "2026-12-08T07:44:05.985Z",
+   "lastRun": "2026-12-08T07:44:05.985Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 34 thông báo, 15 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 0",
-    "Wiki (code): 10 code còn hiệu lực trên wiki"
+    "Thông báo trong game: 32 thông báo, 15 mục lịch",
+    "HoYoLAB: 120 bài, đọc mới 6",
+    "Wiki (code): 10 code còn hiệu lực trên wiki",
+    "HoYo Codes: 7 code còn hiệu lực (hoyo-codes)"
    ]
   },
   "zzz": {
-   "source": "Thông báo trong game + HoYoLAB + Wiki (code)",
+   "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-07T11:15:59.763Z",
-   "lastRun": "2026-12-07T11:15:59.763Z",
+   "lastOk": "2026-12-08T07:44:05.985Z",
+   "lastRun": "2026-12-08T07:44:05.985Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 20 thông báo, 14 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 0",
-    "Wiki (code): 7 code còn hiệu lực trên wiki"
+    "HoYoLAB: 120 bài, đọc mới 1",
+    "Wiki (code): 7 code còn hiệu lực trên wiki",
+    "HoYo Codes: 7 code còn hiệu lực (hoyo-codes)"
    ]
   },
   "pp": {
-   "source": "HoYoLAB",
+   "source": "HoYoLAB + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-07T11:15:59.763Z",
-   "lastRun": "2026-12-07T11:15:59.763Z",
+   "lastOk": "2026-12-08T07:44:05.985Z",
+   "lastRun": "2026-12-08T07:44:05.985Z",
    "note": "",
    "detail": [
-    "HoYoLAB: 98 bài, đọc mới 8"
+    "HoYoLAB: 98 bài, đọc mới 8",
+    "HoYo Codes: 13 code còn hiệu lực (hoyo-codes)"
    ]
   },
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-07T11:15:59.763Z",
-   "lastRun": "2026-12-07T11:15:59.763Z",
+   "lastOk": "2026-12-08T07:44:05.985Z",
+   "lastRun": "2026-12-08T07:44:05.985Z",
    "note": "",
    "detail": [
     "Kuro Games: 731 bài, 6 banner, 1 trang event"
@@ -48,8 +51,8 @@
   "idv": {
    "source": "Wiki Identity V",
    "status": "ok",
-   "lastOk": "2026-12-07T11:15:59.763Z",
-   "lastRun": "2026-12-07T11:15:59.763Z",
+   "lastOk": "2026-12-08T07:44:05.985Z",
+   "lastRun": "2026-12-08T07:44:05.985Z",
    "note": "",
    "detail": [
     "Wiki Identity V: 2 mùa, 1 event"
@@ -58,8 +61,8 @@
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-07T11:15:59.763Z",
-   "lastRun": "2026-12-07T11:15:59.763Z",
+   "lastOk": "2026-12-08T07:44:05.985Z",
+   "lastRun": "2026-12-08T07:44:05.985Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -68,7 +71,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-07T11:15:59.763Z",
+  "lastRun": "2026-12-08T07:44:05.985Z",
   "note": ""
  },
  "ai": {
@@ -78,8 +81,10 @@
    "Upcoming Events in Wuthering Waves Version 3.8: 4 event, thêm 0, điền quà 0 (đã đọc trước đó)",
    "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Special Program | Intel Report: 8 banner, thêm 4 (đã đọc trước đó)"
   ],
-  "failed": [],
+  "failed": [
+   "The Version 7.3 Event Calendar exclusive wallpaper is now available!: haiku-1 không đọc được event nào | haiku-2 không đọc được event nào | sonnet không đọc được event nào"
+  ],
   "summaries": "20 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
-  "lastRun": "2026-12-07T11:15:59.763Z"
+  "lastRun": "2026-12-08T07:44:05.985Z"
  }
 }

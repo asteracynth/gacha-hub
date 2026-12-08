@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T18:15:00+07:00",
+ "updatedAt": "2026-12-08T14:44:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -1230,8 +1230,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-06T22:00:00+07:00",
-   "end": "2027-01-03T13:59:00+07:00",
+   "start": "2026-12-07T11:00:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -1419,39 +1419,6 @@
   },
   {
    "game": "gi",
-   "code": "THEWORLDSHELOVES",
-   "reward": "Primogem ×100, Mystic Enhancement Ore ×10",
-   "expires": "2026-12-07T23:59:00+00:00",
-   "expiresNote": "Hạn theo wiki (giờ UTC)",
-   "found": "2026-12-04",
-   "src": "wiki",
-   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
-   "addedAt": "2026-12-06T15:20:00+07:00"
-  },
-  {
-   "game": "gi",
-   "code": "CRYOARCHONAFS",
-   "reward": "Primogem ×100, Hero's Wit ×5",
-   "expires": "2026-12-07T23:59:00+00:00",
-   "expiresNote": "Hạn theo wiki (giờ UTC)",
-   "found": "2026-12-04",
-   "src": "wiki",
-   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
-   "addedAt": "2026-12-06T15:20:00+07:00"
-  },
-  {
-   "game": "gi",
-   "code": "THEHEADMAID",
-   "reward": "Primogem ×100, Mora ×50000",
-   "expires": "2026-12-07T23:59:00+00:00",
-   "expiresNote": "Hạn theo wiki (giờ UTC)",
-   "found": "2026-12-04",
-   "src": "wiki",
-   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
-   "addedAt": "2026-12-06T15:20:00+07:00"
-  },
-  {
-   "game": "gi",
    "code": "AZHGG7H2ZQZS",
    "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5",
    "expires": null,
@@ -1581,6 +1548,17 @@
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
    "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "ZENLESSGIFT",
+   "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
    "game": "pp",
@@ -1723,17 +1701,6 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
-   "addedAt": "2026-12-07T20:57:56+07:00"
-  },
-  {
-   "game": "zzz",
-   "code": "ZENLESSGIFT",
-   "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://zenless.hoyoverse.com/redemption",
    "addedAt": "2026-12-07T20:57:56+07:00"
   }
  ],
