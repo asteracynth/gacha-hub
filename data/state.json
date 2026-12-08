@@ -81,6 +81,14 @@
    "45672915",
    "45671219",
    "45507794",
+   "47725768",
+   "47724744",
+   "47724315",
+   "47723873",
+   "47723439",
+   "47723023",
+   "47722989",
+   "47722951",
    "47711261",
    "47710161",
    "47710156",
@@ -112,15 +120,7 @@
    "47493298",
    "47482557",
    "47459956",
-   "47448142",
-   "47448094",
-   "47436368",
-   "47424977",
-   "47413470",
-   "47375132",
-   "47363693",
-   "47351623",
-   "47342930"
+   "47448142"
   ],
   "zzz": [
    "47710159",
@@ -203,6 +203,7 @@
    "45349825",
    "45225869",
    "44960221",
+   "47722952",
    "47695381",
    "47677689",
    "47655485",
@@ -241,8 +242,7 @@
    "47577198",
    "47576910",
    "47570535",
-   "47570417",
-   "47568244"
+   "47570417"
   ],
   "pp": [
    "47694070",
@@ -303,6 +303,7 @@
    "41904334",
    "41427456",
    "41341254",
+   "47725262",
    "47712948",
    "47699460",
    "47698802",
@@ -341,8 +342,29 @@
    "46450853",
    "46450621",
    "46450508",
-   "46450427",
-   "46448043"
+   "46450427"
+  ],
+  "hsr": [
+   "47654715",
+   "47618004",
+   "47526861",
+   "47580005",
+   "47413545",
+   "47713469",
+   "47710157",
+   "47597060",
+   "47576352",
+   "47559323",
+   "47558482",
+   "47507004",
+   "47464625",
+   "47436372",
+   "47425538",
+   "47424980",
+   "47424584",
+   "47424274",
+   "47415456",
+   "47414506"
   ]
  },
  "steamIds": {
@@ -350,8 +372,8 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-07T11:15:59.763Z",
- "articles": 60,
+ "lastRun": "2026-12-08T12:01:44.580Z",
+ "articles": 106,
  "portraits": {
   "gi:Anastasya (Tsaritsa)": {
    "src": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
@@ -495,6 +517,25 @@
    "file": "File:Agent Alice Thymefield Portrait.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Alice_Thymefield",
    "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "hsr:Aeon ★ Aha": null,
+  "hsr:Acheron": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/78/Character_Acheron_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20240327021325",
+   "file": "File:Character Acheron Splash Art.png",
+   "page": "https://honkai-star-rail.fandom.com/wiki/Acheron",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:Dan Heng • Imbibitor Lunae": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/2c/Character_Dan_Heng_%E2%80%A2_Imbibitor_Lunae_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20230818234313",
+   "file": "File:Character Dan Heng • Imbibitor Lunae Splash Art.png",
+   "page": "https://honkai-star-rail.fandom.com/wiki/Dan_Heng_%E2%80%A2_Imbibitor_Lunae",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:Jing Yuan": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/48/Character_Jing_Yuan_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20230210115809",
+   "file": "File:Character Jing Yuan Splash Art.png",
+   "page": "https://honkai-star-rail.fandom.com/wiki/Jing_Yuan",
+   "referer": "https://honkai-star-rail.fandom.com/"
   }
  },
  "portraitsV": 3,

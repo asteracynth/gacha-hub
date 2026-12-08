@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "steam-1851095567590503",
+   "game": "inZOI",
+   "title": "[v0.12.2] Hotfix Details",
+   "summary": "Hello, Creators.We would like to inform you that the following hotfix has been applied to inZOI. Please refer to the details below for more information. ◆ Hotfix Details◽️ Patch Date: December 8, 2026 ◽️ Game Version: Windows PC Steam: 2026",
+   "date": "2026-12-08",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590503",
+   "source": "Steam",
+   "tag": "update",
+   "big": false
+  },
+  {
    "id": "steam-1851095567578632",
    "game": "inZOI",
    "title": "Back to Work",
@@ -43,17 +54,6 @@
    "source": "Steam",
    "tag": "update",
    "big": true
-  },
-  {
-   "id": "steam-1851095567568482",
-   "game": "inZOI",
-   "title": "Meet THE SQUAD feat. IVE in inZOI!",
-   "summary": "Hello, Creators! You can now experience THE SQUAD feat. IVE, presented by PUBG: BATTLEGROUNDS & PUBG MOBILE, in inZOI! ✨ From idol trainee auditions and weekly evaluations to award ceremonies, concert performances, and THE SQUAD outfits, di",
-   "date": "2026-12-02",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568482",
-   "source": "Steam",
-   "tag": "news",
-   "big": false
   },
   {
    "big": true,
@@ -180,5 +180,5 @@
    "img": "img/steam/ecff66ea266f77.webp"
   }
  ],
- "updatedAt": "2026-12-07T18:15:00+07:00"
+ "updatedAt": "2026-12-08T19:01:00+07:00"
 }

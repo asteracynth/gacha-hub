@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T18:15:00+07:00",
+ "updatedAt": "2026-12-08T19:01:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -524,6 +524,368 @@
    "url": "https://www.hoyolab.com/article/47665080",
    "rewardBy": "sonnet",
    "approxStart": true
+  },
+  {
+   "id": "hsr-endgame-moc",
+   "game": "hsr",
+   "kind": "endgame",
+   "title": "Hồi Ức Hỗn Độn",
+   "titleEn": "Memory of Chaos",
+   "start": "2026-09-28T05:00:00+07:00",
+   "end": "2026-12-14T02:59:00+07:00",
+   "recur": "Đổi kỳ khoảng mỗi 6 tuần, lịch theo wiki cộng đồng",
+   "every": 42,
+   "src": "wiki"
+  },
+  {
+   "id": "hsr-v4.7",
+   "game": "hsr",
+   "kind": "patch",
+   "title": "Phiên bản 4.7 \"Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười\"",
+   "titleEn": "Now, Lay Laughter to All Stars",
+   "start": "2026-11-11T05:00:00+07:00",
+   "end": "2026-12-23T05:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/54daae0f1a2ea0.webp",
+   "version": "4.7",
+   "notice": "Trong sự tĩnh lặng điên cuồng, có tiếng nói cất lên: \"Cười đi, để Ngài nghe thấy sự tồn tại của ngươi.\" Thế là, các vì sao không còn im lặng nữa, chúng đem tất cả ánh sáng gửi vào một tiếng cười vui.\n\nNhà Khai Phá thân mến:\nChào mừng đến với phiên bản 4.7 \"Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười\"!\n\nChi Tiết Cập Nhật Và Đền Bù\nPhiên bản 4.7 sẽ kéo dài từ sau khi cập nhật phiên bản 4.7 - 2026/12/23 06:00:00.\n\n■Thời Gian Cập Nhật\n2026/11/11 06:00:00 sẽ bắt đầu, dự kiến hoàn tất trong 5 giờ đồng hồ.\n\n■Chi Tiết Đền Bù\nĐền bù tạm ngừng server cập nhật\n\nNội Dung Đền Bù: Ngọc Ánh Sao*300\nĐối Tượng Đền Bù: Trước 2026/11/11 06:00:00, Nhà Khai Phá có Cấp Khai Phá ≥4\n※ Thời gian nhận đến trước khi kết thúc Phiên Bản 4.7.\n\nĐền bù sửa lỗi\n\nNội Dung Đền Bù: Ngọc Ánh Sao*300\nĐối Tượng Đền Bù: Trước 2026/11/11 06:00:00, Nhà Khai Phá có Cấp Khai Phá ≥4\n※ Nhà Khai Phá nhớ online nhận thư trước 2026/12/11 23:59:00 nhé!\n\nĐội Tàu Astral sẽ gửi quà đền bù đến Nhà Khai Phá qua thư trong game trong vòng 5 giờ sau khi hoàn tất cập nhật, Nhà Khai Phá hãy chú ý nhận nhé!\n\n■Phương Thức Cập Nhật\nPC: Tắt game, khởi động lại trình khởi chạy và chọn cập nhật\n\nAndroid: Sau khi vào game, hoàn thành cập nhật theo nhắc nhở hiện ra trong game\n\niOS: Vào App Store, chọn cập nhật\n\nPS5®: Sau khi vào game, game sẽ tự động tải và cài đặt cập nhật\n\nNội Dung Phiên Bản Mới\n1. Cốt truyện mới\n■Nhiệm Vụ Khai Phá \"Planarcadia\" - \"Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười\"\nTrong sự tĩnh lặng điên cuồng, có tiếng nói cất lên: \"Cười đi, để Ngài nghe thấy sự tồn tại của ngươi.\" Thế là, các vì sao không còn im lặng nữa, chúng đem tất cả ánh sáng gửi vào một tiếng cười vui.\n\nThời gian mở: Mở vĩnh viễn sau khi cập nhật phiên bản 4.7\n\nĐiều kiện tham gia: Cấp Khai Phá ≥21\n\n※ Trong thời gian phiên bản 4.7, nội dung này có thể trải nghiệm trước thông qua tính năng \"Tầm Nhìn Tuyệt Diệt\".\n※ Đề xuất Nhà Khai Phá hoàn thành Nhiệm Vụ Khai Phá \"Astropolis\" - \"Trước Khi Trăng Lên, Khiêu Vũ Cùng Ác Thú\" trước rồi mới trải nghiệm nội dung này.\n\n2. Nhân vật mới\n■ 5 Sao \"Aeon ★ Aha (Vui Vẻ - Lượng Tử)\"\nAeon ★ Aha giáng lâm! Ngài nâng cấp Vận Mệnh \"Vui Vẻ\", giúp nhân vật Vận Mệnh \"Vui Vẻ\" nhận được Vết Tích Cố Định, mở khóa năng lực hoàn toàn mới; Ngài đóng vai chính trong \"Thời Khắc Aha\" hoàn toàn mới, tăng tốc độ cơ bản và tốc độ biểu diễn của nó; Ngài còn sở hữu quyền năng Aeon, khiến sát thương của phe ta áp chế Giới Hạn HP của phe địch.\n\n3. Nón Ánh Sáng mới\n■ 5 Sao \"Khi Tiếng 'Aha' Đầu Tiên Vang Lên (Vui Vẻ)\"\nCó thể nhận từ Bước Nhảy Sự Kiện Nón Ánh Sáng \"Định Hình Năm Tháng - Khi Tiếng 'Aha' Đầu Tiên Vang Lên\".\n\n■ 4 Sao \"Hẹn Gặp Lại Tại Tận Thế Nhé! (Vui Vẻ)\"\nCó thể thông qua việc hoàn thành Nhiệm Vụ Khai Phá phiên bản 4.7 để nhận Nón Ánh Sáng Tích Tầng bậc 5 \"Hẹn Gặp Lại Tại Tận Thế Nhé! (Vui Vẻ)\" *1.\n\n4. Thời trang mới\n■ Thời Trang Trân Phẩm Giới Hạn \"Quay Thưởng Tinh Tú\"\nThời Trang Trân Phẩm Giới Hạn Của \"Aeon ★ Aha\"\nCó thể nhận thông qua rút thưởng trong \"Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc\".\n※ Sau khi đổi \"Quay Thưởng Tinh Tú\", khi khám phá, chiến đấu, Aeon ★ Aha sẽ mặc trang phục tương ứng, và một số kỹ năng sẽ có hiệu ứng đặc biệt.\n\n■ Thời Trang Khai Phá - Thời Trang \"Phong Cách Vàng Tím\"\nCó thể nhận trong \"Nhận Ngay Quà Mở Màn\".\n\n■ Thời Trang Khai Phá - Lưng \"Đường Ray Tinh Cầu Ảo Nguyệt\"\nCó thể nhận thông qua rút thưởng trong \"Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc\".\n\n■ Thời Trang Khai Phá - Phụ Kiện Đầu \"Người Đại Diện 'Vui Vẻ'\"\nCó thể nhận trong \"Nhận Ngay Quà Mở Màn\".\n\n■ Thời Trang Khai Phá - Phụ Kiện Đầu \"Đang Nghĩ Ra Ý Tưởng Tinh Quái\"\nCó thể dùng \"Bụi Sao Cô Đơn\" để đổi tại Cửa Hàng \"Món Quà Ánh Sao\".\n\n■Thời Trang Khai Phá - Phụ Kiện Đầu \"Thiên Sứ Tập Sự\"\nCó thể dùng \"Bụi Sao Cô Đơn\" để đổi tại Cửa Hàng \"Món Quà Ánh Sao\".\n\n5. Khung cảnh mới\n■ Tàu Sao Ngọt Ngào\nThuyền hoa lưu diễn của Kẻ Khóc Thuê, thiên đường vui vẻ kỳ diệu do Aha tạo ra. Quá khứ, hiện tại và tương lai, vô số kỳ tích hội tụ tại đây, cùng tiến về \"Thời Gian Chỉ Có Thần Tồn Tại\".\n\n■ Vui Vẻ Phút Chốc\nMột nơi không nên tồn tại trong hiện thực, ngưng đọng vô vàn bí mật không thể lưu giữ tựa pháo hoa. Bàn tay Ngài hóa thành làn gió lướt qua mái tóc trẻ thơ, và nhẹ nhàng khẽ nói: Khóc đi, cười đi, rồi ghi nhớ khoảnh khắc sinh mệnh này.\n\n6. Sự kiện mới\n■ Nhận Ngay Quà Mở MànTrò hay bắt đầu! Aha đã mang đến rất nhiều phần quà hấp dẫn, thật có mặt mũi!\n\"Màn Sao Kỳ Duyên\": Nhà Khai Phá có thể chọn nhận 1 trong \"Tinh Hồn Kỳ Duyên\" bất kỳ của các nhân vật \"Acheron (Hư Vô - Lôi)\", \"Dan Heng - Ẩm Nguyệt (Hủy Diệt - Số Ảo)\", \"Jing Yuan (Tri Thức - Lôi)\"!\n\n\"Thiệp Mời Ảo Thuật\": Nhà Khai Phá có thể chọn nhận 1 trong các nhân vật \"Acheron (Hư Vô - Lôi)\", \"Dan Heng - Ẩm Nguyệt (Hủy Diệt - Số Ảo)\", \"Jing Yuan (Tri Thức - Lôi)\"! Còn có thể nhận nguyên liệu bồi dưỡng giúp nhân vật tương ứng nâng thẳng lên cấp 60!\n\n\"Ngàn Sao Đồng Hành\": Đăng nhập nhận miễn phí Kim Linh Đồng Hành*1, có thể đổi nhân vật trong Cửa Hàng \"Tụ Hồn Đúc Sao\"!\n\n\"Aha Cảm Thấy Bạn Cần\": Ngài đã nâng cấp \"Món Quà Phiêu Lưu\" thành \"Aha Cảm Thấy Bạn Cần\", tích lũy điểm danh sẽ nhận được Vé Tinh Cầu Đặc Biệt*20!\n\n\"Hãy Nhận Bưu Kiện\": Nhận Thời Trang Khai Phá - Trang Phục \"Phong Cách Vàng Tím\"!\n\n\"Ra Về Cũng Đừng Để Tay Không\": Nhận đạo cụ đặc biệt \"Vậy Là Có Thể Nâng Niu Trong Tay Rồi\", đạo cụ Di Vật tùy chỉnh \"Món Quà Của Asat Pramad\", Thời Trang Khai Phá - Phụ Kiện Đầu \"Người Đại Diện 'Vui Vẻ'\"!\n\nThời gian sự kiện: Trong thời gian phiên bản 4.7\n\nĐiều kiện nhận: Cấp Khai Phá ≥4\n\n■ Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn\nĐể \"Tàu Bông Xuyên Trời Xanh\" dở dang sao? Xin lỗi nhé, họa sĩ truyện tranh vĩ đại giàu tinh thần trách nhiệm nhất \"Blurry_QR_Colt\" không những không làm thế, mà còn muốn vẽ thêm một phiên bản điện ảnh ẩm thực! Cô ấy đã để lại cho bạn một di sản đang chờ người thừa kế, muốn có được nó, thì trước tiên phải hoàn thành kiệt tác để đời này, có điều, \"vẽ\" truyện tranh không hề đơn giản như bạn tưởng tượng đâu...\n\nThời gian sự kiện: Sau khi cập nhật phiên bản 4.7 - 2026/12/23 03:59:00\n\nĐiều kiện tham gia: …",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/85403bfb9064d530e597258cddbf0637_4921935000415315060_transformed.png"
+  },
+  {
+   "id": "hsr-endgame-aa",
+   "game": "hsr",
+   "kind": "endgame",
+   "title": "Anomaly Arbitration",
+   "titleEn": "Anomaly Arbitration",
+   "start": "2026-11-11T05:00:00+07:00",
+   "end": "2026-12-23T04:59:00+07:00",
+   "recur": "Đổi kỳ khoảng mỗi 6 tuần, lịch theo wiki cộng đồng",
+   "every": 42,
+   "src": "wiki"
+  },
+  {
+   "id": "hsr-ann-1451",
+   "game": "hsr",
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2026-12-23T02:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/a6ea4a9d86366f.webp",
+   "notice": "Một kho sưu tập thần bí trong Trạm Không Gian Herta đã mở cửa chào đón bạn, bên trong có vô số rương chứa đầy những vật phẩm kỳ lạ, chỉ cần có được Thẻ Quyền Hạn chuyên dụng thì có thể...\n\nThời Gian Sự Kiện\nSau khi cập nhật phiên bản 4.7 - 2026/12/23 03:59:00\n\nĐiều Kiện Tham Gia\nCấp Khai Phá ≥21\n\nThưởng Sự Kiện\n\nHướng Dẫn Sự Kiện\nThông qua sự kiện \"Truy Tìm Di Sản\", có thể nhận được tối đa 6 món Di Vật 5 sao +15 ở các vị trí khác nhau, với 4 thuộc tính phụ ban đầu.\n\nTrong thời gian diễn ra sự kiện, có thể nhận được đạo cụ \"Thẻ Quyền Hạn\" thông qua việc hoàn thành một loạt nhiệm vụ.\n\nTrước khi tiêu hao \"Thẻ Quyền Hạn\" để mở rương nhận Di Vật, Nhà Khai Phá có thể thiết lập một nhân vật, hệ thống sẽ đề xuất bộ \"Phụ Kiện Vị Diện\" và \"Di Vật Hang Động\" phù hợp với nhân vật đó. Nhà Khai Phá cũng có thể tự tùy chỉnh Bộ Di Vật mà mình muốn nhận.\n\nCứ tiêu hao một \"Thẻ Quyền Hạn\" sẽ có thể mở rương 1 lần, chắc chắn xuất hiện một Di Vật 5 sao +15 với 4 thuộc tính phụ ban đầu.\n\nDi Vật nhận được khi mở rương có thể tạm thời lưu trữ, mỗi vị trí có thể tạm lưu trữ tối đa 1 món, tổng cộng 6 món Di Vật.\n\nSau khi nhận được Di Vật cùng vị trí khi mở rương, có thể lựa chọn có thay thế Di Vật đang tạm lưu trữ hay không.\n\nDi Vật đang tạm lưu trữ có thể được trang bị cho nhân vật bình thường, trong thời gian sự kiện, Di Vật đang tạm lưu trữ trong túi đồ sẽ ở trạng thái khóa đặc biệt và không thể mở khóa. Sau khi sự kiện kết thúc, trạng thái khóa đặc biệt của Di Vật tạm lưu trữ sẽ chuyển hóa thành trạng thái khóa bình thường.\n\nCứ mở rương số lần nhất định sẽ kích hoạt 1 lần mở rương \"Đảm Bảo\". Di Vật nhận được từ mở rương \"Đảm Bảo\" sẽ chắc chắn có thuộc tính chính là thuộc tính chính được hệ thống đề xuất cho nhân vật mục tiêu, và số lượng thuộc tính phụ có hiệu quả phải lớn hơn hoặc bằng 2.\n\nMở rương \"Đảm Bảo\" sẽ ưu tiên xuất hiện vị trí Di Vật chưa nhận được từ lần mở rương \"Đảm Bảo\" trước đó.\n\nLưu Ý Đặc Biệt\nNhân vật được thiết lập sẽ ảnh hưởng đến các gợi ý về mức độ phù hợp và đánh giá thuộc tính Di Vật. Điều này cũng sẽ ảnh hưởng đến thuộc tính chính và phụ của Di Vật khi mở rương \"Đảm Bảo\".\n\nThay đổi nhân vật mục tiêu hoặc thay đổi phương án bộ trong quá trình sự kiện chỉ ảnh hưởng đến kết quả mở rương sau khi thay đổi, các Di Vật đã tạm lưu trữ sẽ không bị ảnh hưởng.",
+   "kind": "event",
+   "title": "Truy Tìm Di Sản",
+   "fullTitle": "\"Truy Tìm Di Sản\": Tham gia sự kiện để nhận Di Vật 5 Sao +15!",
+   "titleEn": "Relic Recon: Participate to get 5-star +15 Relics!",
+   "free": false,
+   "summary": "“Truy Tìm Di Sản” là sự kiện mở rương trong Trạm Không Gian Herta, yêu cầu Thẻ Quyền Hạn, có điều kiện Cấp Khai Phá ≥21. Mỗi lần tiêu hao một Thẻ Quyền Hạn để mở rương sẽ nhận một Di Vật 5 sao +15 với 4 thuộc tính phụ ban đầu, tối đa 6 món ở các vị trí khác nhau. Mỗi 1 lần mở rương “Đảm Bảo” sẽ có Di Vật với thuộc tính chính được đề xuất cho nhân vật mục tiêu và tối thiểu 2 thuộc tính phụ hiệu quả.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/19/1c03a9b741234eb97fd83e528d5a5c75_2686276315295696107_transformed.png"
+  },
+  {
+   "id": "hsr-ann-1452",
+   "game": "hsr",
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2026-12-21T02:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4bc87c84018c9a.webp",
+   "notice": "Nhà Khai Phá thân mến:\nTrong thời gian sự kiện, Nhà Khai Phá có thể tăng cấp Vinh Dự Vô Danh trong \"Vinh Dự Vô Danh\" để nhận Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh và phần thưởng khác.\nSau khi mở khóa \"Vinh Quang Khách Vô Danh\", nhận ngay Ngọc Ánh Sao*680, tăng cấp Vinh Dự Vô Danh có thể nhận thêm Vụn Ký Ức Nón Ánh Sáng*1, Vé Tinh Cầu Đặc Biệt*4, Nón Ánh Sáng 4 Sao Tự Chọn, Xúc Xắc Biến Số*1, Bụi Nhựa Tự Tạo*2, Xác Di Vật, Nguyên Liệu Vận Mệnh Thông Dụng \"Giọt Lệ Trong Mơ\" và phần thưởng khác!\nNếu Nhà Khai Phá mở khóa Huân Chương Khách Vô Danh, ngoài những phần thưởng bên trên sẽ lập tức tăng 10 cấp Vinh Dự Vô Danh, còn nhận được avatar Nihilux - Tuần Du, avatar Aeon ★ Aha - Diễu Hành, Vụn Ký Ức Nón Ánh Sáng*1, Ngọc Ánh Sao*200, Nhiên Liệu!\n\nThời Gian Mở\nSau khi cập nhật phiên bản 4.7 - 2026/12/21 03:59:00\n\nĐiều Kiện Tham Gia\nCấp Khai Phá ≥12, và hoàn thành nhiệm vụ khai phá \"Jarilo-VI\" - \"Cô Ấy Chờ Lưỡi Kiếm Đã Quá Lâu Rồi\"\n\nHướng Dẫn \"Vinh Dự Vô Danh\"\nSau khi mở Vinh Dự Vô Danh, sẽ tự động mở khóa Quà Tặng Khách Vô Danh. Nhà Khai Phá hoàn thành nhiệm vụ tuần, nhiệm vụ kỳ này sẽ nhận EXP, tăng cấp Vinh Dự Vô Danh. Giới hạn cấp Vinh Dự Vô Danh là Cấp 70, khi đạt cấp nhất định sẽ nhận Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh và phần thưởng khác.\n\nNhiệm Vụ Tuần sẽ làm mới vào 04:00 thứ Hai mỗi tuần (thời gian server).\n\nNhà Khai Phá đã mở khóa Vinh Quang Khách Vô Danh, nếu cần có thể mua Huân Chương Vinh Dự để tăng cấp đến Huân Chương Khách Vô Danh.\n\nLưu Ý\nTrong thời gian sự kiện kỳ này, sau khi đạt cấp tối đa sẽ không thể nhận được EXP thông qua nhiệm vụ nữa.\n\nNếu trong trường hợp đặc biệt dẫn đến mua Vinh Quang Khách Vô Danh hoặc Huân Chương Khách Vô Danh bị trùng, EXP Khách Vô Danh sẽ không thể cộng dồn, và sẽ trực tiếp hoàn trả Mộng Ước Viễn Cổ*750 hoặc Mộng Ước Viễn Cổ*1410 tương ứng với giá đã mua.\n\nNếu trong trường hợp đặc biệt dẫn đến mua Huân Chương Vinh Dự bị trùng, sẽ trực tiếp hoàn trả Mộng Ước Viễn Cổ*860.\n\n2026/12/21 02:59:00 sẽ đóng mua Vinh Quang Khách Vô Danh, Huân Chương Khách Vô Danh, Huân Chương Vinh Dự thuộc sự kiện lần này, sau khi đóng mua Nhà Khai Phá vẫn có thể hoàn thành nhiệm vụ Vinh Dự Vô Danh và nhận thưởng, Nhà Khai Phá vui lòng chú ý thời gian có thể mua và thời gian sự kiện.\n\nTrong trung tâm nạp trên web, thời gian mua đạo cụ Vinh Quang Khách Vô Danh, Huân Chương Khách Vô Danh, Huân Chương Vinh Dự sẽ kết thúc vào 2026/12/20 03:59:00, Nhà Khai Phá sử dụng trung tâm nạp trên web hãy chú ý thời gian mua nhé.",
+   "kind": "event",
+   "title": "Cập Nhật \"Vinh Dự Vô Danh\" Phiên Bản 4.7",
+   "fullTitle": "Cập Nhật \"Vinh Dự Vô Danh\" Phiên Bản 4.7",
+   "titleEn": "Version 4.7 \"Nameless Honor\" Update",
+   "free": true,
+   "reward": "Stellar Jade ×680, Stellar Jade ×200, Oneiric Shard ×750",
+   "summary": "“Vinh Dự Vô Danh” là sự kiện tăng cấp Vinh Dự Vô Danh, điều kiện Cấp Khai Phá ≥12 và hoàn thành nhiệm vụ khai phá “Jarilo-VI”. Người chơi hoàn thành nhiệm vụ tuần để nhận EXP, tăng cấp Vinh Dự Vô Danh (tối đa Cấp 70). Phần thưởng gồm Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh và các vật phẩm khác; Vinh Quang Khách Vô Danh và Huân Chương Khách Vô Danh bổ sung thêm Ngọc Ánh Sao, avatar và nguyên liệu.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/9c572dc4f0d425ac657fe85152c51814_5821640154161754317_transformed.png"
+  },
+  {
+   "id": "hsr-ann-1406-aeon-aha",
+   "game": "hsr",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Đùa Bỡn Những Vì Sao",
+   "titleEn": "A Comedy of Stars",
+   "featured": [
+    "Aeon ★ Aha"
+   ],
+   "fourStar": [
+    "Asta",
+    "Lynx",
+    "Yukong"
+   ],
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2026-12-22T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4a0b3bcdbf5410.webp",
+   "warpVer": "4.7",
+   "warpPhase": "II",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
+  },
+  {
+   "id": "hsr-ann-1406-upon-the-first-echo-of-aha",
+   "game": "hsr",
+   "kind": "banner",
+   "bannerType": "lightcone",
+   "title": "Định Hình Năm Tháng - Khi Tiếng 'Aha' Đầu Tiên Vang Lên",
+   "titleEn": "Brilliant Fixation: Upon the First Echo of 'Aha'",
+   "featured": [],
+   "weapon": "Upon the First Echo of 'Aha'",
+   "fourStar": [
+    "Trend of the Universal Market",
+    "Geniuses' Repose",
+    "Shadowed by Night"
+   ],
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2026-12-22T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4a0b3bcdbf5410.webp",
+   "warpVer": "4.7",
+   "warpPhase": "II",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
+  },
+  {
+   "id": "hsr-ann-1402",
+   "game": "hsr",
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2026-12-23T02:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/1f5513e4741682.webp",
+   "notice": "Để \"Tàu Bông Xuyên Trời Xanh\" dở dang sao? Xin lỗi nhé, họa sĩ truyện tranh vĩ đại giàu tinh thần trách nhiệm nhất \"Blurry_QR_Colt\" không những không làm thế, mà còn muốn vẽ thêm một phiên bản điện ảnh ẩm thực! Cô ấy đã để lại cho bạn một di sản đang chờ người thừa kế, muốn có được nó, thì trước tiên phải hoàn thành kiệt tác để đời này, có điều, \"vẽ\" truyện tranh không hề đơn giản như bạn tưởng tượng đâu...\n\nThời Gian Sự Kiện Hạn Giờ\nSau khi cập nhật phiên bản 4.7 - 2026/12/23 03:59:00\n※ Sau khi kết thúc sự kiện hạn giờ, \"Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn\" sẽ được ghi vào \"Ghi Chép Thường Ngày\", Nhà Khai Phá có thể tiếp tục trải nghiệm cách chơi vĩnh viễn.\n\nĐiều Kiện Tham Gia\nCấp Khai Phá ≥21\n※ Nội dung này có thể trải nghiệm trước thông qua tính năng Tầm Nhìn Tuyệt Diệt.\n※ Đề xuất Nhà Khai Phá hoàn thành Nhiệm Vụ Khai Phá \"Planarcadia\" - \"Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười\" trước rồi mới trải nghiệm nội dung này.\n\nThưởng Sự Kiện\n■Thưởng Hạn Giờ\n\n■Thưởng Vĩnh Viễn\n\nHướng Dẫn Sự Kiện\nNhà Khai Phá nhận lời mời của Blurry_QR_Colt tiến vào thế giới truyện tranh, thông qua việc kinh doanh \"Tiệm Đồ Ngọt Của Thần\", hoàn thành bản thảo ngoại truyện \"Tàu Bông Xuyên Trời Xanh\" còn nợ.\n\nNhà Khai Phá cần kịp thời làm đồ ngọt theo đơn đặt hàng, đáp ứng nhu cầu của khách, qua đó thu được doanh thu kinh doanh.\n\nTrong quá trình kinh doanh, Nhà Khai Phá sẽ từng bước nâng cấp thiết bị cửa tiệm, mở khóa nguyên liệu và đồ ngọt mới, đẩy nhanh tiến độ làm bản thảo.\n\nHoàn thành mục tiêu nộp bản thảo mỗi tập, tăng tiến độ nộp bản thảo, có thể nhận thưởng vĩnh viễn.\n\nHoàn thành nhiệm vụ hạn giờ trong thời gian sự kiện có thể nhận Thưởng Hạn Giờ.\n\nLưu Ý\nSau khi kết thúc Sự Kiện Hạn Giờ \"Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn\", Nhà Khai Phá sẽ không thể nhận thưởng hạn giờ trong thời gian sự kiện nữa, nhưng vẫn có thể đến Tàu Sao Ngọt Ngào trải nghiệm sự kiện và nhận thưởng vĩnh viễn.",
+   "kind": "event",
+   "title": "Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn",
+   "fullTitle": "\"Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn\": Kinh doanh tiệm đồ ngọt, hoàn thành bản thảo truyện tranh, nhận Bụi Nhựa Tự Tạo và phần thưởng khác!",
+   "titleEn": "The Fluffy Movie: Overheated",
+   "free": false,
+   "summary": "“Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn” là sự kiện nhập vai kinh doanh “Tiệm Đồ Ngọt Của Thần” để hoàn thành bản thảo ngoại truyện “Tàu Bông Xuyên Trời Xanh”, điều kiện Cấp Khai Phá ≥21. Người chơi làm đồ ngọt theo đơn đặt hàng để có doanh thu, nâng cấp thiết bị và mở khóa nguyên liệu mới để tăng tiến độ nộp bản thảo. Hoàn thành mục tiêu nộp bản thảo sẽ nhận thưởng vĩnh viễn, còn thưởng hạn giờ có thể nhận trong thời gian sự kiện.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/04/f159d3d62f643c5a40377a3f5e3fa5c6_1247386689714031883_transformed.png"
+  },
+  {
+   "id": "hsr-ann-1414",
+   "game": "hsr",
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2026-12-23T02:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/3a321821fd9123.webp",
+   "notice": "Muốn trở thành ngôi sao mới của sàn diễn thu hút ánh mắt của vạn người không? Hãy bước lên sân khấu, đánh bại cường địch, dùng màn thể hiện xuất sắc của bạn để giành lấy tiếng hò reo và tràng pháo tay nào!\n\nThời Gian Sự Kiện\nSau khi cập nhật phiên bản 4.7 - 2026/12/23 03:59:00\n\nĐiều Kiện Tham Gia\nCấp Khai Phá ≥21\n\nThưởng Hạn Giờ\n\nHướng Dẫn Sự Kiện\nSau khi mở sự kiện, mỗi ngày sẽ mở một ải khiêu chiến mới, tổng cộng 5 ải. Mỗi ải khiêu chiến chia thành \"Giai Đoạn Khởi Động\" và \"Giai Đoạn Chung Kết\".\n\nTrong ải khiêu chiến, Nhà Khai Phá có thể dùng nhân vật dùng thử chỉ định để tham gia khiêu chiến, hoặc thay đổi nhân vật tương đương đã có xuất chiến.\n\nTrong mỗi ải, Nhà Khai Phá có thể tích lũy Độ Nóng bằng cách phá vỡ Khiên phe địch trong \"Giai Đoạn Khởi Động\". Độ Nóng có thể kích hoạt hiệu ứng buff, những buff này không chỉ có hiệu lực trong \"Giai Đoạn Khởi Động\", mà còn có thể mang vào \"Giai Đoạn Chung Kết\".\n\nSau khi vào \"Giai Đoạn Chung Kết\", đánh xuyên HP Cường Địch càng nhiều càng tốt là có thể nhận \"Thưởng Cấp Bậc\" tương ứng.\n\nKhi nhân vật sở hữu (cấp độ, Vết Tích, Di Vật, Tinh Hồn) và cấp độ Nón Ánh Sáng chưa đạt tiêu chuẩn bồi dưỡng, sẽ được hệ thống tự động cường hóa, việc cường hóa này chỉ có hiệu lực trong sự kiện.\n\nLưu Ý\nTrong thời gian sự kiện, sau khi hoàn thành mục tiêu khiêu chiến chỉ định trong ải, có thể nhận thưởng trong \"Thưởng Hạn Giờ\".\n\nTrong thời gian sự kiện, sau khi tất cả ải đều đạt hạng SS, có thể nhận đạo cụ Tủ Trưng Bày huy chương \"Ngôi Sao Sân Khấu\" trong \"Huy Chương Kỷ Niệm\".",
+   "kind": "event",
+   "title": "Lễ Hội Hành Tinh Hòa Bình: Con Đường Thành Danh",
+   "fullTitle": "\"Lễ Hội Hành Tinh Hòa Bình: Con Đường Thành Danh\": Đánh bại cường địch, nhận Dấu Chân Vận Mệnh và phần thưởng khác!",
+   "titleEn": "Interastral Peace Gala: Road to Fame",
+   "free": false,
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/b3813a8b554e2cb2dc39bcfe7fc9710f_5209650687223583034_transformed.png"
+  },
+  {
+   "id": "hsr-ann-1411",
+   "game": "hsr",
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2026-12-23T04:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/82b33edaa5b56a.webp",
+   "notice": "Trò hay bắt đầu! Aha đã mang đến rất nhiều phần quà hấp dẫn, thật có mặt mũi!\n\nThời gian nhận\nSau khi cập nhật phiên bản 4.7 - 2026/12/23 05:59:00\n\nĐiều kiện nhận\nCấp Khai Phá ≥4\n\nMàn Sao Kỳ Duyên\nTrong thời gian phiên bản 4.7, Nhà Khai Phá có thể chọn nhận 1 trong \"Tinh Hồn Kỳ Duyên\" của 3 nhân vật \"Acheron (Hư Vô - Lôi)\", \"Dan Heng - Ẩm Nguyệt (Hủy Diệt - Số Ảo)\", \"Jing Yuan (Tri Thức - Lôi)\"!\n\n■Thưởng Sự Kiện\nNhận trực tiếp \"Tinh Hồn Kỳ Duyên\" của 1 nhân vật tùy chọn trong số \"Acheron\", \"Dan Heng - Ẩm Nguyệt\", \"Jing Yuan\"\n\nThiệp Mời Ảo Thuật\nTrong thời gian phiên bản 4.7, Nhà Khai Phá có thể chọn nhận 1 trong 3 nhân vật \"Acheron (Hư Vô - Lôi)\", \"Dan Heng - Ẩm Nguyệt (Hủy Diệt - Số Ảo)\", \"Jing Yuan (Tri Thức - Lôi)\"! Còn có thể nhận nguyên liệu bồi dưỡng giúp nhân vật tương ứng nâng thẳng lên cấp 60!\n\n■Thưởng Sự Kiện\nNhận trực tiếp 1 nhân vật tùy chọn trong số \"Acheron\", \"Dan Heng - Ẩm Nguyệt\", \"Jing Yuan\"\n\nNgàn Sao Đồng Hành\nTrong thời gian phiên bản 4.7 có thể nhận Kim Linh Đồng Hành*1! Ngoài ra, nhân vật \"Jiaoqiu (Hư Vô - Hỏa)\" và Nón Ánh Sáng \"Vô Số Mùa Xuân Ấy (Hư Vô)\" cũng sẽ được thêm vào Cửa Hàng \"Tụ Hồn Đúc Sao\"!\n\n■Thưởng Sự Kiện\nKim Linh Đồng Hành*1\n\nAha Cảm Thấy Bạn Cần\nAha cảm thấy bạn cần thứ này, thế nên Ngài đã nâng cấp \"Món Quà Phiêu Lưu\" thành \"Aha Cảm Thấy Bạn Cần\", tích lũy điểm danh trong thời gian phiên bản 4.7 có thể nhận Vé Tinh Cầu Đặc Biệt*20!\n\n■Thưởng Sự Kiện\nVé Tinh Cầu Đặc Biệt*20\n\nHãy Nhận Bưu kiện\nNhà Khai Phá đăng nhập game có thể nhận Thời Trang Khai Phá - Thời Trang \"Phong Cách Vàng Tím\"!\n\n■Thưởng Sự Kiện\nThời Trang Khai Phá - Thời Trang \"Phong Cách Vàng Tím\"*1\n\nRa Về Cũng Đừng Để Tay Không\nTrong thời gian phiên bản 4.7, còn có thể nhận đạo cụ đặc biệt \"Vậy Là Có Thể Nâng Niu Trong Tay Rồi\", vật phẩm Di Vật tùy chỉnh \"Món Quà Của Asat Pramad\", Thời Trang Khai Phá - Phụ Kiện Đầu \"Người Đại Diện 'Vui Vẻ'\".\nSử dụng đạo cụ \"Món Quà Của Asat Pramad\", có thể tùy chỉnh và nhận một Di Vật 5 sao cấp tối đa cùng tất cả dòng thuộc tính của nó.\n\n■Thưởng Sự Kiện\nĐạo cụ Vậy Là Có Thể Nâng Niu Trong Tay Rồi*1, đạo cụ Món Quà Của Asat Pramad*1, Thời Trang Khai Phá - Phụ Kiện Đầu \"Người Đại Diện 'Vui Vẻ'\"*1",
+   "kind": "event",
+   "title": "Nhận Ngay Quà Mở Màn",
+   "fullTitle": "Chi Tiết Sự Kiện \"Nhận Ngay Quà Mở Màn\"",
+   "titleEn": "Grab Your Opening Gifts",
+   "free": false,
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/e48963007b2c80aa1d874f4f8b1cb0c6_5909811196145583366_transformed.png"
+  },
+  {
+   "id": "hsr-ann-1404",
+   "game": "hsr",
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2026-12-23T02:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/7ae47cab7a4f44.webp",
+   "notice": "Nhà Khai Phá thân mến:\nLấy ánh trăng sao làm trang sức, tô điểm cho bộ trang phục thiết kế riêng của Nữ Thần Quay Thưởng. Thời trang mới \"Quay Thưởng Tinh Tú\" của \"Aeon ★ Aha\" sẽ ra mắt trong phiên bản 4.7!\n\nChi Tiết Sự Kiện Rút Thời Trang \"Sân Khấu Huyễn Lạc\"\nTrong thời gian sự kiện, Nhà Khai Phá có thể dùng \"Thư Mời Thời Trang\" trong \"Sân Khấu Huyễn Lạc\" để quay thưởng nhận thời trang mới \"Quay Thưởng Tinh Tú\" của \"Aeon ★ Aha\", và Thời Trang Khai Phá - Lưng \"Đường Ray Tinh Cầu Ảo Nguyệt\", Danh Thiếp \"Thời Khắc Cuồng Hoan\", Bong Bóng Chat \"Quay Thưởng Vũ Trụ\" v.v.\n\n■Thời Gian Sự Kiện\nSau khi cập nhật phiên bản 4.7 - 2026/12/23 03:59:00\n\n■Quy Tắc Sự Kiện\nTrong sự kiện rút thời trang \"Sân Khấu Huyễn Lạc\" kỳ này, có tổng cộng 8 phần thưởng. Mỗi lần rút chắc chắn nhận được 1 phần thưởng trong đó, và phần thưởng sẽ không nhận trùng, phần thưởng đã rút sẽ bị loại bỏ khỏi Kho Thưởng.\n\nLần rút đầu tiên sẽ miễn phí, các lần rút sau cần tiêu hao \"Thư Mời Thời Trang\", số lượng tiêu hao sẽ tăng dần theo số lần rút; Tỷ lệ rút được thời trang \"Quay Thưởng Tinh Tú\" cũng sẽ tăng dần theo số lần rút.\n\nKhi rút được thời trang \"Quay Thưởng Tinh Tú\", sẽ nhận được tất cả phần thưởng còn lại trong Kho Thưởng.\n\nNgọc Ánh Sao*100 có thể đổi Thư Mời Thời Trang*1.\n\n■Nội dung Kho Thưởng và xác suất rút\nTrong sự kiện rút thời trang \"Sân Khấu Huyễn Lạc\" kỳ này, các phần thưởng và tỷ lệ nhận ban đầu lần lượt như sau:\n\nNội Dung Phần Thưởng\n| Tỷ Lệ Cơ Bản\n|\nThời trang Aeon ★ Aha \"Quay Thưởng Tinh Tú\"\n| 0.050%\n|\nThời Trang Khai Phá - Lưng \"Đường Ray Tinh Cầu Ảo Nguyệt\"\n| 0.150%\n|\nXúc Xắc Biến Số*1\n| 1.000%\n|\nDanh Thiếp \"Thời Khắc Cuồng Hoan\"\n| 1.800%\n|\nBụi Nhựa Tự Tạo*2\n| 6.000%\n|\nKhung Chat \"Quay Thưởng Vũ Trụ\"\n| 18.000%\n|\n\"Giọt Lệ Trong Mơ\"*200\n| 33.000%\n|\nNhiên Liệu*5\n| 40.000%\n|\n\nTrong sự kiện rút thời trang \"Sân Khấu Huyễn Lạc\" kỳ này, số lượng \"Thư Mời Thời Trang\" cần tiêu hao mỗi lần rút và xác suất nhận thời trang \"Quay Thưởng Tinh Tú\" lần lượt như sau:\n\nSố lần rút\n| Số lượng \"Thư Mời Thời Trang\" tiêu hao\n| Xác suất nhận thời trang \"Quay Thưởng Tinh Tú\" lần này\n|\nLần 1\n| 0\n| 0.050%\n|\nLần 2\n| 3\n| 0.250%\n|\nLần 3\n| 5\n| 1.000%\n|\nLần 4\n| 8\n| 1.500%\n|\nLần 5\n| 12\n| 2.000%\n|\nLần 6\n| 15\n| 5.000%\n|\nLần 7\n| 20\n| 25.000%\n|\nLần 8\n| 24\n| 100.000%\n|\n\n※Tiêu hao tối đa Thư Mời Thời Trang*87 có thể nhận toàn bộ phần thưởng.\n※ Sau khi sự kiện rút thời trang \"Sân Khấu Huyễn Lạc\" kỳ này kết thúc, tiến độ rút sẽ không được bảo lưu.\n\n■Chi Tiết Thời Trang\n\"Quay Thưởng Tinh Tú\" chỉ dành cho \"Aeon ★ Aha\" sử dụng.\n\nSau khi nhận trang phục có thể nhận được avatar trang phục tương ứng.\n\nThời trang chỉ giới hạn sở hữu 1 món và không thể nhận lại.\n\nSau khi đổi \"Quay Thưởng Tinh Tú\", khi khám phá, chiến đấu, Aeon ★ Aha sẽ mặc trang phục tương ứng, và một số kỹ năng sẽ có hiệu ứng đặc biệt.\n\nViệc thay đổi trang phục sẽ không ảnh hưởng đến diện mạo của nhân vật tương ứng trong diễn biến cốt truyện.",
+   "kind": "event",
+   "title": "Chi Tiết Sự Kiện Rút Thời Trang \"Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc\"",
+   "fullTitle": "Chi Tiết Sự Kiện Rút Thời Trang \"Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc\"",
+   "titleEn": "Cosmic Aesthetics: Phantasia Showstage",
+   "free": true,
+   "reward": "Stellar Jade ×100",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/6e4384123be4eb64b63fcb716564c7dd_4072452731087747414_transformed.png"
+  },
+  {
+   "id": "hsr-endgame-as",
+   "game": "hsr",
+   "kind": "endgame",
+   "title": "Ảo Ảnh Tận Thế",
+   "titleEn": "Apocalyptic Shadow",
+   "start": "2026-11-16T03:00:00+07:00",
+   "end": "2026-12-28T02:59:00+07:00",
+   "recur": "Đổi kỳ khoảng mỗi 6 tuần, lịch theo wiki cộng đồng",
+   "every": 42,
+   "src": "wiki"
+  },
+  {
+   "id": "hsr-endgame-pf",
+   "game": "hsr",
+   "kind": "endgame",
+   "title": "Kể Chuyện Hư Cấu",
+   "titleEn": "Pure Fiction",
+   "start": "2026-11-30T03:00:00+07:00",
+   "end": "2027-01-11T02:59:00+07:00",
+   "recur": "Đổi kỳ khoảng mỗi 6 tuần, lịch theo wiki cộng đồng",
+   "every": 42,
+   "src": "wiki"
+  },
+  {
+   "id": "hsr-ann-1406-acheron",
+   "game": "hsr",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Gặp Gỡ Khó Phai - Acheron",
+   "titleEn": "Indelible Coterie: Acheron",
+   "featured": [
+    "Acheron"
+   ],
+   "fourStar": [
+    "Asta",
+    "Lynx",
+    "Yukong"
+   ],
+   "start": "2026-12-02T11:00:00+07:00",
+   "end": "2026-12-22T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4a0b3bcdbf5410.webp",
+   "warpVer": "4.7",
+   "warpPhase": "II",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
+   "portrait": "img/hsr/72f74f3ad80064.webp"
+  },
+  {
+   "id": "hsr-ann-1406-along-the-passing-shore",
+   "game": "hsr",
+   "kind": "banner",
+   "bannerType": "lightcone",
+   "title": "Chân Ý Hội Tụ - Bước Theo Bến Bờ Thời Gian",
+   "titleEn": "Coalesced Truths: Along the Passing Shore",
+   "featured": [],
+   "weapon": "Along the Passing Shore",
+   "fourStar": [
+    "Trend of the Universal Market",
+    "Geniuses' Repose",
+    "Shadowed by Night"
+   ],
+   "start": "2026-12-02T11:00:00+07:00",
+   "end": "2026-12-22T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4a0b3bcdbf5410.webp",
+   "warpVer": "4.7",
+   "warpPhase": "II",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
+  },
+  {
+   "id": "hsr-ann-1406-dan-heng-imbibitor-lunae",
+   "game": "hsr",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Gặp Gỡ Khó Phai - Dan Heng - Ẩm Nguyệt",
+   "titleEn": "Indelible Coterie: Dan Heng • Imbibitor Lunae",
+   "featured": [
+    "Dan Heng • Imbibitor Lunae"
+   ],
+   "fourStar": [
+    "Asta",
+    "Lynx",
+    "Yukong"
+   ],
+   "start": "2026-12-02T11:00:00+07:00",
+   "end": "2026-12-22T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4a0b3bcdbf5410.webp",
+   "warpVer": "4.7",
+   "warpPhase": "II",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
+   "portrait": "img/hsr/e70339eb88291e.webp"
+  },
+  {
+   "id": "hsr-ann-1406-brighter-than-the-sun",
+   "game": "hsr",
+   "kind": "banner",
+   "bannerType": "lightcone",
+   "title": "Chân Ý Hội Tụ - Rực Rỡ Hơn Mặt Trời",
+   "titleEn": "Coalesced Truths: Brighter Than the Sun",
+   "featured": [],
+   "weapon": "Brighter Than the Sun",
+   "fourStar": [
+    "Trend of the Universal Market",
+    "Geniuses' Repose",
+    "Shadowed by Night"
+   ],
+   "start": "2026-12-02T11:00:00+07:00",
+   "end": "2026-12-22T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4a0b3bcdbf5410.webp",
+   "warpVer": "4.7",
+   "warpPhase": "II",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
+  },
+  {
+   "id": "hsr-ann-1406-jing-yuan",
+   "game": "hsr",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Gặp Gỡ Khó Phai - Jing Yuan",
+   "titleEn": "Indelible Coterie: Jing Yuan",
+   "featured": [
+    "Jing Yuan"
+   ],
+   "fourStar": [
+    "Asta",
+    "Lynx",
+    "Yukong"
+   ],
+   "start": "2026-12-02T11:00:00+07:00",
+   "end": "2026-12-22T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4a0b3bcdbf5410.webp",
+   "warpVer": "4.7",
+   "warpPhase": "II",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
+   "portrait": "img/hsr/ffaf8927dcf9e8.webp"
+  },
+  {
+   "id": "hsr-ann-1406-before-dawn",
+   "game": "hsr",
+   "kind": "banner",
+   "bannerType": "lightcone",
+   "title": "Chân Ý Hội Tụ - Trước Buổi Bình Minh",
+   "titleEn": "Coalesced Truths: Before Dawn",
+   "featured": [],
+   "weapon": "Before Dawn",
+   "fourStar": [
+    "Trend of the Universal Market",
+    "Geniuses' Repose",
+    "Shadowed by Night"
+   ],
+   "start": "2026-12-02T11:00:00+07:00",
+   "end": "2026-12-22T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/4a0b3bcdbf5410.webp",
+   "warpVer": "4.7",
+   "warpPhase": "II",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
+  },
+  {
+   "id": "hsr-live-4.8",
+   "game": "hsr",
+   "kind": "livestream",
+   "title": "Livestream 4.8",
+   "start": "2026-12-11T18:30:00+07:00",
+   "end": "2026-12-11T20:30:00+07:00",
+   "predicted": true,
+   "src": "rule",
+   "note": "Dự đoán: thường 12 ngày trước phiên bản"
+  },
+  {
+   "id": "hsr-v4.8-predicted",
+   "game": "hsr",
+   "kind": "patch",
+   "title": "Phiên bản 4.8",
+   "start": "2026-12-23T05:00:00+07:00",
+   "end": "2027-02-03T05:00:00+07:00",
+   "predicted": true,
+   "src": "rule",
+   "note": "Dự đoán theo chu kỳ 42 ngày"
   },
   {
    "id": "idv-s45",
@@ -1230,8 +1592,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-06T22:00:00+07:00",
-   "end": "2027-01-03T13:59:00+07:00",
+   "start": "2026-12-07T11:00:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -1419,39 +1781,6 @@
   },
   {
    "game": "gi",
-   "code": "THEWORLDSHELOVES",
-   "reward": "Primogem ×100, Mystic Enhancement Ore ×10",
-   "expires": "2026-12-07T23:59:00+00:00",
-   "expiresNote": "Hạn theo wiki (giờ UTC)",
-   "found": "2026-12-04",
-   "src": "wiki",
-   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
-   "addedAt": "2026-12-06T15:20:00+07:00"
-  },
-  {
-   "game": "gi",
-   "code": "CRYOARCHONAFS",
-   "reward": "Primogem ×100, Hero's Wit ×5",
-   "expires": "2026-12-07T23:59:00+00:00",
-   "expiresNote": "Hạn theo wiki (giờ UTC)",
-   "found": "2026-12-04",
-   "src": "wiki",
-   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
-   "addedAt": "2026-12-06T15:20:00+07:00"
-  },
-  {
-   "game": "gi",
-   "code": "THEHEADMAID",
-   "reward": "Primogem ×100, Mora ×50000",
-   "expires": "2026-12-07T23:59:00+00:00",
-   "expiresNote": "Hạn theo wiki (giờ UTC)",
-   "found": "2026-12-04",
-   "src": "wiki",
-   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
-   "addedAt": "2026-12-06T15:20:00+07:00"
-  },
-  {
-   "game": "gi",
    "code": "AZHGG7H2ZQZS",
    "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5",
    "expires": null,
@@ -1581,6 +1910,17 @@
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
    "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "ZENLESSGIFT",
+   "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
    "game": "pp",
@@ -1726,15 +2066,92 @@
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
-   "game": "zzz",
-   "code": "ZENLESSGIFT",
-   "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
+   "game": "hsr",
+   "code": "NSJR3B97ZZ5X",
+   "reward": "Stellar Jade ×50, Credit ×10000",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-08-16",
+   "src": "wiki",
+   "url": "https://honkai-star-rail.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "5S6ZHRWTDNJB",
+   "reward": "60 stellar jade",
    "expires": null,
    "expiresNote": "Kiểm tra tự động (hoyo-codes)",
    "found": null,
    "src": "community",
-   "url": "https://zenless.hoyoverse.com/redemption",
-   "addedAt": "2026-12-07T20:57:56+07:00"
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "4TKSX77Y58QK",
+   "reward": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "STARRAILGIFT",
+   "reward": "50 stellar jade, 10k credits, two traveler’s guides, and five bottled soda",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "CTK5DRQVT48F",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "OMEGA",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "AEONAHA",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "7B4VU9SSYEVT",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
   }
  ],
  "upcoming": [
