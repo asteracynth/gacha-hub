@@ -13,7 +13,7 @@ import { log, isoVN, http } from './lib/util.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
 import { crawlIdv } from './sources/idv.mjs';
-import { endgameItems, livestreamItems, zzzEndgame } from './rules.mjs';
+import { endgameItems, livestreamItems, zzzEndgame, hsrEndgame } from './rules.mjs';
 import { aiAvailable, askJson } from './ai/claude.mjs';
 import { extractPictures, keyOf } from './ai/extract.mjs';
 import { extractBanners, applySummaryBanners } from './ai/banners.mjs';
@@ -36,6 +36,7 @@ const state = await read('state.json', { hoyolabSeen: {}, steamIds: {} });
 const SOURCES = {
   gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
   zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  hsr: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
   pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['HoYo Codes', g => crawlHoyoCodes(g)]],
   ww: [['Kuro Games', () => crawlKuro()]],
   tft: [['Riot Games', () => crawlRiot()]],
@@ -96,13 +97,16 @@ let items = mergeItems(feed.items, itemRes, now).filter(i => !/^tft-v\d/.test(i.
 // Identity V: only seasons and events are tracked (essence banners run all season)
 items = items.filter(i => !(i.game === 'idv' && i.kind === 'banner'));
 feed.upcoming = (feed.upcoming || []).filter(u => u.game !== 'idv');
-items = predictVersions(items, { gi: 42, zzz: 42, ww: 42 }, now);
+items = predictVersions(items, { gi: 42, zzz: 42, ww: 42, hsr: 42 }, now);
 // sample data from the old artifact is replaced by rules and real sources
 items = items.filter(i => i.src !== 'sample');
 items.push(...endgameItems(now));
 // ZZZ endgame from the wiki cycle pages, corrected by the version notice
 try { const notice = articles.filter(a => a.id.startsWith('zzz-ann-')).map(a => a.text).join('\n'); items = items.filter(i => !(i.game === 'zzz' && i.kind === 'endgame')); items.push(...await zzzEndgame(notice, now)); }
 catch (e) { log('LỖI  endgame ZZZ', e.message); }
+// Honkai: Star Rail endgame from the wiki season pages (kept as it was when the wiki is unreachable)
+try { const eg = await hsrEndgame(now); if (eg.length) { items = items.filter(i => !(i.game === 'hsr' && i.kind === 'endgame' && !eg.some(e => e.id === i.id) && i.id.startsWith('hsr-endgame-'))); for (const e of eg) { items = items.filter(i => i.id !== e.id); items.push(e); } } }
+catch (e) { log('LỖI  endgame HSR', e.message); }
 for (const [game, list] of Object.entries(livestreams)) for (const l of list) {
   const id = `${game}-live-${l.ver}`;
   items = items.filter(i => i.id !== id);
@@ -184,7 +188,7 @@ for (const p of items.filter(i => i.game === 'pp' && i.kind === 'patch' && !i.im
 }
 
 // game icons (Google Play), refreshed monthly
-const PLAY = { gi: 'com.miHoYo.GenshinImpact', zzz: 'com.HoYoverse.Nap', ww: 'com.kurogame.wutheringwaves.global', idv: 'com.netease.idv.googleplay', pp: 'com.HoYoverse.Planet', tft: 'com.riotgames.league.teamfighttactics' };
+const PLAY = { gi: 'com.miHoYo.GenshinImpact', zzz: 'com.HoYoverse.Nap', hsr: 'com.HoYoverse.hkrpgoversea', ww: 'com.kurogame.wutheringwaves.global', idv: 'com.netease.idv.googleplay', pp: 'com.HoYoverse.Planet', tft: 'com.riotgames.league.teamfighttactics' };
 const games = await read('games.json', {});
 for (const [g, id] of Object.entries(PLAY)) {
   if (games[g]?.iconSrc && now - new Date(games[g].at || 0) < 30 * 864e5) continue;
@@ -193,6 +197,17 @@ for (const [g, id] of Object.entries(PLAY)) {
 }
 const iconRecs = Object.entries(games).map(([g, v]) => ({ game: 'icons', imgSrc: v.iconSrc, imgW: 192, _g: g }));
 
+// Star Rail Warp banners: the notice has no picture, the HoYoLAB post of the same Warp phase does
+for (const b of items.filter(i => i.game === 'hsr' && i.kind === 'banner' && !i.img && !i.imgSrc && i.warpVer)) {
+  const hit = (covers.hsr || []).find(c => new RegExp(`Version ${b.warpVer.replace('.', '\\.')} Event Warp: Phase ${b.warpPhase}\\b`, 'i').test(c.title));
+  if (hit) b.imgSrc = hit.cover;
+}
+// Star Rail characters about to get a banner (announced, not live yet) are listed as upcoming; recomputed every run
+feed.upcoming = (feed.upcoming || []).filter(u => !String(u.id).startsWith('hsr-up-'));
+for (const b of items.filter(i => i.game === 'hsr' && i.kind === 'banner' && i.bannerType === 'character' && new Date(i.start) > now)) {
+  const name = (b.featured || [])[0]; if (!name || feed.upcoming.some(u => u.game === 'hsr' && u.name === name)) continue;
+  feed.upcoming.push({ id: `hsr-up-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'hsr', name, note: 'Banner đã công bố trên thông báo chính thức.', status: 'official', when: `Banner ${b.warpVer ? 'phiên bản ' + b.warpVer : 'mới'}, từ ${isoVN(new Date(b.start)).slice(8, 10)}/${isoVN(new Date(b.start)).slice(5, 7)}`, date: b.start, src: 'official' });
+}
 // character portraits from the wikis for upcoming characters
 let portraits = 0;
 for (const u of feed.upcoming || []) {
@@ -205,7 +220,7 @@ for (const u of feed.upcoming || []) {
 // banners: portrait of the featured character (thumbnail), and as art when the notice has none. Cached by name.
 if (state.portraitsV !== PORTRAIT_VERSION) { state.portraits = {}; state.portraitsV = PORTRAIT_VERSION; }
 const portraitRecs = [];
-for (const b of items.filter(i => i.kind === 'banner')) {
+for (const b of items.filter(i => i.kind === 'banner' && i.bannerType !== 'lightcone')) {
   const name = (b.featured || [])[0] || (/[à-ỹđ]/i.test(b.weapon || '') ? '' : b.weapon);
   if (!name) continue;
   const key = `${b.game}:${name}`;

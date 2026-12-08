@@ -3,7 +3,7 @@
 // articles for the AI extraction step.
 import { http, htmlToText, findRange, isoVN, uniq } from '../lib/util.mjs';
 
-const GID = { gi: 2, zzz: 8, pp: 10 };
+const GID = { gi: 2, zzz: 8, hsr: 6, pp: 10 };
 const hdr = (lang = 'en-us') => ({ Origin: 'https://www.hoyolab.com', Referer: 'https://www.hoyolab.com/', 'x-rpc-language': lang, 'x-rpc-show-translated': 'false' });
 const API = 'https://bbs-api-os.hoyolab.com/community/post/wapi/';
 const SUMMARY = /^(Zenless Zone Zero )?Version \d+\.\d+.*Special Program \| Intel Report\s*$/i;
@@ -74,6 +74,18 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
       livestreams.push({ ver: p.title.match(/Version (\d+\.\d+)/i)[1], start, url: `https://www.hoyolab.com/article/${p.id}` });
     } catch (e) { console.log('livestream lỗi', p.title, e.message); }
   }
+  // Star Rail: the livestream post is not in the news lists; found through search ("🕙 2026/10/30 19:30 (UTC+8)")
+  if (game === 'hsr') try {
+    const r = await http(`https://bbs-api-os.hoyolab.com/community/search/wapi/search/post?keyword=${encodeURIComponent('Special Program')}&size=10&gids=${GID[game]}`, { headers: hdr() });
+    for (const x of (r.data?.list || []).slice(0, 6)) {
+      const title = String(x.post.subject || '').replace(/<\/?hoyolab>/g, '').trim(), v = (title.match(/^Honkai: Star Rail Version (\d+\.\d+)\b.*Special Program\s*$/i) || [])[1];
+      if (!v || livestreams.some(l => l.ver === v)) continue;
+      const post = (await http(`${API}getPostFull?post_id=${x.post.post_id}`, { headers: hdr() })).data?.post?.post || {};
+      let t = htmlToText(post.content); if (t.length < 40 && post.structured_content) t = JSON.parse(post.structured_content).map(o => typeof o.insert === 'string' ? o.insert : ' ').join('');
+      const m = t.match(/(\d{4})\/(\d{1,2})\/(\d{1,2}) (\d{1,2}):(\d{2}) \(UTC([+-]\d{1,2})\)/);
+      if (m) livestreams.push({ ver: v, start: new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]) - (+m[6]) * 36e5), url: `https://www.hoyolab.com/article/${x.post.post_id}` });
+    }
+  } catch (e) { console.log('livestream HSR lỗi', e.message); }
   // version event calendars: the picture lists every event of the version with its dates and rewards
   const calendars = [];
   for (const p of posts.filter(p => /Event Calendar/i.test(p.title)).slice(0, 2)) {

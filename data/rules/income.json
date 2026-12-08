@@ -37,6 +37,18 @@
     "Insider Channel",
     1320
    ]
+  },
+  "hsr": {
+   "currency": "Stellar Jade",
+   "daily": 60,
+   "card": [
+    "Express Supply Pass",
+    90
+   ],
+   "bp": [
+    "Nameless Glory",
+    1320
+   ]
   }
  }
 }

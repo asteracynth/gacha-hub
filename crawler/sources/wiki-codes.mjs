@@ -2,7 +2,7 @@
 // Only the "Active Codes" part of the page is read. Expiry on the wiki is a UTC date.
 import { http } from '../lib/util.mjs';
 
-const PAGES = { gi: ['genshin-impact.fandom.com', 'Promotional_Code'], zzz: ['zenless-zone-zero.fandom.com', 'Redemption_Code'] };
+const PAGES = { gi: ['genshin-impact.fandom.com', 'Promotional_Code'], zzz: ['zenless-zone-zero.fandom.com', 'Redemption_Code'], hsr: ['honkai-star-rail.fandom.com', 'Redemption_Code'] };
 // Splits {{Name|a|b{{x|y}}|c}} into top-level params, nested templates kept whole.
 function* templates(wt, nameRe) {
   for (let i = wt.indexOf('{{'); i >= 0; i = wt.indexOf('{{', i + 2)) {

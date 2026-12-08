@@ -49,7 +49,7 @@ ok('thêm theo dõi tin game mới',prefs.newsGames.includes('Hollow Knight: Sil
 await p.goto(BASE+'/#chars');await p.waitForTimeout(500);await p.click('[data-ctab=live]');await p.waitForTimeout(300);
 ok('banner đang chạy hiện trọn ảnh hoặc ảnh nhân vật',(await p.locator('.bcard').count())>0);
 await p.goto(BASE+'/#games');await p.waitForTimeout(500);
-ok('trang game có biểu tượng chọn game và danh sách sự kiện',(await p.locator('.gi').count())===6&&(await p.locator('.evr').count())>0);
+ok('trang game có biểu tượng chọn game và danh sách sự kiện',(await p.locator('.gi').count())===7&&(await p.locator('.evr').count())>0);
 // star a character -> shared prefs
 await p.goto(BASE+'/#chars');await p.waitForTimeout(700);
 await p.click('[data-ctab=soon]');await p.waitForTimeout(300);
@@ -87,7 +87,7 @@ ok('mã code dài không bị bẻ giữa chữ',await p.evaluate(()=>[...docume
 await p.click('[data-redeem-open]');await p.waitForTimeout(300);
 ok('hộp thoại nhập code mở',await p.evaluate(()=>document.getElementById('dlg').open));
 await p.click('[data-redeem-run]');await p.waitForTimeout(7500);
-ok('gửi lệnh chạy cho cả 3 game, có điểm danh',dispatched.length===1&&dispatched[0].inputs.games==='pp,gi,zzz'&&dispatched[0].inputs.run_daily==='true');
+ok('gửi lệnh chạy cho cả 4 game, có điểm danh',dispatched.length===1&&dispatched[0].inputs.games==='pp,gi,zzz,hsr'&&dispatched[0].inputs.run_daily==='true');
 ok('thanh tiến trình báo xong và nạp lại kết quả',(await p.textContent('#rdprog')).includes('Đã cập nhật'));
 await p.fill('#rdc','test123');await p.selectOption('#rdg','zzz');await p.click('[data-redeem-one]');await p.waitForTimeout(400);
 ok('nhập riêng một code: chỉ code đó, không điểm danh',dispatched.length===2&&dispatched[1].inputs.code==='TEST123'&&dispatched[1].inputs.games==='zzz'&&dispatched[1].inputs.run_daily==='false');

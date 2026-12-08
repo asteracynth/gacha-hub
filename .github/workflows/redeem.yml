@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       games:
-        description: 'Danh sách game (pp,gi,zzz)'
+        description: 'Danh sách game (pp,gi,zzz,hsr)'
         required: false
-        default: 'pp,gi,zzz'
+        default: 'pp,gi,zzz,hsr'
         type: string
       code:
         description: 'Nhập 1 code thủ công (để trống để quét tất cả)'
@@ -56,7 +56,7 @@ jobs:
           INPUT_RUN_DAILY: ${{ inputs.run_daily }}
         run: |
           # only letters and digits reach the command line
-          games="$(printf %s "${INPUT_GAMES:-pp,gi,zzz}" | tr -cd 'a-z,')"
+          games="$(printf %s "${INPUT_GAMES:-pp,gi,zzz,hsr}" | tr -cd 'a-z,')"
           INPUT_CODE="$(printf %s "$INPUT_CODE" | tr -cd 'A-Za-z0-9')"
           if [ "$EVENT" = "schedule" ] && [ "$SCHEDULE" = "$DAILY_CRON" ]; then
             echo "args=--games $games --no-codes" >> "$GITHUB_OUTPUT"

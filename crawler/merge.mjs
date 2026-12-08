@@ -20,7 +20,7 @@ function covers(n, o) {
   if (n.kind === 'banner') {
     const nf = (n.featured || []).map(norm), of = (o.featured || []).map(norm);
     if (nf.length && of.length) return of.some(x => nf.some(y => x && y && (x.includes(y) || y.includes(x))));
-    return n.bannerType === o.bannerType && n.bannerType === 'weapon';
+    return n.bannerType === o.bannerType && (n.bannerType === 'weapon' || n.bannerType === 'lightcone');
   }
   const same = (x, y) => { const a = norm(x), b = norm(String(y || '').replace(/\(.*?\)/g, '')); return !!a && !!b && b.length >= 6 && (a.includes(b.slice(0, 14)) || b.includes(a.slice(0, 14))); };
   // Vietnamese title or the English one (events read from a calendar picture only have English)

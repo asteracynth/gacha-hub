@@ -42,6 +42,12 @@ GAME_CONFIG: dict[str, dict[str, str]] = {
         "hoyo_codes_param": "nap",
         "redeem_url": "https://zenless.hoyoverse.com/redemption",
     },
+    "hsr": {
+        "name": "Honkai: Star Rail",
+        "gpy_attr": "STARRAIL",
+        "hoyo_codes_param": "hkrpg",
+        "redeem_url": "https://hsr.hoyoverse.com/gift",
+    },
 }
 
 TERMINAL_STATUSES = {
@@ -551,7 +557,7 @@ def write_summary(lines: list[str]) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="HoYoverse auto code claimer & daily check-in")
-    parser.add_argument("--games", default="pp,gi,zzz", help="Comma-separated game keys (pp,gi,zzz)")
+    parser.add_argument("--games", default="pp,gi,zzz,hsr", help="Comma-separated game keys (pp,gi,zzz,hsr)")
     parser.add_argument("--code", default="", help="Optional single code to redeem manually")
     parser.add_argument("--no-daily", action="store_true", help="Skip daily check-in")
     parser.add_argument("--no-codes", action="store_true", help="Only the daily check-in, no code scan")

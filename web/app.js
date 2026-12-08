@@ -4,12 +4,13 @@
 const G = {
   gi:  {n:'Genshin', c:'#F6BE4F', t:'#FBEBD0'},
   zzz: {n:'ZZZ', c:'#FF8352', t:'#FDE0D3'},
+  hsr: {n:'Star Rail', c:'#6C9BF2', t:'#D9E5FB'},
   ww:  {n:'WuWa', c:'#4CC3BC', t:'#CFEFEC'},
   idv: {n:'Identity V', c:'#E0718F', t:'#F4D5DE'},
   pp:  {n:'Petit Planet', c:'#F49AC1', t:'#FBDCEA'},
   tft: {n:'TFT', c:'#9C88F0', t:'#E2DCFA'}
 };
-const BT = {character:'Nhân vật', weapon:'Vũ khí', chronicled:'Chronicled', outfit:'Trang phục', furniture:'Nội thất', costume:'Trang phục', essence:'Essence', bangboo:'Bangboo'};
+const BT = {character:'Nhân vật', weapon:'Vũ khí', lightcone:'Nón ánh sáng', chronicled:'Chronicled', outfit:'Trang phục', furniture:'Nội thất', costume:'Trang phục', essence:'Essence', bangboo:'Bangboo'};
 const STATUS = {official:['Chính thức','st-official'], beta:['Có trong beta','st-beta'], leak:['Leak, chưa xác nhận','st-leak']};
 const SRC = {official:'nguồn chính thức', wiki:'wiki cộng đồng', community:'nguồn cộng đồng, chưa có bài chính thức', rule:'tính theo chu kỳ phiên bản', sample:'dữ liệu mẫu, chưa xác minh'};
 const TAGS = {update:['Bản cập nhật','#E2DCFA','#2E2370'], release:['Ra mắt','#FDE0D3','#7A2A08'], sale:['Giảm giá','#DDF2E4','#1F6B3E'], news:['Tin tức','#F4D5DE','#6B1530']};
@@ -66,7 +67,7 @@ function normalize(feed, offline, prefs, health, income, daily, games, redeemed)
   // Identity V: seasons and events only, no essence banners or character tracking
   const its = (feed.items || []).filter(i => !(NO_BANNER.includes(i.game) && i.kind === 'banner')).map(i => Object.assign({}, i, {s:P(i.start), e:P(i.end)})).filter(i => i.s && i.e && i.e > i.s);
   // an endgame mode runs without a break: the next rounds follow on from the current one (about 2 months ahead)
-  const horizon = Date.now() + 70 * 864e5, nextOf = (d, every) => every >= 28 ? new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate(), d.getUTCHours(), d.getUTCMinutes())) : new Date(+d + every * 864e5);
+  const horizon = Date.now() + 70 * 864e5, nextOf = (d, every) => every >= 28 && every <= 31 ? new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate(), d.getUTCHours(), d.getUTCMinutes())) : new Date(+d + every * 864e5);
   for (const i of its.filter(i => i.kind === 'endgame' && i.every > 0)) {
     for (let s = i.e, k = 0; +s < horizon && k < 12; k++) { const e = nextOf(s, i.every); its.push(Object.assign({}, i, {id:i.id + '~' + s.toISOString().slice(0, 10), s, e, start:s.toISOString(), end:e.toISOString(), cycle:true, summary:undefined})); s = e; }
   }
@@ -98,7 +99,13 @@ async function loadData() {
 
 // ---------- pull planner ----------
 // '450 Primogem' or 'Primogem ×450' (several entries are summed)
-const amt = r => [...String(r || '').matchAll(/([\d.,]+)\s*(?:Primogem|Polychrome|Astrite)|(?:Primogem|Polychrome|Astrite)s?\s*[×x]\s*([\d.,]+)/gi)].reduce((a, m) => a + +(m[1] || m[2]).replace(/[.,]/g, ''), 0);
+const amt = r => {
+  const t = String(r || ''), n = x => +String(x).replace(/[.,]/g, '');
+  const cur = [...t.matchAll(/([\d.,]+)\s*(?:Primogem|Polychrome|Astrite|Stellar Jade)|(?:Primogem|Polychrome|Astrite|Stellar Jade)s?\s*[×x]\s*([\d.,]+)/gi)].reduce((a, m) => a + n(m[1] || m[2]), 0);
+  // a Star Rail Pass is one pull (160 Stellar Jade)
+  const pass = [...t.matchAll(/Star Rail (?:Special )?Passes?\s*[×x]\s*([\d.,]+)/gi)].reduce((a, m) => a + n(m[1]) * 160, 0);
+  return cur + pass;
+};
 const spend = g => Object.assign({card:false, bp:false}, L.spend[g]);
 function plan(u) {
   const inc = D().income.games[u.game], have = L.pulls[u.id] ?? 0;
@@ -131,7 +138,7 @@ function viewToday() {
   const days = {};
   for (const i of items()) { if (!inG(i.game) || i.s <= NOW || hrs(i.s) > 7*24) continue; const k = dd(i.s); (days[k] = days[k] || {d:i.s, l:[]}).l.push(i); }
   let h = `<div class="top"><div><div class="sub">${WD[vw(NOW)]} ${dd(NOW)}</div><h1>Hôm nay có gì?</h1></div>${S.fresh.size ? `<span class="new">${S.fresh.size} mới</span>` : ''}</div>`;
-  h += `<div class="reset"><span>Ngày mới trong game sau</span><b class="num" id="rclock">${clock(nextReset() - NOW)}</b><span class="small">03:00 giờ VN · Genshin, ZZZ, WuWa, Petit Planet</span></div>${chips()}`;
+  h += `<div class="reset"><span>Ngày mới trong game sau</span><b class="num" id="rclock">${clock(nextReset() - NOW)}</b><span class="small">03:00 giờ VN · Genshin, ZZZ, Star Rail, WuWa, Petit Planet</span></div>${chips()}`;
   let colA = `<section><div class="sechead"><h2>Nhận trước khi hết hạn</h2><span class="small">${due.filter(d => !L.claimed.includes(d.id)).length} việc</span></div>` + (due.length ? `<div class="tickets">${due.map(i => { const g = gm(i.game), [n,u] = left(i.e), done = L.claimed.includes(i.id); return `<article class="ticket${done?' done':''}" style="background:${g.c}"><div class="kind"><span>${esc(g.n)}</span><span>${i.kind === 'endgame' ? 'Endgame sắp kết thúc' : 'Quà sắp hết hạn'}</span></div><div class="row" style="gap:5px;align-items:baseline"><span class="num">${n}</span><span style="font-weight:600">${u} nữa</span></div><div class="tear">${esc(i.title)}</div>${i.reward ? `<div class="rw">${esc(i.reward)}</div>` : ''}<button class="claim" data-claim="${esc(i.id)}" aria-pressed="${done}">${done ? tick + ' Đã nhận' : 'Đánh dấu đã nhận'}</button></article>`; }).join('')}</div>` : `<div class="empty">Không có quà nào hết hạn trong 3 ngày tới.</div>`) + `</section>`;
   colA += `<section><div class="sechead"><h2>Nhân vật đang chờ</h2><a href="#chars" class="small">Chọn thêm</a></div>` + (stars.length ? `<div class="list">${stars.map(waitCard).join('')}</div>` : `<div class="empty">Chưa theo dõi nhân vật nào. Vào tab Nhân vật và chạm ngôi sao.</div>`) + `</section>`;
   const dk = Object.values(days).sort((a,b) => a.d - b.d);
@@ -149,7 +156,7 @@ const ICON = {
 };
 const bolt = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>';
 const runBtn = () => token() ? `<button class="btn go" data-redeem-open>${bolt}Nhập ngay</button>` : '';
-const REDEEM_GAMES = ['pp', 'gi', 'zzz'];
+const REDEEM_GAMES = ['pp', 'gi', 'zzz', 'hsr'];
 
 // "Tự động hôm nay": one stamp per game for the daily check-in
 function autoStamps(onlyGame) {
@@ -169,7 +176,7 @@ function autoStamps(onlyGame) {
     return `<div class="st${warn ? ' warn' : ''}${fresh ? '' : ' wait'}">${stamp ? `<span class="stamp">${stamp}</span>` : ''}${icon}<div class="in"><div class="gn">${esc(name)}</div><div class="rw">${rw}</div>${fix}</div></div>`;
   }).join('');
   const exp = rd.cookieStatus === 'expired' ? `<div class="note"><b>Cookie HoYoLAB đã hết hạn.</b> Điểm danh và nhập code tạm dừng cho tới khi bạn cập nhật secret HOYO_COOKIES. <a href="https://github.com/${GH.repo}/settings/secrets/actions" target="_blank" rel="noopener">Mở trang secrets</a></div>` : '';
-  return `<section><div class="autohead"><h2>Tự động hôm nay</h2><span class="small"><i class="pulse${bad ? ' bad' : ''}"></i>${last ? 'Điểm danh lúc ' + hm(last) : 'Chưa điểm danh hôm nay'}</span></div><div class="stamps${list.length === 1 ? ' one' : ''}">${tiles}</div>${exp}</section>`;
+  return `<section><div class="autohead"><h2>Tự động hôm nay</h2><span class="small"><i class="pulse${bad ? ' bad' : ''}"></i>${last ? 'Điểm danh lúc ' + hm(last) : 'Chưa điểm danh hôm nay'}</span></div><div class="stamps${list.length === 1 ? ' one' : ''}" style="--n:${list.length}">${tiles}</div>${exp}</section>`;
 }
 // the three groups of codes: still to enter, entered, unusable for this account
 function codeSection(open, used, dead, title) {
@@ -210,7 +217,7 @@ function viewCalendar() {
       const grp = list.filter(i => kinds.includes(i.kind)).sort((a,b) => a.s - b.s), lanes = [];
       for (const i of grp) {
         const a0 = x(i.s), point = i.kind === 'livestream', b0 = point ? a0 : Math.max(a0 + 18, x(i.e)), w = b0 - a0;
-        const lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? 'Vũ khí ' + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.title) + (i.predicted ? ' (dự kiến)' : '');
+        const lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? (i.bannerType === 'lightcone' ? 'Nón ánh sáng ' : 'Vũ khí ') + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.title) + (i.predicted ? ' (dự kiến)' : '');
         const tw = point ? 4 : textW(lab) + 18, bw = point ? 0 : Math.max(w, tw);
         const occ = point ? a0 + tw + 14 : a0 + bw;
         // livestreams sit on the version bar itself instead of taking a row
@@ -374,10 +381,10 @@ function openRedeemSheet() {
   const def = REDEEM_GAMES.includes(S.game) ? S.game : (REDEEM_GAMES.includes(L.gamePage) ? L.gamePage : 'pp');
   openSheet(`<h2>Nhập code và điểm danh</h2>
   <p class="small" style="margin:0">Máy chủ sẽ tự nhập code mới và điểm danh giúp bạn, thường xong sau 1 đến 2 phút.</p>
-  <button class="btn teal" data-redeem-run>Chạy cho cả 3 game</button>
+  <button class="btn teal" data-redeem-run>Chạy cho cả 4 game</button>
   <div class="prog" id="rdprog" aria-live="polite"></div>
   <div style="border-top:1px solid var(--line);margin:4px 0"></div>
-  <label class="f" for="rdg">Nhập riêng một code<select id="rdg"><option value="pp"${def==='pp'?' selected':''}>Petit Planet</option><option value="gi"${def==='gi'?' selected':''}>Genshin Impact</option><option value="zzz"${def==='zzz'?' selected':''}>ZZZ</option></select></label>
+  <label class="f" for="rdg">Nhập riêng một code<select id="rdg"><option value="pp"${def==='pp'?' selected':''}>Petit Planet</option><option value="gi"${def==='gi'?' selected':''}>Genshin Impact</option><option value="zzz"${def==='zzz'?' selected':''}>ZZZ</option><option value="hsr"${def==='hsr'?' selected':''}>Honkai: Star Rail</option></select></label>
   <div class="row" style="gap:8px"><input id="rdc" type="text" class="grow" placeholder="Ví dụ PTPL1204" autocomplete="off" autocapitalize="characters" style="text-transform:uppercase"><button class="btn ink" data-redeem-one>Nhập code</button></div>
   <div class="small" id="rdmsg" role="status"></div>`);
 }
@@ -389,7 +396,7 @@ function openSheet(html) {
 }
 function openItem(id) {
   const i = D().items.find(x => x.id === id); if (!i) return; const g = gm(i.game), nm = (i.featured || []).length ? i.featured.join(' & ') : i.title;
-  openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.kind === 'banner' ? BT[i.bannerType] || 'Banner' : KIND[i.kind])}</span></div>${safeImg(i.img) && !String(i.imgSrc || '').includes('nocookie') ? `<img class="sart" src="${esc(safeImg(i.img))}" alt="" loading="lazy">` : i.kind === 'banner' && (i.featured || []).length ? por(i.game, nm, '100%', 180) : ''}<h2>${esc(nm)}</h2>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}${i.predicted ? '<div class="small" style="color:var(--warn)">Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.</div>' : ''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.weapon ? `<div>Vũ khí: ${esc(i.weapon)}</div>` : ''}${(i.fourStar || []).length ? `<div>4★: ${esc(i.fourStar.join(', '))}</div>` : ''}${i.summary && i.kind !== 'endgame' ? `<p class="sum">${esc(i.summary)}</p>` : ''}${i.reward ? `<div>Quà: ${esc(i.reward)}</div>` : ''}${i.recur ? `<div class="small">${esc(i.recur)}</div>` : ''}${i.note ? `<div class="small">${esc(i.note)}</div>` : ''}<div class="small">Nguồn: ${esc(SRC[i.src] || i.src || 'chưa rõ')}</div>${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener" style="font-weight:600">${/act\.hoyoverse|webstatic\.hoyoverse/.test(i.url) ? 'Mở trang sự kiện web' : 'Đọc thông báo gốc'}</a>` : ''}${i.notice ? `<details class="notice"><summary>Thông báo gốc trong game</summary><div>${esc(i.notice)}</div></details>` : ''}`);
+  openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.kind === 'banner' ? BT[i.bannerType] || 'Banner' : KIND[i.kind])}</span></div>${safeImg(i.img) && !String(i.imgSrc || '').includes('nocookie') ? `<img class="sart" src="${esc(safeImg(i.img))}" alt="" loading="lazy">` : i.kind === 'banner' && (i.featured || []).length ? por(i.game, nm, '100%', 180) : ''}<h2>${esc(nm)}</h2>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}${i.predicted ? '<div class="small" style="color:var(--warn)">Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.</div>' : ''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.weapon ? `<div>${i.bannerType === 'lightcone' ? 'Nón ánh sáng' : 'Vũ khí'}: ${esc(i.weapon)}</div>` : ''}${(i.fourStar || []).length ? `<div>4★: ${esc(i.fourStar.join(', '))}</div>` : ''}${i.summary && i.kind !== 'endgame' ? `<p class="sum">${esc(i.summary)}</p>` : ''}${i.reward ? `<div>Quà: ${esc(i.reward)}</div>` : ''}${i.recur ? `<div class="small">${esc(i.recur)}</div>` : ''}${i.note ? `<div class="small">${esc(i.note)}</div>` : ''}<div class="small">Nguồn: ${esc(SRC[i.src] || i.src || 'chưa rõ')}</div>${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener" style="font-weight:600">${/act\.hoyoverse|webstatic\.hoyoverse/.test(i.url) ? 'Mở trang sự kiện web' : 'Đọc thông báo gốc'}</a>` : ''}${i.notice ? `<details class="notice"><summary>Thông báo gốc trong game</summary><div>${esc(i.notice)}</div></details>` : ''}`);
 }
 function planBox(u) {
   const r = plan(u), f = v => (Math.round(v * 10) / 10).toLocaleString('vi-VN');
@@ -446,7 +453,7 @@ document.addEventListener('click', e => {
   }
   else if (ds.settings !== undefined) { openSettings(); return; }
   else if (ds.redeemOpen !== undefined) { openRedeemSheet(); return; }
-  else if (ds.redeemRun !== undefined) { dispatchRedeem('pp,gi,zzz', '', true); return; }
+  else if (ds.redeemRun !== undefined) { dispatchRedeem('pp,gi,zzz,hsr', '', true); return; }
   else if (ds.redeemOne !== undefined) { const g = document.getElementById('rdg').value, c = document.getElementById('rdc').value.trim().toUpperCase(); if (!c) { document.getElementById('rdmsg').textContent = 'Nhập mã code trước.'; return; } dispatchRedeem(g, c, false); return; }
   else if (ds.toksave !== undefined) { const t = document.getElementById('tok').value.trim(), m = document.getElementById('tokmsg'); m.textContent = 'Đang kiểm tra…'; checkToken(t).then(() => { try { localStorage.setItem(TK, t); } catch (e) {} m.textContent = 'Token dùng được. Đã lưu trên máy này.'; render(); }).catch(e => { m.textContent = 'Không dùng được: ' + e.message; }); return; }
   else if (ds.tokclear !== undefined) { try { localStorage.removeItem(TK); } catch (e) {} document.getElementById('dlg').close(); }

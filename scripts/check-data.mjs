@@ -2,7 +2,7 @@
 // Usage: node scripts/check-data.mjs
 import { existsSync, readFileSync } from 'node:fs';
 
-const GAMES = ['gi', 'zzz', 'ww', 'idv', 'pp', 'tft'];
+const GAMES = ['gi', 'zzz', 'hsr', 'ww', 'idv', 'pp', 'tft'];
 const KINDS = ['patch', 'banner', 'event', 'endgame', 'livestream'];
 const STATUS = ['official', 'beta', 'leak'];
 const SRC = ['official', 'wiki', 'community', 'rule', 'sample'];
@@ -28,7 +28,7 @@ if (feed) {
     if (!i.title) errors.push(`${w}: thiếu title`);
     const s = date(`${w}.start`, i.start), e = date(`${w}.end`, i.end);
     if (s && e && !(s < e)) errors.push(`${w}: start phải trước end`);
-    if (i.kind === 'banner' && i.bannerType !== 'weapon' && !(i.featured || []).length) warn.push(`${w}: banner chưa có featured`);
+    if (i.kind === 'banner' && i.bannerType !== 'weapon' && i.bannerType !== 'lightcone' && !(i.featured || []).length) warn.push(`${w}: banner chưa có featured`);
     if (i.kind === 'event' && !i.reward) warn.push(`${w}: event chưa có reward`);
     // a recurring endgame mode has a cycle in days; one opened per version (Stygian Onslaught) has none
     if (i.kind === 'endgame' && i.every != null && !(i.every > 0)) errors.push(`${w}: every phải là số ngày dương`);

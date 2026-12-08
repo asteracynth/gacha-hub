@@ -1,16 +1,17 @@
-// In-game announcement API (Genshin, ZZZ). Gives version, banner and event announcements with
+// In-game announcement API (Genshin, ZZZ, Honkai: Star Rail). Gives version, banner and event announcements with
 // banner art. The list's start_time is when the notice appears, not when the event opens, so the
 // real start comes from the "Duration" text in the content. Times are server time (UTC+8).
 import { http, htmlToText, parseServer, findRange, isoVN, uniq, picturesWithText } from '../lib/util.mjs';
 
 const API = {
   gi: { base: 'https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/', q: 'game=hk4e&game_biz=hk4e_global&lang=en&bundle_id=hk4e_global&platform=pc&region=os_asia&level=60&uid=800000000', maint: 5 },
-  zzz: { base: 'https://sg-announcement-static.hoyoverse.com/common/nap_global/announcement/api/', q: 'game=nap&game_biz=nap_global&lang=en&bundle_id=nap_global&platform=pc&region=prod_gf_sg&level=60&uid=1300000000', maint: 5 }
+  zzz: { base: 'https://sg-announcement-static.hoyoverse.com/common/nap_global/announcement/api/', q: 'game=nap&game_biz=nap_global&lang=en&bundle_id=nap_global&platform=pc&region=prod_gf_sg&level=60&uid=1300000000', maint: 5 },
+  hsr: { base: 'https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/', q: 'game=hkrpg&game_biz=hkrpg_global&lang=en&bundle_id=hkrpg_global&platform=pc&region=prod_official_asia&level=70&uid=800000000', maint: 5 }
 };
 const PATCH_DAYS = 42;
-const SKIP = /survey|phishing|fair use|community|top-up center|known issues|compensation|gameplay rules|what's new|new content overview|social media|faq|renaming|notice|daily check-in|new stock|store|city fund|recommended devices|resolution regarding/i;
+const SKIP = /new stages?\b|mission description|collaboration warp details|project astro-warp|survey|phishing|fair use|community|top-up center|known issues|compensation|gameplay rules|what's new|new content overview|social media|faq|renaming|notice|daily check-in|new stock|store|city fund|recommended devices|resolution regarding/i;
 const ELEM = 'Pyro|Hydro|Anemo|Electro|Dendro|Cryo|Geo';
-const CUR = /(Primogems?|Polychromes?|Intertwined Fates?|Encrypted Master Tapes?|Master Tapes?)\s*[×x]\s*([\d,]+)/gi;
+const CUR = /(Primogems?|Polychromes?|Intertwined Fates?|Encrypted Master Tapes?|Master Tapes?|Stellar Jades?|Star Rail (?:Special )?Passes?|Oneiric Shards?)\s*[×x]\s*([\d,]+)/gi;
 
 function rewardOf(text) {
   const hits = [...text.matchAll(CUR)].map(m => `${m[1].replace(/s$/, '').replace(/Fate$/, 'Fate').trim()} ×${m[2].replace(/,/g, '')}`);
@@ -86,7 +87,7 @@ export async function crawlAnn(game) {
     const v = title.match(/"([^"]+)" Version (\d+\.\d+) Update Details/i) || title.match(/Version (\d+\.\d+)(?: "([^"]+)")? Update (?:Details|Announcement)/i);
     if (!v) continue;
     const ver = /^\d/.test(v[1]) ? v[1] : v[2], name = /^\d/.test(v[1]) ? v[2] : v[1];
-    const startTxt = text.match(/Update Start Time\]?\s*\n?\s*(\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/), endTxt = text.match(/ending on (\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/);
+    const startTxt = text.match(/(?:Update Start Time\]?|Begins at)\s*\n?\s*(\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/), endTxt = text.match(/(?:ending on|will run from[^\n]*? until) (\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/);
     let end = endTxt ? parseServer(endTxt[1]) : listTime(a.end_time);
     const start = startTxt ? parseServer(startTxt[1]) : new Date(+end - PATCH_DAYS * 864e5);
     if (startTxt && !endTxt) end = new Date(+start + PATCH_DAYS * 864e5);
@@ -136,6 +137,10 @@ export async function crawlAnn(game) {
     let approx = false;
     if (!start) { start = /throughout the entirety|after the version/i.test(text) ? afterUpdate() : listTime(a.start_time); approx = true; }
     if (!start || !(start < end)) continue;
+    if (game === 'hsr' && /Event Warp|Collaboration Warp/i.test(title)) {
+      items.push(...warpsHSR(text, VI[a.ann_id]?.text || '', { id: `${game}-ann-${a.ann_id}`, afterUpdate, art: art(a), ver: (title.match(/Version (\d+\.\d+)/) || [])[1], phase: (title.match(/Phase (I{1,2})\b/) || [])[1] }));
+      continue;
+    }
     const isWish = game === 'gi' ? /^Event Wish/i.test(title) : /Signal Search|Exclusive Channel|W-Engine Channel|Bangboo Channel|An Outstanding Partner|Channels?\b/i.test(title);
     const base = { id: `${game}-ann-${a.ann_id}`, game, start: isoVN(start), end: isoVN(end), src: 'official', img: art(a) };
     const web = webLink(VI[a.ann_id]?.html || html) || webLink(html);
@@ -179,5 +184,30 @@ export function laterChannels(patch, items) {
     seen.add(ch);
     out.push({ id: `zzz-ann-v${patch.ver}-later-${ch.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '-')}`, game: 'zzz', kind: 'banner', bannerType: agent ? 'character' : 'weapon', title: ch, featured: agent ? [name] : [], weapon: agent ? undefined : name, start: isoVN(start), end, src: 'official', predicted: true, approxStart: true, note: `Có trong thông báo cập nhật ${patch.ver}; ngày mở là dự kiến (nửa sau phiên bản), chờ thông báo kênh chính thức` });
   }
+  return out;
+}
+
+// Star Rail: one notice lists several Warps. Each paragraph names a banner, its 5-star (character or Light
+// Cone), its 4-stars and its own "Event Period" (a start date or "After the Version X update", then the end).
+const slugOf = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+export function warpsHSR(text, viText, { id, afterUpdate, art, ver, phase }) {
+  const out = [];
+  const heads = [...String(text).matchAll(/During the [“"]([^”"]+)[”"] (Character|Light Cone) (?:Collaboration |Event )*Warp/g)];
+  // Vietnamese names of the banners, in the same order (only used when the count matches)
+  const viNames = String(viText).split(/Trong thời gian Bước Nhảy [^\n"“]{0,40}?(?:Nhân Vật|Nón Ánh Sáng) /).slice(1).map(x => (x.match(/^["“]([^"”]+)["”]/) || [])[1]).filter(Boolean);
+  const useVi = viNames.length === heads.length;
+  heads.forEach((h, k) => {
+    const para = String(text).slice(h.index, k + 1 < heads.length ? heads[k + 1].index : undefined);
+    const isChar = h[2] === 'Character';
+    const five = isChar ? (para.match(/limited 5-star (?:collaboration )?character ([^()\n]+?) \(/) || [])[1] : (para.match(/limited 5-star (?:collaboration )?Light Cone [“"](.+?) \([^)]*\)[,”"]/) || [])[1];
+    const fourRaw = (para.match(/4-star (?:characters?|Light Cones?) (.+?) (?:will|would) be boosted/) || [])[1] || '';
+    const four = isChar ? fourRaw.replace(/\s*\([^)]*\)/g, '').split(/,\s*(?:and\s+)?|\s+and\s+/).map(x => x.trim()).filter(Boolean) : [...fourRaw.matchAll(/[“"]([^”"(]+?)\s*\(/g)].map(m => m[1].trim());
+    const r = findRange(para);
+    if (!five || !r || !r.end) { console.log(`[hsr warp] bỏ qua "${h[1]}": ${five ? 'không đọc được thời gian' : 'không đọc được 5 sao'}`); return; }
+    const start = r.start || (afterUpdate && (!r.afterVersion || r.afterVersion === ver) ? afterUpdate(r.afterVersion) : null);
+    if (!start || !(start < r.end)) return;
+    const name = (useVi ? viNames[k] : h[1]).trim();
+    out.push({ id: `${id}-${slugOf(five)}`, game: 'hsr', kind: 'banner', bannerType: isChar ? 'character' : 'lightcone', title: name, titleEn: h[1], featured: isChar ? [five.trim()] : [], ...(isChar ? {} : { weapon: five.trim() }), fourStar: four, start: isoVN(start), end: isoVN(r.end), src: 'official', img: art || '', warpVer: ver, warpPhase: phase });
+  });
   return out;
 }

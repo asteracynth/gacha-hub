@@ -4,13 +4,15 @@ import { http } from '../lib/util.mjs';
 const GAME_PARAM = {
   pp: 'hyg',
   gi: 'genshin',
-  zzz: 'nap'
+  zzz: 'nap',
+  hsr: 'hkrpg'
 };
 
 const REDEEM_URL = {
   pp: 'https://planet.hoyoverse.com/en-us/redeem',
   gi: 'https://genshin.hoyoverse.com/en/gift',
-  zzz: 'https://zenless.hoyoverse.com/redemption'
+  zzz: 'https://zenless.hoyoverse.com/redemption',
+  hsr: 'https://hsr.hoyoverse.com/gift'
 };
 
 function cleanReward(raw) {
