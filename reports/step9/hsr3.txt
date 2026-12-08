@@ -1,0 +1,144 @@
+
+### VI 1406 Bước Nhảy Sự Kiện Phiên Bản 4.7 (Kỳ 2)
+Nhà Khai Phá thân mến:
+Tăng hạn giờ tỷ lệ thành công Bước Nhảy Nhân Vật 5 Sao giới hạn "Aeon ★ Aha (Vui Vẻ - Lượng Tử)" và Nón Ánh Sáng 5 Sao giới hạn "Khi Tiếng 'Aha' Đầu Tiên Vang Lên (Vui Vẻ)". Tăng hạn giờ tỷ lệ thành công Bước Nhảy nhân vật 4 sao "Asta (Hòa Hợp - Hỏa)", "Lynx (Trù Phú - Lượng Tử)", "Yukong (Hòa Hợp - Số Ảo)" và Nón Ánh Sáng 4 sao "Xu Hướng Thị Trường Vũ Trụ (Bảo Hộ)", "Sự Nghỉ Ngơi Của Thiên Tài (Tri Thức)", "Bóng Tối Đồng Hành (Săn Bắn)". Thời gian Bước Nhảy là sau khi cập nhật phiên bản 4.7 - 2026/12/22 15:00:00.
+Nhân Vật 5 Sao giới hạn "Acheron (Hư Vô - Lôi)", "Dan Heng - Ẩm Nguyệt (Hủy Diệt - Số Ảo)", "Jing Yuan (Tri Thức - Lôi)" và Nón Ánh Sáng 5 Sao giới hạn "Bước Theo Bến Bờ Thời Gian (Hư Vô)", "Rực Rỡ Hơn Mặt Trời (Hủy Diệt)", "Trước Buổi Bình Minh (Tri Thức)" sẽ trở lại, thời gian Bước Nhảy là 2026/12/02 12:00:00 - 2026/12/22 15:00:00.
+
+Bước Nhảy Sự Kiện "Đùa Bỡn Những Vì Sao", "Định Hình Năm Tháng - Khi Tiếng 'Aha' Đầu Tiên Vang Lên"
+
+Trong thời gian Bước Nhảy Sự Kiện Nhân Vật "Đùa Bỡn Những Vì Sao", tăng hạn giờ tỷ lệ thành công Bước Nhảy nhân vật 5 sao giới hạn "Aeon ★ Aha (Vui Vẻ - Lượng Tử)", nhân vật 4 sao "Asta (Hòa Hợp - Hỏa)", "Lynx (Trù Phú - Lượng Tử)", "Yukong (Hòa Hợp - Số Ảo)".
+
+Thời Gian Sự Kiện
+| Tăng Tỷ Lệ - Nhân Vật 5 Sao
+| Tăng Tỷ Lệ - Nhân Vật 4 Sao
+|
+Sau khi cập nhật phiên bản 4.7 - 2026/12/22 15:00:00
+| Aeon ★ Aha (Vui Vẻ - Lượng Tử)
+| Asta (Hòa Hợp - Hỏa)
+|
+Lynx (Trù Phú - Lượng Tử)
+|
+Yukong (Hòa Hợp - Số Ảo)
+|
+
+Trong thời gian Bước Nhảy Sự Kiện Nón Ánh Sáng "Định Hình Năm Tháng - Khi Tiếng 'Aha' Đầu Tiên Vang Lên", tăng hạn giờ tỷ lệ thành công Bước Nhảy Nón Ánh Sáng 5 Sao giới hạn "Khi Tiếng 'Aha' Đầu Tiên Vang Lên (Vui Vẻ)", Nón Ánh Sáng 4 sao "Xu Hướng Thị Trường Vũ Trụ (Bảo Hộ)", "Sự Nghỉ Ngơi Của Thiên Tài (Tri Thức)", "Bóng Tối Đồng Hành (Săn Bắn)".
+
+Thời Gian Sự Kiện
+| Tăng Tỷ Lệ - Nón Ánh Sáng 5 Sao
+| Tăng Tỷ Lệ - Nón Ánh Sáng 4 Sao
+|
+Sau khi cập nhật phiên bản 4.7 - 2026/12/22 15:00:00
+| Khi Tiếng "Aha" Đầu Tiên Vang Lên (Vui Vẻ)
+| Xu Hướng Thị Trường Vũ Trụ (Bảo Hộ)
+|
+Sự Nghỉ Ngơi Của Thiên Tài (Tri Thức)
+|
+Bóng Tối Đồng Hành (Săn Bắn)
+|
+
+Bước Nhảy Sự Kiện "Gặp Gỡ Khó Phai - Acheron", "Chân Ý Hội Tụ - Bước Theo Bến Bờ Thời Gian"
+
+Trong thời gian Bước Nhảy Sự Kiện Nhân Vật "Gặp Gỡ Khó Phai - Acheron", tăng hạn giờ tỷ lệ thành công Bước Nhảy nhân vật 5 sao giới hạn "Acheron (Hư Vô - Lôi)", nhân vật 4 sao "Asta (Hòa Hợp - Hỏa)", "Lynx (Trù Phú - Lượng Tử)", "Yukong (Hòa Hợp - Số Ảo)".
+
+Thời Gian Sự Kiện
+| Tăng Tỷ Lệ - Nhân Vật 5 Sao
+| Tăng Tỷ Lệ - Nhân Vật 4 Sao
+|
+2026/12/02 12:00:00 - 2026/12
+
+### VI 1457 Hướng Dẫn Cập Nhật Phiên Bản 4.7 "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười"
+Trong sự tĩnh lặng điên cuồng, có tiếng nói cất lên: "Cười đi, để Ngài nghe thấy sự tồn tại của ngươi." Thế là, các vì sao không còn im lặng nữa, chúng đem tất cả ánh sáng gửi vào một tiếng cười vui.
+
+Nhà Khai Phá thân mến:
+Chào mừng đến với phiên bản 4.7 "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười"!
+
+Chi Tiết Cập Nhật Và Đền Bù
+Phiên bản 4.7 sẽ kéo dài từ sau khi cập nhật phiên bản 4.7 - 2026/12/23 06:00:00.
+
+■Thời Gian Cập Nhật
+2026/11/11 06:00:00 sẽ bắt đầu, dự kiến hoàn tất trong 5 giờ đồng hồ.
+
+■Chi Tiết Đền Bù
+Đền bù tạm ngừng server cập nhật
+
+Nội Dung Đền Bù: Ngọc Ánh Sao*300
+Đối Tượng Đền Bù: Trước 2026/11/11 06:00:00, Nhà Khai Phá có Cấp Khai Phá ≥4
+※ Thời gian nhận đến trước khi kết thúc Phiên Bản 4.7.
+
+Đền bù sửa lỗi
+
+Nội Dung Đền Bù: Ngọc Ánh Sao*300
+Đối Tượng Đền Bù: Trước 2026/11/11 06:00:00, Nhà Khai Phá có Cấp Khai Phá ≥4
+※ Nhà Khai Phá nhớ online nhận thư trước 2026/12/11 23:59:00 nhé!
+
+Đội Tàu Astral sẽ gửi quà đền bù đến Nhà Khai Phá qua thư trong game trong vòng 5 giờ sau khi hoàn tất cập nhật, Nhà Khai Phá hãy chú ý nhận nhé!
+
+■Phương Thức Cập Nhật
+PC: Tắt game, khởi động lại trình khởi chạy và chọn cập nhật
+
+Android: Sau khi vào game, hoàn thành cập nhật theo nhắc nhở hiện ra trong game
+
+iOS: Vào App Store, chọn cập nhật
+
+PS5®: Sau khi vào game, game sẽ tự động tải và cài đặt cập nhật
+
+Nội Dung Phiên Bản Mới
+1. Cốt truyện mới
+■Nhiệm Vụ Khai Phá "Planarcadia" - "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười"
+Trong sự tĩnh lặng điên cuồng, có tiếng nói cất lên: "Cười đi, để Ngài nghe thấy sự tồn tại của ngươi." Thế là, các vì sao không còn im lặng nữa, chúng đem tất cả ánh sáng gửi vào một tiếng cười vui.
+
+Thời gian mở: Mở vĩnh viễn sau khi cập nhật phiên bản 4.7
+
+Điều kiện tham gia: Cấp Khai Phá ≥21
+
+※ Trong thời gian phiên bản 4.7, nội dung này có thể trải nghiệm trước thông qua tính năng "Tầm Nhìn Tuyệt Diệt".
+※ Đề xuất Nhà Khai Phá hoàn thành Nhiệm Vụ Khai Phá "Astropolis" - "Trước Khi Trăng Lên, Khiêu Vũ Cùng Ác Thú" trước rồi mới trải nghiệm nội dung này.
+
+2. Nhân vật mới
+■ 5 Sao "Aeon ★ Aha (Vui Vẻ - Lượng Tử)"
+Aeon ★ Aha giáng lâm! Ngài nâng cấp Vận Mệnh "Vui Vẻ", giúp nhân vật Vận Mệnh "Vui Vẻ" nhận được Vết Tích Cố Định, mở khóa năng lực hoàn toàn mới; Ngài đóng vai chính trong "Thời Khắc Aha" hoàn toàn mới, tăng tốc độ cơ bản và tốc độ biểu diễn của nó; Ngài còn sở hữu quyền năng Aeon, khiến sát thương của phe ta áp chế Giới Hạn HP của phe địch.
+
+3. Nón Ánh Sáng mới
+■ 5 Sao "Khi Tiếng 'Aha' Đầu Tiên Vang Lên (Vui Vẻ)"
+Có thể nhận từ Bước Nhảy Sự Kiện Nón Ánh Sáng "Định Hình Năm Tháng - Khi Tiếng 'Aha' Đầu Tiên Va
+
+## từ khóa trong thông báo vi
+1457: Ánh Sáng Kho Báu: Cách Chơi Vĩnh Viễn "Ảo Ảnh Tận Thế", "Kể Chuyện Hư Cấu" và Sảnh Đường Lãng Quên - Hồi Ức Hỗn Độn sẽ cập nhật luân phiên, chi tiết vui lòng tham 
+1457: Kể Chuyện Hư Cấu - Chuyện Ảo Thành Thật
+1457: Hồi Ức Hỗn Độn - Dư Âm Đen Tối
+1457: Sửa lỗi trong "Ảo Ảnh Tận Thế", khi chiến đấu với kẻ địch "Kẻ Phán Quyết Vực Thẳm Mê Muội", trong trường hợp nhất định có xác suất gặp tình trạng tiến trình game 
+1488: Đã sửa lỗi trong cách chơi "Kể Chuyện Hư Cấu", cấp sao đã nhận trong một số ải hiển thị bất thường, vấn đề này không ảnh hưởng đến cấp
+
+## từ khóa trong bài HoYoLAB vi
+TIÊU ĐỀ 47618004: Bước Nhảy Sự Kiện Phiên Bản 4.7 (Kỳ 2)
+TIÊU ĐỀ 47385253: Bước Nhảy Sự Kiện Phiên Bản 4.7 (Kỳ 1)
+TIÊU ĐỀ 47142215: Bước Nhảy Sự Kiện Phiên Bản 4.6 (Kỳ 2)
+TIÊU ĐỀ 46851682: Bước Nhảy Sự Kiện Phiên Bản 4.6 (Kỳ 1)
+47394097:  Ảnh Tận Thế", "Kể Chuyện Hư Cấu" và Sảnh Đường Lãng Quên - Hồi Ức Hỗn Độn sẽ cập nhật luân phiên, chi tiết vui lòng tham khảo bên dưới.
+47394097: Hồi Ức Hỗn Độn - Dư Âm Đen Tối
+46861607:  Sáng Kho Báu": Cách Chơi Vĩnh Viễn "Sảnh Đường Lãng Quên - Hồi Ức Hỗn Độn", "Ảo Ảnh Tận Thế" và "Kể Chuyện Hư Cấu" sẽ luân phiên cập nhật, phiên bản 4.6 
+46861607: sẽ lần lượt cập nhật hai kỳ "Sảnh Đường Lãng Quên - Hồi Ức Hỗn Độn", trong đó "Hồi Ức Hỗn Độn - Vượt Sang Kiếp Sau" sẽ mở sau khi cập nhật phiên b
+46861607: Hồi Ức Hỗn Độn - Vượt Sang Kiếp Sau
+46861607: Hồi Ức Hỗn Độn - Chọn Lọc Tự Nhiên
+46861607: Sửa lỗi trong "Sảnh Đường Lãng Quên - Hồi Ức Hỗn Độn", khi lưu kỷ lục khiêu chiến mới, ở một số trường hợp nhất định, số vòng tiêu h
+TIÊU ĐỀ 47396370: Nhắc Nhở Chiêu Mộ Test "Kế Hoạch Bước Nhảy Ngân Hà"
+
+## MoC versions: 1.0 1.1 1.2 1.3 1.4 1.5 1.6 2.0 2.1 2.2 2.3 2.4 2.5 2.6 2.7 3.0 3.1 3.2 3.3 3.4 3.5 3.6 3.7 3.8 4.0 4.1 4.2 4.3 4.4 4.6
+Forgotten Hall/Stages/4.3: 2 mốc: start=2026/07/06 04:00:00 ; end=2026/08/17 04:00:00
+Forgotten Hall/Stages/4.4: 2 mốc: start=2026/08/17 04:00:00 ; end=2026/09/28 06:00:00
+Forgotten Hall/Stages/4.6: 2 mốc: start=2026/09/28 06:00:00 ; end=2026/12/14 03:59:59
+
+## PF versions: 1.6 2.0 2.1 2.2 2.3 2.4 2.5 2.6 2.7 3.0 3.1 3.2 3.3 3.4 3.5 3.6 3.7 3.8 4.0 4.1 4.2 4.3 4.4 4.5 4.6 4.7
+Pure Fiction/Stages/4.5: 4 mốc: start=2026/09/14 04:00:00 ; end=2026/10/19 04:00:00 ; start=2026/09/14 04:00:00 ; end=2026/10/19 04:00:00
+Pure Fiction/Stages/4.6: 4 mốc: start=2026/10/19 04:00:00 ; end=2026/11/30 04:00:00 ; start=2026/10/19 04:00:00 ; end=2026/11/30 04:00:00
+Pure Fiction/Stages/4.7: 4 mốc: start=2026/11/30 04:00:00 ; end=2027/01/11 04:00:00 ; start=2026/11/30 04:00:00 ; end=2027/01/11 04:00:00
+
+## AS versions: 2.3 2.4 2.5 2.6 2.7 3.0 3.1 3.2 3.3 3.4 3.5 3.6 3.7 3.8 4.0 4.2 4.3 4.4 4.5 4.6 4.7
+Apocalyptic Shadow/Stages/4.5: 6 mốc: start=2026/08/31 04:00:00 ; end=2026/10/05 04:00:00 ; start=2026/08/31 04:00:00 ; end=2026/10/05 03:59:59 ; start=2026/08/31 04:00:00 ; end=2026/10/05 03:59:59
+Apocalyptic Shadow/Stages/4.6: 6 mốc: start=2026/10/05 04:00:00 ; end=2026/11/16 04:00:00 ; start=2026/10/05 04:00:00 ; end=2026/11/16 03:59:59 ; start=2026/10/05 04:00:00 ; end=2026/11/16 03:59:59
+Apocalyptic Shadow/Stages/4.7: 6 mốc: start=2026/11/16 04:00:00 ; end=2026/12/28 04:00:00 ; start=2026/11/16 04:00:00 ; end=2026/12/28 03:59:59 ; start=2026/11/16 04:00:00 ; end=2026/12/28 03:59:59
+
+## AA versions: 3.6 3.7 3.8 4.0 4.1 4.2 4.3 4.4 4.5 4.6 4.7
+Anomaly Arbitration/Stages/4.5: 2 mốc: start=2026/08/26 06:00:00 ; end=2026/09/28 06:00:00
+Anomaly Arbitration/Stages/4.6: 2 mốc: start=2026/09/28 06:00:00 ; end=2026/11/11 06:00:00
+Anomaly Arbitration/Stages/4.7: 2 mốc: start=2026/11/11 06:00:00 ; end=2026/12/23 06:00:00
