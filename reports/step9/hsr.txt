@@ -1,0 +1,524 @@
+API https://hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/ lỗi fetch failed
+API ok: https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/ tz 8
+
+## ann en: 19 thông báo
+1457 [Notices] 2026-11-11 07:00:00 → 2026-12-23 07:00:00 | Version 4.7 "Now, Lay Laughter to All Stars" Update Details | banner có
+1488 [Notices] 2026-11-11 07:00:00 → 2026-12-23 07:00:00 | Game Version 4.7 Optimization and Known Issues | banner không
+1451 [Notices] 2026-11-09 13:30:00 → 2026-12-23 03:59:00 | Relic Recon: Participate to get 5-star +15 Relics! | banner có
+1450 [Notices] 2026-11-09 13:15:00 → 2026-12-23 06:00:00 | Version 4.7 New Stages | banner có
+1449 [Notices] 2026-11-09 13:00:00 → 2026-12-23 06:00:00 | "Now, Lay Laughter to All Stars" Mission Description | banner có
+1452 [Notices] 2026-11-07 12:00:00 → 2026-12-21 03:59:00 | Version 4.7 "Nameless Honor" Update | banner có
+1456 [Notices] 2026-10-30 20:55:00 → 2026-12-23 06:00:00 | Version 4.7 Store Update | banner có
+1480 [Notices] 2026-11-11 07:00:00 → 2036-11-11 07:00:00 | Fate[UBW] Collaboration Warp Details | banner không
+1196 [Notices] 2026-02-14 15:00:00 → 2038-01-01 07:00:00 | Survey with Rewards — Complete this survey to receive Stellar Jade ×50~ | banner có
+211 [Notices] 2023-06-06 00:00:00 → 2028-07-28 00:00:00 | Invitation to join Project Astro-Warp | banner có
+186 [Notices] 2023-04-04 00:00:00 → 2035-06-07 06:00:00 | Honkai: Star Rail Fair Gaming Declaration | banner có
+1406 [pic] 2026-12-01 12:00:00 → 2026-12-22 15:00:00 | Version 4.7 Event Warp: Phase II | banner không
+1405 [pic] 2026-11-01 12:00:00 → 2036-12-23 03:59:00 | A brand-new season of "Currency Wars: Voyage Into the Canvas" is here! | banner có
+1402 [pic] 2026-11-10 14:00:00 → 2026-12-23 03:59:00 | "The Fluffy Movie: Overheated": Manage a dessert shop, complete comic drafts, and obtain Self-Modeling Resin and other rewards! | banner có
+1414 [pic] 2026-11-10 15:00:00 → 2026-12-23 03:59:00 | "Interastral Peace Gala: Road to Fame": Defeat formidable foes to obtain Tracks of Destiny and other rewards! | banner có
+1411 [pic] 2026-10-30 20:20:00 → 2026-12-23 05:59:00 | "Grab Your Opening Gifts" Event Details | banner có
+1404 [pic] 2026-10-30 20:45:00 → 2026-12-23 03:59:00 | "Cosmic Aesthetics: Phantasia Showstage" Outfit Draw Event Details | banner có
+1337 [pic] 2026-08-20 12:00:00 → 2026-12-23 06:00:00 | "Divergent Universe: Arcadian Chronicles" Update Details V4.5 | banner có
+1428 [pic] 2026-11-11 07:00:00 → 2026-12-23 07:00:00 |  | banner không
+
+### TEXT 1457 Version 4.7 "Now, Lay Laughter to All Stars" Update Details
+In the maddening silence, a voice said: "Laugh, and let THEM hear your existence." And thus, the stars were silent no more, pouring all their radiance into a single burst of laughter.
+
+Dear Trailblazers,
+Welcome to Version 4.7 "Now, Lay Laughter to All Stars"!
+
+Update and Compensation Details
+Version 4.7 will run from after the Version 4.7 update until 2026/12/23 06:00:00.
+
+■ Update Time
+Begins at 2026/11/11 06:00:00. The update will take approximately 5 hours.
+
+■ Compensation Details
+Server Maintenance Compensation
+
+Compensation: Stellar Jade ×300
+Eligible Recipients: Trailblazers with Trailblaze Level ≥ 4 before 2026/11/11 06:00:00
+※ Please claim before the end of Version 4.7.
+
+Bug Compensation
+
+Compensation: Stellar Jade ×300
+Eligible Recipients: Trailblazers with Trailblaze Level ≥ 4 before 2026/11/11 06:00:00
+※ Please log in to claim the mail before 2026/12/11 23:59:00.
+
+The Crew will issue the compensation via in-game mail to Trailblazers within 5 hours after the update is complete. Be sure to claim it in time.
+
+■ How to Update
+PC: Exit the game, restart the launcher, then click "Update"
+
+Android: Enter the game and follow the instructions in the in-game pop-up window to complete the update
+
+iOS: Enter the App Store and tap "Update"
+
+PS5®: After entering the game, the game will automatically download and install the update
+
+Version Update Details
+1. New Story
+■ Trailblaze
+
+### TEXT 1452 Version 4.7 "Nameless Honor" Update
+Dear Trailblazers,
+During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny.
+After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680. In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams, and more!
+If the Trailblazer unlocks the Nameless Medal, in addition to the previous rewards, they will immediately increase their Honor level by 10, and obtain the avatar "Nihilux: Parade," the avatar "Aeon ★ Aha: Parade," Light Cone Memory Shard ×1, Stellar Jade ×200, and Fuel rewards!
+
+Start Date
+After the Version 4.7 update — 2026/12/21 03:59:00
+
+Participation Requirements
+Trailblaze Level ≥ 12 and have completed the Trailblaze Mission "Jarilo-VI — Long Wait for the Blade's Edge"
+
+About Nameless Honor
+After Nameless Honor is unlocked, the Nameless Gift will automatically be unlocked. Trailblazers can obtain EXP and increase their Nameless Honor level via This Week's Missions and This Period's Missions. The maximum Nameless Honor level is capped at Level 70. Attaining specific levels will allow the Trailblazer to obtain Star Rail Passes, Self-Modeling Re
+
+### TEXT 1456 Version 4.7 Store Update
+Dear Trailblazers,
+After the Version 4.7 update, value packs will be available for a limited time! Consume Star Rail Special Passes or consume Stellar Jades in "Phantasia Showstage" to participate in the outfit draw event to obtain Resonance for claiming Affinitive Eidolons. In addition, Trailblaze Fashion and more will be added to the "Gift of Stardust" Exchange Shop!
+
+Limited-Time Pack "Special Ticket"Purchase this pack to get Star Rail Special Pass ×1, Star Rail Pass ×1, and credit ×30,000!
+
+■ Release Time
+After the Version 4.7 update – 2026/12/23 03:59:00
+
+■ Package Details
+Purchase to get Star Rail Special Pass ×1, Star Rail Pass ×1, and credit ×30,000!
+
+During the sale period, this pack can only be purchased once. In case of accidental duplicate purchases, Oneiric Shard ×60 will be directly refunded.
+
+Trailblazers who purchase the pack through external channels (such as the web top-up center) should log in to the game promptly after purchase to claim their rewards. If you log in after the pack is no longer available, you will receive Oneiric Shard ×60 directly instead.
+
+Limited-Time Pack "Trailblaze Assistance"Log in daily to gain rewards! Log in for 5 days to receive a total of Oneiric Shard ×320, Star Rail Special Pass ×4, and Fuel ×10!
+
+■ Release Time
+After the Version 4.7 update – 2026/12/23 03:59:00
+
+■ Package Details
+Purchase to immediately gain the first-day reward
+
+### TEXT 1480 Fate[UBW] Collaboration Warp Details
+Dear Trailblazers,
+The Fate[UBW] Collaboration Warp includes the following:
+
+"The Gem Coursing in Red" Character Collaboration Warp
+During the "The Gem Coursing in Red" Character Collaboration Warp period, the drop rate of the limited 5-star collaboration character Rin Tohsaka (Erudition: Quantum) will be boosted.
+
+"Kaleidic Coruscation" Light Cone Collaboration Warp
+During the "Kaleidic Coruscation" Collaboration Light Cone Warp period, the drop rate of the limited 5-star collaboration Light Cone Flickering Stars (Erudition) will be boosted.
+
+"Of the Beginning, Enuma Elish" Character Collaboration Warp
+During the "Of the Beginning, Enuma Elish" Character Collaboration Warp period, the drop rate of the limited 5-star collaboration character Gilgamesh (Destruction: Lightning) will be boosted.
+
+"Age of Gods Golden Gate" Light Cone Collaboration Warp
+During the "Age of Gods Golden Gate" Light Cone Collaboration Warp period, the drop rate of the limited 5-star collaboration Light Cone I Am As You Behold (Destruction) will be boosted.
+
+"Excalibur Excelsior" Character Collaboration Warp
+During the "Excalibur Excelsior" Character Collaboration Warp period, the drop rate of the limited 5-star collaboration character Saber (Destruction: Wind) will be boosted.
+
+"Birth of a King" Light Cone Collaboration Warp
+During the "Birth of a King" Light Cone Collaboration Warp period, the drop rate
+
+### TEXT 211 Invitation to join Project Astro-Warp
+Hello, Trailblazers,
+With the departure of the Astral Express, the Express Crew has officially launched Project Astro-Warp, a long-term player-recruitment program. The goal is to provide better galactic adventure experiences to Trailblazers by listening to their voices and continuously refining and tuning them.
+According to the test objectives of different versions, we will select from Trailblazers who have signed up for Project Astro-Warp in batches to participate in subsequent versions of small-scale confidential beta tests.
+Come join us! Click on the survey below to sign up! By signing up, you could get a chance to participate in future small-scale confidential beta tests.
+Click here to sign up
+
+Sign-Up Time
+Sign-up is open from now with no end date scheduled. New announcements will be made should there be an end date in the future.
+For more information regarding Project Astro-Warp, please head to HoYoLAB to view details about the Recruitment Plan.
+Click Access
+
+Thank you Trailblazers for your continuous support! We look forward to your acceptance of this invitation to help us make this galactic adventure an even better experience.
+
+### TEXT 1406 Version 4.7 Event Warp: Phase II
+Dear Trailblazers,
+The drop rates of the limited 5-star character Aeon ★ Aha (Elation: Quantum) and the limited 5-star Light Cone "Upon the First Echo of 'Aha' (Elation)" will be boosted for a limited time. The drop rates of the 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary), as well as the 4-star Light Cones "Trend of the Universal Market (Preservation)," "Geniuses' Repose (Erudition)," and "Shadowed by Night (The Hunt)" will be boosted for a limited time. The Warp period is from after the Version 4.7 update – 2026/12/22 15:00:00.
+The limited 5-star characters Acheron (Nihility: Lightning), Dan Heng • Imbibitor Lunae (Destruction: Imaginary), and Jing Yuan (Erudition: Lightning), and the limited 5-star Light Cones "Along the Passing Shore (Nihility)," "Brighter Than the Sun (Destruction)," and "Before Dawn (Erudition)" will return. The Warp period is from 2026/12/02 12:00:00 – 2026/12/22 15:00:00.
+
+"A Comedy of Stars" and "Brilliant Fixation: Upon the First Echo of 'Aha'" Event Warps
+
+During the "A Comedy of Stars" Character Event Warp, the drop rates of the limited 5-star character Aeon ★ Aha (Elation: Quantum) and 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary) will be boosted for a limited-time.
+
+Event Period
+| Drop Rate Boost: 5-Star Character
+| Drop Rate Boost: 4-Star Ch
+
+### TEXT 1411 "Grab Your Opening Gifts" Event Details
+Let the show begin! Aha brought a ton of great gifts! THEY sure have clout!
+
+Collection Time
+After the Version 4.7 update – 2026/12/23 05:59:00
+
+Requirement
+Trailblaze Level ≥ 4
+
+Affinitive Starveil
+During Version 4.7, Trailblazers can choose to obtain one Affinitive Eidolon from the following three characters: Acheron (Nihility: Lightning), Dan Heng • Imbibitor Lunae (Destruction: Imaginary), or Jing Yuan (Erudition: Lightning)!
+
+■ Event Rewards
+Choose to directly obtain an Affinitive Eidolon for one character from Acheron, Dan Heng • Imbibitor Lunae, or Jing Yuan.
+
+Magic Invitation
+During Version 4.7, Trailblazers can choose one of the following three characters to obtain: Acheron (Nihility: Lightning), Dan Heng • Imbibitor Lunae (Destruction: Imaginary), or Jing Yuan (Erudition: Lightning)! You can also obtain upgrade materials to instantly level the corresponding character up to Lv. 60!
+
+■ Event Rewards
+Choose to directly obtain one character from Acheron, Dan Heng • Imbibitor Lunae, or Jing Yuan.
+
+Stellar Companions
+During Version 4.7, claim Golden Companion Spirit ×1! Additionally, the character Jiaoqiu (Nihility: Fire) and the Light Cone "Those Many Springs (Nihility)" will also be added to the Stellar Convergence Store!
+
+■ Event Rewards
+Golden Companion Spirit ×1
+
+Aha Reckons You Need This
+Aha reckons you need this, so THEY upgraded "Gift of Odyssey" to "Aha Reckons You
+
+## ann vi: 19 thông báo
+1457 [Thông Báo] 2026-11-11 07:00:00 → 2026-12-23 07:00:00 | Hướng Dẫn Cập Nhật Phiên Bản 4.7 "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười" | banner có
+1488 [Thông Báo] 2026-11-11 07:00:00 → 2026-12-23 07:00:00 | Chi tiết lỗi đã biết và ưu hóa game phiên bản 4.7 | banner không
+1451 [Thông Báo] 2026-11-09 13:30:00 → 2026-12-23 03:59:00 | "Truy Tìm Di Sản": Tham gia sự kiện để nhận Di Vật 5 Sao +15! | banner có
+1450 [Thông Báo] 2026-11-09 13:15:00 → 2026-12-23 06:00:00 | Ải Thêm Mới Phiên Bản 4.7 | banner có
+1449 [Thông Báo] 2026-11-09 13:00:00 → 2026-12-23 06:00:00 | Hướng Dẫn Nhiệm Vụ "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười" | banner có
+1452 [Thông Báo] 2026-11-07 12:00:00 → 2026-12-21 03:59:00 | Cập Nhật "Vinh Dự Vô Danh" Phiên Bản 4.7 | banner có
+1456 [Thông Báo] 2026-10-30 20:55:00 → 2026-12-23 06:00:00 | Cập nhật Cửa Hàng phiên bản 4.7 | banner có
+1480 [Thông Báo] 2026-11-11 07:00:00 → 2036-11-11 07:00:00 | Hướng Dẫn Bước Nhảy Hợp Tác Fate[UBW] | banner không
+1196 [Thông Báo] 2026-02-14 15:00:00 → 2038-01-01 07:00:00 | "Khảo Sát Có Quà" Hoàn thành phiếu khảo sát có thể nhận 50 Ngọc Ánh Sao~ | banner có
+211 [Thông Báo] 2023-06-06 00:00:00 → 2028-07-28 00:00:00 | Lời Mời Tham Gia "Kế Hoạch Bước Nhảy Ngân Hà" | banner có
+186 [Thông Báo] 2023-04-04 00:00:00 → 2035-06-07 06:00:00 | Tuyên bố vận hành công bằng Honkai: Star Rail | banner có
+1406 [pic] 2026-12-01 12:00:00 → 2026-12-22 15:00:00 | Bước Nhảy Sự Kiện Phiên Bản 4.7 (Kỳ 2) | banner không
+1405 [pic] 2026-11-01 12:00:00 → 2036-12-23 03:59:00 | Mùa giải mới "Chiến Tranh Tiền Tệ - Du Hành Nhập Họa" đã ra mắt! | banner có
+1402 [pic] 2026-11-10 14:00:00 → 2026-12-23 03:59:00 | "Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn": Kinh doanh tiệm đồ ngọt, hoàn thành bản thảo truyện tranh, nhận Bụi Nhựa Tự Tạo và phần thưởng khác! | banner có
+1414 [pic] 2026-11-10 15:00:00 → 2026-12-23 03:59:00 | "Lễ Hội Hành Tinh Hòa Bình: Con Đường Thành Danh": Đánh bại cường địch, nhận Dấu Chân Vận Mệnh và phần thưởng khác! | banner có
+1411 [pic] 2026-10-30 20:20:00 → 2026-12-23 05:59:00 | Chi Tiết Sự Kiện "Nhận Ngay Quà Mở Màn" | banner có
+1404 [pic] 2026-10-30 20:45:00 → 2026-12-23 03:59:00 | Chi Tiết Sự Kiện Rút Thời Trang "Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc" | banner có
+1337 [pic] 2026-08-20 12:00:00 → 2026-12-23 06:00:00 | Chi Tiết Cập Nhật "Vũ Trụ Sai Phân - Ghi Chép Thiên Đường Vui Vẻ" V4.5 | banner có
+1428 [pic] 2026-11-11 07:00:00 → 2026-12-23 07:00:00 |  | banner không
+
+## hoyolab en-us type 1 (retcode 0)
+47654715 2026-12-04 | About Certain In-Game Error Fixes | cover
+47618004 2026-12-01 | Version 4.7 Event Warp: Phase II | cover
+47526861 2026-11-22 | Planar Fissure Event: Planar Ornaments Drop Rate Doubled for a Limited Time | cover
+47394097 2026-11-10 | Version 4.7 "Now, Lay Laughter to All Stars" Update Details | cover
+47385253 2026-11-10 | Version 4.7 Event Warp: Phase I | cover
+47375930 2026-11-09 | Version 4.7 Update and Maintenance Notice | cover
+47375703 2026-11-09 | Relic Recon: Participate to get 5-star +15 Relics! | cover
+47375599 2026-11-09 | Version 4.7 New Stages | cover
+47375521 2026-11-09 | "Now, Lay Laughter to All Stars" Mission Description | cover
+47351677 2026-11-07 | Version 4.7 "Nameless Honor" Update | cover
+47271769 2026-11-01 | A brand-new season of "Currency Wars: Voyage Into the Canvas" is here! | cover
+47252649 2026-10-30 | Version 4.7 Store Update | cover
+47252509 2026-10-30 | "Cosmic Aesthetics: Phantasia Showstage" Outfit Draw Event Details | cover
+47252072 2026-10-30 | "Grab Your Opening Gifts" Event Details | cover
+47238004 2026-10-29 | Garden of Plenty Event: Calyx Drop Rate Doubled for a Limited Time | cover
+47142215 2026-10-20 | Version 4.6 Event Warp: Phase II | cover
+47043223 2026-10-11 | Planar Fissure Event: Planar Ornaments Drop Rate Doubled for a Limited Time | cover
+46861607 2026-09-27 | Version 4.6 "Dance With the Beast Before Moonrise" Update Details | cover
+46851682 2026-09-27 | Version 4.6 Event Warp: Phase I | cover
+46826146 2026-09-25 | Version 4.6 "Nameless Honor" Update | cover
+46814308 2026-09-24 | Version 4.6 Update and Maintenance Notice | cover
+46814057 2026-09-24 | Version 4.6 New Stage | cover
+46813777 2026-09-24 | "Dance With the Beast Before Moonrise" Mission Description | cover
+46793570 2026-09-23 | "Currency Wars: Zero-Sum Game" Ending Soon | cover
+46763312 2026-09-20 | Version 4.6 Store Update | cover
+46763206 2026-09-20 | "Wishpower UP! Down with Voracity!": Defeat enemies corroded by the Voracity to obtain Stellar Jades, Trendible Vouchers, and more rewards! | cover
+46763108 2026-09-20 | Astral Imagea Park: Obtain your very own Imageas and set up your Imagea Park | cover
+46725571 2026-09-17 | Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time | cover
+46634922 2026-09-10 | Version 4.5 Event Warp: Phase II | cover
+46592346 2026-09-06 | Planar Fissure Event: Planar Ornaments Drop Rate Doubled for a Limited Time | cover
+46449452 2026-08-25 | Version 4.5 "To Roll the Stars in Astropolis" Update Details | cover
+46439490 2026-08-25 | Version 4.5 Event Warp: Phase I | cover
+46428208 2026-08-24 | Version 4.5 Update and Maintenance Notice | cover
+46375144 2026-08-20 | "Divergent Universe: Arcadian Chronicles" Update Details V4.5 | cover
+46328730 2026-08-17 | Version 4.5 "Nameless Honor" Update | cover
+46287047 2026-08-14 | Honkai: Star Rail × Zenless Zone Zero collaboration goes live in Winter 2026! | cover
+46286958 2026-08-14 | Version 4.5 Store Update | cover
+46262184 2026-08-13 | Garden of Plenty Event: Calyx Drop Rate Doubled for a Limited Time | cover
+46135086 2026-08-04 | Version 4.4 Event Warp: Phase II | cover
+46003718 2026-07-26 | Planar Fissure Event: Planar Ornaments Drop Rate Doubled for a Limited Time | cover
+
+## hoyolab en-us type 2 (retcode 0)
+47580005 2026-11-27 | Honkai: Star Rail HoYoFair 2026 Special Fan Art Program "Red Velvet Friday" | cover
+47413545 2026-11-12 | Planarcadia Nine-Grid Recollection: Connect Grids to Form A Line, Relive Memories to Win Stellar Jades | cover
+47395082 2026-11-11 | [Stellar Jade Rewards] Take Part in the Discussions for Aeon ★ Aha's Debut and Win Stellar Jades | cover
+47251829 2026-10-30 | Event with Rewards — Join Our V4.7 Preview Discussion! What Are You Looking Forward to in V4.7? | cover
+46862618 2026-09-28 | [Stellar Jade Rewards] Take Part in the Discussions for Pearl's Debut and Win Stellar Jades | cover
+46763050 2026-09-20 | Event with Rewards — Join Our V4.6 Preview Discussion! What Are You Looking Forward to in V4.6? | cover
+46653679 2026-09-12 | [Stellar Jade Reward] Take Part in the Discussions for Aventurine • Waveflair's Debut and Win Stellar Jades | cover
+46508058 2026-08-30 | All Aboard the Summer Express! | Clock In to Win Stellar Jade Rewards | cover
+46451354 2026-08-26 | [Stellar Jade Reward] Take Part in the Discussions for Robin • Summeretto's Debut and Win Stellar Jades | cover
+46286874 2026-08-14 | Event with Rewards — Join Our V4.5 Preview Discussion! What Are You Looking Forward to in V4.5? | cover
+45978005 2026-07-24 | Take on the challenge of infiltrating Gilgamesh's treasury with Rin | cover
+45858065 2026-07-15 | Depart Anew When the Phantasmoon is Full | Share Screenshots to Win Stellar Jades and Gift Cards | cover
+45852900 2026-07-15 | [Stellar Jade Reward] Take Part in the Discussions for Himeko • Nova's Debut and Win Stellar Jades | cover
+45747564 2026-07-06 | Event with Rewards — Join Our V4.4 Preview Discussion! What Are You Looking Forward to in V4.4? | cover
+45306838 2026-06-02 | Tales From the World in Canvas | Share Your Best Story Moments: Screenshot Collection Now Open | cover
+45287041 2026-06-01 | "Stellar Jade Rewards" Take Part in the Discussions for Mortenax Blade's Debut and Win Stellar Jades | cover
+45274488 2026-05-31 | Silver Leveling | Silver Wolf Fanart Project Online Art Exhibition | cover
+45151731 2026-05-22 | Event with Rewards — Join Our V4.3 Preview Discussion! What Are You Looking Forward to in V4.3? | cover
+45020064 2026-05-13 | [Stellar Jade Reward] Take Part in the Discussions for Evanescia's Debut and Win Stellar Jades | cover
+44743215 2026-04-22 | [Stellar Jade Rewards] Take Part in the Discussions for Silver Wolf LV.999's Debut and Win Stellar Jades | cover
+44583836 2026-04-10 | Event with Rewards — Join Our V4.2 Preview Discussion! What Are You Looking Forward to in V4.2? | cover
+44326278 2026-03-25 | "Stellar Jade Rewards" Take Part in the Discussions for Ashveil's Debut and Win Stellar Jades | cover
+44170711 2026-03-13 | Event with Rewards — Join Our V4.1 Preview Discussion! What Are You Looking Forward to in V4.1? | cover
+44030975 2026-03-03 | [Stellar Jade Rewards] Take Part in the Discussions for Sparxie's Debut and Win Stellar Jades | cover
+43749186 2026-02-13 | [Stellar Jade Rewards] Take Part in the Discussions for Yao Guang's Debut and Win Stellar Jades | cover
+43713340 2026-02-10 | HoYoFair Fan Concert | Hello, Berlin! Ready for an unforgettable night? | cover
+43650571 2026-02-06 | Event with Rewards — Join Our V4.0 Preview Discussion! What Are You Looking Forward to in V4.0? | cover
+42801583 2025-12-17 | [Stellar Jade Rewards] Take Part in the Discussions for The Dahlia's Debut and Win Stellar Jades | cover
+42638131 2025-12-05 | Event with Rewards — Join Our V3.8 Preview Discussion! What Are You Looking Forward to in V3.8? | cover
+42442663 2025-11-22 | HoYoFair Honkai: Star Rail 2025 Special Fan Art Program "Chimerric Park" | cover
+42424323 2025-11-21 | HoYoFair Honkai: Star Rail 2025 “Chimerric Park”| COMING TOMORROW! | cover
+42400855 2025-11-19 | HoYoFair Honkai: Star Rail 2025 “Chimerric Park” | Let's Bubbles Dance! ✧ | cover
+42388861 2025-11-18 | HoYoFair Honkai: Star Rail 2025 “Chimerric Park” |  Before You Go: Important Safety Information | cover
+42168235 2025-11-05 | [Stellar Jade Rewards] Take Part in the Discussions for Cyrene's Debut and Win Stellar Jades | cover
+41938650 2025-10-24 | Event with Rewards — Join Our V3.7 Preview Discussion! What Are You Looking Forward to in V3.7? | cover
+41760146 2025-10-15 | [Stellar Jade Rewards] Take Part in the Discussions for Dan Heng • Permansor Terrae's Debut and Win Stellar Jades | cover
+41323754 2025-09-24 | Publish your Anomaly Arbitration lineups to win a custom Personal Homepage Background! | cover
+41318012 2025-09-24 | [Stellar Jade Rewards] Take Part in the Discussions for Evernight's Debut and Win Stellar Jades | cover
+41068376 2025-09-12 | Event with Rewards — Join Our V3.6 Preview Discussion! What Are You Looking Forward to in V3.6? | cover
+40859662 2025-09-02 | [Stellar Jade Rewards] Take Part in the Discussions for Cerydra's Debut and Win Stellar Jades | cover
+
+## hoyolab en-us type 3 (retcode 0)
+47713469 2026-12-07 | Honkai: Star Rail Version 4.8 "Traveler from the Film Reel" Special Program | cover
+47710157 2026-12-07 | Terra Innominata | At the end of all things, the stars give their answer. | cover
+47597060 2026-11-29 | Pom-Pom Gallery | Now, Lay Laughter to All Stars (II) | cover
+47576352 2026-11-27 | New Honkai: Star Rail Merchandise Available on Amazon! | cover
+47559323 2026-11-25 | V4.7 Discord Quest Is Ending Soon! | cover
+47558482 2026-11-25 | Pom-Pom Gallery | Now, Lay Laughter to All Stars (I) | cover
+47507004 2026-11-20 | Log in to claim a limited 5-star character | cover
+47464625 2026-11-16 | "Astral Express Strategy Guide" Website Update: Version 4.7 Strategy Guides Contest Event Is In Full Swing! | cover
+47436372 2026-11-14 | Welcome to Arcadia | Invitation from the Starfroster | cover
+47425538 2026-11-13 | "Reward Event" Aeon ★ Aha Strategy Discussion Event | cover
+47424980 2026-11-13 | Destiny's Magic | cover
+47424584 2026-11-13 | Powerful Enemy Dossifur | Divine Skull of Indulgence | cover
+47424274 2026-11-13 | New Honkai: Star Rail Merchandise Available on Amazon! | cover
+47415456 2026-11-12 | [Event with Rewards] Aeon ★ Aha Spotlight — Reddit Event! | cover
+47414506 2026-11-12 | Planarcadia Brand-New OST "Let There Be Laughter (Part 3)" Now Online | cover
+47413467 2026-11-12 | Honkai: Star Rail EP: Ex Nihilo | cover
+47413033 2026-11-12 | Version 5.5 | Who Else Remains Beyond the Story | cover
+47412533 2026-11-12 | Razer | Honkai: Star Rail Collaboration Collection Is Officially Live | cover
+47401368 2026-11-11 | A Moment Among the Stars — "All's Well That Ends Well" | Honkai: Star Rail | cover
+47399652 2026-11-11 | Discord "Account Linking Check-In Event" Reminder | cover
+47398071 2026-11-11 | Version 4.7 Now, Lay Laughter to All Stars Discord Quest Event | cover
+47396790 2026-11-11 | The player return web event "Come With Me, Take the Journey" is now available. Participate to obtain up to 480 Stellar Jades and more! | cover
+47396370 2026-11-11 | Project Astro-Warp Beta Sign-Up Reminder | cover
+47396371 2026-11-11 | Animated Short: "A Joyful Funeral Beneath the Moon" | Honkai: Star Rail | cover
+47387949 2026-11-10 | Aha All-Stars | "World's End Beauty Salon" | cover
+47386628 2026-11-10 | "Interastral Peace Gala: Road to Fame" Event Introduction | cover
+47386304 2026-11-10 | You have an inheritance from "Blurry_QR_Colt" to claim (Note: Real estate) | cover
+47385591 2026-11-10 | Keeping Up With Star Rail — "Currency Wars: Voyage Into the Canvas" Special Program | Honkai: Star Rail | cover
+47377831 2026-11-09 | Aha All-Stars | "Here Comes the Ha" | cover
+47366686 2026-11-08 | Aha All-Stars | "My Broke Bestie Is Actually the Richest Person in the Universe" | cover
+47363694 2026-11-08 | Aeon ★ Aha Character Trailer: "Let the Die Fly" | Honkai: Star Rail | cover
+47354878 2026-11-07 | Aha All-Stars | "Veteran's Got Talent" | cover
+47351625 2026-11-07 | "Now, Lay Laughter to All Stars" Version 4.7 Preview | cover
+47342931 2026-11-06 | Aha All-Stars | "Dunelation" | cover
+47340203 2026-11-06 | Color Restoration Magic | cover
+47330493 2026-11-05 | Holy Furboly! Nihilux | Aha: Magic Tour | cover
+47310096 2026-11-04 | Light Cone Preview | Version 4.7 "Now, Lay Laughter to All Stars" | cover
+47309012 2026-11-04 | Improv Tour Trailer: "When Aha Comes Knocking" | Honkai: Star Rail | cover
+47307963 2026-11-04 | Aeon Preview | Aeon ★ Aha | cover
+47296174 2026-11-03 | Keeping Up With Star Rail — Aeon ★ Aha: Claiming to be an Aeon to Dodge Deadlines? | Honkai: Star Rail | cover
+
+## hoyolab vi-vn type 1 (retcode 0)
+47654715 2026-12-04 | Về Việc Sửa Một Số Vấn Đề Bất Thường Trong Game | cover
+47618004 2026-12-01 | Bước Nhảy Sự Kiện Phiên Bản 4.7 (Kỳ 2) | cover
+47526861 2026-11-22 | Sự Kiện "Vị Diện Nứt Vỡ": Phụ Kiện Vị Diện Rơi x2 Hạn Giờ | cover
+47394097 2026-11-10 | Hướng Dẫn Cập Nhật Phiên Bản 4.7 "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười" | cover
+47385253 2026-11-10 | Bước Nhảy Sự Kiện Phiên Bản 4.7 (Kỳ 1) | cover
+47375930 2026-11-09 | Thông Báo Bảo Trì Cập Nhật Phiên Bản 4.7 | cover
+47375703 2026-11-09 | "Truy Tìm Di Sản": Tham gia sự kiện để nhận Di Vật 5 Sao +15! | cover
+47375599 2026-11-09 | Ải Thêm Mới Phiên Bản 4.7 | cover
+47375521 2026-11-09 | Hướng Dẫn Nhiệm Vụ "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười" | cover
+47351677 2026-11-07 | Cập Nhật "Vinh Dự Vô Danh" Phiên Bản 4.7 | cover
+47271769 2026-11-01 | Mùa giải mới "Chiến Tranh Tiền Tệ - Du Hành Nhập Họa" đã ra mắt! | cover
+47252649 2026-10-30 | Cập nhật Cửa Hàng phiên bản 4.7 | cover
+47252509 2026-10-30 | Chi Tiết Sự Kiện Rút Thời Trang "Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc" | cover
+47252072 2026-10-30 | Chi Tiết Sự Kiện "Nhận Ngay Quà Mở Màn" | cover
+47238004 2026-10-29 | Sự Kiện "Thịnh Vượng Trong Hoa": Đài Hoa Nhân Tạo Rơi x2 Hạn Giờ | cover
+47142215 2026-10-20 | Bước Nhảy Sự Kiện Phiên Bản 4.6 (Kỳ 2) | cover
+47043223 2026-10-11 | Sự Kiện "Vị Diện Nứt Vỡ": Phụ Kiện Vị Diện Rơi x2 Hạn Giờ | cover
+46861607 2026-09-27 | Chi Tiết Cập Nhật Phiên Bản 4.6 "Trước Khi Trăng Lên, Khiêu Vũ Cùng Ác Thú" | cover
+46851682 2026-09-27 | Bước Nhảy Sự Kiện Phiên Bản 4.6 (Kỳ 1) | cover
+46826146 2026-09-25 | Cập Nhật "Vinh Dự Vô Danh" Phiên Bản 4.6 | cover
+46814308 2026-09-24 | Thông Báo Bảo Trì Cập Nhật Phiên Bản 4.6 | cover
+46814057 2026-09-24 | Ải Thêm Mới Phiên Bản 4.6 | cover
+46813777 2026-09-24 | Hướng dẫn nhiệm vụ "Trước Khi Trăng Lên, Khiêu Vũ Cùng Ác Thú" | cover
+46793570 2026-09-23 | "Chiến Tranh Tiền Tệ - Trò Chơi Có Tổng Bằng 0" Sắp Kết Thúc | cover
+46763312 2026-09-20 | Cập nhật Cửa Hàng phiên bản 4.6 | cover
+46763206 2026-09-20 | "Trấn áp 'Tham Ăn', hội tụ Nguyện Lực": Đánh bại kẻ địch bị "Tham Ăn" xâm thực, nhận phần thưởng Ngọc Ánh Sao, Phiếu Thời Thượng v.v.! | cover
+46763108 2026-09-20 | Công Viên "Huyễn Thú Hành Tinh": Nhận Huyễn Thú của riêng bạn, bố trí Công Viên Huyễn Thú | cover
+46725571 2026-09-17 | Sự Kiện "Vương Quốc Di Vật": Di Vật Hang Động Rơi x2 Hạn Giờ | cover
+46634922 2026-09-10 | Bước Nhảy Sự Kiện Phiên Bản 4.5 (Kỳ 2) | cover
+46592346 2026-09-06 | Sự Kiện "Vị Diện Nứt Vỡ": Phụ Kiện Vị Diện Rơi x2 Hạn Giờ | cover
+46449452 2026-08-25 | Hướng Dẫn Cập Nhật Phiên Bản 4.5 "Tung Xu Cược Ngàn Sao" | cover
+46439490 2026-08-25 | Bước Nhảy Sự Kiện Phiên Bản 4.5 (Kỳ 1) | cover
+46428208 2026-08-24 | Thông Báo Bảo Trì Cập Nhật Phiên Bản 4.5 | cover
+46375144 2026-08-20 | Chi Tiết Cập Nhật "Vũ Trụ Sai Phân - Ghi Chép Thiên Đường Vui Vẻ" V4.5 | cover
+46328730 2026-08-17 | Cập Nhật "Vinh Dự Vô Danh" Phiên Bản 4.5 | cover
+46287047 2026-08-14 | Hợp tác Honkai: Star Rail × Zenless Zone Zero sẽ ra mắt vào mùa Đông năm 2026~ | cover
+46286958 2026-08-14 | Cập nhật Cửa Hàng phiên bản 4.5 | cover
+46262184 2026-08-13 | Sự Kiện "Thịnh Vượng Trong Hoa": Đài Hoa Nhân Tạo Rơi x2 Hạn Giờ | cover
+46135086 2026-08-04 | Bước Nhảy Sự Kiện Phiên Bản 4.4 (Kỳ 2) | cover
+46003718 2026-07-26 | Sự Kiện "Vị Diện Nứt Vỡ": Phụ Kiện Vị Diện Rơi x2 Hạn Giờ | cover
+
+## hoyolab vi-vn type 2 (retcode 0)
+47580005 2026-11-27 | Chương Trình Fan Art Đặc Biệt 2026 HoYoFair Honkai: Star Rail "Red Velvet Friday" | cover
+47413545 2026-11-12 | "Planarcadia" Tiếng Vọng 9 Ô: Nối ô thành đường, nhớ lại nhận Ngọc Ánh Sao | cover
+47395082 2026-11-11 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Aeon ★ Aha Để Nhận Ngọc Ánh Sao | cover
+47251829 2026-10-30 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 4.7! Về phiên bản 4.7, bạn có mong đợi gì? | cover
+46862618 2026-09-28 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Pearl Để Nhận Ngọc Ánh Sao | cover
+46763050 2026-09-20 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 4.6! Về phiên bản 4.6, bạn có mong đợi gì? | cover
+46653679 2026-09-12 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Aventurine - Waveflair Để Nhận Ngọc Ánh Sao | cover
+46508058 2026-08-30 | Xuất Phát! Đội Tàu Mùa Hè! | Check In Nhận Thưởng Ngọc Ánh Sao | cover
+46451354 2026-08-26 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Robin - Summeretto Để Nhận Ngọc Ánh Sao | cover
+46286874 2026-08-14 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 4.5! Về phiên bản 4.5, bạn có mong đợi gì? | cover
+45978005 2026-07-24 | Cùng Rin thử thách đột nhập kho báu của Gilgamesh | cover
+45858065 2026-07-15 | Khởi Hành Lần Nữa Khi Ảo Nguyệt Tròn Đầy | Chia sẻ ảnh chụp màn hình nhận Ngọc Ánh Sao, Thẻ Quà Tặng | cover
+45852900 2026-07-15 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Himeko - Nova Để Nhận Ngọc Ánh Sao | cover
+45747564 2026-07-06 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 4.4! Về phiên bản 4.4, bạn có mong đợi gì? | cover
+45306838 2026-06-02 | Ghi Chép Chuyện Lạ Thế Giới Trong Tranh | Đang thu thập ảnh chụp màn hình khoảnh khắc cốt truyện đặc sắc | cover
+45287041 2026-06-01 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Mortenax Blade Để Nhận Ngọc Ánh Sao | cover
+45151731 2026-05-22 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 4.3! Về phiên bản 4.3, bạn có mong đợi gì? | cover
+45020064 2026-05-13 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Evanescia Để Nhận Ngọc Ánh Sao | cover
+44743215 2026-04-22 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Sói Bạc LV.999 Để Nhận Ngọc Ánh Sao | cover
+44583836 2026-04-10 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 4.2! Về phiên bản 4.2, bạn có mong đợi gì? | cover
+44326278 2026-03-25 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Ashveil Để Nhận Ngọc Ánh Sao | cover
+44170711 2026-03-13 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 4.1! Về phiên bản 4.1, bạn có mong đợi gì? | cover
+44030975 2026-03-03 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Sparxie Để Nhận Ngọc Ánh Sao | cover
+43749186 2026-02-13 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Yao Guang Để Nhận Ngọc Ánh Sao | cover
+43650571 2026-02-06 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 4.0! Về phiên bản 4.0, bạn có mong đợi gì? | cover
+42801583 2025-12-17 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Dahlia Để Nhận Ngọc Ánh Sao | cover
+42638131 2025-12-05 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 3.8! Về phiên bản 3.8, bạn có mong đợi gì? | cover
+42442663 2025-11-22 | Chương Trình Fan Art Đặc Biệt 2025 của HoYoFair Honkai: Star Rail "Công Viên Chimera" | cover
+42168235 2025-11-05 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Cyrene Để Nhận Ngọc Ánh Sao | cover
+41938650 2025-10-24 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 3.7! Về phiên bản 3.7, bạn có mong đợi gì? | cover
+41760146 2025-10-15 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Dan Heng - Permansor Terrae Để Nhận Ngọc Ánh Sao | cover
+41323754 2025-09-24 | Đăng tải đội hình Trọng Tài Dị Tướng, nhận hình nền trang chủ cá nhân thiết kế riêng! | cover
+41318012 2025-09-24 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Evernight Để Nhận Ngọc Ánh Sao | cover
+41068376 2025-09-12 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 3.6! Về phiên bản 3.6, bạn có mong đợi gì? | cover
+40859662 2025-09-02 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Cerydra Để Nhận Ngọc Ánh Sao | cover
+40518095 2025-08-13 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Hysilens Để Nhận Ngọc Ánh Sao | cover
+40337468 2025-08-02 | [Sự Kiện Có Thưởng] Phòng thảo luận xem trước phiên bản 3.5! Về phiên bản 3.5, bạn có mong đợi gì? | cover
+40107935 2025-07-21 | Đăng tải đội hình Kể Chuyện Hư Cấu, nhận hình nền trang chủ cá nhân thiết kế riêng! | cover
+39752635 2025-07-02 | [Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Nhân Vật Phainon Để Nhận Ngọc Ánh Sao | cover
+39579220 2025-06-23 | Đăng tải đội hình Hồi Ức Hỗn Độn, nhận hình nền trang chủ cá nhân thiết kế riêng! | cover
+
+## hoyolab vi-vn type 3 (retcode 0)
+47713469 2026-12-07 | Chương Trình Đặc Biệt Giới Thiệu Phiên Bản 4.8 Honkai: Star Rail "Lữ Khách Đến Từ Cuộn Phim" | cover
+47710157 2026-12-07 | Vùng Đất Vô Danh | Điểm cuối tận thế, ngàn sao trả lời. | cover
+47597060 2026-11-29 | "Phòng Triển Lãm Pom-Pom | Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười 2" | cover
+47559323 2026-11-25 | Nhiệm vụ Discord v4.7 sắp kết thúc! | cover
+47558482 2026-11-25 | "Phòng Triển Lãm Pom-Pom | Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười 1" | cover
+47507004 2026-11-20 | Đăng nhập nhận ngay nhân vật 5 sao giới hạn | cover
+47464625 2026-11-16 | Cập nhật trang web "Hướng Dẫn Chiến Lược Đội Tàu Astral", sự kiện thu thập chiến lược phiên bản 4.7 đang diễn ra sôi nổi | cover
+47436372 2026-11-14 | Chào Mừng Đến Với Thiên Đường | Thư Mời Từ Tàu Sao Ngọt Ngào | cover
+47425538 2026-11-13 | "Sự Kiện Có Thưởng" Sự Kiện Thảo Luận Chiến Lược Aeon ★ Aha | cover
+47424980 2026-11-13 | Ảo Thuật Của Vận Mệnh | cover
+47424584 2026-11-13 | Ghi Chép Điều Tra Cường Địch | Sọ Thần Ham Vui | cover
+47414506 2026-11-12 | OST mới của Planarcadia "Thần Nói Phải Có Tiếng Cười (Phần 3)" chính thức ra mắt | cover
+47413467 2026-11-12 | "Honkai: Star Rail" EP: "Bỗng Dưng Mà Có" | cover
+47413033 2026-11-12 | Phiên bản 5.5 | Bên Ngoài Câu Chuyện, Còn Có Ai Vậy | cover
+47412533 2026-11-12 | Dòng Sản Phẩm Hợp Tác Razer | Honkai: Star Rail Chính Thức Ra Mắt | cover
+47401368 2026-11-11 | Honkai: Star Rail - Khoảnh Khắc Hành Trình Sao: "Mọi Người Đều Vui!" | cover
+47399652 2026-11-11 | Nhắc nhở "Sự Kiện Điểm Danh Liên Kết Tài Khoản" Discord | cover
+47398071 2026-11-11 | Sự kiện Nhiệm vụ Discord Phiên bản 4.7 "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười" | cover
+47396790 2026-11-11 | Sự kiện web trở về "Hành Trình Trở Lại Trời Sao" đã ra mắt, tham gia tối đa có thể nhận 480 Ngọc Ánh Sao và quà xịn khác! | cover
+47396370 2026-11-11 | Nhắc Nhở Chiêu Mộ Test "Kế Hoạch Bước Nhảy Ngân Hà" | cover
+47396371 2026-11-11 | Phim Ngắn Honkai: Star Rail: "Tang Lễ Vui Vẻ Dưới Ánh Trăng" | cover
+47387949 2026-11-10 | Aha All-Stars | "Thẩm Mỹ Viện Tận Thế" | cover
+47386628 2026-11-10 | Giới thiệu sự kiện "Lễ Hội Hành Tinh Hòa Bình: Con Đường Thành Danh" | cover
+47386304 2026-11-10 | Bạn có một phần di sản của "Blurry_QR_Colt", vui lòng nhận (Ghi chú: Bất động sản) | cover
+47385591 2026-11-10 | Honkai: Star Rail Tiến Đến Trời Sao - Chương Trình Đặc Biệt "Chiến Tranh Tiền Tệ - Du Hành Nhập Họa" | cover
+47377831 2026-11-09 | Aha All-Stars | Aha Đến Rồi | cover
+47366686 2026-11-08 | Aha All-Stars | "Cô Bạn Thân Sa Cơ Hóa Ra Lại Là Người Giàu Nhất Vũ Trụ" | cover
+47363694 2026-11-08 | Video Honkai: Star Rail - Nhân Vật Aeon ★ Aha - "Để Xúc Xắc Bay" | cover
+47354878 2026-11-07 | Aha All-Stars | "Ngôi Sao Mới Theo Đuổi Ánh Sáng Và Bóng Tối" | cover
+47351625 2026-11-07 | Xem Nhanh Phiên Bản 4.7 "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười" | cover
+47342931 2026-11-06 | Aha All-Stars | Xứ Aha | cover
+47340203 2026-11-06 | Ảo Thuật Khôi Phục Màu Sắc | cover
+47330493 2026-11-05 | "Ôi furbo" Nihilux | Aha: Lưu Diễn Ma Thuật | cover
+47310096 2026-11-04 | Giới Thiệu Nón Ánh Sáng | Phiên Bản 4.7 "Giờ Phút Này, Gửi Gắm Ngàn Sao Cho Một Tiếng Cười" | cover
+47309012 2026-11-04 | Video Lưu Diễn Ngẫu Hứng Honkai: Star Rail - "Khi Aha Gõ Cửa" | cover
+47307963 2026-11-04 | Giới Thiệu Aeon | Aeon ★ Aha | cover
+47296174 2026-11-03 | Honkai: Star Rail Tiến Đến Trời Sao - "Aeon ★ Aha: Vì Muốn Khất Bản Thảo Mà Nói Mình Là Aeon?" | cover
+47271770 2026-11-01 | Mùa giải mới "Chiến Tranh Tiền Tệ - Du Hành Nhập Họa" đã đến! | cover
+47259176 2026-10-31 | Nhật Ký Hành Trình Sao | Hãy chuẩn bị một "trò đùa" nho nhỏ nào~ | cover
+47252651 2026-10-30 | "Tinh Hồn Kỳ Duyên" sắp ra mắt! | cover
+
+## search Special Program
+47629506 2026-12-02 | Genshin Impact Version 7.3 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Preview
+47151000 2026-10-21 | Genshin Impact Version 7.2 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Preview
+47252183 2026-10-30 | A Brief on the Version 4.7 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab>
+47665314 2026-12-04 | Version 7.3 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Overview (The World She Loves)
+47171459 2026-10-23 | Petit Planet Pre-Launch <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Announcement
+47275651 2026-11-01 | 🎁 Pre-Launch <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Giveaway Coming Soon!
+46604275 2026-09-07 | Genshin Impact Version 7.1 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Preview
+47508619 2026-11-20 | Zenless Zone Zero Version 3.4 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> | "The Finality of the Day"
+47459953 2026-11-16 | Zenless Zone Zero Version 3.4 "The Finality of the Day" <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Announcement 
+47505988 2026-11-20 | Zenless Zone Zero Version 3.4 "The Finality of the Day" <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> - Countdown: 1 Hour Left!
+46763509 2026-09-20 | A Brief on the Version 4.6 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab>
+47210911 2026-10-26 | Honkai: Star Rail Version 4.7 "Now, Lay Laughter to All Stars" <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab>
+47663547 2026-12-04 | Version 7.3 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Redemption Codes
+47664408 2026-12-04 | <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Overview "The World She Loves" | Genshin Impact Version 7.3
+47176063 2026-10-23 | Version 7.2 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Redemption Codes
+46039635 2026-07-29 | Genshin Impact Version 7.0 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Preview
+46691962 2026-09-14 | Honkai: Star Rail Version 4.6 "Dance With the Beast Before Moonrise" <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab>
+47022876 2026-10-09 | Zenless Zone Zero Version 3.3 "Journey to the Sky" <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> - Countdown: 1 Hour Left!
+46972907 2026-10-05 | Zenless Zone Zero Version 3.3 "Journey to the Sky" <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab> Announcement 
+46287148 2026-08-14 | A Brief on the Version 4.5 <hoyolab>Special</hoyolab> <hoyolab>Program</hoyolab>
+
+## wiki Redemption_Code length 44342
+{{Terminology Infobox
+|type     = Game Systems
+}}
+'''Redemption codes''' are released as part of events, milestones, or other promotions. They can be redeemed for in-game items.
+
+Codes can be redeemed in two ways:
+* '''Website:''' Through the official '''Honkai Star Rail''' [https://hsr.hoyoverse.com/gift Redeem code] page. (For Global servers)
+* '''In-Game:''' Through the Menu (Mobile Phone Icon) ➤ Profile Settings (... Icon) ➤ Redemption Code. (For all servers, excluding iOS{{Verify|any others?}} platforms)
+
+Additionally, the following requirements must be met:
+* Complete the {{Mission|A Moment of Peace|showType=1|showChapter=0}} to unlock the [[Mail]] feature
+
+==All Codes==
+All times listed below are according to UTC. Also note that "indefinite" does not mean "infinite," a code can become unredeemable if it hits its max usage limit or if HoYoverse decides to revoke it.
+<!--
+To add to this list:
+1. Copy the following code:
+   {{Redemption Code Row|code|ref=<ref>Author Name (Publish Date). [https://example.com Title], Platform. Retrieved Date.</ref>|server|reward|discovery date|expiry}}
+   
+2. Replace "code" with the Honkai: Star Rail code (or the link to where you can get the codes). If what is provided is not a code, add the parameter "notacode=yes" before this.
+3. Add references in APA format under "ref=":
+      Replace "Author Name" with the name of the author of the source. Example: "Honkai: Star Rail"
+      Replace "Publish Date" with the date this reference was published. Example: "January 26, 2024"
+      Replace "https://example.com" with a working direct link to the source. Example: "https://www.youtube.com/live/WHwBqhMlo3I"
+      Replace "Title" with the title of the article, post, or video. Example: "Version 2.0 Special Program"
+      Replace "Platform" with the platform or website the source is located on. Example: "YouTube"
+      Replace "Date" with the current date. Example: "February 04, 2024"
+      Once finished, your reference should look something like this:
+         Honkai: Star Rail (January 26, 2024). [https://www.youtube.com/live/WHwBqhMlo3I Version 2.0 Special Program]. YouTube. Retrieved February 04, 2024.
+4. Replace "server" with NA (America), EU (Europe), SEA (Asia), CN (China), or SAR (TW/HK/Macao). Use 'A' for all servers. Use 'G' for Global servers (America, Europe, Asia, TW/HK/Macao, if the code is not available in CN server).
+5. Replace "reward" with the appropriate reward templates
+6. Replace "discovery date" with the date 
+
+## wiki Memory_of_Chaos: Forgotten Hall/Stages | Forgotten Hall | Forgotten Hall/Change History | Forgotten Hall/Stages/2.5 | Forgotten Hall/Stages/4.3 | Forgotten Hall/Stages/2.7 | Forgotten Hall/Stages/1.2 | Forgotten Hall/Rewards | Forgotten Hall/Stages/4.6 | Forgotten Hall/Stages/3.0 | Forgotten Hall/Stages/2.2 | Forgotten Hall/Stages/3.3 | Forgotten Hall/Stages/3.5 | Forgotten Hall/Stages/1.4 | Forgotten Hall/Stages/3.7 | Forgotten Hall/Stages/3.6 | Forgotten Hall/Stages/3.4 | Forgotten Hall/Stages/2.6 | Forgotten Hall/Stages/2.4 | Forgotten Hall/Stages/1.0 | Forgotten Hall/Stages/3.8 | Forgotten Hall/Stages/4.0 | Forgotten Hall/Stages/2.1 | Forgotten Hall/Stages/4.2 | Forgotten Hall/Stages/2.0
+
+## wiki Pure_Fiction: Pure Fiction | Tutorial/Pure Fiction | "Pure Fiction" Medal | Pure Fiction/Stages/4.7 | Pure Fiction or Everlasting History | Pure Fiction/Stages/1.6 | Pure Fiction/Stages/4.3 | Pure Fiction/Stages/3.0 | Pure Fiction/Stages/2.7 | Pure Fiction/Stages/3.6 | Pure Fiction/Stages/2.6 | Pure Fiction/Change History | Pure Fiction/Stages/3.8 | Pure Fiction/Stages/4.6 | Tutorial/Pure Fiction: Starward Mode | Pure Fiction/Stages/3.1 | Pure Fiction/Stages/4.0 | Pure Fiction/Stages | Pure Fiction/Stages/4.1 | Pure Fiction/Stages/4.2 | Pure Fiction/Stages/4.5 | Pure Fiction/Stages/3.3 | Pure Fiction/Stages/2.1 | Pure Fiction/Stages/2.2 | Pure Fiction/Stages/2.4
+
+## wiki Apocalyptic_Shadow: Apocalyptic Shadow | "Apocalyptic Shadow" Medal | Disaster's Right Hand (Apocalyptic Shadow) | Guide of Withering and Decay | Echo of Faded Dreams (Apocalyptic Shadow) | "All or Nothing" (Apocalyptic Shadow) | Apocalyptic Shadow/Stages/3.7 | Tutorial/Apocalyptic Shadow: Starward Mode | Apocalyptic Shadow/Stages/2.3 | Apocalyptic Shadow/Stages/3.4 | Apocalyptic Shadow/Stages/3.0 | Apocalyptic Shadow/Stages/4.4 | Apocalyptic Shadow/Stages/2.4 | Apocalyptic Shadow/Stages/4.5 | Apocalyptic Shadow/Stages/3.2 | Apocalyptic Shadow/Stages/3.1 | Apocalyptic Shadow/Stages/3.3 | Apocalyptic Shadow/Stages/4.0 | Blaze Out of Space (Apocalyptic Shadow) | Apocalyptic Shadow/Stages/2.5 | Apocalyptic Shadow/Stages/4.2 | Apocalyptic Shadow/Stages/4.7 | Apocalyptic Shadow/Stages/3.6 | Apocalyptic Shadow/Stages/4.3 | Apocalyptic Shadow/Stages/3.5
+
+## wiki Anomaly_Arbitration: Anomaly Arbitration | Tutorial/Anomaly Arbitration | Anomaly Arbitration/Stages/4.0 | Anomaly Arbitration/Stages/3.8 | Anomaly Arbitration/Stages/4.4 | Anomaly Arbitration/Stages/4.2 | Anomaly Arbitration/Stages | Anomaly Arbitration/Stages/3.6 | Anomaly Arbitration/Stages/3.7 | Anomaly Arbitration/Stages/4.7 | Anomaly Arbitration/Stages/4.6 | Anomaly Arbitration/Stages/4.5 | Anomaly Arbitration/Stages/4.3 | Anomaly Arbitration/Stages/4.1 | Voice of the Arbitrator | Arbitrators | "The Humming Laughter" Prism Medal | "The Humming Laughter" Silver Medal | "Happiness Syntax" Gold Medal | Knot-Tier Saga | "Enwreathed by the World" Prism Medal | "Enwreathed by the World" Gold Medal | "Happiness Syntax" Bronze Medal | "Happiness Syntax" Silver Medal | "Enwreathed by the World" Silver Medal
+
+## wiki Castorice images: File:Character Castorice Splash Art.png
+
+## hoyo-codes hkrpg: {"codes":[{"id":158,"code":"5S6ZHRWTDNJB","status":"OK","game":"hkrpg","rewards":"60 stellar jade"},{"id":157,"code":"4TKSX77Y58QK","status":"OK","game":"hkrpg","rewards":"30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits"},{"id":13,"code":"STARRAILGIFT","status":"OK","game":"hkrpg","rewards":"50 stellar jade, 10k credits, two traveler’s guides, and five bottled soda"},{"id":342,"code":"IFYOUAREREADINGTHIS","status":"OK","game":"hkrpg","rewards":"60 stellar jade and one fuel"},{"id":427,"code":"FAREWELL","status":"OK","game":"hkrpg","rewards":"60 stellar jade and one fuel"},{"id":433,"code":"CTK5DRQVT48F","status":"OK","game":"hkrpg","rewards":""},{"id":489,"code":"CREATIONNYMPH","status":"OK","game":"hkrpg","rewards":"60 stellar jad
+
+## play og:image https://play-lh.googleusercontent.com/aWrGocSA7hEuk1qAPe7L4T57LvLKrwwH26cK2_LOqxRQMQX7j3uHYojC-EKWgYEV2PdrmE0ahqvvhLhXrAGk6Q=s0-br30
