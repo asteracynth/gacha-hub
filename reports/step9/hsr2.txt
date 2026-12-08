@@ -1,0 +1,409 @@
+
+### 1406 Version 4.7 Event Warp: Phase II
+Dear Trailblazers,
+The drop rates of the limited 5-star character Aeon ★ Aha (Elation: Quantum) and the limited 5-star Light Cone "Upon the First Echo of 'Aha' (Elation)" will be boosted for a limited time. The drop rates of the 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary), as well as the 4-star Light Cones "Trend of the Universal Market (Preservation)," "Geniuses' Repose (Erudition)," and "Shadowed by Night (The Hunt)" will be boosted for a limited time. The Warp period is from after the Version 4.7 update – 2026/12/22 15:00:00.
+The limited 5-star characters Acheron (Nihility: Lightning), Dan Heng • Imbibitor Lunae (Destruction: Imaginary), and Jing Yuan (Erudition: Lightning), and the limited 5-star Light Cones "Along the Passing Shore (Nihility)," "Brighter Than the Sun (Destruction)," and "Before Dawn (Erudition)" will return. The Warp period is from 2026/12/02 12:00:00 – 2026/12/22 15:00:00.
+
+"A Comedy of Stars" and "Brilliant Fixation: Upon the First Echo of 'Aha'" Event Warps
+
+During the "A Comedy of Stars" Character Event Warp, the drop rates of the limited 5-star character Aeon ★ Aha (Elation: Quantum) and 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary) will be boosted for a limited-time.
+
+Event Period
+| Drop Rate Boost: 5-Star Character
+| Drop Rate Boost: 4-Star Characters
+|
+After the Version 4.7 update – 2026/12/22 15:00:00
+| Aeon ★ Aha (Elation: Quantum)
+| Asta (Harmony: Fire)
+|
+Lynx (Abundance: Quantum)
+|
+Yukong (Harmony: Imaginary)
+|
+
+During the "Brilliant Fixation: Upon the First Echo of 'Aha'" Light Cone Event Warp, the drop rates of the limited 5-star Light Cone "Upon the First Echo of 'Aha' (Elation)" and 4-star Light Cones "Trend of the Universal Market (Preservation)," "Geniuses' Repose (Erudition)," and "Shadowed by Night (The Hunt)" will be boosted for a limited time.
+
+Event Period
+| Drop Rate Boost: 5-Star Light Cone
+| Drop Rate Boost: 4-Star Light Cones
+|
+After the Version 4.7 update – 2026/12/22 15:00:00
+| Upon the First Echo of "Aha" (Elation)
+| Trend of the Universal Market (Preservation)
+|
+Geniuses' Repose (Erudition)
+|
+Shadowed by Night (The Hunt)
+|
+
+"Indelible Coterie: Acheron" and "Coalesced Truths: Along the Passing Shore" Event Warps
+
+During the "Indelible Coterie: Acheron" Character Event Warp, the drop rates of the limited 5-star character Acheron (Nihility: Lightning) and 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary) will be boosted for a limited time.
+
+Event Period
+| Drop Rate Boost: 5-Star Character
+| Drop Rate Boost: 4-Star Characters
+|
+2026/12/02 12:00:00 – 2026/12/22 15:00:00
+| Acheron (Nihility: Lightning)
+| Asta (Harmony: Fire)
+|
+Lynx (Abundance: Quantum)
+|
+Yukong (Harmony: Imaginary)
+|
+
+During the "Coalesced Truths: Along the Passing Shore" Light Cone Event Warp, the drop rates of the limited 5-star Light Cone "Along the Passing Shore (Nihility)" and 4-star Light Cones "Trend of the Universal Market (Preservation)," "Geniuses' Repose (Erudition)," and "Shadowed by Night (The Hunt)" will be boosted for a limited time.
+
+Event Period
+| Drop Rate Boost: 5-Star Light Cone
+| Drop Rate Boost: 4-Star Light Cones
+|
+2026/12/02 12:00:00 – 2026/12/22 15:00:00
+| Along the Passing Shore (Nihility)
+| Trend of the Universal Market (Preservation)
+|
+Geniuses' Repose (Erudition)
+|
+Shadowed by Night (The Hunt)
+|
+
+"Indelible Coterie: Dan Heng • Imbibitor Lunae" and "Coalesced Truths: Brighter Than the Sun" Event Warps
+
+During the "Indelible Coterie: Dan Heng • Imbibitor Lunae" Character Event Warp, the drop rates of the limited 5-star character Dan Heng • Imbibitor Lunae (Destruction: Imaginary) and 4-star characters Asta (Harmony: Fire), Lynx (Abundanc
+
+### 1450 Version 4.7 New Stages
+Dear Trailblazers,
+After the Version 4.7 update, the new stages "Echo of War: Moon of Indulgence" and "Divergent Universe: Dramatis Personae" will be added.
+
+Echo of War: Moon of Indulgence
+Successfully challenge the stage to obtain the new Trace Material "Ravenous Baby Tooth", Relics "Self-Enshrouded Recluse" and "Ever-Glorious Magical Girl," the item "Lucent Afterglow," Light Cones "Mushy Shroomy's Adventures" and "Victory In a Blink," and more.
+※ Early access for "Echo of War: Moon of Indulgence" will be available after 2026/11/16 04:00:00.
+
+Planar Ornament Extraction
+■ Divergent Universe: Dramatis Personae
+Successfully challenge the stage "Divergent Universe: Dramatis Personae," and Trailblazers can use Trailblaze Power, Immersifiers, or Deep Immersifiers to obtain the brand-new Planar Ornaments "God's Moment of Joy" and "Subspace ASC Center" via "Planar Ornament Extraction."
+
+New Planar Ornament Effects Preview:
+God's Moment of Joy
+
+Link Rope: Moment of Joy's Magic Prop
+Planar Sphere: Moment of Joy's Eternal Stage
+2-Pc: Increases the wearer's SPD by 6%. When the wearer's Elation reaches 40% or higher, the wearer's action advances by 40% immediately when entering combat.
+
+Subspace ASC Center
+
+Link Rope: ASC Negative Film
+Planar Sphere: ASC Dark Fissure
+2-Pc: Increases the wearer's SPD by 6%. When the wearer's SPD reaches 145 or higher, increases all allies' Break Effect by 18% after entering combat. This effect cannot stack.
+
+### 1402 "The Fluffy Movie: Overheated": Manage a dessert shop, complete comic drafts, and obtain Self-Modeling Resin and other rewards!
+Leave Fluffy Across the Blue unfinished? Sorry, but the greatest and most responsible comic artist, Blurry_QR_Colt, could never do such a thing. In fact, she's even going to draw a gourmet story version! She has left behind an inheritance waiting to be claimed. To get your hands on it, you'll have to first finish this masterpiece. However, "drawing" comics isn't as simple as you think...
+
+Limited-Time Event Period
+After the Version 4.7 update – 2026/12/23 03:59:00
+※ After the limited-time event concludes, "The Fluffy Movie: Overheated" will be moved to Conventional Memoir, where Trailblazers can continue to experience its gameplay.
+
+Participation Requirement
+Trailblaze Level ≥ 21
+※ This content can be experienced in advance through the Finality's Vision function.
+※ It is recommended that Trailblazers complete the Trailblaze Mission "Planarcadia — Now, Lay Laughter to All Stars" before experiencing this content.
+
+Event Rewards
+■ Limited-Time Rewards
+
+■ Permanent Rewards
+
+Event Details
+At the invitation of Blurry_QR_Colt, the Trailblazer will enter the comic world and run "God's Dessert Shop" to complete the overdue bonus chapter pages for Fluffy Across the Blue.
+
+The Trailblazer needs to promptly prepare desserts based on orders to satisfy customers and earn revenue.
+
+While managing the shop, the Trailblazer will gradually upgrade shop equipment, unlock new ingredients and desserts, and accelerate the progress of completing the comic drafts.
+
+Complete each episode's Crunch Goals to boost your Crunch Progress and earn permanent rewards.
+
+Complete limited-time missions during the event period to obtain limited-time rewards.
+
+Attention
+After the "The Fluffy Movie: Overheated" limited-time event ends, Trailblazers will no longer be able to obtain the limited-time rewards, but they can still visit the Starfroster map to experience the event and obtain permanent rewards.
+
+### 1414 "Interastral Peace Gala: Road to Fame": Defeat formidable foes to obtain Tracks of Destiny and other rewards!
+Want to become the star of the show? Step onto the stage, take down your rivals, and win cheers and applause with your brilliance!
+
+Event Period
+After the Version 4.7 update – 2026/12/23 03:59:00
+
+Participation Requirement
+Trailblaze Level ≥ 21
+
+Limited-Time Rewards
+
+Event Details
+After the event starts, a new challenge stage will be unlocked daily, with 5 stages in total. Each challenge stage is split into "Warm-Up Phase" and "Finals Phase."
+
+In challenge stages, Trailblazers can use designated trial characters to participate in the challenge, or swap in the same characters they have.
+
+In each stage, Trailblazers can accumulate Popularity during the "Warm-Up Phase" by breaking enemy Shields. Popularity can activate buffs. These buffs take effect not only in the "Warm-Up Phase," but can also be carried over into the "Finals Phase."
+
+After entering the "Finals Phase," puncture the formidable foe's HP bar as many times as possible to obtain the corresponding "Rating Rewards."
+
+If your owned character's Level, Traces, Relics, Eidolons and their Light Cone Level are below the required standard, they will be automatically enhanced. This enhancement only applies within the event.
+
+Attention
+During the event period, rewards can be claimed via Limited-Time Rewards upon achieving specific challenge goals within the stages.
+
+During the event, after achieving an SS rating in all stages, you can claim the Collection Showcase item "Showstopper" Medal in "Commemorative Medals."
+
+### 1428 
+
+
+### 1451 Relic Recon: Participate to get 5-star +15 Relics!
+A mysterious collection vault in the Herta Space Station has opened its doors to you, filled with countless chests containing wondrous items. If you could get your hands on a special access card...
+
+Event Period
+After the Version 4.7 update — 2026/12/23 03:59:00
+
+Event Requirement
+Trailblaze Level ≥ 21
+
+Event Rewards
+
+Event Details
+Obtain up to six 5-star +15 Relics for different slots, each with 4 initial Subsidiary Stats, through the Relic Recon event.
+
+Obtain "Access Cards" during the event by completing a series of missions.
+
+Before using an "Access Card" to obtain a Relic, Trailblazers can designate a character. The system will then recommend suitable Planar Ornament and Cavern Relic Sets. Alternatively, Trailblazers can customize which Relic Sets they want to obtain.
+
+Each "Access Card" can be used to open one box, which guarantees one 5-star +15 Relic with 4 initial Subsidiary Stats.
+
+Obtained Relics can be temporarily stored. You can store up to 1 Relic for each slot at a time, for a total of 6 Relics.
+
+If you obtain a new Relic for a slot that already has a stored Relic, you can choose whether to replace it.
+
+Stored Relics can be equipped on characters. During the event, these Relics will have a special locked status in the Inventory and cannot be unlocked. This special lock will convert to a normal lock after the event ends.
+
+Opening a certain number of boxes will trigger a "Guarantee" Box. The Main Stat of the Relic from this box is guaranteed to be the system-recommended Main Stat for the designated character, and it will have at least 2 effective Subsidiary Stats.
+
+The "Guarantee" Box prioritizes offering Relics positions that have not been offered by the "Guarantee" Box before.
+
+Special Notes
+The selected character affects prompts such as Relic stat compatibility and rating. It also influences the Main/Subsidiary Stats of Relics from the "Guarantee" Box.
+
+Changing the designated character or Relic set partway through the event will only affect the results of subsequent boxes. Any Relics already stored will be unaffected.
+
+### POST 47385253
+Version 4.7 Event Warp: Phase I
+
+[IMG]Hello, Trailblazers:
+The drop rates for the limited 5-star character Aeon ★ Aha (Elation: Quantum) and the limited 5-star Light Cone "Upon the First Echo of 'Aha' (Elation)" will be boosted for a limited time. The drop rates for the 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary), as well as the 4-star Light Cones "Trend of the Universal Market (Preservation)," "Geniuses' Repose (Erudition)," and "Shadowed by Night (The Hunt)" will be boosted for a limited time. The Warp period is from after the Version 4.7 update on 2026/11/11 – 2026/12/22 15:00 (server time).
+The limited 5-star characters Silver Wolf LV.999 (Elation: Imaginary), Sparxie (Elation: Fire), and Yao Guang (Elation: Physical), and the limited 5-star Light Cones "Welcome to the Cosmic City (Elation)," "Dazzled by a Flowery World (Elation)," and "When She Decided to See (Elation)" will return. The Warp period is from after the Version 4.7 update on 2026/11/11 – 2026/12/02 11:59 (server time).
+[IMG]▌"A Comedy of Stars" and "Brilliant Fixation: Upon the First Echo of 'Aha'" Event Warps
+● During the "A Comedy of Stars" Character Event Warp, the drop rates of the limited 5-star character Aeon ★ Aha (Elation: Quantum) and 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary) will be boosted for a limited-time.
+● During the "Brilliant Fixation: Upon the First Echo of 'Aha'" Light Cone Event Warp, the drop rates of the limited 5-star Light Cone "Upon the First Echo of 'Aha' (Elation)" and 4-star Light Cones "Trend of the Universal Market (Preservation)," "Geniuses' Repose (Erudition)," and "Shadowed by Night (The Hunt)" will be boosted for a limited time.
+
+▌"Indelible Coterie: Silver Wolf LV.999" and "Coalesced Truths: Welcome to the Cosmic City" Event Warps
+● During the "Indelible Coterie: Silver Wolf LV.999" Character Event Warp, the drop rates of the limited 5-star character Silver Wolf LV.999 (Elation: Imaginary) and 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary) will be boosted for a limited time.
+● During the "Coalesced Truths: Welcome to the Cosmic City" Light Cone Event Warp, the drop rates of the limited 5-star Light Cone "Welcome to the Cosmic City" (Elation) and 4-star Light Cones "Trend of the Universal Market (Preservation)," "Geniuses' Repose (Erudition)," and "Shadowed by Night (The Hunt)" will be boosted for a limited time.
+
+▌"Indelible Coterie: Sparxie" and "Coalesced Truths: Dazzled by a Flowery Worl
+
+### POST 47210911
+Honkai: Star Rail Version 4.7 "Now, Lay Laughter to All Stars" Special Program
+
+[IMG]🕙 2026/10/30 19:30 (UTC+8)
+The Honkai: Star Rail Version 4.7 "Now, Lay Laughter to All Stars" Special Program will release on 2026/10/30 19:30 (UTC+8).
+
+In the maddening silence, a voice said: "Laugh, and let THEM hear your existence." And thus, the stars were silent no more, pouring all their radiance into a single burst of laughter.
+Fun lovers of the universe, put on your masks of utmost elation!
+Returning from miHoYo, The Laughter is about to make THEIR livestream debut! What kind of intel will THEY bring us?
+Tune in to the official livestream on 2026/10/30 19:30 (UTC+8). Aha's Night is waiting for you to take the stage!
+
+Follow our official channels to keep up with news on the latest version!
+YouTube:https://youtube.com/live/psifFhA2QAA
+
+Twitch: https://www.twitch.tv/honkaistarrail
+
+
+### POST 47252183
+A Brief on the Version 4.7 Special Program
+The Honkai: Star Rail Version 4.7 "Now, Lay Laughter to All Stars" Special Program has concluded. Brand-new characters, maps, and events are about to come online. Please board the Astral Express at that time and embark on a new adventure!
+Special Program Replay:
+https://youtube.com/live/psifFhA2QAA
+
+The redemption codes for this special program are:
+NEVERGONNAGIVE
+NEVERGONNAMAKE
+AHABLESSYOU
+The redemption codes will expire on October 31 at 23:59 (UTC+8). Please redeem them as soon as possible~
+
+### WIKI Forgotten_Hall/Stages/4.7
+
+
+### WIKI Pure_Fiction/Stages/4.7
+<noinclude>
+{{Pure Fiction Version
+|image             = <gallery>
+Event Pure Fiction Fiction Made Truth.png|Banner
+Fiction Made Truth.png|Icon
+</gallery>
+|time_start        = 2026/11/30 04:00:00
+|time_end          = 2027/01/11 04:00:00
+|prev              = 4.6
+|next              = 
+}}
+</noinclude>
+
+==Fiction Made Truth==
+{{Clr}}
+{{Whimsicality
+|time_start        = 2026/11/30 04:00:00
+|time_end          = 2027/01/11 04:00:00
+|whim_name         = Punchline Acquisition
+|whim_eff          = Each time Punchline is gained, allies will additionally accumulate {{Color|h|2}} Grit Value.
+|whim_name2        = Concordant Truce
+|whim_eff2         = This stage has a special Elation Skill. When entering Aha Instant, deals {{Color|h|15}} instance(s) of Imaginary Elation DMG to a random enemy target. When an enemy target is defeated by any target, obtains {{Color|h|1}} Punchline point(s).
+|whim_name3        = Surging Grit
+|whim_eff3         = Upon entering "Surging Grit," Aha immediately gains an extra turn where a fixed amount of {{Color|h|20}} Punchline is taken into account. During this turn, Punchline is not consumed, and Elation Skill DMG dealt is {{Color|h|50%}} of the original DMG. During "Surging Grit," DMG taken by enemy targets increases by {{Color|h|50%}}, and Aha Instant's SPD increases by {{Color|h|40}}.
+|caco_name1        = Euphoria
+|caco_eff1         = During "Surging Grit," enemy targets take {{Color|h|30%}} more Elation DMG, and additionally increases Aha Instant's SPD by {{C
+
+### WIKI Apocalyptic_Shadow/Stages/4.6
+<noinclude>
+{{Apocalyptic Shadow Version
+|image             = <gallery>
+Event Apocalyptic Shadow Dominance of Oblivion.png|Banner
+Dominance of Oblivion.png|Icon
+</gallery>
+|time_start        = 2026/10/05 04:00:00
+|time_end          = 2026/11/16 04:00:00
+|prev              = 4.5
+|next              = 4.7
+}}
+__TOC__
+</noinclude>
+{{Clr}}
+==Dominance of Oblivion==
+{{Tabber
+|Normal
+|{{Apocalyptic Shadow
+|time_start        = 2026/10/05 04:00:00
+|time_end          = 2026/11/16 03:59:59
+|levels            = 60;70;80;90
+|rtype1            = Physical,Fire,Wind,Imaginary
+|rtype2            = Physical,Fire,Lightning,Imaginary
+|obj               = Gain 4000 points;Gain 5200 points;Gain 6600 points
+|main_buff         = Ruinous Embers
+|main_buff_desc    = When an enemy target with {{Color|h|"Steadfast Safeguard"}} is inflicted with {{Color|h|Weakness Break}}, dispels control states from all allies, action advances, and grants Aha an extra turn (this turn will count as {{Color|h|10}} fixed Punchline points).<br />Increases Ultimate DMG dealt to all enemies by {{Color|h|25%}} and Elation DMG by {{Color|h|10%}}.
+|sub_buff_1_1      = Magic Time
+|sub_buff_1_1_desc = At the start of battle, when there are 1/2/3/4 Elation character(s) in the team, increases the Elation of all allies by {{Color|h|10%}}/{{Color|h|20%}}/{{Color|h|30%}}/{{Color|h|40%}}.
+|sub_buff_1_2      = Collapse on Sight
+|sub_buff_1_2_desc = Increases all enemies' Break DMG taken by {{Color|h|10%}}. After Breaking an enemy's Weakne
+
+### WIKI Anomaly_Arbitration/Stages/4.7
+{{Anomaly Arbitration Version
+|image             = <gallery>
+Event Anomaly Arbitration Hidden Stage.png|Banner
+Hidden Stage.png|Icon
+</gallery>
+|time_start        = 2026/11/11 06:00:00
+|time_start_offset = GMT+8
+|time_end          = 2026/12/23 06:00:00
+|time_end_offset   = GMT+8
+|prev              = 4.6
+|next              = 
+}}
+'''Hidden Stage''' is the [[Anomaly Arbitration]] stage for [[Version 4.7]].
+
+==Hidden Stage==
+===Knights===
+{{Anomaly Arbitration Knight
+<!-- Knight I -->
+|1_cycles   = 6
+|1_levels   = 95
+|1_types    = Quantum,Imaginary
+|1_targets  = 
+* Achieve victory in no more than 4 cycles
+* Achieve victory in no more than 2 cycles
+* Have no downed characters
+|1_traits   = 
+* '''Hemovore:''' At the start of ally targets' turns, they lose {{Color|h|500}} HP. This effect can be '''fatal'''.
+|1_w1       = Joy Ascendant;Depth Crawler Protoplasm
+|1_w2       = Blood of the Fallen God: Yabuli
+
+<!-- Knight II -->
+|2_cycles   = 6
+|2_levels   = 95
+|2_types    = Fire,Lightning
+|2_targets  = 
+* Achieve victory in no more than 4 cycles
+* Achieve victory in no more than 2 cycles
+* Have no downed characters
+|2_traits   = 
+* '''Scales:''' Enemy targets initially have {{Color|h|20}} stacks of this effect. Each stack taken reduces enemy targets' DMG taken by {{Color|h|2%}}. Enemy targets lose 1 stack each time they are attacked. Stacks of this effect will reset during boss enemy phase transitions.
+
+|2_w1       = God-Devourer Offspring;Dreamjolt Troupe's Beyond Overcooked
+|2_w2     
+
+### WIKI Forgotten_Hall
+{{Forgotten Hall Tabs}}
+{{Location Infobox
+|title    = 
+|image    = Location Context Game System Forgotten Hall.png
+|icon     = Icon Map Forgotten Hall.png 
+|type     = Game System
+|world    = Astral Express
+|region   = 
+|area     = 
+|subarea  = Parlor Car
+}}
+{{Description|Civilizations rise and fall, becoming forgotten. The [[Garden of Recollection]] remembers the past, while creating a blueprint for the future.}}
+The '''Forgotten Hall''' is a game mode within the [[Interastral Peace Guide/Treasures Lightward|Treasures Lightward]] section of the [[Interastral Peace Guide]]. It is unlocked after completing {{Mission|Fleeting Lights}}, and can be accessed by speaking with the [[Messenger]].
+
+==Location==
+{{Map Embed|Parlor Car|6|zoom=1300|icon_size=24}}
+
+==How to Unlock==
+[[Trailblaze Level]] 21 is required to unlock {{Mission|Fleeting Lights}} and "The Last Vestiges of the Towering Citadel".
+
+"The Voyage of Navis Astrigera" is unlocked after completing {{Mission|A Dragon Gallant, Its Ocean Distant}}.
+
+Memory of Chaos stages are unlocked after completing "The Last Vestiges of the Towering Citadel".
+
+==Overview==
+Forgotten Hall tests players' ability to quickly clear a diverse range of enemies with a relatively low amount of assistance. It is divided into multiple series of sequential stages with increasing enemy levels. 
+
+Battles in this mode typically consist of two-wave battles against a fixed amount of 1-5 enemies per wave, though one-wave and three-wave structures have bee
+
+### WIKI Anomaly_Arbitration
+{{Event Tabs
+|story    = false
+|gallery  = false
+|subpage1 = Stages
+}}
+{{Location Infobox
+|type     = Game System
+|image    = Location Context Game System Anomaly Arbitration.png
+|icon     = Icon Map Anomaly Arbitration.png
+|world    = Astral Express
+|region   = 
+|area     = 
+|subarea  = Party Car
+|fnvision = indefinite
+}}
+{{Description|"Does a motionless scale necessarily mean it's balanced? Anyone could name at least three counterexamples. But an [[Arbitrator]] can find a hundred reasons to refute them, and it's best to never argue with them at all." &mdash; Pseudo-Perfect, School of Relative Cognition}}
+'''Anomaly Arbitration''' is a game mode within the [[Interastral Peace Guide/Treasures Lightward|Treasures Lightward]] section of the [[Interastral Peace Guide]]. It is unlocked after completing {{Mission|Knot-Tier Saga}}, and can be accessed by speaking with the [[Voice of the Arbitrator]].
+
+==Location==
+{{Map Embed|Party Car Floor 1|14|zoom=1300|icon_size=24}}
+
+==How to Unlock==
+To unlock {{Mission|Knot-Tier Saga}}, {{Mission|Trial of Equilibrium: Part Six|showChapter=0}} must be completed and the player must have at least one instance of each of the following in their historical records:
+
+* A 3-star clear of [[Forgotten Hall]]: Memory of Chaos Stage 12
+* A 3-star clear of [[Pure Fiction]] Stage 4
+* A 3-star clear of [[Apocalyptic Shadow]] at Difficulty 4
+
+==Overview==
+Anomaly Arbitration refreshes with each [[Version]] update, and provides a significant challenge compar
