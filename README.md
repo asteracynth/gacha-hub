@@ -18,7 +18,7 @@ App cá nhân (PWA) theo dõi phiên bản, banner, event, endgame, code và nh�
 | `data/redeemed.json` | trạng thái auto-redeem code & điểm danh HoYoLAB (không chứa cookie/UID) |
 | `data/rules/` | thu nhập để tính lượt quay, việc hằng ngày |
 | `scripts/check-data.mjs` | kiểm tra dữ liệu, chạy trước mỗi lần deploy |
-| `scripts/auto-redeem.py` | tự động nhập code & điểm danh HoYo (`pp`, `gi`, `zzz`) qua `redeem.yml` |
+| `scripts/auto-redeem.py` | tự động nhập code & điểm danh HoYo (`pp`, `gi`, `zzz`) qua `redeem.yml`: quét code 2 lần/ngày (08:23 và 20:23 giờ VN), chỉ cài thư viện và đăng nhập khi có code mới; điểm danh 1 lần/ngày lúc 00:17 giờ VN; chạy tay từ nút **Nhập ngay** trên app |
 
 Giờ lưu dạng ISO có múi giờ, ví dụ `2026-12-16T11:00:00+07:00`. App luôn hiển thị theo giờ Việt Nam.
 

@@ -336,7 +336,7 @@ async def run_live(
 
         eff_cookie = refreshed_cache[raw_cookie]
         if raw_cookie not in clients_by_cookie:
-            client = genshin.Client(eff_cookie)
+            client = genshin.Client(eff_cookie, lang="vi-vn")  # tên phần thưởng điểm danh bằng tiếng Việt
             clients_by_cookie[raw_cookie] = client
             uid_map: dict[Any, tuple[int, str | None]] = {}
             try:
@@ -554,6 +554,8 @@ def main() -> int:
     parser.add_argument("--games", default="pp,gi,zzz", help="Comma-separated game keys (pp,gi,zzz)")
     parser.add_argument("--code", default="", help="Optional single code to redeem manually")
     parser.add_argument("--no-daily", action="store_true", help="Skip daily check-in")
+    parser.add_argument("--no-codes", action="store_true", help="Only the daily check-in, no code scan")
+    parser.add_argument("--check-new", action="store_true", help="Only scan: write new=true/false to GITHUB_OUTPUT, no login")
     parser.add_argument("--sync-feed", action="store_true", help="Merge active hoyo-codes into data/feed.json")
     parser.add_argument("--dry-run", action="store_true", help="Fetch codes and show planned actions without redeeming")
     args = parser.parse_args()
@@ -571,7 +573,10 @@ def main() -> int:
     )
     feed = load_json(FEED_PATH, {"updatedAt": iso_vn(), "items": [], "codes": [], "upcoming": []})
 
-    codes_by_game, hoyo_fetched = collect_codes(games, feed, manual_code)
+    if args.no_codes:
+        codes_by_game, hoyo_fetched = {g: [] for g in games}, {}
+    else:
+        codes_by_game, hoyo_fetched = collect_codes(games, feed, manual_code)
 
     if args.dry_run:
         lines = ["### Dry-run (không gọi API HoYo, không ghi file)"]
@@ -595,6 +600,24 @@ def main() -> int:
         feed_changed = sync_feed_codes(feed, hoyo_fetched)
         if feed_changed:
             save_json(FEED_PATH, feed)
+
+    if args.check_new:
+        # cheap scan (standard library only): is there a code nobody has tried yet?
+        store = redeemed.get("codes") or {}
+        pending = [
+            f"{g}:{c}"
+            for g in games
+            for c in codes_by_game[g]
+            if (store.get(f"{g}:{c}") or {}).get("status") not in TERMINAL_STATUSES
+        ]
+        write_summary(
+            [f"- Có {len(pending)} code mới cần thử: {', '.join(pending[:10])}"] if pending else ["- Không có code mới, bỏ qua bước nhập."]
+        )
+        out = os.environ.get("GITHUB_OUTPUT")
+        if out:
+            with open(out, "a", encoding="utf-8") as fh:
+                fh.write(f"new={'true' if pending else 'false'}\n")
+        return 0
 
     raw_cookies = os.environ.get("HOYO_COOKIES", "").strip()
     if not raw_cookies:

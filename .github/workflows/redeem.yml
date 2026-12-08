@@ -2,7 +2,8 @@ name: Tự động nhập code & điểm danh HoYo
 
 on:
   schedule:
-    - cron: '23 */3 * * *'   # mỗi 3 giờ
+    - cron: '23 1,13 * * *'   # quét code 2 lần/ngày (08:23 và 20:23 giờ VN), chỉ nhập khi có code mới
+    - cron: '17 17 * * *'     # điểm danh 1 lần/ngày (00:17 giờ VN, sau mốc đổi ngày của HoYoLAB)
   workflow_dispatch:
     inputs:
       games:
@@ -16,7 +17,7 @@ on:
         default: ''
         type: string
       run_daily:
-        description: 'Điểm danh HoYoLAB hằng ngày'
+        description: 'Điểm danh HoYoLAB'
         required: false
         default: true
         type: boolean
@@ -36,34 +37,51 @@ jobs:
     timeout-minutes: 15
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+    env:
+      DAILY_CRON: '17 17 * * *'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          cache: 'pip'
-          cache-dependency-path: 'scripts/requirements-redeem.txt'
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - name: Cài thư viện auto-redeem
-        run: pip install -r scripts/requirements-redeem.txt
-      - name: Chạy auto-redeem & điểm danh
+      # which job this is: daily check-in, code scan, or a manual run from the app
+      - id: plan
+        name: Chọn việc cần làm
         env:
           HOYO_COOKIES: ${{ secrets.HOYO_COOKIES }}
-          HOYO_UIDS: ${{ secrets.HOYO_UIDS }}
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
           INPUT_GAMES: ${{ inputs.games }}
           INPUT_CODE: ${{ inputs.code }}
           INPUT_RUN_DAILY: ${{ inputs.run_daily }}
         run: |
-          args=(--sync-feed --games "${INPUT_GAMES:-pp,gi,zzz}")
-          if [ -n "$INPUT_CODE" ]; then
-            args+=(--code "$INPUT_CODE")
+          # only letters and digits reach the command line
+          games="$(printf %s "${INPUT_GAMES:-pp,gi,zzz}" | tr -cd 'a-z,')"
+          INPUT_CODE="$(printf %s "$INPUT_CODE" | tr -cd 'A-Za-z0-9')"
+          if [ "$EVENT" = "schedule" ] && [ "$SCHEDULE" = "$DAILY_CRON" ]; then
+            echo "args=--games $games --no-codes" >> "$GITHUB_OUTPUT"
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT" = "schedule" ]; then
+            # code scan: standard library only, no install and no login unless a new code exists
+            python scripts/auto-redeem.py --check-new --sync-feed --games "$games"
+            echo "args=--sync-feed --games $games --no-daily" >> "$GITHUB_OUTPUT"
+          else
+            args="--sync-feed --games $games"
+            [ -n "$INPUT_CODE" ] && args="$args --code $INPUT_CODE"
+            [ "$INPUT_RUN_DAILY" = "false" ] && args="$args --no-daily"
+            echo "args=$args" >> "$GITHUB_OUTPUT"
+            echo "run=true" >> "$GITHUB_OUTPUT"
           fi
-          if [ "$INPUT_RUN_DAILY" = "false" ]; then
-            args+=(--no-daily)
-          fi
-          python scripts/auto-redeem.py "${args[@]}"
+      - name: Cài thư viện auto-redeem
+        if: steps.plan.outputs.run == 'true' || steps.plan.outputs.new == 'true'
+        run: pip install -r scripts/requirements-redeem.txt
+      - name: Chạy auto-redeem & điểm danh
+        if: steps.plan.outputs.run == 'true' || steps.plan.outputs.new == 'true'
+        env:
+          HOYO_COOKIES: ${{ secrets.HOYO_COOKIES }}
+          HOYO_UIDS: ${{ secrets.HOYO_UIDS }}
+          ARGS: ${{ steps.plan.outputs.args }}
+        run: python scripts/auto-redeem.py $ARGS
       - name: Kiểm tra dữ liệu
         run: node scripts/check-data.mjs
       - id: commit

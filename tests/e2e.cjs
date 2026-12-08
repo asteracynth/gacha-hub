@@ -7,10 +7,15 @@ const BASE=process.env.BASE||"http://localhost:8765";
 const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:412,height:915},timezoneId:'Asia/Ho_Chi_Minh'});const p=await ctx.newPage();
 const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error'&&!/fonts|ERR_|status of 4/.test(m.text()))errs.push(m.text())});
 // fake GitHub: a prefs file in memory
+const dispatched=[];
 let prefs={starred:[],wishlist:[{name:'inZOI',threshold:30}],newsGames:['Stardew Valley','Graveyard Keeper 2'],taste:'x'},push={subscriptions:[]},sha=1,puts=[];
 const enc=o=>Buffer.from(JSON.stringify(o)).toString('base64');
 await ctx.route('https://api.github.com/**',async r=>{const u=r.request().url(),m=r.request().method();
  if(/\/repos\/asteracynth\/gacha-hub$/.test(u))return r.fulfill({json:{permissions:{push:true}}});
+ // redeem workflow: dispatch accepted, the run is already finished, the result file is read back
+ if(/redeem\.yml\/dispatches$/.test(u)){dispatched.push(JSON.parse(r.request().postData()));return r.fulfill({status:204,body:''})}
+ if(/redeem\.yml\/runs/.test(u))return r.fulfill({json:{workflow_runs:[{status:'completed',conclusion:'success',created_at:new Date().toISOString()}]}});
+ if(/contents\/data\/redeemed\.json/.test(u))return r.fulfill({json:{content:enc({updatedAt:null,cookieStatus:'ok',daily:{gi:{date:'2000-01-01',status:'claimed'}},codes:{}})}});
  const isPush=false;
  if(m==='GET')return r.fulfill({json:{content:enc(isPush?push:prefs),sha:String(sha)}});
  if(m==='PUT'){const body=JSON.parse(r.request().postData());const d=JSON.parse(Buffer.from(body.content,'base64').toString());if(isPush)push=d;else prefs=d;sha++;puts.push(body.message);return r.fulfill({json:{content:{sha:String(sha)}}})}
@@ -72,8 +77,21 @@ await p.click('[data-close]');
 // daily check, claim, copy
 await p.goto(BASE+'/#today');await p.waitForTimeout(600);
 ok('đồng hồ reset ngày chạy',/^\d\d:\d\d:\d\d$/.test(await p.textContent('#rclock')));
-const c1=await p.locator('.codes .cc').count();await p.locator('.codes [data-used]').first().click();await p.waitForTimeout(200);
-ok('code đã nhập chuyển xuống mục gấp lại',(await p.locator('.usedc .cc').count())===1&&(await p.locator('.codes .cc').count())===c1);
+const open0=await p.locator('section > .codes .cc').count(),used0=await p.locator('.usedc .cc').count();
+ok('điểm danh hiện thẻ riêng cho từng game, có phần thưởng',(await p.locator('.stamps .st').count())>=1&&(await p.locator('.stamps .st .rw').first().textContent()).length>2);
+ok('code khác server nằm ở mục riêng, không tính là cần nhập',(await p.locator('.usedc summary').allTextContents()).some(t=>/Không dùng được/.test(t)));
+if(open0){await p.locator('section > .codes [data-used]').first().click();await p.waitForTimeout(200);
+ok('code đã nhập chuyển xuống mục gấp lại',(await p.locator('.usedc .cc').count())===used0+1&&(await p.locator('section > .codes .cc').count())===open0-1);}
+ok('mã code dài không bị bẻ giữa chữ',await p.evaluate(()=>[...document.querySelectorAll('.cc .code')].every(e=>e.getBoundingClientRect().height<40)));
+// run now from the app: dispatch, progress, result read back
+await p.click('[data-redeem-open]');await p.waitForTimeout(300);
+ok('hộp thoại nhập code mở',await p.evaluate(()=>document.getElementById('dlg').open));
+await p.click('[data-redeem-run]');await p.waitForTimeout(7500);
+ok('gửi lệnh chạy cho cả 3 game, có điểm danh',dispatched.length===1&&dispatched[0].inputs.games==='pp,gi,zzz'&&dispatched[0].inputs.run_daily==='true');
+ok('thanh tiến trình báo xong và nạp lại kết quả',(await p.textContent('#rdprog')).includes('Đã cập nhật'));
+await p.fill('#rdc','test123');await p.selectOption('#rdg','zzz');await p.click('[data-redeem-one]');await p.waitForTimeout(400);
+ok('nhập riêng một code: chỉ code đó, không điểm danh',dispatched.length===2&&dispatched[1].inputs.code==='TEST123'&&dispatched[1].inputs.games==='zzz'&&dispatched[1].inputs.run_daily==='false');
+await p.click('[data-close]');
 if(await p.locator('[data-claim]').count()){await p.locator('[data-claim]').first().click();await p.waitForTimeout(200);ok('đánh dấu đã nhận quà',(await p.locator('.ticket.done').count())>=1);}
 // offline mode
 await p.reload();await p.waitForTimeout(800);await ctx.setOffline(true);await p.goto(BASE+'/#today').catch(()=>{});await p.waitForTimeout(800);
