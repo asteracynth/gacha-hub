@@ -217,7 +217,9 @@ function viewCalendar() {
       const grp = list.filter(i => kinds.includes(i.kind)).sort((a,b) => a.s - b.s), lanes = [];
       for (const i of grp) {
         const a0 = x(i.s), point = i.kind === 'livestream', b0 = point ? a0 : Math.max(a0 + 18, x(i.e)), w = b0 - a0;
-        const lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? (i.bannerType === 'lightcone' ? 'Nón ánh sáng ' : 'Vũ khí ') + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.title) + (i.predicted ? ' (dự kiến)' : '');
+        let lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? (i.bannerType === 'lightcone' ? 'Nón ánh sáng ' : 'Vũ khí ') + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.title) + (i.predicted ? ' (dự kiến)' : '');
+        // a long version name under a livestream mark loses its quoted subtitle rather than being covered
+        if (i.kind === 'patch' && grp.some(o => o.kind === 'livestream' && x(o.s) > a0 + 40 && x(o.s) < a0 + textW(lab) + 18)) lab = lab.replace(/\s*"[^"]*"/, '');
         const tw = point ? 4 : textW(lab) + 18, bw = point ? 0 : Math.max(w, tw);
         const occ = point ? a0 + tw + 14 : a0 + bw;
         // livestreams sit on the version bar itself instead of taking a row

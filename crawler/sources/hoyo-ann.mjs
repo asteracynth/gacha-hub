@@ -22,6 +22,9 @@ const clean = s => htmlToText(s).replace(/\s+/g, ' ').trim();
 function shortTitleVi(t) {
   const q = t.match(/Sự Kiện(?: Web)? ["“]([^"”]+)["”]/i) || t.match(/^Giới Thiệu (?:Sự Kiện )?["“]([^"”]+)["”]/i) || t.match(/^["“]([^"”]+)["”]/);
   if (q) return q[1];
+  // one quoted name in the title ('Chi Tiết Sự Kiện Rút Thời Trang "Mỹ Học Vũ Trụ"') is the event's name
+  const one = [...t.matchAll(/["“]([^"”]{5,})["”]/g)];
+  if (one.length === 1 && !/^Cập Nhật/i.test(one[0][1])) return one[0][1];
   const segs = t.replace(/^Sự kiện\s+/i, '').split(/:\s|,\s/).map(x => x.replace(/[!.]+$/, '').trim()).filter(Boolean);
   const vi = x => /[à-ỹđ]/i.test(x);
   // 'Encounter: Interlude…: Cập Nhật Thiên Âm Nhã Tập' -> the Vietnamese part
