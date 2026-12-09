@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T19:01:00+07:00",
+ "updatedAt": "2026-12-09T13:46:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -588,7 +588,7 @@
    "img": "img/hsr/4bc87c84018c9a.webp",
    "notice": "Nhà Khai Phá thân mến:\nTrong thời gian sự kiện, Nhà Khai Phá có thể tăng cấp Vinh Dự Vô Danh trong \"Vinh Dự Vô Danh\" để nhận Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh và phần thưởng khác.\nSau khi mở khóa \"Vinh Quang Khách Vô Danh\", nhận ngay Ngọc Ánh Sao*680, tăng cấp Vinh Dự Vô Danh có thể nhận thêm Vụn Ký Ức Nón Ánh Sáng*1, Vé Tinh Cầu Đặc Biệt*4, Nón Ánh Sáng 4 Sao Tự Chọn, Xúc Xắc Biến Số*1, Bụi Nhựa Tự Tạo*2, Xác Di Vật, Nguyên Liệu Vận Mệnh Thông Dụng \"Giọt Lệ Trong Mơ\" và phần thưởng khác!\nNếu Nhà Khai Phá mở khóa Huân Chương Khách Vô Danh, ngoài những phần thưởng bên trên sẽ lập tức tăng 10 cấp Vinh Dự Vô Danh, còn nhận được avatar Nihilux - Tuần Du, avatar Aeon ★ Aha - Diễu Hành, Vụn Ký Ức Nón Ánh Sáng*1, Ngọc Ánh Sao*200, Nhiên Liệu!\n\nThời Gian Mở\nSau khi cập nhật phiên bản 4.7 - 2026/12/21 03:59:00\n\nĐiều Kiện Tham Gia\nCấp Khai Phá ≥12, và hoàn thành nhiệm vụ khai phá \"Jarilo-VI\" - \"Cô Ấy Chờ Lưỡi Kiếm Đã Quá Lâu Rồi\"\n\nHướng Dẫn \"Vinh Dự Vô Danh\"\nSau khi mở Vinh Dự Vô Danh, sẽ tự động mở khóa Quà Tặng Khách Vô Danh. Nhà Khai Phá hoàn thành nhiệm vụ tuần, nhiệm vụ kỳ này sẽ nhận EXP, tăng cấp Vinh Dự Vô Danh. Giới hạn cấp Vinh Dự Vô Danh là Cấp 70, khi đạt cấp nhất định sẽ nhận Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh và phần thưởng khác.\n\nNhiệm Vụ Tuần sẽ làm mới vào 04:00 thứ Hai mỗi tuần (thời gian server).\n\nNhà Khai Phá đã mở khóa Vinh Quang Khách Vô Danh, nếu cần có thể mua Huân Chương Vinh Dự để tăng cấp đến Huân Chương Khách Vô Danh.\n\nLưu Ý\nTrong thời gian sự kiện kỳ này, sau khi đạt cấp tối đa sẽ không thể nhận được EXP thông qua nhiệm vụ nữa.\n\nNếu trong trường hợp đặc biệt dẫn đến mua Vinh Quang Khách Vô Danh hoặc Huân Chương Khách Vô Danh bị trùng, EXP Khách Vô Danh sẽ không thể cộng dồn, và sẽ trực tiếp hoàn trả Mộng Ước Viễn Cổ*750 hoặc Mộng Ước Viễn Cổ*1410 tương ứng với giá đã mua.\n\nNếu trong trường hợp đặc biệt dẫn đến mua Huân Chương Vinh Dự bị trùng, sẽ trực tiếp hoàn trả Mộng Ước Viễn Cổ*860.\n\n2026/12/21 02:59:00 sẽ đóng mua Vinh Quang Khách Vô Danh, Huân Chương Khách Vô Danh, Huân Chương Vinh Dự thuộc sự kiện lần này, sau khi đóng mua Nhà Khai Phá vẫn có thể hoàn thành nhiệm vụ Vinh Dự Vô Danh và nhận thưởng, Nhà Khai Phá vui lòng chú ý thời gian có thể mua và thời gian sự kiện.\n\nTrong trung tâm nạp trên web, thời gian mua đạo cụ Vinh Quang Khách Vô Danh, Huân Chương Khách Vô Danh, Huân Chương Vinh Dự sẽ kết thúc vào 2026/12/20 03:59:00, Nhà Khai Phá sử dụng trung tâm nạp trên web hãy chú ý thời gian mua nhé.",
    "kind": "event",
-   "title": "Cập Nhật \"Vinh Dự Vô Danh\" Phiên Bản 4.7",
+   "title": "Vinh Dự Vô Danh",
    "fullTitle": "Cập Nhật \"Vinh Dự Vô Danh\" Phiên Bản 4.7",
    "titleEn": "Version 4.7 \"Nameless Honor\" Update",
    "free": true,
@@ -670,6 +670,7 @@
    "fullTitle": "\"Lễ Hội Hành Tinh Hòa Bình: Con Đường Thành Danh\": Đánh bại cường địch, nhận Dấu Chân Vận Mệnh và phần thưởng khác!",
    "titleEn": "Interastral Peace Gala: Road to Fame",
    "free": false,
+   "summary": "Sự kiện thử thách gồm 5 ải, mỗi ải có Giai Đoạn Khởi Động và Giai Đoạn Chung Kết. Người chơi từ Cấp Khai Phá 21 trở lên tham gia bằng cách phá Khiên địch để tích Độ Nóng kích hoạt buff, rồi đánh xuyên HP Cường Địch ở Giai Đoạn Chung Kết. Phần thưởng gồm Thưởng Cấp Bậc theo sát thương gây ra, Thưởng Hạn Giờ khi hoàn thành mục tiêu chỉ định, và đạo cụ Tủ Trưng Bày huy chương “Ngôi Sao Sân Khấu” khi đạt hạng SS ở tất cả ải.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/b3813a8b554e2cb2dc39bcfe7fc9710f_5209650687223583034_transformed.png"
   },
   {
@@ -685,6 +686,7 @@
    "fullTitle": "Chi Tiết Sự Kiện \"Nhận Ngay Quà Mở Màn\"",
    "titleEn": "Grab Your Opening Gifts",
    "free": false,
+   "summary": "Sự kiện quà mở màn dành cho người chơi từ Cấp Khai Phá 4, gồm nhiều phần thưởng theo từng hạng mục. Người chơi có thể chọn nhận Tinh Hồn Kỳ Duyên hoặc nhân vật trong Màn Sao Kỳ Duyên và Thiệp Mời Ảo Thuật, trong đó Thiệp Mời còn kèm nguyên liệu nâng nhân vật lên cấp 60. Ngoài ra còn có Kim Linh Đồng Hành, Vé Tinh Cầu Đặc Biệt*20 qua tích điểm danh, thời trang đăng nhập và đạo cụ Món Quà Của Asat Pramad để nhận Di Vật 5 sao cấp tối đa.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/e48963007b2c80aa1d874f4f8b1cb0c6_5909811196145583366_transformed.png"
   },
   {
@@ -696,7 +698,7 @@
    "img": "img/hsr/7ae47cab7a4f44.webp",
    "notice": "Nhà Khai Phá thân mến:\nLấy ánh trăng sao làm trang sức, tô điểm cho bộ trang phục thiết kế riêng của Nữ Thần Quay Thưởng. Thời trang mới \"Quay Thưởng Tinh Tú\" của \"Aeon ★ Aha\" sẽ ra mắt trong phiên bản 4.7!\n\nChi Tiết Sự Kiện Rút Thời Trang \"Sân Khấu Huyễn Lạc\"\nTrong thời gian sự kiện, Nhà Khai Phá có thể dùng \"Thư Mời Thời Trang\" trong \"Sân Khấu Huyễn Lạc\" để quay thưởng nhận thời trang mới \"Quay Thưởng Tinh Tú\" của \"Aeon ★ Aha\", và Thời Trang Khai Phá - Lưng \"Đường Ray Tinh Cầu Ảo Nguyệt\", Danh Thiếp \"Thời Khắc Cuồng Hoan\", Bong Bóng Chat \"Quay Thưởng Vũ Trụ\" v.v.\n\n■Thời Gian Sự Kiện\nSau khi cập nhật phiên bản 4.7 - 2026/12/23 03:59:00\n\n■Quy Tắc Sự Kiện\nTrong sự kiện rút thời trang \"Sân Khấu Huyễn Lạc\" kỳ này, có tổng cộng 8 phần thưởng. Mỗi lần rút chắc chắn nhận được 1 phần thưởng trong đó, và phần thưởng sẽ không nhận trùng, phần thưởng đã rút sẽ bị loại bỏ khỏi Kho Thưởng.\n\nLần rút đầu tiên sẽ miễn phí, các lần rút sau cần tiêu hao \"Thư Mời Thời Trang\", số lượng tiêu hao sẽ tăng dần theo số lần rút; Tỷ lệ rút được thời trang \"Quay Thưởng Tinh Tú\" cũng sẽ tăng dần theo số lần rút.\n\nKhi rút được thời trang \"Quay Thưởng Tinh Tú\", sẽ nhận được tất cả phần thưởng còn lại trong Kho Thưởng.\n\nNgọc Ánh Sao*100 có thể đổi Thư Mời Thời Trang*1.\n\n■Nội dung Kho Thưởng và xác suất rút\nTrong sự kiện rút thời trang \"Sân Khấu Huyễn Lạc\" kỳ này, các phần thưởng và tỷ lệ nhận ban đầu lần lượt như sau:\n\nNội Dung Phần Thưởng\n| Tỷ Lệ Cơ Bản\n|\nThời trang Aeon ★ Aha \"Quay Thưởng Tinh Tú\"\n| 0.050%\n|\nThời Trang Khai Phá - Lưng \"Đường Ray Tinh Cầu Ảo Nguyệt\"\n| 0.150%\n|\nXúc Xắc Biến Số*1\n| 1.000%\n|\nDanh Thiếp \"Thời Khắc Cuồng Hoan\"\n| 1.800%\n|\nBụi Nhựa Tự Tạo*2\n| 6.000%\n|\nKhung Chat \"Quay Thưởng Vũ Trụ\"\n| 18.000%\n|\n\"Giọt Lệ Trong Mơ\"*200\n| 33.000%\n|\nNhiên Liệu*5\n| 40.000%\n|\n\nTrong sự kiện rút thời trang \"Sân Khấu Huyễn Lạc\" kỳ này, số lượng \"Thư Mời Thời Trang\" cần tiêu hao mỗi lần rút và xác suất nhận thời trang \"Quay Thưởng Tinh Tú\" lần lượt như sau:\n\nSố lần rút\n| Số lượng \"Thư Mời Thời Trang\" tiêu hao\n| Xác suất nhận thời trang \"Quay Thưởng Tinh Tú\" lần này\n|\nLần 1\n| 0\n| 0.050%\n|\nLần 2\n| 3\n| 0.250%\n|\nLần 3\n| 5\n| 1.000%\n|\nLần 4\n| 8\n| 1.500%\n|\nLần 5\n| 12\n| 2.000%\n|\nLần 6\n| 15\n| 5.000%\n|\nLần 7\n| 20\n| 25.000%\n|\nLần 8\n| 24\n| 100.000%\n|\n\n※Tiêu hao tối đa Thư Mời Thời Trang*87 có thể nhận toàn bộ phần thưởng.\n※ Sau khi sự kiện rút thời trang \"Sân Khấu Huyễn Lạc\" kỳ này kết thúc, tiến độ rút sẽ không được bảo lưu.\n\n■Chi Tiết Thời Trang\n\"Quay Thưởng Tinh Tú\" chỉ dành cho \"Aeon ★ Aha\" sử dụng.\n\nSau khi nhận trang phục có thể nhận được avatar trang phục tương ứng.\n\nThời trang chỉ giới hạn sở hữu 1 món và không thể nhận lại.\n\nSau khi đổi \"Quay Thưởng Tinh Tú\", khi khám phá, chiến đấu, Aeon ★ Aha sẽ mặc trang phục tương ứng, và một số kỹ năng sẽ có hiệu ứng đặc biệt.\n\nViệc thay đổi trang phục sẽ không ảnh hưởng đến diện mạo của nhân vật tương ứng trong diễn biến cốt truyện.",
    "kind": "event",
-   "title": "Chi Tiết Sự Kiện Rút Thời Trang \"Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc\"",
+   "title": "Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc",
    "fullTitle": "Chi Tiết Sự Kiện Rút Thời Trang \"Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc\"",
    "titleEn": "Cosmic Aesthetics: Phantasia Showstage",
    "free": true,
@@ -872,9 +874,8 @@
    "title": "Livestream 4.8",
    "start": "2026-12-11T18:30:00+07:00",
    "end": "2026-12-11T20:30:00+07:00",
-   "predicted": true,
-   "src": "rule",
-   "note": "Dự đoán: thường 12 ngày trước phiên bản"
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47713469"
   },
   {
    "id": "hsr-v4.8-predicted",
@@ -928,19 +929,6 @@
    "title": "Sự kiện crossover Snow Child",
    "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
    "free": true,
-   "src": "official"
-  },
-  {
-   "end": "2026-12-06T22:59:00+07:00",
-   "game": "idv",
-   "id": "idv-free-characters",
-   "kind": "event",
-   "note": "Hết 23:59 UTC+8",
-   "reward": "Chơi thử mọi nhân vật",
-   "start": "2026-11-26T11:00:00+07:00",
-   "title": "Miễn phí dùng toàn bộ nhân vật (trừ Prodigy)",
-   "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
-   "free": false,
    "src": "official"
   },
   {
@@ -1592,8 +1580,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-07T11:00:00+07:00",
-   "end": "2027-01-04T02:59:00+07:00",
+   "start": "2026-12-07T04:00:00+07:00",
+   "end": "2027-01-03T19:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -2152,39 +2140,6 @@
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
    "addedAt": "2026-12-08T12:01:44.580Z"
-  },
-  {
-   "game": "hsr",
-   "code": "IFYOUAREREADINGTHIS",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-08T19:08:44+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "FAREWELL",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-08T19:08:44+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "CREATIONNYMPH",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-08T19:08:44+07:00"
   }
  ],
  "upcoming": [
