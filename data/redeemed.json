@@ -1,30 +1,30 @@
 {
- "updatedAt": "2026-12-08T19:09:53+07:00",
+ "updatedAt": "2026-12-09T09:45:26+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "status": "claimed",
-   "reward": "Lucasprout ×5",
-   "at": "2026-12-08T11:30:24+07:00"
+   "reward": "Mảnh Gỗ Vỡ ×5",
+   "at": "2026-12-09T09:45:23+07:00"
   },
   "gi": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "status": "claimed",
-   "reward": "Fine Enhancement Ore ×3",
-   "at": "2026-12-08T11:30:25+07:00"
+   "reward": "Mora ×5000",
+   "at": "2026-12-09T09:45:24+07:00"
   },
   "zzz": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "status": "claimed",
-   "reward": "Crystallized Plating Agents ×2",
-   "at": "2026-12-08T11:30:26+07:00"
+   "reward": "Film Màu ×20",
+   "at": "2026-12-09T09:45:25+07:00"
   },
   "hsr": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "status": "claimed",
-   "reward": "Nhật Ký Thám Hiểm ×2",
-   "at": "2026-12-08T19:08:49+07:00"
+   "reward": "Aether Cô Đặc ×1",
+   "at": "2026-12-09T09:45:26+07:00"
   }
  },
  "codes": {
