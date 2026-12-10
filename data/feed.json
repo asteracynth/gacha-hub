@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T13:46:00+07:00",
+ "updatedAt": "2026-12-10T17:26:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -703,6 +703,7 @@
    "titleEn": "Cosmic Aesthetics: Phantasia Showstage",
    "free": true,
    "reward": "Stellar Jade ×100",
+   "summary": "Sự kiện rút thời trang Sân Khấu Huyễn Lạc dùng Thư Mời Thời Trang để quay 8 phần thưởng, trong đó có thời trang “Quay Thưởng Tinh Tú” của Aeon ★ Aha và các vật phẩm như lưng thời trang, danh thiếp và khung chat. Lần quay đầu miễn phí, các lần sau tiêu hao Thư Mời tăng dần và tỷ lệ trúng thời trang chính cũng tăng theo; khi trúng thời trang chính sẽ nhận toàn bộ phần thưởng còn lại. Có thể đổi 100 Ngọc Ánh Sao lấy 1 Thư Mời Thời Trang.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/6e4384123be4eb64b63fcb716564c7dd_4072452731087747414_transformed.png"
   },
   {
@@ -868,6 +869,22 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
   },
   {
+   "id": "hsr-ann-1454",
+   "game": "hsr",
+   "start": "2026-12-11T03:00:00+07:00",
+   "end": "2026-12-23T02:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/f511221e047459.webp",
+   "notice": "Thời Gian Sự Kiện\n2026/12/11 04:00:00 - 2026/12/23 03:59:00\n\nĐiều Kiện Tham Gia\nMở khóa \"Con Đường Phiêu Bạt - Hang Động Xâm Thực\"\n\nHướng Dẫn Sự Kiện\nTrong thời gian sự kiện \"Vương Quốc Di Vật\", khi khiêu chiến và vượt ải \"Hang Động Xâm Thực\", có thể nhận thưởng x2.\n\nSau khi dùng số lần thưởng x2 của sự kiện và Sức Mạnh Khai Phá, sẽ nhận thêm 1 lần thưởng ngoài thưởng vốn có.\n\nTrong thời gian sự kiện, số lần x2 phần thưởng có giới hạn, số lần còn khả dụng và giới hạn số lần lấy hiển thị trong giao diện sự kiện Vương Quốc Di Vật làm chuẩn.\n\nSố lần x2 phần thường sẽ không đặt lại trong thời gian sự kiện, Nhà Khai Phá hãy nhớ sắp xếp thời gian đến khiêu chiến nhé.",
+   "kind": "event",
+   "title": "Vương Quốc Di Vật",
+   "fullTitle": "Sự Kiện \"Vương Quốc Di Vật\": Di Vật Hang Động Rơi x2 Hạn Giờ",
+   "titleEn": "Realm of the Strange",
+   "free": false,
+   "summary": "Sự kiện Vương Quốc Di Vật yêu cầu mở khóa “Con Đường Phiêu Bạt - Hang Động Xâm Thực”, sau đó khiêu chiến và vượt ải Hang Động Xâm Thực. Trong sự kiện, người chơi có số lần nhận thưởng x2 giới hạn, và sau khi dùng hết số lần x2 cùng Sức Mạnh Khai Phá sẽ nhận thêm 1 lần thưởng ngoài phần thưởng thông thường. Số lần x2 không đặt lại trong thời gian sự kiện.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/7b5bf6f76c813acb82434e72a5777fba_6532407955847603934_transformed.png"
+  },
+  {
    "id": "hsr-live-4.8",
    "game": "hsr",
    "kind": "livestream",
@@ -928,19 +945,6 @@
    "start": "2026-11-26T11:00:00+07:00",
    "title": "Sự kiện crossover Snow Child",
    "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
-   "free": true,
-   "src": "official"
-  },
-  {
-   "end": "2026-12-08T00:00:00+07:00",
-   "game": "idv",
-   "id": "idv-final-set",
-   "kind": "event",
-   "note": "Ngày 07/12 theo thông báo (múi giờ không nêu rõ)",
-   "reward": "Phần thưởng nhiệm vụ Character Day, vòng 2 từ 11–13/12",
-   "start": "2026-12-07T00:00:00+07:00",
-   "title": "Ithaqua (Night Watch) Character Day",
-   "url": "https://idv.163.com/en/news/announcement/20261203/35288_1321915.html",
    "free": true,
    "src": "official"
   },
@@ -1551,14 +1555,14 @@
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/9d09bcc0876e9a.webp",
-   "notice": "Thời Gian Sự Kiện\nSau khi cập nhật phiên bản 3.4 - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Sau khi mở sự kiện, Người Kết Nối sẽ cùng Kafka và Robin hoàn thành việc quay bộ phim \"Trước Khi Lời Tiên Tri Hạ Màn\".\n• Hoàn thành nhiệm vụ thưởng hạn giờ trong thời gian sự kiện, để nhận Bangboo hợp tác độc quyền Pom-Pom, Chìa Khóa Chuồng Hamster, danh hiệu độc quyền sự kiện \"Khi Cuộc Săn Sắp Bắt Đầu\", Film Màu và các phần thưởng nguyên liệu bồi dưỡng khác.\n※ Đề xuất hoàn thành chính tuyến Mùa 3 Chương 5 \"Ngày Dài Khép Lại\" để có trải nghiệm tốt nhất.\n\nGiới Thiệu Sự Kiện Xuyên Suốt\n• Sự kiện có nhãn Ký Sự Ridu, sau khi thời gian sự kiện kết thúc sẽ được lưu vào Sự Kiện - Tiến Độ Film Màu - Hướng Dẫn Film Màu, Người Kết Nối có thể tiếp tục trải nghiệm nội dung sự kiện trong \"Hướng Dẫn Film Màu\".\n• Sau khi kết thúc sự kiện sẽ không thể nhận phần thưởng hạn giờ, hãy kịp thời nhận nhé.",
+   "notice": "Thời Gian Sự Kiện\nSau khi cập nhật phiên bản 3.4 - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Sau khi mở sự kiện, Người Kết Nối sẽ cùng Kafka và Robin hoàn thành việc quay bộ phim \"Trước Khi Lời Tiên Tri Hạ Màn\".\n• Hoàn thành nhiệm vụ thưởng hạn giờ trong thời gian sự kiện, để nhận Bangboo hợp tác độc quyền Pom-Pom, Chìa Khóa Chuồng Hamster, danh hiệu độc quyền sự kiện \"Ngôi Sao Mới Nổi Của Ridu!\", Film Màu và các phần thưởng nguyên liệu bồi dưỡng khác.\n※ Đề xuất hoàn thành chính tuyến Mùa 3 Chương 5 \"Ngày Dài Khép Lại\" để có trải nghiệm tốt nhất.\n\nGiới Thiệu Sự Kiện Xuyên Suốt\n• Sự kiện có nhãn Ký Sự Ridu, sau khi thời gian sự kiện kết thúc sẽ được lưu vào Sự Kiện - Tiến Độ Film Màu - Hướng Dẫn Film Màu, Người Kết Nối có thể tiếp tục trải nghiệm nội dung sự kiện trong \"Hướng Dẫn Film Màu\".\n• Sau khi kết thúc sự kiện sẽ không thể nhận phần thưởng hạn giờ, hãy kịp thời nhận nhé.",
    "kind": "event",
    "title": "Lạc Lối Trong Mộng Kịch",
    "fullTitle": "Giới Thiệu Sự Kiện \"Lạc Lối Trong Mộng Kịch\"",
    "titleEn": "Lost in a Theatrical Dream",
    "free": true,
    "reward": "Polychrome, Pom-Pom, Hamster Cage Pass",
-   "summary": "Lạc Lối Trong Mộng Kịch là sự kiện trong đó Người Kết Nối cùng Kafka và Robin quay bộ phim “Trước Khi Lời Tiên Tri Hạ Màn”. Người chơi cần đạt Cấp Inter-Knot từ 20 và hoàn thành chính tuyến Chương 1 - Giữa Giờ để tham gia. Hoàn thành các nhiệm vụ thưởng hạn giờ trong sự kiện sẽ nhận Bangboo hợp tác Pom-Pom, Chìa Khóa Chuồng Hamster, danh hiệu “Khi Cuộc Săn Sắp Bắt Đầu”, Film Màu và các nguyên liệu bồi dưỡng khác.",
+   "summary": "Sự kiện Lạc Lối Trong Mộng Kịch yêu cầu Inter-Knot cấp 20 trở lên và đã hoàn thành chính tuyến Chương 1 - Giữa Giờ; trong sự kiện, Người Kết Nối cùng Kafka và Robin quay phim “Trước Khi Lời Tiên Tri Hạ Màn”. Hoàn thành nhiệm vụ thưởng hạn giờ trong sự kiện để nhận Bangboo hợp tác Pom-Pom, Chìa Khóa Chuồng Hamster, danh hiệu độc quyền “Ngôi Sao Mới Nổi Của Ridu!”, Film Màu và nguyên liệu bồi dưỡng khác.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/6b06a2aabff0fa6d96252529d045316c_6732370761037310500.jpg"
   },
   {
@@ -1580,8 +1584,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-07T04:00:00+07:00",
-   "end": "2027-01-03T19:59:00+07:00",
+   "start": "2026-12-07T11:00:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -2140,39 +2144,6 @@
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
    "addedAt": "2026-12-08T12:01:44.580Z"
-  },
-  {
-   "game": "hsr",
-   "code": "IFYOUAREREADINGTHIS",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-09T19:56:21+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "FAREWELL",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-09T19:56:21+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "CREATIONNYMPH",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-09T19:56:21+07:00"
   }
  ],
  "upcoming": [
