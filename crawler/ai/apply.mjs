@@ -14,9 +14,11 @@ export function applyAiEvents(items, { game, ver, events, url, by }) {
   let added = 0, filled = 0;
   for (const e of events) {
     const t = norm(e.title);
-    const match = items.find(i => i.game === game && i.kind === 'event' && !String(i.id).includes('-cal-') &&
-      (norm(i.titleEn || '').includes(t.slice(0, 12)) || t.includes(norm(i.titleEn || '').slice(0, 12)) || norm(i.title).includes(t.slice(0, 12))) &&
-      near(i.start, e.start, 4));
+    // an empty English title must never match (an empty string is "inside" every string); community items keep their own dates
+    const match = items.find(i => i.game === game && i.kind === 'event' && !String(i.id).includes('-cal-') && i.src !== 'community' && (() => {
+      const te = norm(i.titleEn || ''), tv = norm(i.title);
+      return (te.length >= 6 && (te.includes(t.slice(0, 12)) || t.includes(te.slice(0, 12)))) || (tv.length >= 6 && tv.includes(t.slice(0, 12)));
+    })() && near(i.start, e.start, 4));
     const reward = rewardText(e.rewards);
     if (match) {
       if (!match.summary && e.summary) match.summary = e.summary;

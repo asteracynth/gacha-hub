@@ -271,6 +271,21 @@ const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrai
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
 // events without a date, or with no end (kept until the rewards are claimed): listed on the game page only
+// Petit Planet: events read from the HoYoLAB calendar picture have English names; gameta.gg knows them in Vietnamese
+// (its page address is the English name). Names, rewards and the page address are taken over, the dates stay official.
+if (floatRes.pp) {
+  const key = t => String(t || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
+  const bySlug = new Map();
+  for (const f of [...floatRes.pp, ...items.filter(i => i.id.startsWith('pp-gm-'))]) { const sl = (String(f.url || '').match(/\/events\/([^/]+)\/?$/) || [])[1]; if (sl) bySlug.set(key(sl), f); }
+  const gone = new Set();
+  for (const i of items.filter(i => i.game === 'pp' && i.id.includes('-cal-'))) {
+    const f = bySlug.get(key(i.titleEn || i.title)); if (!f) continue;
+    i.titleEn = i.titleEn || i.title; i.title = f.title; if (!i.reward && f.reward) { i.reward = f.reward; i.free = true; }
+    gone.add(f.id);
+  }
+  floatRes.pp = floatRes.pp.filter(f => !gone.has(f.id));
+  items = items.filter(i => !gone.has(i.id));
+}
 feed.floating = [...(feed.floating || []).filter(f => !(f.game in floatRes)), ...Object.values(floatRes).flat()];
 feed.items = items.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));
 feed.codes = codes;
