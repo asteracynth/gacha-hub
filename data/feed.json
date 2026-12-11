@@ -1064,23 +1064,6 @@
    "img": "img/pp/9dab7303efb489.webp"
   },
   {
-   "id": "pp-gm-tro-thanh-nha-sang-tao",
-   "game": "pp",
-   "kind": "event",
-   "title": "Trở Thành Nhà Sáng Tạo",
-   "start": "2026-12-04T09:00:00+07:00",
-   "end": "2026-12-25T02:59:00+07:00",
-   "src": "official",
-   "approxStart": true,
-   "free": true,
-   "note": "Ngày theo trang cộng đồng gameta.gg, chưa rõ giờ cụ thể.",
-   "summary": "Đây là sự kiện lập nhóm trong Petit Planet. Người chơi lập đội 3 người để chắc chắn nhận được một chiếc Archiboo top.",
-   "reward": "Archiboo top",
-   "rewardBy": "sonnet",
-   "titleEn": "Besties, Made to Match! Form a team of 3 for a guaranteed Archiboo top!",
-   "url": "https://www.hoyolab.com/article/47753609"
-  },
-  {
    "id": "pp-cal-x-newoutfitsastraldreamseekergalacticdream",
    "game": "pp",
    "kind": "event",
@@ -1143,22 +1126,6 @@
    "approxStart": true,
    "reward": "Sprouting Star",
    "free": false
-  },
-  {
-   "id": "pp-gm-ket-ban-troi-sao-xin-the-nay-ne",
-   "game": "pp",
-   "kind": "event",
-   "title": "Kết Bạn Trời Sao, Xịn Thế Này Nè",
-   "start": "2026-12-11T09:00:00+07:00",
-   "end": "2027-02-22T02:59:00+07:00",
-   "src": "official",
-   "approxStart": true,
-   "free": true,
-   "reward": "Gói Tự Chọn Áo Archiboo",
-   "url": "https://www.hoyolab.com/article/47753609",
-   "note": "Ngày theo trang cộng đồng gameta.gg, chưa rõ giờ cụ thể.",
-   "summary": "Sự kiện đội nhóm trong Petit Planet dành cho đội gồm 3 người, mỗi thành viên chọn một áo từ Gói Tự Chọn Áo Archiboo. Khi đủ 3 thành viên và mở khóa \"Trung Tâm Sự Kiện\", cả đội nhận thưởng ở thẻ sự kiện tương ứng, sau đó mở Ba Lô để chọn áo. Phần thưởng chính là Gói Tự Chọn Áo Archiboo.",
-   "titleEn": "Season of Snowfall: A Leisurely Winter Day"
   },
   {
    "id": "pp-cal-x-completedailyfootprintstoredeemneighbork",
