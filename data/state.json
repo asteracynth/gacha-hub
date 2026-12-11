@@ -472,9 +472,29 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-11T06:54:19.379Z",
- "articles": 100,
+ "lastRun": "2026-12-11T06:57:05.593Z",
+ "articles": 80,
  "portraits": {
+  "hsr:lc:Upon the First Echo of 'Aha'": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest/scale-to-width-down/480?cb=20261111034006",
+   "file": "File:Light Cone Upon the First Echo of \"Aha\" Artwork.png",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:lc:Along the Passing Shore": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/7d/Light_Cone_Along_the_Passing_Shore_Artwork.png/revision/latest/scale-to-width-down/480?cb=20240327025329",
+   "file": "File:Light Cone Along the Passing Shore Artwork.png",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:lc:Brighter Than the Sun": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a1/Light_Cone_Brighter_Than_the_Sun_Artwork.png/revision/latest/scale-to-width-down/480?cb=20230830022702",
+   "file": "File:Light Cone Brighter Than the Sun Artwork.png",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:lc:Before Dawn": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/31/Light_Cone_Before_Dawn_Artwork.png/revision/latest/scale-to-width-down/480?cb=20230430171717",
+   "file": "File:Light Cone Before Dawn Artwork.png",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
   "gi:Anastasya (Tsaritsa)": {
    "src": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
    "file": "File:Anastasya Card.png",
@@ -517,29 +537,34 @@
    "page": "https://genshin-impact.fandom.com/wiki/Varesa",
    "referer": "https://genshin-impact.fandom.com/"
   },
+  "hsr:Aeon ★ Aha": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/54/Character_Aeon_%E2%98%85_Aha_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261111040557",
+   "file": "File:Character Aeon ★ Aha Splash Art.png",
+   "page": "https://honkai-star-rail.fandom.com/wiki/Aeon_%E2%98%85_Aha",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:Acheron": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/78/Character_Acheron_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20240327021325",
+   "file": "File:Character Acheron Splash Art.png",
+   "page": "https://honkai-star-rail.fandom.com/wiki/Acheron",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:Dan Heng • Imbibitor Lunae": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/2c/Character_Dan_Heng_%E2%80%A2_Imbibitor_Lunae_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20230818234313",
+   "file": "File:Character Dan Heng • Imbibitor Lunae Splash Art.png",
+   "page": "https://honkai-star-rail.fandom.com/wiki/Dan_Heng_%E2%80%A2_Imbibitor_Lunae",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:Jing Yuan": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/48/Character_Jing_Yuan_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20230210115809",
+   "file": "File:Character Jing Yuan Splash Art.png",
+   "page": "https://honkai-star-rail.fandom.com/wiki/Jing_Yuan",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
   "pp:Ngôi Sao Tìm Mộng": null,
   "pp:Miền Hoa Nở": null,
   "pp:Đung Đưa Trời Mây": null,
   "pp:Sao Nảy Mầm": null,
-  "ww:Hiyuki": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/7/72/Hiyuki_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260430155021",
-   "file": "File:Hiyuki Full Sprite.png",
-   "page": "https://wutheringwaves.fandom.com/wiki/Hiyuki",
-   "referer": "https://wutheringwaves.fandom.com/"
-  },
-  "ww:Yangyang: Xuanling": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/0/01/Yangyang_Xuanling_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260725151912",
-   "file": "File:Yangyang Xuanling Full Sprite.png",
-   "page": "https://wutheringwaves.fandom.com/wiki/Yangyang%3A_Xuanling",
-   "referer": "https://wutheringwaves.fandom.com/"
-  },
-  "ww:Suisui": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/8/84/Suisui_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260711114717",
-   "file": "File:Suisui Full Sprite.png",
-   "page": "https://wutheringwaves.fandom.com/wiki/Suisui",
-   "referer": "https://wutheringwaves.fandom.com/"
-  },
-  "ww:Frostburn, Azure Oath, Firstlight's Herald": null,
   "ww:Anna": {
    "src": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
    "file": "File:Anna Card.jpg",
@@ -550,6 +575,42 @@
    "src": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118033501",
    "file": "File:Lucielle Card.jpg",
    "page": "https://wutheringwaves.fandom.com/wiki/Lucielle",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Yangyang: Xuanling": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/0/01/Yangyang_Xuanling_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260725151912",
+   "file": "File:Yangyang Xuanling Full Sprite.png",
+   "page": "https://wutheringwaves.fandom.com/wiki/Yangyang%3A_Xuanling",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Azure Oath": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/2/20/Weapon_Azure_Oath.png/revision/latest?cb=20260710081109",
+   "file": null,
+   "page": "https://wutheringwaves.fandom.com/wiki/Azure_Oath",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Suisui": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/8/84/Suisui_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260711114717",
+   "file": "File:Suisui Full Sprite.png",
+   "page": "https://wutheringwaves.fandom.com/wiki/Suisui",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Firstlight's Herald": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/3/3d/Weapon_Firstlight%27s_Herald.png/revision/latest?cb=20260711160127",
+   "file": null,
+   "page": "https://wutheringwaves.fandom.com/wiki/Firstlight's_Herald",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Hiyuki": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/7/72/Hiyuki_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260430155021",
+   "file": "File:Hiyuki Full Sprite.png",
+   "page": "https://wutheringwaves.fandom.com/wiki/Hiyuki",
+   "referer": "https://wutheringwaves.fandom.com/"
+  },
+  "ww:Frostburn": {
+   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/2/21/Weapon_Frostburn.png/revision/latest?cb=20260430134825",
+   "file": null,
+   "page": "https://wutheringwaves.fandom.com/wiki/Frostburn",
    "referer": "https://wutheringwaves.fandom.com/"
   },
   "zzz:Sunbringer": {
@@ -576,40 +637,10 @@
    "page": "https://zenless-zone-zero.fandom.com/wiki/Iridescent_Starsong",
    "referer": "https://zenless-zone-zero.fandom.com/"
   },
-  "ww:Azure Oath": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/2/20/Weapon_Azure_Oath.png/revision/latest?cb=20260710081109",
-   "file": null,
-   "page": "https://wutheringwaves.fandom.com/wiki/Azure_Oath",
-   "referer": "https://wutheringwaves.fandom.com/"
-  },
-  "ww:Firstlight's Herald": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/3/3d/Weapon_Firstlight%27s_Herald.png/revision/latest?cb=20260711160127",
-   "file": null,
-   "page": "https://wutheringwaves.fandom.com/wiki/Firstlight's_Herald",
-   "referer": "https://wutheringwaves.fandom.com/"
-  },
-  "ww:Frostburn": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/2/21/Weapon_Frostburn.png/revision/latest?cb=20260430134825",
-   "file": null,
-   "page": "https://wutheringwaves.fandom.com/wiki/Frostburn",
-   "referer": "https://wutheringwaves.fandom.com/"
-  },
   "zzz:Kafka": {
    "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
    "file": "File:Agent Kafka Portrait.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
-   "referer": "https://zenless-zone-zero.fandom.com/"
-  },
-  "zzz:KAFKA": {
-   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
-   "file": "File:Agent Kafka Portrait.png",
-   "page": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
-   "referer": "https://zenless-zone-zero.fandom.com/"
-  },
-  "zzz:ALICE": {
-   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250716175906",
-   "file": "File:Agent Alice Thymefield Portrait.png",
-   "page": "https://zenless-zone-zero.fandom.com/wiki/Alice_Thymefield",
    "referer": "https://zenless-zone-zero.fandom.com/"
   },
   "zzz:Alice": {
@@ -617,47 +648,8 @@
    "file": "File:Agent Alice Thymefield Portrait.png",
    "page": "https://zenless-zone-zero.fandom.com/wiki/Alice_Thymefield",
    "referer": "https://zenless-zone-zero.fandom.com/"
-  },
-  "hsr:Aeon ★ Aha": null,
-  "hsr:Acheron": {
-   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/78/Character_Acheron_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20240327021325",
-   "file": "File:Character Acheron Splash Art.png",
-   "page": "https://honkai-star-rail.fandom.com/wiki/Acheron",
-   "referer": "https://honkai-star-rail.fandom.com/"
-  },
-  "hsr:Dan Heng • Imbibitor Lunae": {
-   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/2c/Character_Dan_Heng_%E2%80%A2_Imbibitor_Lunae_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20230818234313",
-   "file": "File:Character Dan Heng • Imbibitor Lunae Splash Art.png",
-   "page": "https://honkai-star-rail.fandom.com/wiki/Dan_Heng_%E2%80%A2_Imbibitor_Lunae",
-   "referer": "https://honkai-star-rail.fandom.com/"
-  },
-  "hsr:Jing Yuan": {
-   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/48/Character_Jing_Yuan_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20230210115809",
-   "file": "File:Character Jing Yuan Splash Art.png",
-   "page": "https://honkai-star-rail.fandom.com/wiki/Jing_Yuan",
-   "referer": "https://honkai-star-rail.fandom.com/"
-  },
-  "hsr:lc:Upon the First Echo of 'Aha'": {
-   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest/scale-to-width-down/480?cb=20261111034006",
-   "file": "File:Light Cone Upon the First Echo of \"Aha\" Artwork.png",
-   "referer": "https://honkai-star-rail.fandom.com/"
-  },
-  "hsr:lc:Along the Passing Shore": {
-   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/7d/Light_Cone_Along_the_Passing_Shore_Artwork.png/revision/latest/scale-to-width-down/480?cb=20240327025329",
-   "file": "File:Light Cone Along the Passing Shore Artwork.png",
-   "referer": "https://honkai-star-rail.fandom.com/"
-  },
-  "hsr:lc:Brighter Than the Sun": {
-   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a1/Light_Cone_Brighter_Than_the_Sun_Artwork.png/revision/latest/scale-to-width-down/480?cb=20230830022702",
-   "file": "File:Light Cone Brighter Than the Sun Artwork.png",
-   "referer": "https://honkai-star-rail.fandom.com/"
-  },
-  "hsr:lc:Before Dawn": {
-   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/31/Light_Cone_Before_Dawn_Artwork.png/revision/latest/scale-to-width-down/480?cb=20230430171717",
-   "file": "File:Light Cone Before Dawn Artwork.png",
-   "referer": "https://honkai-star-rail.fandom.com/"
   }
  },
- "portraitsV": 3,
+ "portraitsV": 4,
  "suggestAt": "2026-12-07T01:04:27.907Z"
 }

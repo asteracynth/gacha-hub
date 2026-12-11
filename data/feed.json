@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T13:54:00+07:00",
+ "updatedAt": "2026-12-11T13:57:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -618,7 +618,8 @@
    "warpVer": "4.7",
    "warpPhase": "II",
    "pair": "hsr-ann-1406-p0",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
+   "portrait": "img/hsr/2014590bf63f23.webp"
   },
   {
    "id": "hsr-ann-1406-upon-the-first-echo-of-aha",
@@ -2503,7 +2504,7 @@
    "referer": "https://genshin-impact.fandom.com/",
    "wiki": "https://genshin-impact.fandom.com/wiki/Anastasya",
    "img": "img/gi/2d6dbea1b64331.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Anastasya Card.png",
    "face": "img/gi/d59732f7e73b8a.webp"
   },
@@ -2520,7 +2521,7 @@
    "referer": "https://genshin-impact.fandom.com/",
    "wiki": "https://genshin-impact.fandom.com/wiki/Danica",
    "img": "img/gi/54cffaebd4e6ed.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Danica Card.png",
    "face": "img/gi/239338ca9155d5.webp"
   },
@@ -2533,7 +2534,7 @@
    "id": "gi-up-3",
    "date": null,
    "src": "community",
-   "portraitV": 3
+   "portraitV": 4
   },
   {
    "game": "zzz",
@@ -2548,7 +2549,7 @@
    "referer": "https://zenless-zone-zero.fandom.com/",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei",
    "img": "img/zzz/5ac9fcf451c31b.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
    "face": "img/zzz/17aad1f8cdc1a9.webp"
   },
@@ -2565,7 +2566,7 @@
    "referer": "https://zenless-zone-zero.fandom.com/",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Hugie_Hermond",
    "img": "img/zzz/6d5495e4b0c2c2.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
    "face": "img/zzz/d5f053c8446de7.webp"
   },
@@ -2582,7 +2583,7 @@
    "referer": "https://zenless-zone-zero.fandom.com/",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara",
    "img": "img/zzz/6e8c64e2f79c21.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Agent Nicole Demara Portrait.png",
    "face": "img/zzz/eaa9f52095216f.webp"
   },
@@ -2599,7 +2600,7 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Anna",
    "img": "img/ww/4fc9139e9e8c33.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Anna Card.jpg",
    "face": "img/ww/6ef35090c20914.webp"
   },
@@ -2616,7 +2617,7 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Lucielle",
    "img": "img/ww/8bd475ccc3d377.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp"
   },
@@ -2633,7 +2634,7 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/April",
    "img": "img/ww/dc50b235c9192f.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp"
   },
@@ -2650,7 +2651,7 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Gordia",
    "img": "img/ww/be7d1efb7f2053.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp"
   },
@@ -2667,7 +2668,7 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Cairn",
    "img": "img/ww/f9014bddfab1f1.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp"
   },
@@ -2684,7 +2685,7 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/I.YA",
    "img": "img/ww/175dc58a433181.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp"
   },
@@ -2701,7 +2702,7 @@
    "referer": "https://wutheringwaves.fandom.com/",
    "wiki": "https://wutheringwaves.fandom.com/wiki/Simulsys",
    "img": "img/ww/f03cab26d3afcc.webp",
-   "portraitV": 3,
+   "portraitV": 4,
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp"
   }
