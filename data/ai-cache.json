@@ -931,5 +931,14 @@
   "t": 0.12,
   "r": 1,
   "b": 0.82
+ },
+ "sum:hsr-ann-1454:013694bb39": "Sự kiện Vương Quốc Di Vật yêu cầu mở khóa \"Con Đường Phiêu Bạt - Hang Động Xâm Thực\" trước khi tham gia. Khi khiêu chiến và vượt ải Hang Động Xâm Thực trong sự kiện, người chơi có thể nhận phần thưởng x2 với số lượt giới hạn, không đặt lại trong suốt sự kiện. Sau khi dùng hết lượt x2 và Sức Mạnh Khai Phá, người chơi nhận thêm 1 lần thưởng ngoài phần thưởng thông thường.",
+ "sum:hsr-ann-1446:b5150ea2cc": "Trang Triển Lãm Chủ Đề phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" đã ra mắt, xoay quanh ảo ảnh tuyệt diệt quay trở lại và một lữ khách từ vũ trụ khác. Người chơi truy cập trang triển lãm chủ đề và chia sẻ trang để nhận 20.000 Điểm Tín Dụng. Phần thưởng này áp dụng cho lần chia sẻ trang đầu tiên.",
+ "box:b946b37608ba3d": "none",
+ "box:79e46c2de397ff": {
+  "l": 0.38,
+  "t": 0.12,
+  "r": 0.99,
+  "b": 1
  }
 }
