@@ -1,0 +1,17 @@
+total 178
+File:Aha! Let There Be Laughter Preview.gif
+File:Aha! Let There Be Laughter Preview.mp4
+File:Aha! Let There Be Laughter Preview 2.gif
+File:Aha! Let There Be Laughter Preview 2.mp4
+File:Character Aeon ★ Aha Game.png
+File:Character Aeon ★ Aha Game (Unplayable).png
+File:Character Aeon ★ Aha Splash Art.png
+File:This Emanator Was Certified by Aha™ Preview.gif
+File:This Emanator Was Certified by Aha™ Preview.mp4
+File:This Emanator Was Certified by Aha™ Preview 2.gif
+File:This Emanator Was Certified by Aha™ Preview 2.mp4
+File:Yes Aha At Full Moon Preview.gif
+File:Yes Aha At Full Moon Preview.mp4
+File:Yes Aha At Full Moon Preview 2.gif
+File:Yes Aha At Full Moon Preview 2.mp4
+findPortrait: {"src":"https://static.wikia.nocookie.net/houkai-star-rail/images/5/54/Character_Aeon_%E2%98%85_Aha_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261111040557","file":"File:Character Aeon ★ Aha Splash Art.png","page":"https://honkai-star-rail.fandom.com/wiki/Aeon_%E2%98%85_Aha","referer":"https://honkai-star-rail.fandom.com/"}
