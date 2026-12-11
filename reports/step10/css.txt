@@ -1,0 +1,107 @@
+stylesheets: /petit-planet/_nuxt/entry.D66p244U.css
+css total 324412
+
+## CSS rules (49)
+.bf-eq .nd,.bf-rd ul,.bf-steps,.bf-tree .nd,.blk,.ca,.cb,.cb-text,.cc,.cd-dlg,.cd-pl .u,.evc,.evc .bd,.evcal,.evgp.noart,.evlanes,.evrows,.evrules,.evtab,.evtx,.face,.fact,.fk2,.fmenu,.gc3,.gcard2,.hd-ex .it,.hd-mx th.ch a,.hero .in,.ph .cc-name,.ph .cc-row,.rail,.rcard,.rdcard,.setc,.shelf,.wh2 { flex-direction:column }
+.evtx h3,.fact b,.ghl,.hd-mx th,.jtbl th,.lbl b,.mat b,.rdq p,.vcard b.n,.vtab .nm b,.vtab th { font-weight:400 }
+.evcal { background:#fff;border-radius:22px;gap:8px;padding:14px 16px;display:flex;overflow:hidden }
+.evticks { height:22px;font-family:var(--fh);color:#9c9779;border-bottom:2px dotted #e2dec6;font-size:13px;position:relative }
+.evticks span { white-space:nowrap;position:absolute;top:0 }
+.evlanes { gap:8px;padding-top:4px;display:flex;position:relative }
+.evln { font-family:var(--fh);white-space:nowrap;margin-bottom:4px;font-size:15px }
+.evtr { background:#f4f2e6;position:relative }
+.evbar,.evtr { border-radius:9px;height:26px }
+.evbar { background:#4f4b40;top:0;overflow:hidden }
+.evbar,.evbar img,.evnow { position:absolute }
+.evbar img { -o-object-fit:cover;object-fit:cover;width:100%;height:100%;inset:0 }
+.evnow { background:#d9603b;border-radius:1px;width:2px;top:0;bottom:0 }
+.evfoot { color:#6f6a58;font-size:14px;line-height:1.5 }
+.evrow { background:#fff;border-radius:18px;grid-template-columns:200px minmax(0,1fr) auto;gap:16px;padding:10px;display:grid }
+.evlink,.evpic,.evri,.evrow,.evrw,.rdsrch { align-items:center }
+.evpic { aspect-ratio:16/9;background:#e5e0c2;border-radius:12px;justify-content:center;display:flex;overflow:hidden }
+.evpic img { -o-object-fit:cover;object-fit:cover;width:100%;height:100% }
+.evpic.none img { -o-object-fit:contain;object-fit:contain;width:56px;height:56px }
+.evtx { gap:4px;min-width:0;display:flex }
+.evtx h3 { font-family:var(--fh);margin:0;font-size:18px;line-height:1.25 }
+.evwh { color:#6f6a58;font-size:14px;line-height:1.45 }
+.evwh b { font-weight:400;font-family:var(--fh);color:#34312a }
+.evwh b.st-live { color:#3f7a2a }
+.evrw { flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:330px;display:flex }
+.evri { background:#8dbabd;border-radius:50%;flex:none;justify-content:center;width:44px;height:44px;display:inline-flex;position:relative }
+.evri img { -o-object-fit:contain;object-fit:contain;width:34px;height:34px }
+.evri i { color:#f9f4dc;background:#34312a;border-radius:999px;padding:0 6px;font-size:11px;font-style:normal;line-height:18px;position:absolute;bottom:-4px;right:-4px }
+.evmore,.evri i,.rdch>span { font-family:var(--fh) }
+.evrow { grid-template-columns:120px minmax(0,1fr) }
+.evrw { grid-column:1/-1;justify-content:flex-start;max-width:none }
+.evticks span:nth-child(2n) { visibility:hidden }
+.evticks { font-size:11px }
+.evln { font-size:13px }
+.evcap small b.st-live { color:#3f7a2a }
+.evsk .evri { background:#f9f4dc;width:56px;height:56px }
+.evsk .evri img { width:44px;height:44px }
+.evrwi .evri { width:48px;height:48px }
+.evtr2 .evri { width:40px;height:40px }
+.evtr2 .evri img { width:30px;height:30px }
+.evc .evpic { border-radius:0 }
+.evsk .evri { background:#8dbabd;width:64px;height:64px }
+.evsk .evri img { width:50px;height:50px }
+.evc .nm,.evcap,.evln,.evtt,.evtx h3 { overflow-wrap:anywhere }
+:root { --fh:PPH,sans-serif;--fb:PPB,sans-serif }
+:root:lang(vi) { --fh:PPHVI,PPH,sans-serif;--fb:PPBVI,PPB,sans-serif }
+:root:lang(zh-Hans) { --fh:PPHSC,PPH,sans-serif;--fb:PPBSC,PPB,sans-serif }
+:root:lang(zh-Hant) { --fh:PPHTC,PPH,sans-serif;--fb:PPBTC,PPB,sans-serif }
+:root:lang(ru) { --fh:PPHRU,PPH,sans-serif;--fb:PPBRU,PPB,sans-serif }
+
+## :root vars
+--fh:PPH,sans-serif;--fb:PPB,sans-serif
+
+## ld+json
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://gameta.gg/petit-planet/vi/"},{"@type":"ListItem","position":2,"name":"Sự kiện","item":"https://gameta.gg/petit-planet/vi/events/"}]}
+
+## detail page text
+Sự kiện Leng Keng! Lễ Hội Quà Tinh Tú! Petit PlanetHàng XómBộ Sưu TậpSinh vật
+CáCôn trùngSinh vật bờ biển
+Cây trồng
+Nông sảnHoaCây cốiLai Tạo HoaNhuộm Tóc Bằng Hoa
+Món ăn
+Công Thức
+Nội Thất
+Nội Thất
+Trang Phục
+Trang PhụcBộ
+Khác
+Nguyên liệu
+
+Bản Đồ Biển SaoMã quàChợ Mỗi NgàyMớiThông tinHướng dẫnKhông Gian SốngSự kiệnCây Luca
+
+VIEnglish简体中文繁體中文FrançaisDeutschEspañolPortuguêsРусский日本語한국어ภาษาไทยTiếng ViệtBahasa IndonesiaTürkçeItaliano
+
+Hàng XómBộ Sưu TậpCáCôn trùngSinh vật bờ biển
+Nông sảnHoaCây cốiLai Tạo HoaNhuộm Tóc Bằng Hoa
+Công Thức
+Nội Thất
+Trang PhụcBộ
+Nguyên liệu
+
+Bản Đồ Biển SaoMã quàChợ Mỗi NgàyMớiHướng dẫnKhông Gian SốngSự kiệnCây LucaNgôn ngữTiếng ViệtEnglish简体中文繁體中文FrançaisDeutschEspañolPortuguêsРусский日本語한국어ภาษาไทยTiếng ViệtBahasa IndonesiaTürkçeItaliano
+
+Trang chủ / Sự kiện / Leng Keng! Lễ Hội Quà Tinh Tú!Sự kiện Leng Keng! Lễ Hội Quà Tinh Tú! Petit Planet
+
+Leng Keng! Lễ Hội Quà Tinh Tú! là sự kiện của Petit Planet chưa bắt đầu. Bạn làm nổ bóng bay bằng Chuông Quà Tinh Tú để nhận 22 phần thưởng: trang phục Diễu Hành Quà Tinh Tú, 12 món nội thất Quà Tinh Tú, một Động tác, một danh hiệu và Mầm Luca.
+Leng Keng! Lễ Hội Quà Tinh Tú!Sắp tới · Chưa công bố ngày
+Leng Keng! Lễ Hội Quà Tinh Tú!Sắp tới · Chưa công bố ngày
+Mũ Diễu Hành Quà Tinh TúÁo Diễu Hành Quà Tinh TúQuần Diễu Hành Quà Tinh TúGiày Diễu Hành Quà Tinh TúRâu Kem Diễu Hành Quà Tinh TúGậy Diễu Hành Quà Tinh TúVớ Đổi Quà Tinh Tú Treo TườngCầu Tuyết Quà Tinh TúTiệm Đồng Hồ Quà Tinh TúCây Bảo Vệ Quà Tinh TúHộp Quà Bóng Bay Tinh Tú
+
+Cách tham gia “Leng Keng! Lễ Hội Quà Tinh Tú!”
+
+1. Trong thời gian diễn ra Lễ Hội Quà Tinh Tú, Bóng Bay Tinh Tú sẽ xuất hiện trên hành tinh, dưới sự hướng dẫn của Mobai, dùng Chuông Quà Tinh Tú đập vỡ bóng bay để nhận nội thất Quà Tinh Tú.
+2. Trong thời gian diễn ra Lễ Hội Quà Tinh Tú, Cửa Hàng Loomix sẽ ra mắt các mặt hàng Lễ Hội Quà Tinh Tú mới.
+3. Bắt đầu từ ngày 5 của sự kiện, đến chỗ Mobai để tìm hiểu việc liên quan đến Đổi Quà Tinh Tú. Hướng về Hành Tinh Quà Tặng Gửi Quà Tinh Tú để tham gia Đổi Quà Tinh Tú, và nhận Vớ Đổi Quà Tinh Tú để trang trí trong nhà.
+4. Từ ngày 9 của sự kiện đến ngày 10 của sự kiện, đến chỗ Mobai để tìm hiểu về Đêm Trước Lễ Hội Quà Tinh Tú.
+5. Sau ngày 10 của sự kiện, tức là ngày Lễ Hội Quà Tinh Tú, có thể nhận Quà Tinh Tú được gửi từ các hành tinh khác trong Vớ Đổi Quà Tinh Tú, và đến chỗ Mobai để học Công Thức Lễ Hội Quà Tinh Tú.
+
+Cả 22 phần thưởng của “Leng Keng! Lễ Hội Quà Tinh Tú!”
+
+Mũ Diễu Hành Quà Tinh Tú
+Áo Diễu Hành Quà Tinh Tú
+
