@@ -1,0 +1,94 @@
+## robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://gameta.gg/sitemap.xml
+
+
+## page 49060 bytes
+title: Sự kiện và phần thưởng Petit Planet
+next_data: false nuxt: true ld+json: 1
+scripts: /petit-planet/_nuxt/BL6YsbZx.js | /petit-planet/vi/events/_payload.json?_b=a25c6b1b-1754-4a5d-a535-f5e7c6a57bbd
+api urls: 
+
+## visible text
+Sự kiện và phần thưởng Petit PlanetHàng XómBộ Sưu TậpSinh vật
+CáCôn trùngSinh vật bờ biển
+Cây trồng
+Nông sảnHoaCây cốiLai Tạo HoaNhuộm Tóc Bằng Hoa
+Món ăn
+Công Thức
+Nội Thất
+Nội Thất
+Trang Phục
+Trang PhụcBộ
+Khác
+Nguyên liệu
+
+Bản Đồ Biển SaoMã quàChợ Mỗi NgàyMớiThông tinHướng dẫnKhông Gian SốngSự kiệnCây Luca
+
+VIEnglish简体中文繁體中文FrançaisDeutschEspañolPortuguêsРусский日本語한국어ภาษาไทยTiếng ViệtBahasa IndonesiaTürkçeItaliano
+
+Hàng XómBộ Sưu TậpCáCôn trùngSinh vật bờ biển
+Nông sảnHoaCây cốiLai Tạo HoaNhuộm Tóc Bằng Hoa
+Công Thức
+Nội Thất
+Trang PhụcBộ
+Nguyên liệu
+
+Bản Đồ Biển SaoMã quàChợ Mỗi NgàyMớiHướng dẫnKhông Gian SốngSự kiệnCây LucaNgôn ngữTiếng ViệtEnglish简体中文繁體中文FrançaisDeutschEspañolPortuguêsРусский日本語한국어ภาษาไทยTiếng ViệtBahasa IndonesiaTürkçeItaliano
+
+Trang chủ / Sự kiệnSự kiện Petit Planet
+
+Petit Planet hiện có 6 sự kiện đang diễn ra. “Thư Gửi Nhà Ươm Sao”, sự kiện ra mắt, kéo dài đến 3 tháng 1 và thưởng Trang Phục Gấu Bông Mầm Sao Nhỏ, còn “Kết Bạn Trời Sao, Xịn Thế Này Nè” kết thúc sớm nhất, vào 25 tháng 12, thưởng Gói Tự Chọn Áo Archiboo. Còn 5 sự kiện nữa sắp tới.
+Lịch sự kiện Petit Planet
+
+1 thg 1281522295 thg 11219262 thg 291623
+Thư Gửi Nhà Ươm Sao
+
+Kết Bạn Trời Sao, Xịn Thế Này Nè
+
+Sự Kiện Khích Lệ Sáng Tạo
+
+Trở Thành Nhà Sáng Tạo
+
+Cũng đang diễn ra đến khi bạn nhận hết phần thưởng: Bảy Ngày Thưởng Trà · Quà Trưởng Thành Ươm Sao
+
+Sự kiện Petit Planet đang diễn ra
+
+Thư Gửi Nhà Ươm Sao
+Đang diễn ra · 4 thg 12 – 3 thg 1 · Còn 23 ngày×100×2×2+1
+Bảy Ngày Thưởng Trà
+Đang diễn ra · Từ 4 thg 12 · Kết thúc khi bạn nhận hết phần thưởng×10
+Quà Trưởng Thành Ươm Sao
+Đang diễn ra · Từ 4 thg 12 · Kết thúc khi bạn nhận hết phần thưởng×10
+Kết Bạn Trời Sao, Xịn Thế Này Nè
+Đang diễn ra · Đến 25 thg 12 · Còn 14 ngày
+Sự Kiện Khích Lệ Sáng Tạo
+Đang diễn ra · 4 thg 12 – 31 thg 1 · Còn 51 ngày
+Trở Thành Nhà Sáng Tạo
+Đang diễn ra · 4 thg 12 – 21 thg 2 · Còn 72 ngày
+
+Sự kiện Petit Planet sắp tới
+
+Leng Keng! Lễ Hội Quà Tinh Tú!
+Sắp tới · Chưa công bố ngày+16
+Pháo Hoa Đón Năm Mới
+Sắp tới · Chưa công bố ngày
+Chủ Tiệm Đại Diện Cafe Hoang Dã
+Sắp tới · Chưa công bố ngày
+Ngày Dẫn Sao: Cuộc Gặp Gỡ Dưới Ánh Sao
+Sắp tới · Chưa công bố ngày
+Lễ Hội Xuân - Sum Vầy Ấm Áp
+Sắp tới · Chưa công bố ngàyĐáp án Giải Đố Đèn
+
+Sự kiện Petit Planet đã kết thúc
+
+Launch a Planet
+Đã kết thúc · 1 thg 11 – 30 thg 11
+
+Wiki Petit Planet trên gameta: Hàng Xóm, Công Thức, Trang Phục và hướng dẫn.
+
+WikiTrang chủ Petit PlanetDanh sách Hàng XómBản Đồ Biển SaoMã quàChợ Mỗi NgàyHướng dẫnSinh vật và cây trồngDanh sách cáDanh sách côn trùngDanh sách sinh vật bờ biểnDanh sách nông sảnDanh sách hoaẨm thực, nhà cửa và phong cáchDanh sách Công ThứcDanh sách Nội ThấtTrang Phục và BộGói và Bộ trang phụcDanh sách nguyên liệuThêmLai Tạo HoaNhuộm Tóc Bằng HoaKhông Gian SốngCác cấp Cây LucaSự kiện
+Trang web do người hâm mộ lập, không chính thức. Petit Planet và hình ảnh của game thuộc về chủ sở hữu tương ứng.Điều khoảnQuyền riêng tưLiên hệ
