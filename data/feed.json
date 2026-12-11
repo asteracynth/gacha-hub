@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:29:00+07:00",
+ "updatedAt": "2026-12-11T14:37:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -284,7 +284,8 @@
    "free": true,
    "reward": "120 Primogem",
    "summary": "Đêm Dài là sự kiện web, Nhà Lữ Hành hoàn thành nhiệm vụ tương ứng để nhận Hình Bóng Đêm Dài ngẫu nhiên, sau đó dùng hình bóng để thắp sáng và nhận Nguyên Thạch; thắp sáng tất cả hình bóng sẽ nhận thêm nhiều Nguyên Thạch. Điều kiện tham gia là hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật trong game. Phần thưởng gửi qua thư trong game có hạn 30 ngày.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/59e48dfee839785c2c9dfd736c5712d8_7463876318247425127_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/59e48dfee839785c2c9dfd736c5712d8_7463876318247425127_transformed.jpg",
+   "wide": "img/gi/560977eca92f63.webp"
   },
   {
    "id": "gi-live-7.3",
@@ -311,7 +312,8 @@
    "titleEn": "Genshin Impact · Memories of Teyvat",
    "free": false,
    "summary": "Trạm Kỷ Niệm Teyvat là sổ tay kỷ niệm ghi lại câu chuyện và trải nghiệm của đội ngũ phát triển qua các chặng đường đã qua. Hiện thư viện đã mở chương Nhà Lữ Hành và Paimon, các chương tiếp theo sẽ lần lượt mở miễn phí. Nhà Lữ Hành có hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật trong game để tham gia. Bài viết không nêu phần thưởng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/76d0f22cdbdba3f48b1020cb2e59f6dc_8645878979330067693_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/76d0f22cdbdba3f48b1020cb2e59f6dc_8645878979330067693_transformed.jpg",
+   "wide": "img/gi/8eee9ed4096017.webp"
   },
   {
    "id": "gi-ann-3364",
@@ -327,7 +329,8 @@
    "titleEn": "Ley Line Overflow",
    "free": false,
    "summary": "Dòng Chảy Địa Mạch là sự kiện nhân đôi phần thưởng, khi khiêu chiến thành công \"Địa Mạch Sinh Thành - Hoa Tàng Kim\" hoặc \"Địa Mạch Sinh Thành - Hoa Chỉ Thị\" và nhận rương phần thưởng bí mật. Sự kiện áp dụng khi tiêu hao Nhựa Nguyên Chất, mỗi ngày có tối đa 3 lần cơ hội nhận thưởng gấp đôi. Điều kiện là đã kích hoạt một trong hai Địa Mạch Sinh Thành nêu trên.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/ea3131057130b45182665fcb16514769_4600613623401140101.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/ea3131057130b45182665fcb16514769_4600613623401140101.jpg",
+   "wide": "img/gi/e39b42a0c04245.webp"
   },
   {
    "end": "2027-01-27T05:00:00+07:00",
@@ -339,7 +342,8 @@
    "start": "2026-12-16T05:00:00+07:00",
    "title": "Phiên bản 7.3 \"The World She Loves\"",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0/a191483fa70d17eec90b5b126717d504_5747913814918683398.jpeg",
-   "img": "img/gi/ee4ff9d7b39541.webp"
+   "img": "img/gi/ee4ff9d7b39541.webp",
+   "wide": "img/gi/81713a5c46584c.webp"
   },
   {
    "id": "gi-cal-7.3-winternearsitsend",
@@ -388,7 +392,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/e306563fab6419.webp",
-   "portrait": "img/gi/d59732f7e73b8a.webp"
+   "portrait": "img/gi/d59732f7e73b8a.webp",
+   "wide": "img/gi/ea11e7e0b3c667.webp"
   },
   {
    "bannerType": "character",
@@ -407,7 +412,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest?cb=20261107040144",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/fa52ccbf2fdb24.webp",
-   "portrait": "img/gi/239338ca9155d5.webp"
+   "portrait": "img/gi/239338ca9155d5.webp",
+   "wide": "img/gi/18bed4cf4599ae.webp"
   },
   {
    "id": "gi-cal-7.3-astudyindivergence",
@@ -486,7 +492,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Character_Nicole_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260520033047",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/074d8baf634e01.webp",
-   "portrait": "img/gi/0c6badbd07bd6d.webp"
+   "portrait": "img/gi/0c6badbd07bd6d.webp",
+   "wide": "img/gi/a00e7f30cc5bc8.webp"
   },
   {
    "bannerType": "character",
@@ -506,7 +513,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/3/3e/Character_Varka_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260923150148",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/857e057f36cbd3.webp",
-   "portrait": "img/gi/1cd749b8190857.webp"
+   "portrait": "img/gi/1cd749b8190857.webp",
+   "wide": "img/gi/250f907e169389.webp"
   },
   {
    "id": "gi-cal-7.3-strategicplanninginsightfulinquiry",
@@ -634,7 +642,7 @@
    "pair": "hsr-ann-1406-p0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
    "portrait": "img/hsr/2014590bf63f23.webp",
-   "wide": "img/hsr/be22f0c610cf43.webp"
+   "wide": "img/hsr/eeaf78db88503f.webp"
   },
   {
    "id": "hsr-ann-1406-upon-the-first-echo-of-aha",
@@ -659,7 +667,7 @@
    "pair": "hsr-ann-1406-p0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
    "clean": "img/hsr/d8fe1bffb574cf.webp",
-   "wide": "img/hsr/be22f0c610cf43.webp"
+   "wide": "img/hsr/c9a6218624b064.webp"
   },
   {
    "id": "hsr-ann-1402",
@@ -778,7 +786,7 @@
    "pair": "hsr-ann-1406-p2",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
    "portrait": "img/hsr/72f74f3ad80064.webp",
-   "wide": "img/hsr/be22f0c610cf43.webp"
+   "wide": "img/hsr/c2364cbd06eb2a.webp"
   },
   {
    "id": "hsr-ann-1406-along-the-passing-shore",
@@ -803,7 +811,7 @@
    "pair": "hsr-ann-1406-p2",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
    "clean": "img/hsr/30bea4049ce27f.webp",
-   "wide": "img/hsr/be22f0c610cf43.webp"
+   "wide": "img/hsr/0bb4dadc9f21ff.webp"
   },
   {
    "id": "hsr-ann-1406-dan-heng-imbibitor-lunae",
@@ -829,7 +837,7 @@
    "pair": "hsr-ann-1406-p4",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
    "portrait": "img/hsr/e70339eb88291e.webp",
-   "wide": "img/hsr/be22f0c610cf43.webp"
+   "wide": "img/hsr/a76836c88497c4.webp"
   },
   {
    "id": "hsr-ann-1406-brighter-than-the-sun",
@@ -854,7 +862,7 @@
    "pair": "hsr-ann-1406-p4",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
    "clean": "img/hsr/b8f5f46029d21f.webp",
-   "wide": "img/hsr/be22f0c610cf43.webp"
+   "wide": "img/hsr/f80419af2eb299.webp"
   },
   {
    "id": "hsr-ann-1406-jing-yuan",
@@ -880,7 +888,7 @@
    "pair": "hsr-ann-1406-p6",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
    "portrait": "img/hsr/ffaf8927dcf9e8.webp",
-   "wide": "img/hsr/be22f0c610cf43.webp"
+   "wide": "img/hsr/55b00ba33d7b38.webp"
   },
   {
    "id": "hsr-ann-1406-before-dawn",
@@ -905,13 +913,13 @@
    "pair": "hsr-ann-1406-p6",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
    "clean": "img/hsr/dec845b7d482f8.webp",
-   "wide": "img/hsr/be22f0c610cf43.webp"
+   "wide": "img/hsr/a6ce4a281435de.webp"
   },
   {
    "id": "hsr-ann-1454",
    "game": "hsr",
-   "start": "2026-12-09T22:00:00+07:00",
-   "end": "2026-12-22T13:59:00+07:00",
+   "start": "2026-12-10T11:00:00+07:00",
+   "end": "2026-12-23T02:59:00+07:00",
    "src": "official",
    "img": "img/hsr/f6766f7156df7e.webp",
    "notice": "Chương Trình Đặc Biệt Giới Thiệu Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" Honkai: Star Rail sẽ chính thức bắt đầu vào 2026/12/11 19:30:00.\n\nẢo ảnh Tuyệt Diệt một lần nữa quay trở lại, sự đe dọa của vận mệnh bám theo như hình với bóng. Sâu trong dị tượng, lữ khách từ một vũ trụ khác đang mong chờ sự xuất hiện của bạn...\n\nChương trình lần này có nội dung hợp tác đặc biệt cùng những thông điệp đến từ một vũ trụ khác, đừng quên cùng Pom-Pom đón xem nha~\n\nNhấn Để Đến Phòng Livestream",
@@ -922,7 +930,8 @@
    "titleEn": "Realm of the Strange",
    "free": false,
    "summary": "Chương trình đặc biệt giới thiệu phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" của Honkai: Star Rail, có nội dung hợp tác đặc biệt và thông điệp từ một vũ trụ khác. Người chơi tham gia bằng cách vào phòng livestream để xem chương trình. Bài không nêu phần thưởng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/27/c22361e477eab81d3199fafdff3681c8_3280452787602825032_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/27/c22361e477eab81d3199fafdff3681c8_3280452787602825032_transformed.jpg",
+   "wide": "img/hsr/1dccb9ffb013be.webp"
   },
   {
    "id": "hsr-live-4.8",
@@ -1003,7 +1012,8 @@
    "reward": "Trang Phục Gấu Bông Mầm Sao Nhỏ, Giày Gấu Bông Mầm Sao Nhỏ, Thạch Chợ Phiên ×100, Đèn Cầm Tay Trời Sao, Pháo Hoa Sao Đỏ ×2 và 2 món khác",
    "free": true,
    "summary": "Sự kiện ra mắt Petit Planet tặng 7 phần quà, trong đó có Trang Phục Gấu Bông Mầm Sao Nhỏ và 100 Thạch Chợ Phiên. Bài không nêu cụ thể cách tham gia.",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/60eece3903e7c55188e674dd2f22ea14_2588508548820208866.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/60eece3903e7c55188e674dd2f22ea14_2588508548820208866.jpg",
+   "wide": "img/pp/c328c7c3aab14b.webp"
   },
   {
    "id": "pp-post-47645566",
@@ -1021,7 +1031,8 @@
     "Ngôi Sao Tìm Mộng",
     "Ngân Hà Tìm Mộng"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/8ddf65a2439d880f36af297212f01d4c_8747819346762798501.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/8ddf65a2439d880f36af297212f01d4c_8747819346762798501.jpg",
+   "wide": "img/pp/00586ea528c436.webp"
   },
   {
    "id": "pp-post-47645561",
@@ -1038,7 +1049,8 @@
    "featured": [
     "Miền Hoa Nở"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ecb3240203f452a62666611127a8d101_4909832799808337006.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/ecb3240203f452a62666611127a8d101_4909832799808337006.png",
+   "wide": "img/pp/1286b266163cad.webp"
   },
   {
    "id": "pp-post-47645549",
@@ -1056,7 +1068,8 @@
     "Đung Đưa Trời Mây",
     "Cơn Mưa Hư Vô"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/44d99e13d150555e01d832b7d382df9a_8143995155969474628.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/44d99e13d150555e01d832b7d382df9a_8143995155969474628.png",
+   "wide": "img/pp/b60d5b8944cd8b.webp"
   },
   {
    "id": "pp-post-47645542",
@@ -1073,7 +1086,8 @@
    "featured": [
     "Sao Nảy Mầm"
    ],
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/873b7bc4a1451a26d63e7fd327cf71b9_698557093909687765.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/873b7bc4a1451a26d63e7fd327cf71b9_698557093909687765.jpg",
+   "wide": "img/pp/c4654ca90881c0.webp"
   },
   {
    "id": "pp-post-47654979",
@@ -1089,7 +1103,8 @@
    "reward": "10 Curio Sea Whistles (đăng nhập 7 ngày)",
    "free": true,
    "summary": "Sự kiện Khích Lệ Sáng Tạo của Petit Planet là cuộc thi trên mạng xã hội dành cho tác phẩm của người chơi. Người chơi đăng tác phẩm lên YouTube, TikTok, Instagram hoặc X kèm hashtag chỉ định, sau đó gửi link tác phẩm qua trang web sự kiện; chủ đề, yêu cầu, phần thưởng và quy tắc bình chọn được ghi trên trang web sự kiện.",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg",
+   "wide": "img/pp/99060454790bef.webp"
   },
   {
    "id": "pp-gm-tro-thanh-nha-sang-tao",
@@ -1114,7 +1129,8 @@
    "url": "https://planet.hoyoverse.com/en-us/news?detail=167464",
    "src": "official",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f87fe7383018ff9a79c0d2ab88d4e9d5_795071315924082881.jpg",
-   "img": "img/pp/9dab7303efb489.webp"
+   "img": "img/pp/9dab7303efb489.webp",
+   "wide": "img/pp/1a4a67d9584833.webp"
   },
   {
    "id": "pp-cal-x-newoutfitsastraldreamseekergalacticdream",
@@ -1427,7 +1443,8 @@
    "url": "https://teamfighttactics.leagueoflegends.com/en-us/set-overview/tft-set-19-prismatic-tour/",
    "approxEnd": true,
    "note": "Ngày kết thúc dự kiến (mỗi Set khoảng 4 tháng)",
-   "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31535ee876aaaa636616f9144e49734b34fee82-1920x1080.jpg?accountingTag=TFT?w=1200&amp;h=630&amp;fm=webp&amp;fit=crop&amp;crop=center"
+   "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31535ee876aaaa636616f9144e49734b34fee82-1920x1080.jpg?accountingTag=TFT?w=1200&amp;h=630&amp;fm=webp&amp;fit=crop&amp;crop=center",
+   "wide": "img/tft/1cd8f44e6db2e0.webp"
   },
   {
    "id": "ww-v3.8",
@@ -1516,7 +1533,8 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/d7421caef16df9.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/eo5beajldj5ct7edf2-1795662787982.jpg",
-   "portrait": "img/ww/262e1c705529e7.webp"
+   "portrait": "img/ww/262e1c705529e7.webp",
+   "wide": "img/ww/84608ebd1c840a.webp"
   },
   {
    "id": "ww-ann-5830-azure-oath",
@@ -1537,7 +1555,8 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/d39217f40daf82.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/sz4fsjwa1l44v2u92l-1795662878916.jpg",
-   "portrait": "img/ww/a442845654b07a.webp"
+   "portrait": "img/ww/a442845654b07a.webp",
+   "wide": "img/ww/f81f3836425d10.webp"
   },
   {
    "id": "ww-ann-5830-blessings-from-dewy-winds",
@@ -1559,7 +1578,8 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/f69a224caf424f.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/4ox5nkxuwxde3fg0m1-1795662980719.jpg",
-   "portrait": "img/ww/8bc3456b005a4c.webp"
+   "portrait": "img/ww/8bc3456b005a4c.webp",
+   "wide": "img/ww/4f8addcdf59446.webp"
   },
   {
    "id": "ww-ann-5830-firstlight-s-herald",
@@ -1580,7 +1600,8 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/c1a159e069942b.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/0zi7ilqm7fooj7vnkr-1795663040055.jpg",
-   "portrait": "img/ww/dc18606653df3e.webp"
+   "portrait": "img/ww/dc18606653df3e.webp",
+   "wide": "img/ww/896eb0cc62d341.webp"
   },
   {
    "id": "ww-ann-5830-thousand-futures-mirrored-in-snow",
@@ -1602,7 +1623,8 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/5c7fac37794ea1.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/0izz5dz8pdy6temu4z-1795663121527.jpg",
-   "portrait": "img/ww/b0dda7f285ca83.webp"
+   "portrait": "img/ww/b0dda7f285ca83.webp",
+   "wide": "img/ww/c03664890662a1.webp"
   },
   {
    "id": "ww-ann-5830-frostburn",
@@ -1623,7 +1645,8 @@
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5830",
    "img": "img/ww/4fc190b01dd65f.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/a5i69996210ktnnqlx-1795663179259.jpg",
-   "portrait": "img/ww/edb7b4d9dc0805.webp"
+   "portrait": "img/ww/edb7b4d9dc0805.webp",
+   "wide": "img/ww/5a040ba3773425.webp"
   },
   {
    "end": "2026-12-21T02:59:00+07:00",
@@ -1690,7 +1713,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/2a3442ac6b52ff.webp",
-   "portrait": "img/ww/6ef35090c20914.webp"
+   "portrait": "img/ww/6ef35090c20914.webp",
+   "wide": "img/ww/2b4275cb8f62fa.webp"
   },
   {
    "bannerType": "character",
@@ -1902,7 +1926,8 @@
    "free": true,
    "reward": "Polychrome, Pom-Pom, Hamster Cage Pass",
    "summary": "Sự kiện “Lạc Lối Trong Mộng Kịch”, trong đó Người Kết Nối cùng Kafka và Robin quay bộ phim “Trước Khi Lời Tiên Tri Hạ Màn”. Điều kiện là Inter-Knot cấp 20 trở lên và đã hoàn thành chính tuyến Chương 1 - Giữa Giờ. Hoàn thành nhiệm vụ thưởng hạn giờ trong thời gian sự kiện để nhận Bangboo hợp tác Pom-Pom, Chìa Khóa Chuồng Hamster, danh hiệu “Ngôi Sao Mới Nổi Của Ridu!”, Film Màu và các nguyên liệu bồi dưỡng khác.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/6b06a2aabff0fa6d96252529d045316c_6732370761037310500.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/6b06a2aabff0fa6d96252529d045316c_6732370761037310500.jpg",
+   "wide": "img/zzz/dc990cba88625d.webp"
   },
   {
    "id": "zzz-ann-275",
@@ -1936,7 +1961,8 @@
    "free": true,
    "reward": "Polychrome, namecard",
    "summary": "Tiệc Trà Trải Lòng! là sự kiện ủy thác tại Cuppa Moment, nơi Người Kết Nối cùng ba vị Sunbringer mở tiệc trà với bạn bè ở Roscaelifer để hiểu nhau hơn. Điều kiện tham gia là Cấp Inter-Knot từ 20 trở lên và đã hoàn thành chính tuyến Chương 1; sự kiện gồm 5 ủy thác, hoàn thành ủy thác trước sẽ mở khóa ủy thác sau. Phần thưởng chính là danh thiếp độc quyền \"Người Chủ Trì Tiệc Trà\", Film Màu và các nguyên liệu bồi dưỡng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png",
+   "wide": "img/zzz/bc72b62068fb5f.webp"
   },
   {
    "id": "zzz-endgame-shiyu",
@@ -1968,7 +1994,8 @@
    "free": false,
    "reward": "Nhân đôi thưởng Area Patrol",
    "summary": "Sự kiện \"Tuần Tra Khu Vực\" yêu cầu Inter-Knot cấp 21 trở lên và đã hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\" để mở khóa chế độ. Người Kết Nối vào \"Tuần Tra Khu Vực\" và vượt thành công bất kỳ ải nào sẽ nhận gấp đôi phần thưởng. Mỗi ngày có thể buff cho 2 trận chiến, và lượt buff được làm mới mỗi ngày.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/728097b0657f5d83bd9f9c890126f84a_1856435745019787076_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/728097b0657f5d83bd9f9c890126f84a_1856435745019787076_transformed.png",
+   "wide": "img/zzz/315a9b33321b46.webp"
   },
   {
    "end": "2027-01-04T02:59:00+07:00",
@@ -2035,7 +2062,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
    "referer": "https://zenless-zone-zero.fandom.com/",
    "img": "img/zzz/b280ca87d71674.webp",
-   "portrait": "img/zzz/d5ddce1513a05a.webp"
+   "portrait": "img/zzz/d5ddce1513a05a.webp",
+   "wide": "img/zzz/a70ebddecb68c6.webp"
   },
   {
    "id": "zzz-sum-3.4-dicathoatxac",
@@ -2068,7 +2096,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250716175906",
    "referer": "https://zenless-zone-zero.fandom.com/",
    "img": "img/zzz/628593c2f91975.webp",
-   "portrait": "img/zzz/5e1bf3bff0d3ab.webp"
+   "portrait": "img/zzz/5e1bf3bff0d3ab.webp",
+   "wide": "img/zzz/86e1d4e2ec6678.webp"
   },
   {
    "id": "zzz-sum-3.4-thapphuongrentinhtu",
