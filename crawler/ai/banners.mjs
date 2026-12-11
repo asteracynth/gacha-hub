@@ -87,16 +87,16 @@ export function applySummaryBanners(items, { game, ver, banners: raw, url }) {
   // channel names known from the version notice (expected channels), by S-Rank name
   const channel = new Map(items.filter(i => i.game === game && i.kind === 'banner' && i.predicted).flatMap(i => [...(i.featured || []), i.weapon].filter(Boolean).map(n => [norm(n), i.title])));
   for (const b of banners) {
-    const hit = i => i.game === game && i.kind === 'banner' && !i.predicted && new Date(i.start) < new Date(b.end) && new Date(b.start) < new Date(i.end)
+    const hit = i => i.game === game && i.kind === 'banner' && !i.predicted && i.src === 'official' && !String(i.id).includes('-sum-') && new Date(i.start) < new Date(b.end) && new Date(b.start) < new Date(i.end)
       && (b.type === 'character' ? (i.featured || []).some(f => norm(f) === norm(b.featured)) : norm(i.weapon || '').includes(norm(b.featured)) || norm(i.title).includes(norm(b.featured)));
     if (items.some(hit)) continue;
     const id = `${game}-sum-${ver}-${norm(b.featured).slice(0, 30)}`;
-    fresh.push({ id, game, kind: 'banner', bannerType: b.type, title: channel.get(norm(b.featured)) || b.featured, featured: b.type === 'character' ? [b.featured] : [], weapon: b.type === 'weapon' ? b.featured : undefined, start: b.start, end: b.end, src: 'official', url, note: 'Theo bài tổng quan livestream chính thức; chờ thông báo kênh trong game' });
+    fresh.push({ id, game, kind: 'banner', bannerType: b.type, title: channel.get(norm(b.featured)) || b.featured, featured: b.type === 'character' ? [b.featured] : [], weapon: b.type === 'weapon' ? b.featured : undefined, start: b.start, end: b.end, src: 'official', url, note: 'Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game' });
     added++;
   }
   // a channel expected from the version notice is replaced by the same S-Rank read from the summary
   const names = new Set(banners.map(b => norm(b.featured)));
-  for (let k = items.length - 1; k >= 0; k--) { const i = items[k]; if (i.game === game && i.kind === 'banner' && i.predicted && [...(i.featured || []), i.weapon].some(n => n && names.has(norm(n)))) items.splice(k, 1); }
+  for (let k = items.length - 1; k >= 0; k--) { const i = items[k]; if (i.game === game && i.kind === 'banner' && (i.predicted || i.src !== 'official') && [...(i.featured || []), i.weapon].some(n => n && names.has(norm(n)))) items.splice(k, 1); }
   items.push(...fresh);
   return { added };
 }

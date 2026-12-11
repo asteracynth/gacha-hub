@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
   pages: write
   id-token: write
 
@@ -50,6 +51,16 @@ jobs:
           # this run's data is the newest: on a conflict with an earlier run's data commit, it wins
           for i in 1 2 3; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           echo "::error::Không ghi được dữ liệu lên nhánh"; exit 1
+      # a code found by this crawl is entered right away, not at the next scheduled scan
+      - id: newcodes
+        name: Có code mới chưa nhập?
+        if: github.ref == 'refs/heads/main'
+        run: python3 scripts/auto-redeem.py --check-new --games pp,gi,zzz,hsr
+      - name: Gọi nhập code ngay
+        if: steps.newcodes.outputs.new == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/redeem.yml/dispatches" -f ref=main -f "inputs[run_daily]=false"
 
   deploy:
     needs: crawl
