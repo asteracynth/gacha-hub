@@ -220,15 +220,16 @@ function viewCalendar() {
         if (i.kind === 'banner' && i.pair) { if (byPair[i.pair]) { byPair[i.pair].parts.push(i); byPair[i.pair].e = new Date(Math.max(+byPair[i.pair].e, +i.e)); continue; } byPair[i.pair] = {i, parts:[i], s:i.s, e:i.e}; units.push(byPair[i.pair]); continue; }
         units.push({i, parts:[i], s:i.s, e:i.e});
       }
+      units.sort((p, q) => (p.i.kind === 'livestream') - (q.i.kind === 'livestream')); // marks go on the version bar, after it
       const lanes = [], art = i => safeImg(i.portrait || i.clean);
       const withArt = units.some(u => u.i.kind === 'banner' && u.parts.some(art)), BH = withArt ? 34 : 22, LH = 16 + 3 + BH + 8;
       const marks = units.filter(u => u.i.kind === 'livestream');
       for (const u of units) {
         const i = u.i, point = i.kind === 'livestream', a0 = x(u.s), b0 = point ? a0 : Math.max(a0 + 14, x(u.e)), bw = b0 - a0;
         const name = i.kind === 'banner' ? u.parts.map(p => (p.featured || []).length ? p.featured.join(' & ') : p.weapon ? (p.bannerType === 'lightcone' ? 'Nón ánh sáng ' : 'Vũ khí ') + p.weapon : (BT[p.bannerType] || '') + ' ' + p.title).join(' + ') : i.title;
-        const lab = (u.s < t0 && !point ? '◂ ' : '') + name + (i.predicted ? ' (dự kiến)' : ''), dates = `${dd(u.s < t0 ? t0 : u.s)} – ${dd(u.e)}`;
+        const lab = (u.s < t0 && !point ? '◂ ' : '') + name + (i.predicted ? ' (dự kiến)' : ''), dates = `${dd(u.s)} – ${dd(u.e)}`;
         const lw = point ? 4 : textW(lab) + textW(dates) * .92 + 22;
-        const occ = point ? a0 + 24 : Math.max(a0 + bw, a0 + lw) + 6;
+        const occ = point ? a0 + 24 : Math.max(a0 + bw + 1, a0 + lw + 6);
         // livestreams sit on the version bar itself instead of taking a row; each endgame mode keeps its own row
         let li = point && lanes.length ? 0 : i.kind === 'endgame' ? lanes.findIndex(l => l.key === i.title) : lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0, html:'', key:i.title}); li = lanes.length - 1; }
         const id = esc(i.id);
