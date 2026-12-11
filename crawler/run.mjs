@@ -281,11 +281,11 @@ for (const [b, r] of cleanRecs) b.clean = r.img || undefined;
 // Star Rail Warp notices have no picture of their own (one cover for the whole phase): each banner uses the
 // wiki's text-free art of its character (splash art, head and shoulders) or of its Light Cone
 const ownArt = new Map([...portraitRecs, ...cleanRecs].filter(([b]) => b.game === 'hsr').map(([b, r]) => [b, r.imgSrc]));
-const hsrWide = items.filter(i => ownArt.has(i)).map(i => [i, { game: i.game, imgSrc: ownArt.get(i), referer: 'https://honkai-star-rail.fandom.com/', imgW: 720, ...(i.bannerType === 'character' ? { band: [0.06, 0.46] } : {}) }]);
+const hsrWide = items.filter(i => ownArt.has(i)).map(i => [i, { game: i.game, imgSrc: ownArt.get(i), referer: 'https://honkai-star-rail.fandom.com/', imgW: 1280, ...(i.bannerType === 'character' ? { band: [0.06, 0.46] } : {}) }]);
 await localizeImages(hsrWide.map(([, r]) => r));
 for (const [i, r] of hsrWide) i.wide = r.img || undefined;
-const wideRecs = items.filter(i => ['event', 'banner', 'patch'].includes(i.kind) && i.imgSrc && new Date(i.end) > now && !ownArt.has(i)).sort((a, b) => new Date(a.start) - new Date(b.start)).map(i => [i, { game: i.game, imgSrc: i.imgSrc, referer: i.referer }]);
-const wide = await cleanImages(wideRecs.map(([, r]) => r), { ask: aiAvailable() ? askJson : null, cache: aiCache, max: 30 });
+const wideRecs = items.filter(i => ['event', 'banner'].includes(i.kind) && i.imgSrc && new Date(i.end) > now && !ownArt.has(i)).sort((a, b) => new Date(a.start) - new Date(b.start)).map(i => [i, { game: i.game, imgSrc: i.imgSrc, referer: i.referer }]);
+const wide = await cleanImages(wideRecs.map(([, r]) => r), { ask: aiAvailable() ? askJson : null, cache: aiCache, max: 40 });
 for (const [i, r] of wideRecs) i.wide = r.img || undefined;
 for (const [i, r] of hsrWide) i.wide = r.img || i.wide;
 log('ảnh không chữ cho lịch:', `mới ${wide.made}, không có vùng sạch ${wide.none}, đã hỏi ${wide.asked}`);

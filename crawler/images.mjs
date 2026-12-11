@@ -71,18 +71,21 @@ export async function cleanImages(records, { ask = null, cache = {}, max = 30 } 
   let made = 0, none = 0, asked = 0;
   for (const r of records) {
     const src = r.imgSrc; if (!src || !sharp) continue;
-    const key = createHash('sha1').update(`${src}|wide-v1`).digest('hex').slice(0, 14);
+    const key = createHash('sha1').update(`${src}|wide-v2`).digest('hex').slice(0, 14), boxKey = 'box:' + createHash('sha1').update(src).digest('hex').slice(0, 14);
     const dir = new URL(`${r.game || 'misc'}/`, ROOT), name = key + '.webp';
     if (await exists(new URL(name, dir))) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
-    if (cache['wide:' + key] === 'none' || !ask || asked >= max) continue;
-    asked++;
+    const known = cache[boxKey];
+    if (known === 'none' || (!known && (!ask || asked >= max))) continue;
+    if (!known) asked++;
     try {
       const { buf } = await http(src, { as: 'buf', headers: r.referer ? { Referer: r.referer } : {}, timeout: 30000 });
-      const res = await cleanRegion(sharp, buf, ask);
+      // the text-free box is remembered per picture: a new crop size never asks Claude again
+      const res = known ? { box: known } : await cleanRegion(sharp, buf, ask);
       if (!res) continue; // no valid answer: asked again next run
-      if (res.none) { cache['wide:' + key] = 'none'; none++; continue; }
+      if (res.none) { cache[boxKey] = 'none'; none++; continue; }
+      cache[boxKey] = res.box;
       await mkdir(dir, { recursive: true });
-      await writeFile(new URL(name, dir), await cropClean(sharp, buf, res.box));
+      await writeFile(new URL(name, dir), await cropClean(sharp, buf, res.box, 1280));
       r.img = `img/${r.game || 'misc'}/${name}`; made++;
     } catch (e) { log('vùng không chữ lỗi', src.slice(-50), e.message); }
   }

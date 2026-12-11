@@ -277,6 +277,6 @@ input[type=text]::placeholder{text-transform:none}
 .gb2.cl{border-top-left-radius:3px;border-bottom-left-radius:3px}
 .gb2.cr{border-top-right-radius:3px;border-bottom-right-radius:3px}
 .lane2 .mk{top:22px}
-.gb2 .seg{flex:1;min-width:0;border:0;padding:0;border-radius:0;background:var(--g) center/cover no-repeat;cursor:pointer}
+.gb2 .seg{flex:1;min-width:0;border:0;padding:0;border-radius:0;background:var(--g) center 40%/cover no-repeat;cursor:pointer}
 .gb2.art{box-shadow:none;background:var(--g)}
 .gb2.art.pt{margin-top:3px}
