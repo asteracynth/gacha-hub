@@ -212,7 +212,7 @@ export function warpsHSR(text, viText, { id, afterUpdate, art, ver, phase }) {
     const start = r.start || (afterUpdate && (!r.afterVersion || r.afterVersion === ver) ? afterUpdate(r.afterVersion) : null);
     if (!start || !(start < r.end)) return;
     const name = (useVi ? viNames[k] : h[1]).trim();
-    out.push({ id: `${id}-${slugOf(five)}`, game: 'hsr', kind: 'banner', bannerType: isChar ? 'character' : 'lightcone', title: name, titleEn: h[1], featured: isChar ? [five.trim()] : [], ...(isChar ? {} : { weapon: five.trim() }), fourStar: four, start: isoVN(start), end: isoVN(r.end), src: 'official', img: art || '', warpVer: ver, warpPhase: phase });
+    out.push({ id: `${id}-${slugOf(five)}`, game: 'hsr', kind: 'banner', bannerType: isChar ? 'character' : 'lightcone', title: name, titleEn: h[1], featured: isChar ? [five.trim()] : [], ...(isChar ? {} : { weapon: five.trim() }), fourStar: four, start: isoVN(start), end: isoVN(r.end), src: 'official', img: art || '', warpVer: ver, warpPhase: phase, pair: `${id}-p${isChar ? k : k - 1}` });
   });
   return out;
 }

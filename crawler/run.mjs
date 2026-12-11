@@ -7,7 +7,7 @@ import { crawlWikiCodes } from './sources/wiki-codes.mjs';
 import { crawlHoyoCodes } from './sources/hoyo-codes.mjs';
 import { crawlGameta } from './sources/gameta.mjs';
 import { crawlSteam } from './sources/steam.mjs';
-import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
+import { findPortrait, findLightCone, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN, http } from './lib/util.mjs';
@@ -223,6 +223,16 @@ for (const u of feed.upcoming || []) {
 // banners: portrait of the featured character (thumbnail), and as art when the notice has none. Cached by name.
 if (state.portraitsV !== PORTRAIT_VERSION) { state.portraits = {}; state.portraitsV = PORTRAIT_VERSION; }
 const portraitRecs = [];
+// Star Rail Light Cones: the wiki's text-free artwork, used on the calendar bar
+const cleanRecs = [];
+for (const b of items.filter(i => i.game === 'hsr' && i.bannerType === 'lightcone' && i.weapon)) {
+  const key = `${b.game}:lc:${b.weapon}`;
+  try {
+    if (!(key in state.portraits)) state.portraits[key] = await findLightCone(b.game, b.weapon);
+    const f = state.portraits[key]; if (!f) continue;
+    cleanRecs.push([b, { game: b.game, imgSrc: f.src, referer: f.referer, imgW: 480 }]);
+  } catch (e) { log('ảnh nón ánh sáng lỗi', b.weapon, e.message); }
+}
 for (const b of items.filter(i => i.kind === 'banner' && i.bannerType !== 'lightcone')) {
   const name = (b.featured || [])[0] || (/[à-ỹđ]/i.test(b.weapon || '') ? '' : b.weapon);
   if (!name) continue;
@@ -260,14 +270,15 @@ if (aiAvailable() && (!state.suggestAt || now - new Date(state.suggestAt) > 7 * 
 for (const i of items) i.imgW = i.kind === 'patch' || i.kind === 'banner' || i.kind === 'event' ? 1280 : 720;
 for (const u of feed.upcoming || []) u.imgW = 640;
 const faceRecs = (feed.upcoming || []).filter(u => u.imgSrc).map(u => [u, { game: u.game, imgSrc: u.imgSrc, referer: u.referer, faceCrop: true }]);
-const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...(offline.suggestions || []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)], { ask: aiAvailable() ? askJson : null });
+const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...(offline.suggestions || []), ...portraitRecs.map(([, r]) => r), ...cleanRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)], { ask: aiAvailable() ? askJson : null });
 for (const [u, r] of faceRecs) u.face = r.img || undefined;
 const icons = await localizeImages(iconRecs);
 for (const r of iconRecs) if (r.img) games[r._g] = { ...games[r._g], icon: r.img };
 await write('games.json', games);
 for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
+for (const [b, r] of cleanRecs) b.clean = r.img || undefined;
 for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
-const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
+const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...items.map(i => ({ img: i.clean })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
 // events without a date, or with no end (kept until the rewards are claimed): listed on the game page only
