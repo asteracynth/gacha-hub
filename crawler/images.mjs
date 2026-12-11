@@ -23,7 +23,7 @@ export async function localizeImages(records, { width = 720, quality = 82, refer
     r.imgSrc = src;
     // face crops: one located by Claude is kept for good; a guessed one (cascade or fallback) is kept
     // too, but tried again with Claude on later runs (a few per run) until Claude finds the face
-    let name = r.faceCrop ? h(`${src}|face-v5`) : h(`${src}|${w}|${quality}`);
+    let name = r.faceCrop ? h(`${src}|face-v5`) : h(`${src}|${w}|${quality}${r.band ? '|band' + r.band.join('-') : ''}`);
     if (await exists(new URL(name, dir))) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
     let kept = '';
     if (r.faceCrop) {
@@ -42,6 +42,9 @@ export async function localizeImages(records, { width = 720, quality = 82, refer
         out = c.out;
         if (!/^claude/.test(c.by)) name = h(`${src}|face-v5|guess`);
         log('ảnh mặt', src.split('/').filter(x => /\.(png|jpe?g|webp)$/i.test(x))[0] || src.slice(-40), '→', c.by);
+      } else if (r.band) { // a horizontal band of a tall picture (head and shoulders of a splash art)
+        const m = await sharp(buf).metadata(), top = Math.round(m.height * r.band[0]), hh = Math.round(m.height * (r.band[1] - r.band[0]));
+        out = await sharp(buf).extract({ left: 0, top, width: m.width, height: Math.min(hh, m.height - top) }).resize({ width: w, withoutEnlargement: true }).webp({ quality }).toBuffer();
       } else out = await sharp(buf).resize({ width: w, withoutEnlargement: true }).webp({ quality, alphaQuality: 90 }).toBuffer();
       await writeFile(new URL(name, dir), out);
       r.img = `img/${r.game || 'misc'}/${name}`;
