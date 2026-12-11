@@ -279,7 +279,9 @@ if (floatRes.pp) {
   for (const f of [...floatRes.pp, ...items.filter(i => i.id.startsWith('pp-gm-'))]) { const sl = (String(f.url || '').match(/\/events\/([^/]+)\/?$/) || [])[1]; if (sl) bySlug.set(key(sl), f); }
   const gone = new Set();
   for (const i of items.filter(i => i.game === 'pp' && i.id.includes('-cal-'))) {
-    const f = bySlug.get(key(i.titleEn || i.title)); if (!f) continue;
+    const k = key(i.titleEn || i.title);
+    // the page address is the English name; the calendar often adds a sentence after it
+    const f = bySlug.get(k) || [...bySlug].find(([sl]) => sl.length >= 10 && k.length >= 10 && (k.startsWith(sl) || sl.startsWith(k)))?.[1]; if (!f) continue;
     i.titleEn = i.titleEn || i.title; i.title = f.title; if (!i.reward && f.reward) { i.reward = f.reward; i.free = true; }
     gone.add(f.id);
   }
@@ -311,7 +313,7 @@ function mergeGameta(items) {
   for (const i of items) {
     if (!i.id.startsWith('pp-gm-')) { out.push(i); continue; }
     const o = official.find(x => norm(x.title) === norm(i.title) || (near(x.start, i.start) && near(x.end, i.end)));
-    if (o) { if (!o.reward && i.reward) { o.reward = i.reward; o.free = true; } if (!o._text && i._text) o._text = i._text; continue; }
+    if (o) { if (i.reward && (!o.reward || !/[à-ỹ]/i.test(o.reward))) { o.reward = i.reward; o.free = true; } if (!o._text && i._text) o._text = i._text; continue; }
     out.push(i);
   }
   return out;
