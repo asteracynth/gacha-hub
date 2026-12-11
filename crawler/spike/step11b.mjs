@@ -1,0 +1,12 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import { http } from '../lib/util.mjs';
+import { findPortrait } from '../sources/wiki-images.mjs';
+const WK = 'honkai-star-rail.fandom.com';
+let s = '';
+const r = await http(`https://${WK}/api.php?action=query&titles=${encodeURIComponent('Aeon ★ Aha')}&prop=images&imlimit=500&format=json`);
+const files = (Object.values(r.query.pages)[0].images || []).map(i => i.title);
+s += `total ${files.length}\n` + files.filter(f => /Splash|Portrait|Card|Full|Sprite|Art|Character|Aha/i.test(f) && !/Ability|Trace|Eidolon|Icon/i.test(f)).join('\n') + '\n';
+s += 'findPortrait: ' + JSON.stringify(await findPortrait('hsr', 'Aeon ★ Aha')) + '\n';
+await mkdir('reports/step11', { recursive: true });
+await writeFile('reports/step11/aha.txt', s);
+console.log(s.slice(0, 1500));
