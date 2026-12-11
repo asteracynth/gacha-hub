@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-11T05:56:08.512Z",
+ "updatedAt": "2026-12-11T11:35:41.874Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-11T05:56:08.512Z",
-   "lastRun": "2026-12-11T05:56:08.512Z",
+   "lastOk": "2026-12-11T11:35:41.874Z",
+   "lastRun": "2026-12-11T11:35:41.874Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 33 thông báo, 15 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 0",
+    "HoYoLAB: 120 bài, đọc mới 3",
     "Wiki (code): 12 code còn hiệu lực trên wiki",
     "HoYo Codes: 8 code còn hiệu lực (hoyo-codes)"
    ]
@@ -17,8 +17,8 @@
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-11T05:56:08.512Z",
-   "lastRun": "2026-12-11T05:56:08.512Z",
+   "lastOk": "2026-12-11T11:35:41.874Z",
+   "lastRun": "2026-12-11T11:35:41.874Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 21 thông báo, 15 mục lịch",
@@ -30,11 +30,11 @@
   "pp": {
    "source": "HoYoLAB + HoYo Codes + gameta.gg",
    "status": "ok",
-   "lastOk": "2026-12-11T05:56:08.512Z",
-   "lastRun": "2026-12-11T05:56:08.512Z",
+   "lastOk": "2026-12-11T11:35:41.874Z",
+   "lastRun": "2026-12-11T11:35:41.874Z",
    "note": "",
    "detail": [
-    "HoYoLAB: 98 bài, đọc mới 8",
+    "HoYoLAB: 98 bài, đọc mới 10",
     "HoYo Codes: 13 code còn hiệu lực (hoyo-codes)",
     "gameta.gg: 4 sự kiện có ngày, 7 chưa có ngày hoặc không hạn"
    ]
@@ -42,8 +42,8 @@
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-11T05:56:08.512Z",
-   "lastRun": "2026-12-11T05:56:08.512Z",
+   "lastOk": "2026-12-11T11:35:41.874Z",
+   "lastRun": "2026-12-11T11:35:41.874Z",
    "note": "",
    "detail": [
     "Kuro Games: 731 bài, 6 banner, 1 trang event"
@@ -52,8 +52,8 @@
   "idv": {
    "source": "Wiki Identity V",
    "status": "ok",
-   "lastOk": "2026-12-11T05:56:08.512Z",
-   "lastRun": "2026-12-11T05:56:08.512Z",
+   "lastOk": "2026-12-11T11:35:41.874Z",
+   "lastRun": "2026-12-11T11:35:41.874Z",
    "note": "",
    "detail": [
     "Wiki Identity V: 2 mùa, 1 event"
@@ -62,8 +62,8 @@
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-11T05:56:08.512Z",
-   "lastRun": "2026-12-11T05:56:08.512Z",
+   "lastOk": "2026-12-11T11:35:41.874Z",
+   "lastRun": "2026-12-11T11:35:41.874Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -72,8 +72,8 @@
   "hsr": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-11T05:56:08.512Z",
-   "lastRun": "2026-12-11T05:56:08.512Z",
+   "lastOk": "2026-12-11T11:35:41.874Z",
+   "lastRun": "2026-12-11T11:35:41.874Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 21 thông báo, 16 mục lịch",
@@ -85,7 +85,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-11T05:56:08.512Z",
+  "lastRun": "2026-12-11T11:35:41.874Z",
   "note": ""
  },
  "ai": {
@@ -99,7 +99,7 @@
   "failed": [
    "The Version 7.3 Event Calendar exclusive wallpaper is now available!: haiku-1 không đọc được event nào | haiku-2 không đọc được event nào | sonnet không đọc được event nào"
   ],
-  "summaries": "28 event có tóm tắt, mới 1 (Sonnet 0), lỗi 0, chờ 0",
-  "lastRun": "2026-12-11T05:56:08.512Z"
+  "summaries": "28 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
+  "lastRun": "2026-12-11T11:35:41.874Z"
  }
 }
