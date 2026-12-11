@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:32:00+07:00",
+ "updatedAt": "2026-12-11T22:38:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -339,8 +339,9 @@
    "note": "Ngày 16/12 công bố trong livestream 04/12. Giờ và ngày kết thúc tính theo chu kỳ 42 ngày",
    "src": "community",
    "start": "2026-12-16T05:00:00+07:00",
-   "title": "Phiên bản 7.3 \"The World She Loves\"",
+   "title": "Phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\"",
    "wide": "img/gi/81713a5c46584c.webp",
+   "titleEn": "The World She Loves",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/0/a191483fa70d17eec90b5b126717d504_5747913814918683398.jpeg",
    "img": "img/gi/ee4ff9d7b39541.webp"
   },
@@ -932,8 +933,8 @@
   {
    "id": "hsr-ann-1446",
    "game": "hsr",
-   "start": "2026-12-11T06:20:00+07:00",
-   "end": "2026-12-29T14:00:00+07:00",
+   "start": "2026-12-11T12:20:00+07:00",
+   "end": "2026-12-29T20:00:00+07:00",
    "src": "official",
    "img": "img/hsr/5e31bfd9e07292.webp",
    "url": "https://act.hoyoverse.com/puzzle/hkrpg/e20261204version_958882571e/index.html?game_biz=hkrpg_global&mode=fullscreen&win_mode=fullscreen&sign_type=2&auth_appid=rpg_version_page_480&authkey_ver=1&activity_id=X0DIHLL8ra",
@@ -1708,8 +1709,7 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5881",
    "img": "",
-   "approxEnd": true,
-   "note": "Ngày 22/12 (UTC+8) Kuro công bố ngày 18/11. Giờ mở và ngày kết thúc ước tính"
+   "approxEnd": true
   },
   {
    "bannerType": "character",
@@ -1885,7 +1885,7 @@
    "src": "official",
    "img": "img/zzz/01c9718563ac77.webp",
    "notice": "Người Kết Nối thân mến,\nThời gian sự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server), bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Thiêu Đêm Thành Ngày\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Sunbringer (Hỏa Nguyên - Ngự Kích) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Ảo Diệm Mộng Hỏa\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn \"Ảo Diệm Mộng Hỏa (Ngự Kích)\" sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thanh Âm Rực Rỡ\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Robin (Ether - Thủ Hộ) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Tinh Vận Lưu Quang\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Tinh Vận Lưu Quang (Thủ Hộ) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n• Thời Gian Sự Kiện: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Sunbringer (Hỏa Nguyên - Ngự Kích) và Robin (Ether - Thủ Hộ) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
-   "note": "Theo bài tổng quan livestream chính thức; chờ thông báo kênh trong game",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/607e8c3b0d49ba5e9e7bae1661bd3fc8_6911245449064073075_transformed.png",
    "portrait": "img/zzz/ae163629201ad0.webp",
    "wide": "img/zzz/b3e21da15c85a9.webp"
