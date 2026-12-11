@@ -47,17 +47,3 @@ export async function findPortrait(game, name, { width = 900 } = {}) {
   }
   return src ? { src, file, page: `https://${host}/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`, referer: `https://${host}/` } : null;
 }
-
-// Star Rail Light Cone: the wiki keeps a text-free picture as "Light Cone <name> Artwork.png"
-export async function findLightCone(game, name, { width = 480 } = {}) {
-  const host = WIKI[game]; if (!host || !name) return null;
-  const os = await http(`https://${host}/api.php?action=opensearch&search=${encodeURIComponent(name)}&limit=3&namespace=0&format=json`);
-  const norm = t => String(t).toLowerCase().replace(/[^a-z0-9]+/g, '');
-  const title = (os[1] || []).find(t => norm(t) === norm(name)) || (os[1] || [])[0];
-  if (!title) return null;
-  for (const file of [`File:Light Cone ${title} Artwork.png`, `File:Light Cone ${title}.png`]) {
-    const src = await fileUrl(host, file, width);
-    if (src) return { src, file, referer: `https://${host}/` };
-  }
-  return null;
-}

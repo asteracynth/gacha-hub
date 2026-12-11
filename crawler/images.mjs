@@ -4,7 +4,6 @@ import { createHash } from 'node:crypto';
 import { mkdir, writeFile, readdir, unlink, access } from 'node:fs/promises';
 import { http, log } from './lib/util.mjs';
 import { faceCrop } from './face.mjs';
-import { cleanRegion, cropClean } from './clean.mjs';
 
 const ROOT = new URL('../data/img/', import.meta.url);
 let sharp = null;
@@ -64,30 +63,4 @@ export async function pruneImages(records) {
     }
   }
   return removed;
-}
-
-// Text-free crops for the calendar bars (see clean.mjs). A few new pictures per run; known results are reused.
-export async function cleanImages(records, { ask = null, cache = {}, max = 30 } = {}) {
-  let made = 0, none = 0, asked = 0;
-  for (const r of records) {
-    const src = r.imgSrc; if (!src || !sharp) continue;
-    const key = createHash('sha1').update(`${src}|wide-v2`).digest('hex').slice(0, 14), boxKey = 'box:' + createHash('sha1').update(src).digest('hex').slice(0, 14);
-    const dir = new URL(`${r.game || 'misc'}/`, ROOT), name = key + '.webp';
-    if (await exists(new URL(name, dir))) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
-    const known = cache[boxKey];
-    if (known === 'none' || (!known && (!ask || asked >= max))) continue;
-    if (!known) asked++;
-    try {
-      const { buf } = await http(src, { as: 'buf', headers: r.referer ? { Referer: r.referer } : {}, timeout: 30000 });
-      // the text-free box is remembered per picture: a new crop size never asks Claude again
-      const res = known ? { box: known } : await cleanRegion(sharp, buf, ask);
-      if (!res) continue; // no valid answer: asked again next run
-      if (res.none) { cache[boxKey] = 'none'; none++; continue; }
-      cache[boxKey] = res.box;
-      await mkdir(dir, { recursive: true });
-      await writeFile(new URL(name, dir), await cropClean(sharp, buf, res.box, 1280));
-      r.img = `img/${r.game || 'misc'}/${name}`; made++;
-    } catch (e) { log('vùng không chữ lỗi', src.slice(-50), e.message); }
-  }
-  return { made, none, asked };
 }

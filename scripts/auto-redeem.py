@@ -462,6 +462,7 @@ async def run_live(
             continue
 
         game_codes = codes_by_game.get(game) or []
+        code_cookie_bad = False
         for code in game_codes:
             key = f"{game}:{code}"
             existing = codes_store.get(key)
@@ -509,10 +510,12 @@ async def run_live(
                             continue
                         except gerr.InvalidCookies:
                             pass
-                    cookie_expired = True
-                    redeemed["cookieStatus"] = "expired"
-                    changed = True
-                    summary_lines.append("- **Cookie HoYoLAB hết hạn** khi nhập code")
+                    # the code cookie is refused for this game: its other codes wait, the next games are still tried
+                    code_cookie_bad = True
+                    if redeemed.get("cookieStatus") != "expired":
+                        redeemed["cookieStatus"] = "expired"
+                        changed = True
+                    summary_lines.append(f"- **{game.upper()} Code**: cookie nhập code (cookie_token_v2) bị từ chối, cần cập nhật HOYO_COOKIES")
                     break
                 except gerr.GenshinException as exc:
                     if getattr(exc, "retcode", None) == -2024:
@@ -524,7 +527,7 @@ async def run_live(
                     print(f"[WARN] Unexpected redeem error for {key}: {type(exc).__name__}")
                     break
 
-            if cookie_expired:
+            if code_cookie_bad:
                 break
 
             if status is not None:
