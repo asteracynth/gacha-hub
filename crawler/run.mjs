@@ -44,7 +44,7 @@ const SOURCES = {
   idv: [['Wiki Identity V', () => crawlIdv()]]
 };
 
-const floatRes = {}, itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, summaries = {}, eventPages = [];
+const viTitles = {}, floatRes = {}, itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, summaries = {}, eventPages = [];
 for (const [game, list] of Object.entries(SOURCES)) {
   const ok = [], bad = [], notes = [];
   let items = [], codeMap = null;
@@ -54,6 +54,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
       ok.push(name);
       if (r.items) items.push(...r.items);
       if (r.floating) floatRes[game] = r.floating;
+      if (r.viTitles) viTitles[game] = r.viTitles;
       if (r.codes) {
         if (!codeMap) codeMap = new Map();
         for (const c of r.codes) {
@@ -100,6 +101,14 @@ let items = mergeItems(feed.items, itemRes, now).filter(i => !/^tft-v\d/.test(i.
 // Identity V: only seasons and events are tracked (essence banners run all season)
 items = items.filter(i => !(i.game === 'idv' && i.kind === 'banner'));
 feed.upcoming = (feed.upcoming || []).filter(u => u.game !== 'idv');
+// a version name still in English (announced on HoYoLAB before the in-game notice) gets its official
+// Vietnamese name from a Vietnamese post of the official account: 'Phiên Bản 7.3 "Thế Giới Mà Cô Ấy Yêu Thương"'
+for (const p of items.filter(i => i.kind === 'patch' && viTitles[i.game])) {
+  const v = (p.title.match(/\d+\.\d+/) || [])[0], cur = (p.title.match(/"([^"]+)"/) || [])[1];
+  if (!v || !cur || /[à-ỹđ]/i.test(cur)) continue;
+  const vi = viTitles[p.game].map(t => (t.match(new RegExp(`Phiên Bản ${v.replace('.', '\\.')}\\s*["“]([^"”]+)["”]`, 'i')) || [])[1]).find(Boolean);
+  if (vi) { p.titleEn = p.titleEn || cur; p.title = p.title.replace(`"${cur}"`, `"${vi}"`); }
+}
 items = predictVersions(items, { gi: 42, zzz: 42, ww: 42, hsr: 42 }, now);
 // sample data from the old artifact is replaced by rules and real sources
 items = items.filter(i => i.src !== 'sample');

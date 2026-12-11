@@ -83,6 +83,7 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   if (game === 'hsr') try {
     const r = await http(`https://bbs-api-os.hoyolab.com/community/search/wapi/search/post?keyword=${encodeURIComponent('Special Program')}&size=10&gids=${GID[game]}`, { headers: hdr() });
     for (const x of (r.data?.list || []).slice(0, 6)) {
+      if (x.user?.certification?.type !== 1) continue;
       const title = String(x.post.subject || '').replace(/<\/?hoyolab>/g, '').trim(), v = (title.match(/^Honkai: Star Rail Version (\d+\.\d+)\b.*Special Program\s*$/i) || [])[1];
       if (!v || livestreams.some(l => l.ver === v)) continue;
       const post = (await http(`${API}getPostFull?post_id=${x.post.post_id}`, { headers: hdr() })).data?.post?.post || {};
@@ -110,7 +111,8 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   const found = [], SUMMARY = SUMMARIES[game];
   if (SEARCH[game]) try {
     const r = await http(`https://bbs-api-os.hoyolab.com/community/search/wapi/search/post?keyword=${encodeURIComponent(SEARCH[game])}&size=10&gids=${GID[game]}`, { headers: hdr() });
-    for (const x of r.data?.list || []) { const title = String(x.post.subject || '').replace(/<\/?hoyolab>/g, '').trim(); if (SUMMARY && SUMMARY.test(title)) found.push({ id: String(x.post.post_id), title, created: new Date(x.post.created_at * 1000) }); }
+    // search also returns players' posts: only an official account (certification type 1) is read
+    for (const x of r.data?.list || []) { const title = String(x.post.subject || '').replace(/<\/?hoyolab>/g, '').trim(); if (x.user?.certification?.type === 1 && SUMMARY && SUMMARY.test(title)) found.push({ id: String(x.post.post_id), title, created: new Date(x.post.created_at * 1000) }); }
   } catch (e) { console.log('tìm bài tổng quan lỗi', e.message); }
   for (const p of [...found, ...posts.filter(p => SUMMARY && SUMMARY.test(p.title))].sort((a, b) => b.created - a.created).slice(0, 1)) {
     try {
@@ -120,5 +122,6 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
     } catch (e) { console.log('tổng quan livestream lỗi', p.title, e.message); }
   }
   const covers = [...posts.filter(p => p.cover).map(p => { const t = twin(p); return { title: p.title, cover: t?.cover || p.cover, created: p.created.toISOString() }; })];
-  return { items, articles, covers, calendars, livestreams, summaries, seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
+  // official Vietnamese post titles: version names in Vietnamese before the in-game notice is out
+  return { items, articles, covers, calendars, livestreams, summaries, viTitles: vi.map(v => v.title), seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
 }
