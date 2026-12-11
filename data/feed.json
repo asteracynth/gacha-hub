@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T12:49:00+07:00",
+ "updatedAt": "2026-12-11T12:51:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -702,6 +702,7 @@
    "titleEn": "Cosmic Aesthetics: Phantasia Showstage",
    "free": true,
    "reward": "Stellar Jade ×100",
+   "summary": "Sự kiện rút thời trang Sân Khấu Huyễn Lạc, dùng Thư Mời Thời Trang để quay 8 phần thưởng không trùng lặp. Lần rút đầu miễn phí, các lần sau tiêu hao Thư Mời tăng dần, và có thể đổi Ngọc Ánh Sao*100 lấy Thư Mời*1. Phần thưởng chính là thời trang Quay Thưởng Tinh Tú của Aeon ★ Aha; khi rút được thời trang này sẽ nhận toàn bộ phần thưởng còn lại trong kho, gồm Thời Trang Khai Phá lưng Đường Ray Tinh Cầu Ảo Nguyệt, Danh Thiếp và Khung Chat.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/6e4384123be4eb64b63fcb716564c7dd_4072452731087747414_transformed.png"
   },
   {
@@ -869,8 +870,8 @@
   {
    "id": "hsr-ann-1454",
    "game": "hsr",
-   "start": "2026-12-10T04:00:00+07:00",
-   "end": "2026-12-22T19:59:00+07:00",
+   "start": "2026-12-10T11:00:00+07:00",
+   "end": "2026-12-23T02:59:00+07:00",
    "src": "official",
    "img": "img/hsr/f6766f7156df7e.webp",
    "notice": "Chương Trình Đặc Biệt Giới Thiệu Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" Honkai: Star Rail sẽ chính thức bắt đầu vào 2026/12/11 19:30:00.\n\nẢo ảnh Tuyệt Diệt một lần nữa quay trở lại, sự đe dọa của vận mệnh bám theo như hình với bóng. Sâu trong dị tượng, lữ khách từ một vũ trụ khác đang mong chờ sự xuất hiện của bạn...\n\nChương trình lần này có nội dung hợp tác đặc biệt cùng những thông điệp đến từ một vũ trụ khác, đừng quên cùng Pom-Pom đón xem nha~\n\nNhấn Để Đến Phòng Livestream",
@@ -1143,7 +1144,7 @@
    "id": "pp-cal-x-bestiesmadetomatchformateamof3foraguaran",
    "game": "pp",
    "kind": "event",
-   "title": "Besties, Made to Match! Form a team of 3 for a guaranteed Archiboo top!",
+   "title": "Kết Bạn Trời Sao, Xịn Thế Này Nè",
    "titleEn": "Besties, Made to Match! Form a team of 3 for a guaranteed Archiboo top!",
    "start": "2026-12-04T09:00:00+07:00",
    "end": "2026-12-25T02:59:00+07:00",
@@ -1198,21 +1199,6 @@
    "rewardBy": "sonnet",
    "summary": "Đây là Starsea của mùa Snowfall, nơi người chơi gặp ba người hàng xóm giới hạn thời gian. Người chơi tham gia trong thời gian sự kiện để làm quen với họ.",
    "approxStart": true
-  },
-  {
-   "id": "pp-gm-ket-ban-troi-sao-xin-the-nay-ne",
-   "game": "pp",
-   "kind": "event",
-   "title": "Kết Bạn Trời Sao, Xịn Thế Này Nè",
-   "start": "2026-12-11T12:50:00+07:00",
-   "end": "2026-12-25T22:59:00+07:00",
-   "src": "community",
-   "approxStart": true,
-   "free": true,
-   "reward": "Gói Tự Chọn Áo Archiboo",
-   "url": "https://gameta.gg/petit-planet/vi/events/besties-made-to-match/",
-   "note": "Ngày theo trang cộng đồng gameta.gg, chưa rõ giờ cụ thể.",
-   "summary": "Sự kiện đội nhóm trong Petit Planet dành cho đội gồm 3 người, mỗi thành viên chọn một áo từ Gói Tự Chọn Áo Archiboo. Khi đủ 3 thành viên và mở khóa \"Trung Tâm Sự Kiện\", cả đội nhận thưởng ở thẻ sự kiện tương ứng, sau đó mở Ba Lô để chọn áo. Phần thưởng chính là Gói Tự Chọn Áo Archiboo."
   },
   {
    "id": "pp-cal-x-achanceencounterinthesnowanewchapterinth",
