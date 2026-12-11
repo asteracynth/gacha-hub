@@ -75,10 +75,12 @@ export async function crawlAnn(game) {
   const art = a => VI[a.ann_id]?.banner || a.banner || body[a.ann_id]?.banner || '';
   if (list.retcode !== 0 || content.retcode !== 0) throw new Error(`retcode ${list.retcode}/${content.retcode}`);
   const body = Object.fromEntries([...(content.data?.list || []), ...(content.data?.pic_list || [])].map(c => [c.ann_id, c]));
-  const anns = [
+  const anns0 = [
     ...(list.data?.list || []).flatMap(g => (g.list || []).map(a => ({ ...a, group: g.type_label }))),
     ...(list.data?.pic_list || []).flatMap(p => (p.type_list || []).flatMap(t => (t.list || []).map(a => ({ ...a, group: 'pic' }))))
   ];
+  // a notice can be listed under two groups: read it once
+  const anns = anns0.filter((a, k) => anns0.findIndex(b => b.ann_id === a.ann_id) === k);
   const tz = Number.isFinite(+list.data?.timezone) ? +list.data.timezone : 8;
   const listTime = v => parseServer(v, tz);
   const now = Date.now(), items = [], articles = [];
