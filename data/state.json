@@ -405,6 +405,26 @@
    "45151731",
    "45020064",
    "44743215",
+   "44583836",
+   "44326278",
+   "44170711",
+   "44030975",
+   "43749186",
+   "43713340",
+   "43650571",
+   "42801583",
+   "42638131",
+   "42442663",
+   "42424323",
+   "42400855",
+   "42388861",
+   "42168235",
+   "41938650",
+   "41760146",
+   "41323754",
+   "41318012",
+   "41068376",
+   "40859662",
    "47753871",
    "47713469",
    "47710157",
@@ -452,7 +472,7 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-11T05:56:08.512Z",
+ "lastRun": "2026-12-11T06:54:19.379Z",
  "articles": 100,
  "portraits": {
   "gi:Anastasya (Tsaritsa)": {
@@ -615,6 +635,26 @@
    "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/48/Character_Jing_Yuan_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20230210115809",
    "file": "File:Character Jing Yuan Splash Art.png",
    "page": "https://honkai-star-rail.fandom.com/wiki/Jing_Yuan",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:lc:Upon the First Echo of 'Aha'": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest/scale-to-width-down/480?cb=20261111034006",
+   "file": "File:Light Cone Upon the First Echo of \"Aha\" Artwork.png",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:lc:Along the Passing Shore": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/7d/Light_Cone_Along_the_Passing_Shore_Artwork.png/revision/latest/scale-to-width-down/480?cb=20240327025329",
+   "file": "File:Light Cone Along the Passing Shore Artwork.png",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:lc:Brighter Than the Sun": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a1/Light_Cone_Brighter_Than_the_Sun_Artwork.png/revision/latest/scale-to-width-down/480?cb=20230830022702",
+   "file": "File:Light Cone Brighter Than the Sun Artwork.png",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "hsr:lc:Before Dawn": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/31/Light_Cone_Before_Dawn_Artwork.png/revision/latest/scale-to-width-down/480?cb=20230430171717",
+   "file": "File:Light Cone Before Dawn Artwork.png",
    "referer": "https://honkai-star-rail.fandom.com/"
   }
  },
