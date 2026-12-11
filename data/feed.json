@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:46:00+07:00",
+ "updatedAt": "2026-12-11T14:54:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -328,7 +328,8 @@
    "titleEn": "Ley Line Overflow",
    "free": false,
    "summary": "Dòng Chảy Địa Mạch là sự kiện nhân đôi phần thưởng, khi khiêu chiến thành công \"Địa Mạch Sinh Thành - Hoa Tàng Kim\" hoặc \"Địa Mạch Sinh Thành - Hoa Chỉ Thị\" và nhận rương phần thưởng bí mật. Sự kiện áp dụng khi tiêu hao Nhựa Nguyên Chất, mỗi ngày có tối đa 3 lần cơ hội nhận thưởng gấp đôi. Điều kiện là đã kích hoạt một trong hai Địa Mạch Sinh Thành nêu trên.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/ea3131057130b45182665fcb16514769_4600613623401140101.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/ea3131057130b45182665fcb16514769_4600613623401140101.jpg",
+   "wide": "img/gi/deb577ce7c585d.webp"
   },
   {
    "end": "2027-01-27T05:00:00+07:00",
@@ -390,7 +391,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/e306563fab6419.webp",
-   "portrait": "img/gi/d59732f7e73b8a.webp"
+   "portrait": "img/gi/d59732f7e73b8a.webp",
+   "wide": "img/gi/44f053ff462080.webp"
   },
   {
    "bannerType": "character",
@@ -409,7 +411,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest?cb=20261107040144",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/fa52ccbf2fdb24.webp",
-   "portrait": "img/gi/239338ca9155d5.webp"
+   "portrait": "img/gi/239338ca9155d5.webp",
+   "wide": "img/gi/9ba8b99da6b31a.webp"
   },
   {
    "id": "gi-cal-7.3-astudyindivergence",
@@ -488,7 +491,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Character_Nicole_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260520033047",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/074d8baf634e01.webp",
-   "portrait": "img/gi/0c6badbd07bd6d.webp"
+   "portrait": "img/gi/0c6badbd07bd6d.webp",
+   "wide": "img/gi/968a64d546b3fe.webp"
   },
   {
    "bannerType": "character",
@@ -508,7 +512,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/3/3e/Character_Varka_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260923150148",
    "referer": "https://genshin-impact.fandom.com/",
    "img": "img/gi/857e057f36cbd3.webp",
-   "portrait": "img/gi/1cd749b8190857.webp"
+   "portrait": "img/gi/1cd749b8190857.webp",
+   "wide": "img/gi/e7c86a88a76bb7.webp"
   },
   {
    "id": "gi-cal-7.3-strategicplanninginsightfulinquiry",
@@ -923,7 +928,8 @@
    "titleEn": "Realm of the Strange",
    "free": false,
    "summary": "Chương trình đặc biệt giới thiệu phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" của Honkai: Star Rail, có nội dung hợp tác đặc biệt và thông điệp từ một vũ trụ khác. Người chơi tham gia bằng cách vào phòng livestream để xem chương trình. Bài không nêu phần thưởng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/27/c22361e477eab81d3199fafdff3681c8_3280452787602825032_transformed.jpg"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/27/c22361e477eab81d3199fafdff3681c8_3280452787602825032_transformed.jpg",
+   "wide": "img/hsr/8bdaf62c2ac43b.webp"
   },
   {
    "id": "hsr-live-4.8",
@@ -1702,7 +1708,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/2a3442ac6b52ff.webp",
-   "portrait": "img/ww/6ef35090c20914.webp"
+   "portrait": "img/ww/6ef35090c20914.webp",
+   "wide": "img/ww/00ca53ed616461.webp"
   },
   {
    "bannerType": "character",
@@ -1722,7 +1729,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118033501",
    "referer": "https://wutheringwaves.fandom.com/",
    "img": "img/ww/65770c4e3e4c3a.webp",
-   "portrait": "img/ww/e823e1e5974276.webp"
+   "portrait": "img/ww/e823e1e5974276.webp",
+   "wide": "img/ww/74b88cf7927093.webp"
   },
   {
    "id": "zzz-endgame-assault",
@@ -1949,7 +1957,8 @@
    "free": true,
    "reward": "Polychrome, namecard",
    "summary": "Tiệc Trà Trải Lòng! là sự kiện ủy thác tại Cuppa Moment, nơi Người Kết Nối cùng ba vị Sunbringer mở tiệc trà với bạn bè ở Roscaelifer để hiểu nhau hơn. Điều kiện tham gia là Cấp Inter-Knot từ 20 trở lên và đã hoàn thành chính tuyến Chương 1; sự kiện gồm 5 ủy thác, hoàn thành ủy thác trước sẽ mở khóa ủy thác sau. Phần thưởng chính là danh thiếp độc quyền \"Người Chủ Trì Tiệc Trà\", Film Màu và các nguyên liệu bồi dưỡng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png",
+   "wide": "img/zzz/bc2e5793e3f18d.webp"
   },
   {
    "id": "zzz-endgame-shiyu",
@@ -1981,7 +1990,8 @@
    "free": false,
    "reward": "Nhân đôi thưởng Area Patrol",
    "summary": "Sự kiện \"Tuần Tra Khu Vực\" yêu cầu Inter-Knot cấp 21 trở lên và đã hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\" để mở khóa chế độ. Người Kết Nối vào \"Tuần Tra Khu Vực\" và vượt thành công bất kỳ ải nào sẽ nhận gấp đôi phần thưởng. Mỗi ngày có thể buff cho 2 trận chiến, và lượt buff được làm mới mỗi ngày.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/728097b0657f5d83bd9f9c890126f84a_1856435745019787076_transformed.png"
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/728097b0657f5d83bd9f9c890126f84a_1856435745019787076_transformed.png",
+   "wide": "img/zzz/de85f7d796b8aa.webp"
   },
   {
    "end": "2027-01-04T02:59:00+07:00",
@@ -2048,7 +2058,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
    "referer": "https://zenless-zone-zero.fandom.com/",
    "img": "img/zzz/b280ca87d71674.webp",
-   "portrait": "img/zzz/d5ddce1513a05a.webp"
+   "portrait": "img/zzz/d5ddce1513a05a.webp",
+   "wide": "img/zzz/eb37875ffff74e.webp"
   },
   {
    "id": "zzz-sum-3.4-dicathoatxac",
@@ -2081,7 +2092,8 @@
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250716175906",
    "referer": "https://zenless-zone-zero.fandom.com/",
    "img": "img/zzz/628593c2f91975.webp",
-   "portrait": "img/zzz/5e1bf3bff0d3ab.webp"
+   "portrait": "img/zzz/5e1bf3bff0d3ab.webp",
+   "wide": "img/zzz/21f8752af065f1.webp"
   },
   {
    "id": "zzz-sum-3.4-thapphuongrentinhtu",
