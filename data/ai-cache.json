@@ -619,5 +619,245 @@
  "sum:zzz-ann-267:edc4006ffc": "Sự kiện “Lạc Lối Trong Mộng Kịch”, trong đó Người Kết Nối cùng Kafka và Robin quay bộ phim “Trước Khi Lời Tiên Tri Hạ Màn”. Điều kiện là Inter-Knot cấp 20 trở lên và đã hoàn thành chính tuyến Chương 1 - Giữa Giờ. Hoàn thành nhiệm vụ thưởng hạn giờ trong thời gian sự kiện để nhận Bangboo hợp tác Pom-Pom, Chìa Khóa Chuồng Hamster, danh hiệu “Ngôi Sao Mới Nổi Của Ridu!”, Film Màu và các nguyên liệu bồi dưỡng khác.",
  "sum:hsr-ann-1404:3ae3025f93": "Sự kiện rút thời trang Sân Khấu Huyễn Lạc, dùng Thư Mời Thời Trang để quay 8 phần thưởng không trùng lặp. Lần rút đầu miễn phí, các lần sau tiêu hao Thư Mời tăng dần, và có thể đổi Ngọc Ánh Sao*100 lấy Thư Mời*1. Phần thưởng chính là thời trang Quay Thưởng Tinh Tú của Aeon ★ Aha; khi rút được thời trang này sẽ nhận toàn bộ phần thưởng còn lại trong kho, gồm Thời Trang Khai Phá lưng Đường Ray Tinh Cầu Ảo Nguyệt, Danh Thiếp và Khung Chat.",
  "sum:hsr-ann-1411:4818681d15": "Chuỗi sự kiện mở màn phiên bản 4.7 gồm nhiều hạng mục nhận thưởng khác nhau. Mục Nhận Ngay Quà Mở Màn yêu cầu Cấp Khai Phá từ 4 trở lên, các mục còn lại nhận thưởng qua đăng nhập, tích lũy điểm danh hoặc sử dụng đạo cụ Món Quà Của Asat Pramad. Phần thưởng chính gồm Tinh Hồn Kỳ Duyên hoặc nhân vật của Acheron, Dan Heng - Ẩm Nguyệt và Jing Yuan, Kim Linh Đồng Hành, 20 Vé Tinh Cầu Đặc Biệt, thời trang và phụ kiện.",
- "wide:f0cd5fa5b987e0": "none"
+ "wide:f0cd5fa5b987e0": "none",
+ "box:02afaa72f5aff9": {
+  "l": 0,
+  "t": 0,
+  "r": 0.46,
+  "b": 1
+ },
+ "box:46e9191619bdc9": {
+  "l": 0,
+  "t": 0,
+  "r": 1,
+  "b": 0.56
+ },
+ "box:a0ba58e291f337": {
+  "l": 0,
+  "t": 0,
+  "r": 1,
+  "b": 0.5
+ },
+ "box:8bec323016cd29": {
+  "l": 0,
+  "t": 0,
+  "r": 0.42,
+  "b": 1
+ },
+ "box:56f3df6703c707": {
+  "l": 0,
+  "t": 0,
+  "r": 0.56,
+  "b": 1
+ },
+ "box:9e36a726a940f7": {
+  "l": 0.53,
+  "t": 0,
+  "r": 1,
+  "b": 1
+ },
+ "box:ecddfac2802fc9": {
+  "l": 0.02,
+  "t": 0.1,
+  "r": 0.505,
+  "b": 0.95
+ },
+ "box:8d8314163bb0fd": {
+  "l": 0,
+  "t": 0,
+  "r": 0.55,
+  "b": 1
+ },
+ "box:b31a37ebae1be2": {
+  "l": 0,
+  "t": 0.65,
+  "r": 0.48,
+  "b": 1
+ },
+ "box:58617ed7552a47": {
+  "l": 0,
+  "t": 0.1,
+  "r": 0.49,
+  "b": 0.92
+ },
+ "box:5449251fe6dff0": {
+  "l": 0,
+  "t": 0.1,
+  "r": 0.57,
+  "b": 1
+ },
+ "box:aac967af0a019d": {
+  "l": 0,
+  "t": 0.12,
+  "r": 0.53,
+  "b": 1
+ },
+ "box:9687c226cf157c": {
+  "l": 0.42,
+  "t": 0,
+  "r": 1,
+  "b": 0.58
+ },
+ "box:695206cbbc2a76": {
+  "l": 0.6,
+  "t": 0,
+  "r": 1,
+  "b": 0.66
+ },
+ "box:59b607d641072e": {
+  "l": 0.37,
+  "t": 0,
+  "r": 0.74,
+  "b": 0.54
+ },
+ "box:ad2e8a33819f52": {
+  "l": 0.333,
+  "t": 0.081,
+  "r": 0.942,
+  "b": 0.921
+ },
+ "box:6799ae9d39c1c5": {
+  "l": 0,
+  "t": 0,
+  "r": 0.45,
+  "b": 0.62
+ },
+ "box:ab9c566c3bce80": {
+  "l": 0,
+  "t": 0,
+  "r": 0.48,
+  "b": 0.9
+ },
+ "box:c03b718d7d3df0": {
+  "l": 0,
+  "t": 0,
+  "r": 0.37,
+  "b": 0.88
+ },
+ "box:7806b11919c564": {
+  "l": 0,
+  "t": 0,
+  "r": 0.5,
+  "b": 0.85
+ },
+ "box:c893a9e5da7870": {
+  "l": 0.56,
+  "t": 0,
+  "r": 0.94,
+  "b": 0.85
+ },
+ "box:17f68d1b3bdc41": {
+  "l": 0.6,
+  "t": 0,
+  "r": 0.97,
+  "b": 0.8
+ },
+ "box:bf0a763d7414fd": {
+  "l": 0.355,
+  "t": 0,
+  "r": 0.71,
+  "b": 0.85
+ },
+ "box:b265d0dcb0d57f": {
+  "l": 0.46,
+  "t": 0,
+  "r": 0.98,
+  "b": 0.88
+ },
+ "box:9c9cfd0530ca53": {
+  "l": 0.49,
+  "t": 0,
+  "r": 1,
+  "b": 0.82
+ },
+ "box:46916ea3358da2": {
+  "l": 0,
+  "t": 0.25,
+  "r": 0.5,
+  "b": 0.62
+ },
+ "box:6f755b274a2cbc": {
+  "l": 0.4,
+  "t": 0,
+  "r": 1,
+  "b": 0.78
+ },
+ "box:ec872efd08d992": {
+  "l": 0.43,
+  "t": 0.18,
+  "r": 1,
+  "b": 0.8
+ },
+ "box:f1ca7e08d9dcc6": {
+  "l": 0.39,
+  "t": 0,
+  "r": 1,
+  "b": 0.78
+ },
+ "box:2306cb62689188": {
+  "l": 0.4,
+  "t": 0.2,
+  "r": 1,
+  "b": 0.8
+ },
+ "box:5ecaec51f4422f": {
+  "l": 0.41,
+  "t": 0,
+  "r": 1,
+  "b": 0.78
+ },
+ "box:63b85a8e6e0c9a": {
+  "l": 0.5,
+  "t": 0.18,
+  "r": 1,
+  "b": 0.78
+ },
+ "box:0273e6879e9040": {
+  "l": 0,
+  "t": 0,
+  "r": 0.36,
+  "b": 1
+ },
+ "box:ae452c449d1c12": {
+  "l": 0,
+  "t": 0.2,
+  "r": 1,
+  "b": 0.66
+ },
+ "box:4bd29555c7f570": {
+  "l": 0.5,
+  "t": 0,
+  "r": 1,
+  "b": 1
+ },
+ "box:56cb3743c07667": {
+  "l": 0.4,
+  "t": 0,
+  "r": 1,
+  "b": 1
+ },
+ "box:982a0cd767cab3": {
+  "l": 0.5,
+  "t": 0,
+  "r": 1,
+  "b": 1
+ },
+ "box:dde6a227e8d8a2": {
+  "l": 0.31,
+  "t": 0.27,
+  "r": 1,
+  "b": 1
+ },
+ "box:e5bb4a0137e9cc": {
+  "l": 0.42,
+  "t": 0,
+  "r": 1,
+  "b": 1
+ },
+ "box:93f455fcd5fd19": {
+  "l": 0.6,
+  "t": 0.2,
+  "r": 1,
+  "b": 1
+ }
 }
