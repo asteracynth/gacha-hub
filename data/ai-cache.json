@@ -350,5 +350,271 @@
  },
  "sum:hsr-ann-1451:d01bbdf83c": "“Truy Tìm Di Sản” là sự kiện mở rương trong Trạm Không Gian Herta, yêu cầu Thẻ Quyền Hạn, có điều kiện Cấp Khai Phá ≥21. Mỗi lần tiêu hao một Thẻ Quyền Hạn để mở rương sẽ nhận một Di Vật 5 sao +15 với 4 thuộc tính phụ ban đầu, tối đa 6 món ở các vị trí khác nhau. Mỗi 1 lần mở rương “Đảm Bảo” sẽ có Di Vật với thuộc tính chính được đề xuất cho nhân vật mục tiêu và tối thiểu 2 thuộc tính phụ hiệu quả.",
  "sum:hsr-ann-1452:b8a4a01aa4": "“Vinh Dự Vô Danh” là sự kiện tăng cấp Vinh Dự Vô Danh, điều kiện Cấp Khai Phá ≥12 và hoàn thành nhiệm vụ khai phá “Jarilo-VI”. Người chơi hoàn thành nhiệm vụ tuần để nhận EXP, tăng cấp Vinh Dự Vô Danh (tối đa Cấp 70). Phần thưởng gồm Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh và các vật phẩm khác; Vinh Quang Khách Vô Danh và Huân Chương Khách Vô Danh bổ sung thêm Ngọc Ánh Sao, avatar và nguyên liệu.",
- "sum:hsr-ann-1402:3cf6e6d4c9": "“Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn” là sự kiện nhập vai kinh doanh “Tiệm Đồ Ngọt Của Thần” để hoàn thành bản thảo ngoại truyện “Tàu Bông Xuyên Trời Xanh”, điều kiện Cấp Khai Phá ≥21. Người chơi làm đồ ngọt theo đơn đặt hàng để có doanh thu, nâng cấp thiết bị và mở khóa nguyên liệu mới để tăng tiến độ nộp bản thảo. Hoàn thành mục tiêu nộp bản thảo sẽ nhận thưởng vĩnh viễn, còn thưởng hạn giờ có thể nhận trong thời gian sự kiện."
+ "sum:hsr-ann-1402:3cf6e6d4c9": "“Tàu Bông Bản Điện Ảnh: Nhà Bếp Vui Nhộn” là sự kiện nhập vai kinh doanh “Tiệm Đồ Ngọt Của Thần” để hoàn thành bản thảo ngoại truyện “Tàu Bông Xuyên Trời Xanh”, điều kiện Cấp Khai Phá ≥21. Người chơi làm đồ ngọt theo đơn đặt hàng để có doanh thu, nâng cấp thiết bị và mở khóa nguyên liệu mới để tăng tiến độ nộp bản thảo. Hoàn thành mục tiêu nộp bản thảo sẽ nhận thưởng vĩnh viễn, còn thưởng hạn giờ có thể nhận trong thời gian sự kiện.",
+ "de54bebb3fe39f86": {
+  "ok": true,
+  "by": "sonnet",
+  "title": "✨ The Petit Planet Season of Snowfall event calendar is here!",
+  "at": "2026-12-11T05:47:19.570Z",
+  "events": [
+   {
+    "title": "Season of Snowfall: A Leisurely Winter Day",
+    "start": "2026-12-11T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là sự kiện chính của mùa Season of Snowfall trong Petit Planet. Người chơi tham gia trong thời gian diễn ra sự kiện để trải nghiệm nội dung mùa đông."
+   },
+   {
+    "title": "\"Season of Snowfall\" Starsea: Meet Three Limited-Time Neighbors",
+    "start": "2026-12-11T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là Starsea của mùa Snowfall, nơi người chơi gặp ba người hàng xóm giới hạn thời gian. Người chơi tham gia trong thời gian sự kiện để làm quen với họ."
+   },
+   {
+    "title": "A chance encounter in the snow, a new chapter in the winter story of the Season of Snowfall.",
+    "start": "2026-12-16T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là chương mới trong câu chuyện mùa đông của Season of Snowfall, bắt đầu từ một cuộc gặp gỡ tình cờ trong tuyết. Người chơi tham gia sau khi sự kiện mở vào ngày 16/12."
+   },
+   {
+    "title": "Complete Daily Footprints to redeem Neighbor Keepsakes",
+    "start": "2026-12-11T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Neighbor Keepsakes",
+      "qty": null
+     }
+    ],
+    "summary": "Người chơi hoàn thành Daily Footprints mỗi ngày để đổi lấy Neighbor Keepsakes. Sự kiện kéo dài suốt mùa Snowfall."
+   },
+   {
+    "title": "Jingle! It's Starry Surprise Day!",
+    "start": "2026-12-16T09:00:00+07:00",
+    "end": "2026-12-28T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là lễ hội ngắn ngày trong mùa Snowfall. Người chơi tham gia trong thời gian diễn ra lễ hội."
+   },
+   {
+    "title": "New Year Fireworks",
+    "start": "2026-12-31T09:00:00+07:00",
+    "end": "2027-01-04T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là lễ hội pháo hoa đón năm mới. Người chơi tham gia trong thời gian diễn ra lễ hội."
+   },
+   {
+    "title": "A Letter to Planet Tenders: Claim Your Pre-Registration Rewards",
+    "start": "2026-12-04T09:00:00+07:00",
+    "end": "2027-01-03T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Pre-Registration Rewards",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là sự kiện dành cho người đã đăng ký trước. Người chơi vào game trong thời gian sự kiện để nhận phần thưởng đăng ký trước."
+   },
+   {
+    "title": "Besties, Made to Match! Form a team of 3 for a guaranteed Archiboo top!",
+    "start": "2026-12-04T09:00:00+07:00",
+    "end": "2026-12-25T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Archiboo top",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là sự kiện lập nhóm trong Petit Planet. Người chơi lập đội 3 người để chắc chắn nhận được một chiếc Archiboo top."
+   },
+   {
+    "title": "New Outfits: Astral Dreamseeker & Galactic Dreamseeker",
+    "start": "2026-12-04T09:00:00+07:00",
+    "end": "2027-01-13T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Astral Dreamseeker",
+      "qty": null
+     },
+     {
+      "name": "Galactic Dreamseeker",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là đợt trang phục mới trong Starsea Call. Người chơi có thể nhận trang phục trong thời gian diễn ra."
+   },
+   {
+    "title": "Floradise Furniture Set Available",
+    "start": "2026-12-04T09:00:00+07:00",
+    "end": "2027-02-24T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Floradise Furniture Set",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là bộ nội thất Floradise trong Starsea Call. Người chơi có thể nhận bộ nội thất trong thời gian diễn ra."
+   },
+   {
+    "title": "New Outfits: Cloud Waltz & Unfallen Rain",
+    "start": "2026-12-04T09:00:00+07:00",
+    "end": "2027-01-05T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Cloud Waltz",
+      "qty": null
+     },
+     {
+      "name": "Unfallen Rain",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là đợt trang phục mới trong Starsea Call. Người chơi có thể nhận trang phục trong thời gian diễn ra."
+   },
+   {
+    "title": "New Furniture Set: Sprouting Star",
+    "start": "2026-12-04T09:00:00+07:00",
+    "end": "2027-01-05T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Sprouting Star",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là bộ nội thất mới trong Starsea Call. Người chơi có thể nhận bộ nội thất trong thời gian diễn ra."
+   },
+   {
+    "title": "Spring Revel: Woolsome Reunion",
+    "start": "2027-01-25T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là sự kiện chính Spring Revel của dịp Tết trong Petit Planet. Người chơi tham gia trong thời gian diễn ra sự kiện."
+   },
+   {
+    "title": "Fireworks Ring Out the Old",
+    "start": "2027-02-05T09:00:00+07:00",
+    "end": null,
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là sự kiện nổi bật thuộc Spring Revel. Người chơi tham gia vào ngày 5/2."
+   },
+   {
+    "title": "Traditions Come to Life",
+    "start": "2027-02-06T09:00:00+07:00",
+    "end": "2027-02-15T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là sự kiện nổi bật thuộc Spring Revel. Người chơi tham gia trong thời gian diễn ra sự kiện."
+   },
+   {
+    "title": "Lanterns Light Up the Night",
+    "start": "2027-02-18T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là sự kiện nổi bật thuộc Spring Revel. Người chơi tham gia trong thời gian diễn ra sự kiện."
+   },
+   {
+    "title": "Gravity Day: A Starlit Encounter",
+    "start": "2027-02-14T09:00:00+07:00",
+    "end": "2027-02-17T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là lễ hội trong mùa Spring Revel. Người chơi tham gia trong thời gian diễn ra lễ hội."
+   },
+   {
+    "title": "Cozy Winter Check-Ins",
+    "start": "2027-01-18T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [],
+    "summary": "Đây là sự kiện điểm danh mùa đông. Người chơi đăng nhập và điểm danh trong thời gian diễn ra để nhận quà."
+   },
+   {
+    "title": "New Outfits: Wildbloom Promenade & Wildbloom Saunter",
+    "start": "2027-01-13T09:00:00+07:00",
+    "end": "2027-02-24T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Wildbloom Promenade",
+      "qty": null
+     },
+     {
+      "name": "Wildbloom Saunter",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là đợt trang phục mới trong Starsea Call. Người chơi có thể nhận trang phục trong thời gian diễn ra."
+   },
+   {
+    "title": "New Outfits: Everbliss & Everjoy",
+    "start": "2027-01-25T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Everbliss",
+      "qty": null
+     },
+     {
+      "name": "Everjoy",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là đợt trang phục mới trong Starsea Call. Người chơi có thể nhận trang phục trong thời gian diễn ra."
+   },
+   {
+    "title": "New Furniture Set: Everfortune",
+    "start": "2027-01-25T09:00:00+07:00",
+    "end": "2027-02-22T02:59:00+07:00",
+    "timed": false,
+    "rewards": [
+     {
+      "name": "Everfortune",
+      "qty": null
+     }
+    ],
+    "summary": "Đây là bộ nội thất mới trong Starsea Call. Người chơi có thể nhận bộ nội thất trong thời gian diễn ra."
+   }
+  ],
+  "tries": [
+   {
+    "model": "haiku-1",
+    "problems": [
+     "event không có tên",
+     "event không có tên"
+    ]
+   },
+   {
+    "model": "haiku-2",
+    "problems": []
+   },
+   {
+    "model": "sonnet",
+    "problems": []
+   }
+  ]
+ },
+ "sum:hsr-ann-1454:4751e778c2": "Chương trình đặc biệt giới thiệu phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" của Honkai: Star Rail, có nội dung hợp tác đặc biệt và thông điệp từ một vũ trụ khác. Người chơi tham gia bằng cách vào phòng livestream để xem chương trình. Bài không nêu phần thưởng.",
+ "sum:pp-post-47653349:d80ff2d7c3": "Sự kiện ra mắt Petit Planet tặng 7 phần quà, trong đó có Trang Phục Gấu Bông Mầm Sao Nhỏ và 100 Thạch Chợ Phiên. Bài không nêu cụ thể cách tham gia.",
+ "sum:pp-post-47654979:d309ac14a5": "Sự kiện Khích Lệ Sáng Tạo của Petit Planet là cuộc thi trên mạng xã hội dành cho tác phẩm của người chơi. Người chơi đăng tác phẩm lên YouTube, TikTok, Instagram hoặc X kèm hashtag chỉ định, sau đó gửi link tác phẩm qua trang web sự kiện; chủ đề, yêu cầu, phần thưởng và quy tắc bình chọn được ghi trên trang web sự kiện.",
+ "sum:pp-gm-ket-ban-troi-sao-xin-the-nay-ne:80b47c0e9a": "Sự kiện đội nhóm trong Petit Planet dành cho đội gồm 3 người, mỗi thành viên chọn một áo từ Gói Tự Chọn Áo Archiboo. Khi đủ 3 thành viên và mở khóa \"Trung Tâm Sự Kiện\", cả đội nhận thưởng ở thẻ sự kiện tương ứng, sau đó mở Ba Lô để chọn áo. Phần thưởng chính là Gói Tự Chọn Áo Archiboo.",
+ "sum:zzz-ann-1368:fe6b989bd1": "Sự kiện \"Tuần Tra Khu Vực\" yêu cầu Inter-Knot cấp 21 trở lên và đã hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\" để mở khóa chế độ. Người Kết Nối vào \"Tuần Tra Khu Vực\" và vượt thành công bất kỳ ải nào sẽ nhận gấp đôi phần thưởng. Mỗi ngày có thể buff cho 2 trận chiến, và lượt buff được làm mới mỗi ngày.",
+ "sum:hsr-ann-1414:1e8ca101e0": "Sự kiện khiêu chiến gồm 5 ải mở dần mỗi ngày, mỗi ải có \"Giai Đoạn Khởi Động\" và \"Giai Đoạn Chung Kết\". Nhà Khai Phá cấp ≥21 dùng nhân vật dùng thử chỉ định hoặc nhân vật tương đương đã có, phá Khiên địch để tích lũy Độ Nóng nhận buff mang sang giai đoạn sau, rồi đánh xuyên HP Cường Địch càng nhiều càng tốt. Hoàn thành mục tiêu nhận Thưởng Hạn Giờ và Thưởng Cấp Bậc; đạt hạng SS ở tất cả ải nhận thêm Tủ Trưng Bày huy chương \"Ngôi Sao Sân Khấu\".",
+ "sum:zzz-ann-267:edc4006ffc": "Sự kiện “Lạc Lối Trong Mộng Kịch”, trong đó Người Kết Nối cùng Kafka và Robin quay bộ phim “Trước Khi Lời Tiên Tri Hạ Màn”. Điều kiện là Inter-Knot cấp 20 trở lên và đã hoàn thành chính tuyến Chương 1 - Giữa Giờ. Hoàn thành nhiệm vụ thưởng hạn giờ trong thời gian sự kiện để nhận Bangboo hợp tác Pom-Pom, Chìa Khóa Chuồng Hamster, danh hiệu “Ngôi Sao Mới Nổi Của Ridu!”, Film Màu và các nguyên liệu bồi dưỡng khác."
 }
