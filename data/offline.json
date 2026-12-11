@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "steam-1851729137119677",
+   "game": "inZOI",
+   "title": "Checking In",
+   "summary": "Hello, everyone. Kjun here.Thank you for sharing so much feedback with us again this week.ModKit, DevKit, and City CreationAlongside the excitement about creating your own cities, we've heard many concerns about the nearly 300 GB installati",
+   "date": "2026-12-11",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119677",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
    "id": "steam-1851095567590503",
    "game": "inZOI",
    "title": "[v0.12.2] Hotfix Details (Additional Notice on December 9)",
@@ -31,17 +42,6 @@
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576566",
    "source": "Steam",
    "tag": "update",
-   "big": false
-  },
-  {
-   "id": "steam-1851095567572469",
-   "game": "inZOI",
-   "title": "Notice Regarding Mac Mod Download and Application Issue",
-   "summary": "\\ The Mac mod download and application issue has been resolved. We apologize for any inconvenience this may have caused.Hello, Creators. This is the inZOI Team. We have identified an issue in the Mac environment (Mac App Store and Steam) wh",
-   "date": "2026-12-03",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572469",
-   "source": "Steam",
-   "tag": "news",
    "big": false
   },
   {
@@ -180,5 +180,5 @@
    "img": "img/steam/ecff66ea266f77.webp"
   }
  ],
- "updatedAt": "2026-12-11T14:54:00+07:00"
+ "updatedAt": "2026-12-11T22:32:00+07:00"
 }

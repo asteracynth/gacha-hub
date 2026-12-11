@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:54:00+07:00",
+ "updatedAt": "2026-12-11T22:32:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -916,20 +916,36 @@
   {
    "id": "hsr-ann-1454",
    "game": "hsr",
-   "start": "2026-12-09T22:00:00+07:00",
-   "end": "2026-12-22T13:59:00+07:00",
+   "start": "2026-12-11T03:00:00+07:00",
+   "end": "2026-12-23T02:59:00+07:00",
    "src": "official",
-   "img": "img/hsr/f6766f7156df7e.webp",
-   "notice": "Chương Trình Đặc Biệt Giới Thiệu Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" Honkai: Star Rail sẽ chính thức bắt đầu vào 2026/12/11 19:30:00.\n\nẢo ảnh Tuyệt Diệt một lần nữa quay trở lại, sự đe dọa của vận mệnh bám theo như hình với bóng. Sâu trong dị tượng, lữ khách từ một vũ trụ khác đang mong chờ sự xuất hiện của bạn...\n\nChương trình lần này có nội dung hợp tác đặc biệt cùng những thông điệp đến từ một vũ trụ khác, đừng quên cùng Pom-Pom đón xem nha~\n\nNhấn Để Đến Phòng Livestream",
+   "img": "img/hsr/f511221e047459.webp",
+   "notice": "Thời Gian Sự Kiện\n2026/12/11 04:00:00 - 2026/12/23 03:59:00\n\nĐiều Kiện Tham Gia\nMở khóa \"Con Đường Phiêu Bạt - Hang Động Xâm Thực\"\n\nHướng Dẫn Sự Kiện\nTrong thời gian sự kiện \"Vương Quốc Di Vật\", khi khiêu chiến và vượt ải \"Hang Động Xâm Thực\", có thể nhận thưởng x2.\n\nSau khi dùng số lần thưởng x2 của sự kiện và Sức Mạnh Khai Phá, sẽ nhận thêm 1 lần thưởng ngoài thưởng vốn có.\n\nTrong thời gian sự kiện, số lần x2 phần thưởng có giới hạn, số lần còn khả dụng và giới hạn số lần lấy hiển thị trong giao diện sự kiện Vương Quốc Di Vật làm chuẩn.\n\nSố lần x2 phần thường sẽ không đặt lại trong thời gian sự kiện, Nhà Khai Phá hãy nhớ sắp xếp thời gian đến khiêu chiến nhé.",
+   "kind": "event",
+   "title": "Vương Quốc Di Vật",
+   "fullTitle": "Sự Kiện \"Vương Quốc Di Vật\": Di Vật Hang Động Rơi x2 Hạn Giờ",
+   "titleEn": "Realm of the Strange",
+   "free": false,
+   "summary": "Sự kiện Vương Quốc Di Vật yêu cầu mở khóa \"Con Đường Phiêu Bạt - Hang Động Xâm Thực\" trước khi tham gia. Khi khiêu chiến và vượt ải Hang Động Xâm Thực trong sự kiện, người chơi có thể nhận phần thưởng x2 với số lượt giới hạn, không đặt lại trong suốt sự kiện. Sau khi dùng hết lượt x2 và Sức Mạnh Khai Phá, người chơi nhận thêm 1 lần thưởng ngoài phần thưởng thông thường.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/7b5bf6f76c813acb82434e72a5777fba_6532407955847603934_transformed.png"
+  },
+  {
+   "id": "hsr-ann-1446",
+   "game": "hsr",
+   "start": "2026-12-11T06:20:00+07:00",
+   "end": "2026-12-29T14:00:00+07:00",
+   "src": "official",
+   "img": "img/hsr/5e31bfd9e07292.webp",
+   "url": "https://act.hoyoverse.com/puzzle/hkrpg/e20261204version_958882571e/index.html?game_biz=hkrpg_global&mode=fullscreen&win_mode=fullscreen&sign_type=2&auth_appid=rpg_version_page_480&authkey_ver=1&activity_id=X0DIHLL8ra",
    "approxStart": true,
    "kind": "event",
    "title": "Lữ Khách Đến Từ Cuộn Phim",
-   "fullTitle": "Xem Trước Chương Trình Đặc Biệt Giới Thiệu Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\"",
-   "titleEn": "Realm of the Strange",
+   "fullTitle": "Trang Triển Lãm Chủ Đề Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" Đã Ra Mắt",
+   "titleEn": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page",
    "free": false,
-   "summary": "Chương trình đặc biệt giới thiệu phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" của Honkai: Star Rail, có nội dung hợp tác đặc biệt và thông điệp từ một vũ trụ khác. Người chơi tham gia bằng cách vào phòng livestream để xem chương trình. Bài không nêu phần thưởng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/27/c22361e477eab81d3199fafdff3681c8_3280452787602825032_transformed.jpg",
-   "wide": "img/hsr/8bdaf62c2ac43b.webp"
+   "summary": "Trang Triển Lãm Chủ Đề phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" đã ra mắt, xoay quanh ảo ảnh tuyệt diệt quay trở lại và một lữ khách từ vũ trụ khác. Người chơi truy cập trang triển lãm chủ đề và chia sẻ trang để nhận 20.000 Điểm Tín Dụng. Phần thưởng này áp dụng cho lần chia sẻ trang đầu tiên.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/330b5030c8da2d1d3aa36c67bfdf1d40_9218409513074474512.png",
+   "wide": "img/hsr/7ee24cbce3615a.webp"
   },
   {
    "id": "hsr-live-4.8",
@@ -950,7 +966,9 @@
    "end": "2027-02-03T05:00:00+07:00",
    "predicted": true,
    "src": "rule",
-   "note": "Dự đoán theo chu kỳ 42 ngày"
+   "note": "Dự đoán theo chu kỳ 42 ngày",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/d1c25cc3b0923fbb2bef755fbc2984b6_6870526510317771013.png",
+   "img": "img/hsr/2bb33bfb12accc.webp"
   },
   {
    "id": "idv-s45",
@@ -1681,14 +1699,17 @@
    "note": "Dự đoán: thường 8 ngày trước phiên bản"
   },
   {
-   "end": "2027-02-02T10:00:00+07:00",
+   "id": "ww-v4.0",
    "game": "ww",
-   "id": "ww-4.0-version",
    "kind": "patch",
-   "note": "Ngày 22/12 (UTC+8) Kuro công bố ngày 18/11. Giờ mở và ngày kết thúc ước tính",
-   "src": "community",
-   "start": "2026-12-22T10:00:00+07:00",
-   "title": "Phiên bản 4.0 \"Embers of the Everbright\" (khu vực New Federation)"
+   "title": "Phiên bản 4.0 \"Homebound, Into Twilight, Scars and All\"",
+   "start": "2026-12-22T03:00:00+07:00",
+   "end": "2027-02-02T03:00:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5881",
+   "img": "",
+   "approxEnd": true,
+   "note": "Ngày 22/12 (UTC+8) Kuro công bố ngày 18/11. Giờ mở và ngày kết thúc ước tính"
   },
   {
    "bannerType": "character",
@@ -2054,7 +2075,7 @@
    "end": "2027-01-21T13:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47507255",
-   "note": "Theo bài tổng quan livestream chính thức; chờ thông báo kênh trong game",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
    "referer": "https://zenless-zone-zero.fandom.com/",
    "img": "img/zzz/b280ca87d71674.webp",
@@ -2073,7 +2094,7 @@
    "end": "2027-01-21T13:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47507255",
-   "note": "Theo bài tổng quan livestream chính thức; chờ thông báo kênh trong game"
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game"
   },
   {
    "id": "zzz-sum-3.4-alice",
@@ -2088,7 +2109,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47507255",
-   "note": "Theo bài tổng quan livestream chính thức; chờ thông báo kênh trong game",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250716175906",
    "referer": "https://zenless-zone-zero.fandom.com/",
    "img": "img/zzz/628593c2f91975.webp",
@@ -2107,7 +2128,7 @@
    "end": "2027-01-12T13:59:00+07:00",
    "src": "official",
    "url": "https://www.hoyolab.com/article/47507255",
-   "note": "Theo bài tổng quan livestream chính thức; chờ thông báo kênh trong game"
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game"
   },
   {
    "id": "zzz-live-3.5",
@@ -2464,6 +2485,17 @@
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
+   "game": "pp",
+   "code": "PTPLCOZYGIFT",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-11T15:32:32.714Z"
+  },
+  {
    "game": "hsr",
    "code": "NSJR3B97ZZ5X",
    "reward": "Stellar Jade ×50, Credit ×10000",
@@ -2473,6 +2505,61 @@
    "src": "wiki",
    "url": "https://honkai-star-rail.fandom.com/wiki/Redemption_Code",
    "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "REDVELVETFR1",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-11T15:32:32.714Z"
+  },
+  {
+   "game": "hsr",
+   "code": "2026HYFXOXO",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-11T15:32:32.714Z"
+  },
+  {
+   "game": "hsr",
+   "code": "HT4DV8SBYFTB",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-11T15:32:32.714Z"
+  },
+  {
+   "game": "hsr",
+   "code": "4A5DU8BBHXT3",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-11T15:32:32.714Z"
+  },
+  {
+   "game": "hsr",
+   "code": "7SLDDQTSZESF",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-11T15:32:32.714Z"
   },
   {
    "game": "hsr",
