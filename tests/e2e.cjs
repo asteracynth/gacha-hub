@@ -70,7 +70,7 @@ ok('hàng ngày tháng dính trên cùng khi kéo xuống',await p.evaluate(()=>
 ok('hàng ngày tháng chạy theo khi kéo ngang',await p.evaluate(()=>document.getElementById('th').style.transform.includes('-400')));
 // calendar: every bar keeps its name inside
 ok('tên event nằm ngay trên thanh, chữ không tràn khỏi lịch',(await p.locator('.gl2').count())>0&&await p.evaluate(()=>[...document.querySelectorAll('.gl2')].every(l=>l.scrollWidth<=l.clientWidth+1)));
-ok('ảnh trên thanh banner chỉ là ô vuông ở đầu thanh',await p.evaluate(()=>[...document.querySelectorAll('.gb2 .cap')].every(c=>Math.abs(c.getBoundingClientRect().width-c.getBoundingClientRect().height)<1)));
+ok('ảnh trên thanh phủ kín thanh, ghép cặp chia đều',await p.evaluate(()=>[...document.querySelectorAll('.gb2.art')].every(b=>{const s=[...b.querySelectorAll('.seg')];const w=s.reduce((a,x)=>a+x.getBoundingClientRect().width,0);return Math.abs(w-b.getBoundingClientRect().width)<2})));
 // item sheet
 await p.locator('.gl2').first().click();await p.waitForTimeout(300);
 ok('chạm thanh lịch mở chi tiết',await p.evaluate(()=>document.getElementById('dlg').open));

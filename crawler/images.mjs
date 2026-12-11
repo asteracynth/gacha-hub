@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { mkdir, writeFile, readdir, unlink, access } from 'node:fs/promises';
 import { http, log } from './lib/util.mjs';
 import { faceCrop } from './face.mjs';
+import { cleanRegion, cropClean } from './clean.mjs';
 
 const ROOT = new URL('../data/img/', import.meta.url);
 let sharp = null;
@@ -60,4 +61,27 @@ export async function pruneImages(records) {
     }
   }
   return removed;
+}
+
+// Text-free crops for the calendar bars (see clean.mjs). A few new pictures per run; known results are reused.
+export async function cleanImages(records, { ask = null, cache = {}, max = 30 } = {}) {
+  let made = 0, none = 0, asked = 0;
+  for (const r of records) {
+    const src = r.imgSrc; if (!src || !sharp) continue;
+    const key = createHash('sha1').update(`${src}|wide-v1`).digest('hex').slice(0, 14);
+    const dir = new URL(`${r.game || 'misc'}/`, ROOT), name = key + '.webp';
+    if (await exists(new URL(name, dir))) { r.img = `img/${r.game || 'misc'}/${name}`; continue; }
+    if (cache['wide:' + key] === 'none' || !ask || asked >= max) continue;
+    asked++;
+    try {
+      const { buf } = await http(src, { as: 'buf', headers: r.referer ? { Referer: r.referer } : {}, timeout: 30000 });
+      const res = await cleanRegion(sharp, buf, ask);
+      if (!res) continue; // no valid answer: asked again next run
+      if (res.none) { cache['wide:' + key] = 'none'; none++; continue; }
+      await mkdir(dir, { recursive: true });
+      await writeFile(new URL(name, dir), await cropClean(sharp, buf, res.box));
+      r.img = `img/${r.game || 'misc'}/${name}`; made++;
+    } catch (e) { log('vùng không chữ lỗi', src.slice(-50), e.message); }
+  }
+  return { made, none, asked };
 }

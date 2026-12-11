@@ -9,7 +9,7 @@ import { crawlGameta } from './sources/gameta.mjs';
 import { crawlSteam } from './sources/steam.mjs';
 import { findPortrait, findLightCone, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
-import { localizeImages, pruneImages } from './images.mjs';
+import { localizeImages, pruneImages, cleanImages } from './images.mjs';
 import { log, isoVN, http } from './lib/util.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
@@ -277,8 +277,14 @@ for (const r of iconRecs) if (r.img) games[r._g] = { ...games[r._g], icon: r.img
 await write('games.json', games);
 for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
 for (const [b, r] of cleanRecs) b.clean = r.img || undefined;
+// calendar bars: the text-free part of each official picture (events, banners, versions), current and coming items first
+const wideRecs = items.filter(i => ['event', 'banner', 'patch'].includes(i.kind) && i.imgSrc && new Date(i.end) > now).sort((a, b) => new Date(a.start) - new Date(b.start)).map(i => [i, { game: i.game, imgSrc: i.imgSrc, referer: i.referer }]);
+const wide = await cleanImages(wideRecs.map(([, r]) => r), { ask: aiAvailable() ? askJson : null, cache: aiCache, max: 30 });
+for (const [i, r] of wideRecs) i.wide = r.img || undefined;
+log('ảnh không chữ cho lịch:', `mới ${wide.made}, không có vùng sạch ${wide.none}, đã hỏi ${wide.asked}`);
+await write('ai-cache.json', aiCache); // keeps the pictures that have no text-free part
 for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
-const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...items.map(i => ({ img: i.clean })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
+const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...items.map(i => ({ img: i.clean })), ...items.map(i => ({ img: i.wide })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
 // events without a date, or with no end (kept until the rewards are claimed): listed on the game page only

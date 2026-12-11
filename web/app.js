@@ -221,8 +221,9 @@ function viewCalendar() {
         units.push({i, parts:[i], s:i.s, e:i.e});
       }
       units.sort((p, q) => (p.i.kind === 'livestream') - (q.i.kind === 'livestream')); // marks go on the version bar, after it
-      const lanes = [], art = i => safeImg(i.portrait || i.clean);
-      const withArt = units.some(u => u.i.kind === 'banner' && u.parts.some(art)), BH = withArt ? 34 : 22, LH = 16 + 3 + BH + 8;
+      // bar art: the text-free part of the official picture, made by the crawler; none means the plain bar
+      const lanes = [], art = i => safeImg(i.wide);
+      const BH = 26, LH = 16 + 3 + BH + 8;
       const marks = units.filter(u => u.i.kind === 'livestream');
       for (const u of units) {
         const i = u.i, point = i.kind === 'livestream', a0 = x(u.s), b0 = point ? a0 : Math.max(a0 + 14, x(u.e)), bw = b0 - a0;
@@ -238,10 +239,9 @@ function viewCalendar() {
         else {
           const cl = u.s < t0 ? ' cl' : '', cr = u.e > t1 ? ' cr' : '';
           const kc = i.kind === 'banner' ? 'bn' : i.kind === 'event' ? 'ev' : i.kind === 'endgame' ? 'eg' : 'pt';
-          const arts = i.kind === 'banner' ? u.parts.filter(art) : [];
-          const nCap = Math.max(arts.length ? 1 : 0, Math.min(arts.length, Math.floor((bw - 4) / BH)));
-          const caps = arts.slice(0, nCap).map(p => `<button class="cap" data-item="${esc(p.id)}" tabindex="-1" aria-hidden="true" style="background-image:url(${esc(art(p))})"></button>`).join('');
-          el = `<div class="gi2" data-x="${a0}" data-w="${bw}" style="left:${a0}px;width:${bw}px"><button class="gl2" data-item="${id}">${esc(lab)}<small>${dates}</small></button><div class="gb2 ${kc}${cl}${cr}${i.predicted ? ' pr' : ''}" style="--h:${i.kind === 'patch' ? 12 : BH}px">${caps ? `<span class="caps">${caps}</span>` : ''}<button class="rest" data-item="${id}" aria-label="${esc(lab)}"></button></div></div>`;
+          const arts = u.parts.map(art), any = arts.some(Boolean) && i.kind !== 'endgame';
+          const inner = any ? u.parts.map((p, k) => `<button class="seg" data-item="${esc(p.id)}" aria-label="${esc(lab)}"${arts[k] ? ` style="background-image:url(${esc(arts[k])})"` : ''}></button>`).join('') : `<button class="rest" data-item="${id}" aria-label="${esc(lab)}"></button>`;
+          el = `<div class="gi2" data-x="${a0}" data-w="${bw}" style="left:${a0}px;width:${bw}px"><button class="gl2" data-item="${id}">${esc(lab)}<small>${dates}</small></button><div class="gb2 ${kc}${any ? ' art' : ''}${cl}${cr}${i.predicted ? ' pr' : ''}" style="--h:${i.kind === 'patch' ? 12 : BH}px">${inner}</div></div>`;
         }
         lanes[li].html += el; if (!(point && li === 0 && lanes[0].end > a0)) lanes[li].end = Math.max(lanes[li].end, occ);
       }
