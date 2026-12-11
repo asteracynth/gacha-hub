@@ -214,40 +214,33 @@ function viewCalendar() {
     const list = D().items.filter(i => i.game === k && i.s < t1 && i.e > t0);
     let html = '';
     for (const kinds of [['patch','livestream'],['banner'],['endgame'],['event']]) {
-      // a Star Rail character banner and the Light Cone banner of the same pair share one bar; nothing else is merged
-      const units = [], byPair = {};
-      for (const i of list.filter(i => kinds.includes(i.kind)).sort((a,b) => a.s - b.s)) {
-        if (i.kind === 'banner' && i.pair) { if (byPair[i.pair]) { byPair[i.pair].parts.push(i); byPair[i.pair].e = new Date(Math.max(+byPair[i.pair].e, +i.e)); continue; } byPair[i.pair] = {i, parts:[i], s:i.s, e:i.e}; units.push(byPair[i.pair]); continue; }
-        units.push({i, parts:[i], s:i.s, e:i.e});
-      }
-      units.sort((p, q) => (p.i.kind === 'livestream') - (q.i.kind === 'livestream')); // marks go on the version bar, after it
-      // bar art: the text-free part of the official picture, made by the crawler; none means the plain bar
-      const lanes = [], art = i => safeImg(i.wide);
-      const BH = 30, LH = 16 + 3 + BH + 8;
-      const marks = units.filter(u => u.i.kind === 'livestream');
-      for (const u of units) {
-        const i = u.i, point = i.kind === 'livestream', a0 = x(u.s), b0 = point ? a0 : Math.max(a0 + 14, x(u.e)), bw = b0 - a0;
-        const name = i.kind === 'banner' ? u.parts.map(p => (p.featured || []).length ? p.featured.join(' & ') : p.weapon ? (p.bannerType === 'lightcone' ? 'Nón ánh sáng ' : 'Vũ khí ') + p.weapon : (BT[p.bannerType] || '') + ' ' + p.title).join(' + ') : i.title;
-        const lab = (u.s < t0 && !point ? '◂ ' : '') + name + (i.predicted ? ' (dự kiến)' : ''), dates = `${dd(u.s)} – ${dd(u.e)}`;
-        const lw = point ? 4 : textW(lab) + textW(dates) * .92 + 22;
-        const occ = point ? a0 + 24 : Math.max(a0 + bw + 1, a0 + lw + 6);
-        // livestreams sit on the version bar itself instead of taking a row; each endgame mode keeps its own row
+      const grp = list.filter(i => kinds.includes(i.kind)).sort((a,b) => a.s - b.s), lanes = [];
+      for (const i of grp) {
+        const a0 = x(i.s), point = i.kind === 'livestream', b0 = point ? a0 : Math.max(a0 + 18, x(i.e)), w = b0 - a0;
+        let lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? (i.bannerType === 'lightcone' ? 'Nón ánh sáng ' : 'Vũ khí ') + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.title) + (i.predicted ? ' (dự kiến)' : '');
+        // a long version name under a livestream mark loses its quoted subtitle rather than being covered
+        if (i.kind === 'patch' && grp.some(o => o.kind === 'livestream' && x(o.s) > a0 + 40 && x(o.s) < a0 + textW(lab) + 18)) lab = lab.replace(/\s*"[^"]*"/, '');
+        const tw = point ? 4 : textW(lab) + 18, bw = point ? 0 : Math.max(w, tw);
+        const occ = point ? a0 + tw + 14 : a0 + bw;
+        // livestreams sit on the version bar itself instead of taking a row
+        // each endgame mode keeps its own row, its rounds one after another
         let li = point && lanes.length ? 0 : i.kind === 'endgame' ? lanes.findIndex(l => l.key === i.title) : lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0, html:'', key:i.title}); li = lanes.length - 1; }
-        const id = esc(i.id);
+        const id = esc(i.id), pred = i.predicted ? ';border-style:dashed;opacity:.8' : '';
         let el;
         if (point) el = `<button class="mk" data-item="${id}" aria-label="${esc(lab)}" title="${esc(lab)}" style="left:${a0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${g.c}"/><path d="M10 8l6 4-6 4z" fill="#1E1B3A"/></svg></button>`;
         else {
-          const cl = u.s < t0 ? ' cl' : '', cr = u.e > t1 ? ' cr' : '';
-          const kc = i.kind === 'banner' ? 'bn' : i.kind === 'event' ? 'ev' : i.kind === 'endgame' ? 'eg' : 'pt';
-          const arts = u.parts.map(art), any = arts.some(Boolean) && (i.kind === 'banner' || i.kind === 'event');
-          const inner = any ? u.parts.map((p, k) => `<button class="seg" data-item="${esc(p.id)}" aria-label="${esc(lab)}"${arts[k] ? ` style="background-image:url(${esc(arts[k])})"` : ''}></button>`).join('') : `<button class="rest" data-item="${id}" aria-label="${esc(lab)}"></button>`;
-          el = `<div class="gi2" data-x="${a0}" data-w="${bw}" style="left:${a0}px;width:${bw}px"><button class="gl2" data-item="${id}">${esc(lab)}<small>${dates}</small></button><div class="gb2 ${kc}${any ? ' art' : ''}${cl}${cr}${i.predicted ? ' pr' : ''}" style="--h:${i.kind === 'patch' ? 12 : BH}px">${inner}</div></div>`;
+          const st = i.kind === 'banner' ? `background:${g.c};border-color:${g.c}` : i.kind === 'event' ? `background:var(--card);border-color:${g.c}` : i.kind === 'endgame' ? `background:repeating-linear-gradient(90deg,${g.t} 0 10px,var(--card) 10px 14px);border-color:${g.c};border-style:dotted` : `background:repeating-linear-gradient(135deg,${g.c} 0 5px,${g.t} 5px 10px);border-color:${g.c}`;
+          const cls = i.kind === 'event' ? ' ev' : i.kind === 'patch' ? ' pt' : '';
+          // a short event is drawn wide enough for its name
+          // a livestream mark over the start of a version name pushes the name past it
+          const lm = i.kind === 'patch' ? grp.filter(o => o.kind === 'livestream').map(o => x(o.s) - a0).filter(d => d > -12 && d < 40).sort((p, q) => q - p)[0] : undefined;
+          el = `<button class="gbar${cls}${bw > w ? ' grown' : ''}" data-item="${id}" data-x="${a0}" data-w="${bw}" aria-label="${esc(lab)}" style="left:${a0}px;width:${bw}px;${st}${pred}"><span class="gl"${lm !== undefined ? ` style="margin-left:${Math.max(3, lm + 14)}px"` : ''}>${esc(lab)}</span></button>`;
         }
         lanes[li].html += el; if (!(point && li === 0 && lanes[0].end > a0)) lanes[li].end = Math.max(lanes[li].end, occ);
       }
-      html += lanes.map(l => `<div class="lane2" style="height:${LH}px">${l.html}</div>`).join('');
+      html += lanes.map(l => `<div class="lane">${l.html}</div>`).join('');
     }
-    return `<div class="gname" style="width:${W}px"><span><span class="dot" style="background:${g.c}"></span>${esc(g.n)}</span></div><div class="glane" style="--g:${g.c};--t:${g.t}">${html || '<div class="small" style="padding:6px 10px">Chưa có dữ liệu</div>'}</div>`;
+    return `<div class="gname" style="width:${W}px"><span><span class="dot" style="background:${g.c}"></span>${esc(g.n)}</span></div>${html || '<div class="lane small" style="padding-left:10px">Chưa có dữ liệu</div>'}`;
   }).join('');
   return `<div class="top"><h1>Lịch game</h1></div>${chips()}
   <div class="thwrap" aria-hidden="true"><div class="thead" id="th" style="width:${W}px">${head}</div></div><div class="gwrap" id="gw"><div class="gin" style="width:${W}px"><div class="gbody">${grid}<i class="nowl" style="left:${x(NOW)}px"></i>${rows}</div></div></div>
@@ -439,7 +432,7 @@ function render() {
   app.innerHTML = ({today:viewToday, calendar:viewCalendar, chars:viewChars, games:viewGames, offline:viewOffline})[v]() + status();
   const ng = document.getElementById('gw'), th = document.getElementById('th');
   if (ng) {
-    const bars = [...ng.querySelectorAll('.gi2[data-x]')].filter(el => el.firstElementChild);
+    const bars = [...ng.querySelectorAll('.gbar[data-x]')].filter(el => el.firstElementChild);
     const sync = () => {
       const sl = ng.scrollLeft;
       if (th) th.style.transform = `translateX(${-sl}px)`;
