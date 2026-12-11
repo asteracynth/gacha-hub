@@ -18,7 +18,7 @@ await tryDo('page', async () => {
   if (nd) { w('\n## __NEXT_DATA__ ' + nd.length + ' bytes\n' + nd.slice(0, 3500)); }
   w('\n## visible text\n' + htmlToText(html).slice(0, 3500));
 });
-await tryDo('save', async () => { await mkdir('reports/step10', { recursive: true }); await writeFile('reports/step10/page.html', html.slice(0, 400000)); });
+
 await mkdir('reports/step10', { recursive: true });
 await writeFile('reports/step10/gameta.txt', s);
 console.log(s.slice(0, 2500));
