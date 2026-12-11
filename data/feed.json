@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T12:45:00+07:00",
+ "updatedAt": "2026-12-11T12:49:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -869,8 +869,8 @@
   {
    "id": "hsr-ann-1454",
    "game": "hsr",
-   "start": "2026-12-10T11:00:00+07:00",
-   "end": "2026-12-23T02:59:00+07:00",
+   "start": "2026-12-10T04:00:00+07:00",
+   "end": "2026-12-22T19:59:00+07:00",
    "src": "official",
    "img": "img/hsr/f6766f7156df7e.webp",
    "notice": "Chương Trình Đặc Biệt Giới Thiệu Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" Honkai: Star Rail sẽ chính thức bắt đầu vào 2026/12/11 19:30:00.\n\nẢo ảnh Tuyệt Diệt một lần nữa quay trở lại, sự đe dọa của vận mệnh bám theo như hình với bóng. Sâu trong dị tượng, lữ khách từ một vũ trụ khác đang mong chờ sự xuất hiện của bạn...\n\nChương trình lần này có nội dung hợp tác đặc biệt cùng những thông điệp đến từ một vũ trụ khác, đừng quên cùng Pom-Pom đón xem nha~\n\nNhấn Để Đến Phòng Livestream",
@@ -1051,6 +1051,18 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/3a8036d523c322cda820f0d339aaec90_2243352480787963982.jpg"
   },
   {
+   "id": "pp-gm-tro-thanh-nha-sang-tao",
+   "game": "pp",
+   "kind": "event",
+   "title": "Trở Thành Nhà Sáng Tạo",
+   "start": "2026-12-03T23:00:00+07:00",
+   "end": "2027-02-21T22:59:00+07:00",
+   "src": "community",
+   "approxStart": true,
+   "free": true,
+   "note": "Ngày theo trang cộng đồng gameta.gg, chưa rõ giờ cụ thể."
+  },
+  {
    "end": "2027-01-05T00:00:00+07:00",
    "game": "pp",
    "id": "pp-launch",
@@ -1128,6 +1140,22 @@
    "free": false
   },
   {
+   "id": "pp-cal-x-bestiesmadetomatchformateamof3foraguaran",
+   "game": "pp",
+   "kind": "event",
+   "title": "Besties, Made to Match! Form a team of 3 for a guaranteed Archiboo top!",
+   "titleEn": "Besties, Made to Match! Form a team of 3 for a guaranteed Archiboo top!",
+   "start": "2026-12-04T09:00:00+07:00",
+   "end": "2026-12-25T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47753609",
+   "rewardBy": "sonnet",
+   "summary": "Đây là sự kiện lập nhóm trong Petit Planet. Người chơi lập đội 3 người để chắc chắn nhận được một chiếc Archiboo top.",
+   "approxStart": true,
+   "reward": "Archiboo top",
+   "free": false
+  },
+  {
    "id": "pp-cal-x-completedailyfootprintstoredeemneighbork",
    "game": "pp",
    "kind": "event",
@@ -1142,6 +1170,49 @@
    "approxStart": true,
    "reward": "Neighbor Keepsakes",
    "free": false
+  },
+  {
+   "id": "pp-cal-x-seasonofsnowfallaleisurelywinterday",
+   "game": "pp",
+   "kind": "event",
+   "title": "Season of Snowfall: A Leisurely Winter Day",
+   "titleEn": "Season of Snowfall: A Leisurely Winter Day",
+   "start": "2026-12-11T09:00:00+07:00",
+   "end": "2027-02-22T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47753609",
+   "rewardBy": "sonnet",
+   "summary": "Đây là sự kiện chính của mùa Season of Snowfall trong Petit Planet. Người chơi tham gia trong thời gian diễn ra sự kiện để trải nghiệm nội dung mùa đông.",
+   "approxStart": true
+  },
+  {
+   "id": "pp-cal-x-seasonofsnowfallstarseameetthreelimitedt",
+   "game": "pp",
+   "kind": "event",
+   "title": "\"Season of Snowfall\" Starsea: Meet Three Limited-Time Neighbors",
+   "titleEn": "\"Season of Snowfall\" Starsea: Meet Three Limited-Time Neighbors",
+   "start": "2026-12-11T09:00:00+07:00",
+   "end": "2027-02-22T02:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47753609",
+   "rewardBy": "sonnet",
+   "summary": "Đây là Starsea của mùa Snowfall, nơi người chơi gặp ba người hàng xóm giới hạn thời gian. Người chơi tham gia trong thời gian sự kiện để làm quen với họ.",
+   "approxStart": true
+  },
+  {
+   "id": "pp-gm-ket-ban-troi-sao-xin-the-nay-ne",
+   "game": "pp",
+   "kind": "event",
+   "title": "Kết Bạn Trời Sao, Xịn Thế Này Nè",
+   "start": "2026-12-11T12:50:00+07:00",
+   "end": "2026-12-25T22:59:00+07:00",
+   "src": "community",
+   "approxStart": true,
+   "free": true,
+   "reward": "Gói Tự Chọn Áo Archiboo",
+   "url": "https://gameta.gg/petit-planet/vi/events/besties-made-to-match/",
+   "note": "Ngày theo trang cộng đồng gameta.gg, chưa rõ giờ cụ thể.",
+   "summary": "Sự kiện đội nhóm trong Petit Planet dành cho đội gồm 3 người, mỗi thành viên chọn một áo từ Gói Tự Chọn Áo Archiboo. Khi đủ 3 thành viên và mở khóa \"Trung Tâm Sự Kiện\", cả đội nhận thưởng ở thẻ sự kiện tương ứng, sau đó mở Ba Lô để chọn áo. Phần thưởng chính là Gói Tự Chọn Áo Archiboo."
   },
   {
    "id": "pp-cal-x-achanceencounterinthesnowanewchapterinth",
@@ -1161,7 +1232,7 @@
    "id": "pp-cal-x-jingleitsstarrysurpriseday",
    "game": "pp",
    "kind": "event",
-   "title": "Jingle! It's Starry Surprise Day!",
+   "title": "Leng Keng! Lễ Hội Quà Tinh Tú!",
    "titleEn": "Jingle! It's Starry Surprise Day!",
    "start": "2026-12-16T09:00:00+07:00",
    "end": "2026-12-28T02:59:00+07:00",
@@ -1169,13 +1240,15 @@
    "url": "https://www.hoyolab.com/article/47753609",
    "rewardBy": "sonnet",
    "summary": "Đây là lễ hội ngắn ngày trong mùa Snowfall. Người chơi tham gia trong thời gian diễn ra lễ hội.",
-   "approxStart": true
+   "approxStart": true,
+   "reward": "Mũ Diễu Hành Quà Tinh Tú, Áo Diễu Hành Quà Tinh Tú, Quần Diễu Hành Quà Tinh Tú, Giày Diễu Hành Quà Tinh Tú, Râu Kem Diễu Hành Quà Tinh Tú và 17 món khác",
+   "free": true
   },
   {
    "id": "pp-cal-x-newyearfireworks",
    "game": "pp",
    "kind": "event",
-   "title": "New Year Fireworks",
+   "title": "Pháo Hoa Đón Năm Mới",
    "titleEn": "New Year Fireworks",
    "start": "2026-12-31T09:00:00+07:00",
    "end": "2027-01-04T02:59:00+07:00",
@@ -1219,7 +1292,7 @@
    "id": "pp-cal-x-springrevelwoolsomereunion",
    "game": "pp",
    "kind": "event",
-   "title": "Spring Revel: Woolsome Reunion",
+   "title": "Lễ Hội Xuân - Sum Vầy Ấm Áp",
    "titleEn": "Spring Revel: Woolsome Reunion",
    "start": "2027-01-25T09:00:00+07:00",
    "end": "2027-02-22T02:59:00+07:00",
@@ -1279,7 +1352,7 @@
    "id": "pp-cal-x-gravitydayastarlitencounter",
    "game": "pp",
    "kind": "event",
-   "title": "Gravity Day: A Starlit Encounter",
+   "title": "Ngày Dẫn Sao: Cuộc Gặp Gỡ Dưới Ánh Sao",
    "titleEn": "Gravity Day: A Starlit Encounter",
    "start": "2027-02-14T09:00:00+07:00",
    "end": "2027-02-17T02:59:00+07:00",
@@ -1388,12 +1461,13 @@
    "id": "ww-3.8-ev-lollo",
    "kind": "event",
    "note": "Giờ UTC+8 đổi sang VN",
-   "reward": "Lollo Stamps đổi quà giao hàng",
+   "reward": "Astrite ×400, Lustrous Tide ×5, Premium Tuner, Premium Enclosure Tank - Land of Xuanfang, Forgery Premium Supply - Lahai-Roi",
    "start": "2026-12-03T09:00:00+07:00",
    "title": "Lollo Campaign: Groundwork",
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
    "free": true,
-   "src": "official"
+   "src": "official",
+   "rewardBy": "haiku"
   },
   {
    "id": "ww-ann-5830-voices-on-azure-feathers",
@@ -1530,12 +1604,13 @@
    "id": "ww-3.8-ev-login-wind",
    "kind": "event",
    "note": "Giờ UTC+8 đổi sang VN",
-   "reward": "Quà đăng nhập hằng ngày",
+   "reward": "Astrite ×300, Premium Tuner, Premium Sealed Tube, Modifier, Shell Credit",
    "start": "2026-12-07T03:00:00+07:00",
    "title": "Whither the Wind (đăng nhập giới hạn)",
    "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
    "free": true,
-   "src": "official"
+   "src": "official",
+   "rewardBy": "haiku"
   },
   {
    "id": "ww-cal-3.8-chordcleansing",
@@ -1856,7 +1931,6 @@
    "titleEn": "Advanced Bounty: Area Patrol",
    "free": false,
    "reward": "Nhân đôi thưởng Area Patrol",
-   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
    "summary": "Sự kiện \"Tuần Tra Khu Vực\" yêu cầu Inter-Knot cấp 21 trở lên và đã hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\" để mở khóa chế độ. Người Kết Nối vào \"Tuần Tra Khu Vực\" và vượt thành công bất kỳ ải nào sẽ nhận gấp đôi phần thưởng. Mỗi ngày có thể buff cho 2 trận chiến, và lượt buff được làm mới mỗi ngày.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/728097b0657f5d83bd9f9c890126f84a_1856435745019787076_transformed.png"
   },
@@ -2654,43 +2728,10 @@
    "_text": "Quà Trưởng Thành Ươm Sao tặng 10 Còi Biển Nhỏ trong Petit Planet khi Cây Luca đạt cấp 2, 7, 10, 15, 20, 25 và 30, mở từ 4/12."
   },
   {
-   "id": "pp-gm-leng-keng-le-hoi-qua-tinh-tu",
-   "game": "pp",
-   "title": "Leng Keng! Lễ Hội Quà Tinh Tú!",
-   "reward": "Mũ Diễu Hành Quà Tinh Tú, Áo Diễu Hành Quà Tinh Tú, Quần Diễu Hành Quà Tinh Tú, Giày Diễu Hành Quà Tinh Tú, Râu Kem Diễu Hành Quà Tinh Tú và 17 món khác",
-   "url": "https://gameta.gg/petit-planet/vi/events/jingle-its-starry-surprise-day/",
-   "when": "Chưa công bố ngày",
-   "_text": "Leng Keng! Lễ Hội Quà Tinh Tú! là sự kiện sắp tới của Petit Planet: làm nổ bóng bằng Chuông Quà Tinh Tú để nhận 22 phần thưởng.\nCách tham gia “Leng Keng! Lễ Hội Quà Tinh Tú!” 1. Trong thời gian diễn ra Lễ Hội Quà Tinh Tú, Bóng Bay Tinh Tú sẽ xuất hiện trên hành tinh, dưới sự hướng dẫn của Mobai, dùng Chuông Quà Tinh Tú đập vỡ bóng bay để nhận nội thất Quà Tinh Tú. 2. Trong thời gian diễn ra Lễ Hội Quà Tinh Tú, Cửa Hàng Loomix sẽ ra mắt các mặt hàng Lễ Hội Quà Tinh Tú mới. 3. Bắt đầu từ ngày 5 của sự kiện, đến chỗ Mobai để tìm hiểu việc liên quan đến Đổi Quà Tinh Tú. Hướng về Hành Tinh Quà Tặng Gửi Quà Tinh Tú để tham gia Đổi Quà Tinh Tú, và nhận Vớ Đổi Quà Tinh Tú để trang trí trong nhà. 4. Từ ngày 9 của sự kiện đến ngày 10 của sự kiện, đến chỗ Mobai để tìm hiểu về Đêm Trước Lễ Hội Quà Tinh Tú. 5. Sau ngày 10 của sự kiện, tức là ngày Lễ Hội Quà Tinh Tú, có thể nhận Quà Tinh Tú được gửi từ các hành tinh khác trong Vớ Đổi Quà Tinh Tú, và đến chỗ Mobai để học Công Thức Lễ Hội Quà Tinh Tú."
-  },
-  {
-   "id": "pp-gm-phao-hoa-don-nam-moi",
-   "game": "pp",
-   "title": "Pháo Hoa Đón Năm Mới",
-   "url": "https://gameta.gg/petit-planet/vi/events/new-year-fireworks/",
-   "when": "Chưa công bố ngày",
-   "_text": "Pháo Hoa Đón Năm Mới là sự kiện sắp tới của Petit Planet: vào Đêm Đón Xuân lúc 17:55, pháo hoa bay trên Chợ Phiên Ngân Hà sau màn đếm ngược.\nCách tham gia “Pháo Hoa Đón Năm Mới” Về Pháo Hoa Đón Xuân Chợ Phiên Ngân Hà sẽ bắn Pháo Hoa Đón Xuân trong dịp tân xuân. 1. Vào Đêm Đón Xuân (sau ngày 12 của “Lễ Hội Xuân - Sum Vầy Ấm Áp”, 17:55), pháo hoa sẽ được bắn sau màn đếm ngược. Hãy đến điểm ngắm pháo hoa để cùng mọi người thưởng thức và đón tân xuân nhé! 2. Pháo hoa sẽ kéo dài đến ngày đầu tiên tân xuân (ngày 12 của “Lễ Hội Xuân - Sum Vầy Ấm Áp”, 19:00). Nếu muốn mời Bạn Bè Trời Sao, có thể mở Yoohoo và mời họ đến cùng ngắm pháo hoa nhé! Sự kiện Petit Planet khác Thư Gửi Nhà Ươm SaoĐang diễn ra · 4 thg 12 – 3 thg 1Bảy Ngày Thưởng TràĐang diễn ra · Từ 4 thg 12Quà Trưởng Thành Ươm SaoĐang diễn ra · Từ 4 thg 12"
-  },
-  {
    "id": "pp-gm-chu-tiem-dai-dien-cafe-hoang-da",
    "game": "pp",
    "title": "Chủ Tiệm Đại Diện Cafe Hoang Dã",
    "when": "Chưa công bố ngày"
-  },
-  {
-   "id": "pp-gm-ngay-dan-sao-cuoc-gap-go-duoi-anh-sao",
-   "game": "pp",
-   "title": "Ngày Dẫn Sao: Cuộc Gặp Gỡ Dưới Ánh Sao",
-   "url": "https://gameta.gg/petit-planet/vi/events/gravity-day-a-starlit-encounter/",
-   "when": "Chưa công bố ngày",
-   "_text": "Ngày Dẫn Sao: Cuộc Gặp Gỡ Dưới Ánh Sao là ngày tình bạn sắp tới của Petit Planet: tặng quà Hàng Xóm được gấp đôi Độ Thân Thiết, có 5 nhiệm vụ.\nCách tham gia “Ngày Dẫn Sao: Cuộc Gặp Gỡ Dưới Ánh Sao” Ngày Dẫn Sao, tình bạn cùng muôn sao lay động. Làm sao để vun đắp tình bạn với Bạn Bè Trời Sao? Trong Ngày Dẫn Sao, tương tác với Khách Trời Sao hoặc Bạn Bè đều sẽ giúp tăng thêm Ánh Sao hoặc Điểm Bạn Bè Trời Sao. Làm sao để tăng Độ Thân Thiết với hàng xóm? 1. Trong Ngày Dẫn Sao, tặng quà cho hàng xóm sẽ tăng gấp đôi Độ Thân Thiết. 2. Ôm hàng xóm để trao nhau hơi ấm tình bạn. 3. Hàng xóm có thể tặng bạn một món quà bí ẩn. Nhiệm vụ “Ngày Dẫn Sao: Cuộc Gặp Gỡ Dưới Ánh Sao” Hoàn thành một động tác đôi cùng Khách Trời Sao hoặc Bạn Bè Chụp ảnh chung hai người với Khách Trời Sao hoặc Bạn Bè Tặng 1 đóa hoa cho Khách Trời Sao hoặc Bạn Bè Đăng 1 bài viết kèm chủ đề #NgàyDẫnSao tại Góc Phố Nhỏ Hoàn thành các hoạt động Dẫn Sao kể trên Sự kiện Petit Planet khác Thư Gửi Nhà Ươm SaoĐang diễn ra · 4 thg 12 – 3 thg 1Bảy Ngày Thưởng TràĐang diễn ra · Từ 4 thg 12Quà Trưởng Thành Ươm SaoĐang diễn ra · Từ 4 thg 12"
-  },
-  {
-   "id": "pp-gm-le-hoi-xuan-sum-vay-am-ap",
-   "game": "pp",
-   "title": "Lễ Hội Xuân - Sum Vầy Ấm Áp",
-   "url": "https://gameta.gg/petit-planet/vi/events/spring-revel-woolsome-reunion/",
-   "when": "Chưa công bố ngày",
-   "_text": "Lễ Hội Xuân - Sum Vầy Ấm Áp là sự kiện Petit Planet năm 2027, gồm 4 giai đoạn: Chuẩn Bị, Sum Họp Đêm Giao Thừa, Phong Tục và Lễ Hội Hoa Đăng.\nCách tham gia “Lễ Hội Xuân - Sum Vầy Ấm Áp” Ngày 1 của sự kiện đến ngày 9 của sự kiện: Chuẩn Bị Ngày Xuân! Thu thập Tú Cầu Nhỏ, sắm sửa đồ đạc, rồi đến gặp Olivia và Oliver ở Chợ Phiên Ngân Hà để đổi quà lễ hội. Ngày 9 của sự kiện đến ngày 13 của sự kiện: Đêm Đón Xuân Sum Vầy! Học các công thức món đón xuân, cùng hàng xóm thưởng thức bữa cơm đoàn viên và ngắm Pháo Hoa Đón Xuân trên bầu trời Trạm Hành Tinh và Chợ Phiên. Ngày 13 của sự kiện đến ngày 22 của sự kiện: Phong Tục Tân Xuân! Hãy đến gặp Mobai để nhận lời chúc may mắn đầu năm! Thưởng thức các tiết mục tân xuân đặc biệt, tìm hiểu phong tục tân xuân và nhận quà. ※ Chương trình Phong Tục Tân Xuân sẽ kết thúc vào ngày thứ 10 của giai đoạn Tân Xuân (ngày 22 của sự kiện). Nhớ tham gia đúng hạn nhé! Ngày 25 của sự kiện đến ngày cuối của sự kiện: Mừng Lễ Hội Hoa Đăng! Cùng Mobai viết điều ước lên hoa đăng, giải câu đố hoa đăng tại Chợ Phiên Ngân Hà và tham gia diễu hành hoa đăng từ ngày 27 của sự kiện, 12:00 đến ngày 28 của sự kiện và từ ngày 28 của sự kiện, 12:00 đến ngày cuối của sự kiện. Đáp án Giải Đố Đèn Sự kiện Petit Planet khác Thư Gửi Nhà Ươm SaoĐang diễn ra · 4 thg 12 – 3 thg 1Bảy Ngày Thưởng TràĐang diễn ra · Từ 4 thg 12Quà Trưởng Thành Ươm SaoĐang diễn ra · Từ 4 thg 12"
   }
  ]
 }
