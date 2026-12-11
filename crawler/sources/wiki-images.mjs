@@ -3,7 +3,7 @@
 import { http } from '../lib/util.mjs';
 
 export const WIKI = { gi: 'genshin-impact.fandom.com', zzz: 'zenless-zone-zero.fandom.com', hsr: 'honkai-star-rail.fandom.com', ww: 'wutheringwaves.fandom.com', pp: 'petit-planet.fandom.com' };
-export const PORTRAIT_VERSION = 3;
+export const PORTRAIT_VERSION = 4;
 
 // "Anastasya (Tsaritsa)" -> "Anastasya"; "Nicole (bản SP)" -> "Nicole"; leaks without a name -> null
 export const wikiName = n => /\d|nhân vật/i.test(n) ? null : n.replace(/\(.*?\)/g, '').replace(/\bSP\b/, '').trim() || null;
