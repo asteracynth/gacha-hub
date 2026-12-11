@@ -33,6 +33,10 @@ if (feed) {
     // a recurring endgame mode has a cycle in days; one opened per version (Stygian Onslaught) has none
     if (i.kind === 'endgame' && i.every != null && !(i.every > 0)) errors.push(`${w}: every phải là số ngày dương`);
   }
+  for (const f of feed.floating || []) {
+    if (!f.id || !f.title || !GAMES.includes(f.game)) errors.push(`floating ${f.title}: thiếu id, title hoặc game`);
+    if (ids.has(f.id)) errors.push(`floating ${f.id}: trùng id với một item`);
+  }
   for (const c of feed.codes || []) {
     if (!GAMES.includes(c.game) || !c.code) errors.push(`code ${c.code}: thiếu game hoặc code`);
     if (c.expires != null) date(`code ${c.code}.expires`, c.expires);

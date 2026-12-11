@@ -5,6 +5,7 @@ import { crawlAnn } from './sources/hoyo-ann.mjs';
 import { crawlHoyolab } from './sources/hoyolab.mjs';
 import { crawlWikiCodes } from './sources/wiki-codes.mjs';
 import { crawlHoyoCodes } from './sources/hoyo-codes.mjs';
+import { crawlGameta } from './sources/gameta.mjs';
 import { crawlSteam } from './sources/steam.mjs';
 import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
@@ -37,13 +38,13 @@ const SOURCES = {
   gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
   zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
   hsr: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['HoYo Codes', g => crawlHoyoCodes(g)], ['gameta.gg', g => crawlGameta(g)]],
   ww: [['Kuro Games', () => crawlKuro()]],
   tft: [['Riot Games', () => crawlRiot()]],
   idv: [['Wiki Identity V', () => crawlIdv()]]
 };
 
-const itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, summaries = {}, eventPages = [];
+const floatRes = {}, itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, summaries = {}, eventPages = [];
 for (const [game, list] of Object.entries(SOURCES)) {
   const ok = [], bad = [], notes = [];
   let items = [], codeMap = null;
@@ -52,6 +53,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
       const r = await fn(game);
       ok.push(name);
       if (r.items) items.push(...r.items);
+      if (r.floating) floatRes[game] = r.floating;
       if (r.codes) {
         if (!codeMap) codeMap = new Map();
         for (const c of r.codes) {
@@ -79,6 +81,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
   }
   // schedule data counts as fresh only when the main source worked
   const mainOk = ok.includes(list[0][0]);
+  if (game === 'pp') items = mergeGameta(items);
   itemRes[game] = { ok: mainOk && items.length > 0, items };
   if (codeMap) codeRes[game] = { ok: true, codes: [...codeMap.values()] };
   const prev = health.games[game] || {};
@@ -267,6 +270,8 @@ for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
 const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
+// events without a date, or with no end (kept until the rewards are claimed): listed on the game page only
+feed.floating = [...(feed.floating || []).filter(f => !(f.game in floatRes)), ...Object.values(floatRes).flat()];
 feed.items = items.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));
 feed.codes = codes;
 feed.updatedAt = isoVN(now);
@@ -279,3 +284,20 @@ await write('offline.json', offline);
 await write('health.json', health);
 await write('state.json', state);
 log(`xong: ${feed.items.length} mục lịch, ${feed.codes.length} code, ${articles.length} bài đã đọc`);
+
+// Petit Planet: gameta.gg events that the HoYoLAB posts already have (same title, or same first and last day)
+// are dropped; the official item keeps its hours and gets the reward list when it has none.
+function mergeGameta(items) {
+  const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
+  const dayOf = iso => new Date(+new Date(iso) + 8 * 36e5).toISOString().slice(0, 10);
+  const near = (a, b) => Math.abs(new Date(dayOf(a)) - new Date(dayOf(b))) <= 864e5;
+  const official = items.filter(i => i.kind === 'event' && !i.id.startsWith('pp-gm-'));
+  const out = [];
+  for (const i of items) {
+    if (!i.id.startsWith('pp-gm-')) { out.push(i); continue; }
+    const o = official.find(x => norm(x.title) === norm(i.title) || (near(x.start, i.start) && near(x.end, i.end)));
+    if (o) { if (!o.reward && i.reward) { o.reward = i.reward; o.free = true; } if (!o._text && i._text) o._text = i._text; continue; }
+    out.push(i);
+  }
+  return out;
+}

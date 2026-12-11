@@ -73,7 +73,7 @@ function normalize(feed, offline, prefs, health, income, daily, games, redeemed)
   }
   const codes = (feed.codes || []).map(c => Object.assign({}, c, {e:P(c.expires), id:'code-' + c.game + '-' + c.code}));
   const upcoming = (feed.upcoming || []).filter(u => !NO_BANNER.includes(u.game)).map(u => Object.assign({}, u, {d:P(u.date)}));
-  return {updatedAt:P(feed.updatedAt), items:its, codes, upcoming, offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[]}, prefs), health:(health && health.games) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
+  return {updatedAt:P(feed.updatedAt), items:its, codes, upcoming, floating:feed.floating || [], offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[]}, prefs), health:(health && health.games) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
 }
 
 async function fetchJson(path) {
@@ -280,7 +280,10 @@ function viewGames() {
   const evs = all.filter(i => (i.kind === 'event' || i.kind === 'endgame') && i.e > NOW).sort((a,b) => a.s - b.s);
   const evRow = i => `<button class="evr" data-item="${esc(i.id)}"><span class="evd"><b>${dd(i.s)}</b><span>${dd(i.e)}</span></span><span class="grow"><span class="evt">${esc(i.title)}${i.kind === 'endgame' ? ' <span class="tag st-beta">Endgame</span>' : ''}</span>${i.reward ? `<span class="small">Quà: ${esc(i.reward)}</span>` : ''}${i.summary && i.kind !== 'endgame' ? `<span class="small evs">${esc(i.summary)}</span>` : ''}</span><span class="small" style="flex:none">${i.s <= NOW ? `còn ${left(i.e).join(' ')}` : `${left(i.s).join(' ')} nữa`}</span></button>`;
   const runEv = evs.filter(i => i.s <= NOW), soonEv = evs.filter(i => i.s > NOW);
-  let side = evs.length ? `<section><h2 style="margin-bottom:8px">Sự kiện</h2>${runEv.length ? `<div class="small" style="margin:0 0 6px">Đang diễn ra (${runEv.length})</div><div class="card evl">${runEv.map(evRow).join('')}</div>` : ''}${soonEv.length ? `<div class="small" style="margin:12px 0 6px">Sắp tới (${soonEv.length})</div><div class="card evl">${soonEv.map(evRow).join('')}</div>` : ''}</section>` : '';
+  const fl = D().floating.filter(f => f.game === k);
+  const flRow = f => `<button class="evr" data-float="${esc(f.id)}"><span class="evd"><b>?</b></span><span class="grow"><span class="evt">${esc(f.title)}</span>${f.reward ? `<span class="small">Quà: ${esc(f.reward)}</span>` : ''}</span><span class="small" style="flex:none;max-width:9em;text-align:right">${esc(f.when)}</span></button>`;
+  const flBlock = fl.length ? `<div class="small" style="margin:12px 0 6px">Chưa có ngày hoặc không có hạn (${fl.length})</div><div class="card evl">${fl.map(flRow).join('')}</div>` : '';
+  let side = (evs.length || fl.length) ? `<section><h2 style="margin-bottom:8px">Sự kiện</h2>${runEv.length ? `<div class="small" style="margin:0 0 6px">Đang diễn ra (${runEv.length})</div><div class="card evl">${runEv.map(evRow).join('')}</div>` : ''}${soonEv.length ? `<div class="small" style="margin:12px 0 6px">Sắp tới (${soonEv.length})</div><div class="card evl">${soonEv.map(evRow).join('')}</div>` : ''}${flBlock}</section>` : '';
   if (bn.length) side += `<section><h2 style="margin-bottom:10px">Banner đang chạy</h2><div class="bgrid">${bn.map(bannerCard).join('')}</div></section>`;
   const gst = REDEEM_GAMES.includes(k) ? autoStamps(k) : '';
   if (gst) side += gst;
@@ -400,6 +403,10 @@ function openItem(id) {
   const i = D().items.find(x => x.id === id); if (!i) return; const g = gm(i.game), nm = (i.featured || []).length ? i.featured.join(' & ') : i.title;
   openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.kind === 'banner' ? BT[i.bannerType] || 'Banner' : KIND[i.kind])}</span></div>${safeImg(i.img) && !String(i.imgSrc || '').includes('nocookie') ? `<img class="sart" src="${esc(safeImg(i.img))}" alt="" loading="lazy">` : i.kind === 'banner' && (i.featured || []).length ? por(i.game, nm, '100%', 180) : ''}<h2>${esc(nm)}</h2>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}${i.predicted ? '<div class="small" style="color:var(--warn)">Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.</div>' : ''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.weapon ? `<div>${i.bannerType === 'lightcone' ? 'Nón ánh sáng' : 'Vũ khí'}: ${esc(i.weapon)}</div>` : ''}${(i.fourStar || []).length ? `<div>4★: ${esc(i.fourStar.join(', '))}</div>` : ''}${i.summary && i.kind !== 'endgame' ? `<p class="sum">${esc(i.summary)}</p>` : ''}${i.reward ? `<div>Quà: ${esc(i.reward)}</div>` : ''}${i.recur ? `<div class="small">${esc(i.recur)}</div>` : ''}${i.note ? `<div class="small">${esc(i.note)}</div>` : ''}<div class="small">Nguồn: ${esc(SRC[i.src] || i.src || 'chưa rõ')}</div>${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener" style="font-weight:600">${/act\.hoyoverse|webstatic\.hoyoverse/.test(i.url) ? 'Mở trang sự kiện web' : 'Đọc thông báo gốc'}</a>` : ''}${i.notice ? `<details class="notice"><summary>Thông báo gốc trong game</summary><div>${esc(i.notice)}</div></details>` : ''}`);
 }
+function openFloat(id) {
+  const f = D().floating.find(x => x.id === id); if (!f) return; const g = gm(f.game);
+  openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">sự kiện</span></div><h2>${esc(f.title)}</h2><div class="small">${esc(f.when)}</div>${f.reward ? `<div>Quà: ${esc(f.reward)}</div>` : ''}<div class="small">Nguồn: nguồn cộng đồng (gameta.gg), chưa có thông báo chính thức.</div>${safeUrl(f.url) ? `<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener" style="font-weight:600">Xem chi tiết trên gameta.gg</a>` : ''}`);
+}
 function planBox(u) {
   const r = plan(u), f = v => (Math.round(v * 10) / 10).toLocaleString('vi-VN');
   return `<div class="card" style="background:var(--bg)"><div class="kv"><span>Hiện có</span><b>${f(r.have)}</b>${r.parts.map(([n,v]) => `<span>${esc(n)}</span><b>+${f(v)}</b>`).join('')}</div><div class="row" style="justify-content:space-between;border-top:1px solid var(--line);margin-top:8px;padding-top:8px"><span>Ngày ${dd(u.d)} có khoảng</span><span class="num" style="font-size:30px;line-height:1">${r.total} lượt</span></div><div class="small">${r.total >= 180 ? 'Đủ chắc chắn có nhân vật (180 lượt).' : r.total >= 90 ? `Đủ mốc 90 lượt. Cần thêm ${180 - r.total} để chắc chắn có.` : `Cần thêm ${90 - r.total} lượt để tới mốc 90.`}</div></div>`;
@@ -455,6 +462,7 @@ document.addEventListener('click', e => {
   }
   else if (ds.settings !== undefined) { openSettings(); return; }
   else if (ds.redeemOpen !== undefined) { openRedeemSheet(); return; }
+  else if (ds.float !== undefined) { openFloat(ds.float); return; }
   else if (ds.redeemRun !== undefined) { dispatchRedeem('pp,gi,zzz,hsr', '', true); return; }
   else if (ds.redeemOne !== undefined) { const g = document.getElementById('rdg').value, c = document.getElementById('rdc').value.trim().toUpperCase(); if (!c) { document.getElementById('rdmsg').textContent = 'Nhập mã code trước.'; return; } dispatchRedeem(g, c, false); return; }
   else if (ds.toksave !== undefined) { const t = document.getElementById('tok').value.trim(), m = document.getElementById('tokmsg'); m.textContent = 'Đang kiểm tra…'; checkToken(t).then(() => { try { localStorage.setItem(TK, t); } catch (e) {} m.textContent = 'Token dùng được. Đã lưu trên máy này.'; render(); }).catch(e => { m.textContent = 'Không dùng được: ' + e.message; }); return; }
