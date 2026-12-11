@@ -23,7 +23,8 @@ export function applyAiEvents(items, { game, ver, events, url, by }) {
     if (match) {
       if (!match.summary && e.summary) match.summary = e.summary;
       const hasAmount = /\d/.test(match.reward || '') && CUR.test(match.reward || '');
-      if (reward && !hasAmount) { match.reward = reward; match.free = e.rewards.some(r => CUR.test(r.name)) || match.free; match.rewardBy = by; filled++; }
+      // a reward list already in Vietnamese (from gameta.gg) is better than the English words read from a picture
+      if (reward && !hasAmount && !/[à-ỹ]/i.test(match.reward || '')) { match.reward = reward; match.free = e.rewards.some(r => CUR.test(r.name)) || match.free; match.rewardBy = by; filled++; }
       // a reward written by an earlier AI run that only named generic icons is cleared
       else if (match.rewardBy && !hasAmount && !reward) { delete match.reward; delete match.rewardBy; }
       if (match.src !== 'official') { match.start = e.start; if (e.end) match.end = e.end; match.titleEn = e.title; match.src = 'official'; match.url = url; }
