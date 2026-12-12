@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:45:00+07:00",
+ "updatedAt": "2026-12-12T18:52:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -895,20 +895,10 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/7b5bf6f76c813acb82434e72a5777fba_6532407955847603934_transformed.png"
   },
   {
-   "id": "hsr-live-4.8",
-   "game": "hsr",
-   "kind": "livestream",
-   "title": "Livestream 4.8",
-   "start": "2026-12-11T18:30:00+07:00",
-   "end": "2026-12-11T20:30:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47713469"
-  },
-  {
    "id": "hsr-ann-1446",
    "game": "hsr",
-   "start": "2026-12-11T19:20:00+07:00",
-   "end": "2026-12-30T03:00:00+07:00",
+   "start": "2026-12-11T12:20:00+07:00",
+   "end": "2026-12-29T20:00:00+07:00",
    "src": "official",
    "img": "img/hsr/5e31bfd9e07292.webp",
    "url": "https://act.hoyoverse.com/puzzle/hkrpg/e20261204version_958882571e/index.html?game_biz=hkrpg_global&mode=fullscreen&win_mode=fullscreen&sign_type=2&auth_appid=rpg_version_page_480&authkey_ver=1&activity_id=X0DIHLL8ra",
@@ -920,6 +910,16 @@
    "free": false,
    "summary": "Trang Triển Lãm Chủ Đề phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" đã ra mắt, xoay quanh ảo ảnh tuyệt diệt quay trở lại và một lữ khách từ vũ trụ khác. Người chơi truy cập trang triển lãm chủ đề và chia sẻ trang để nhận 20.000 Điểm Tín Dụng. Phần thưởng này áp dụng cho lần chia sẻ trang đầu tiên.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/330b5030c8da2d1d3aa36c67bfdf1d40_9218409513074474512.png"
+  },
+  {
+   "id": "hsr-live-4.8",
+   "game": "hsr",
+   "kind": "livestream",
+   "title": "Livestream 4.8",
+   "start": "2026-12-11T18:30:00+07:00",
+   "end": "2026-12-11T20:30:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47713469"
   },
   {
    "id": "hsr-v4.8-predicted",
@@ -949,20 +949,6 @@
    "approxEnd": true,
    "note": "Ngày kết thúc dự đoán (mùa thường 60–70 ngày)",
    "img": "img/idv/6a8678bd21c001.webp"
-  },
-  {
-   "id": "idv-wiki-thanksgiving-2026",
-   "game": "idv",
-   "kind": "event",
-   "title": "Thanksgiving",
-   "start": "2026-11-18T23:00:00+07:00",
-   "end": "2026-12-09T22:59:00+07:00",
-   "src": "wiki",
-   "url": "https://id5.fandom.com/wiki/Thanksgiving%2F2026",
-   "approxStart": true,
-   "reward": "Thẻ giảm giá 40% trang phục/phụ kiện miễn phí",
-   "free": true,
-   "summary": "Đây là sự kiện khởi động Lễ Tạ Ơn của Identity V, có các nhiệm vụ sự kiện để người chơi hoàn thành. Cách tham gia là đăng nhập, online đủ thời gian, hoàn thành trận đấu hoặc Tiết lộ Sự thật trong Cryptic Notes, và kiếm đủ Điểm Suy Luận. Phần thưởng chính gồm Season 45 Essence 1, Nốt Nhạc, Manh Mối và Movements; ngoài ra còn có nhiều trang phục, vật phẩm trở lại ở Illusion Hall và Event Store."
   },
   {
    "end": "2026-12-26T22:59:00+07:00",
@@ -1903,8 +1889,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-07T11:00:00+07:00",
-   "end": "2027-01-04T02:59:00+07:00",
+   "start": "2026-12-06T22:00:00+07:00",
+   "end": "2027-01-03T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -1919,24 +1905,10 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png"
   },
   {
-   "id": "zzz-endgame-shiyu",
-   "game": "zzz",
-   "kind": "endgame",
-   "title": "Bảo Vệ Trụ Shiyu",
-   "titleEn": "Shiyu Defense",
-   "start": "2026-12-11T03:00:00+07:00",
-   "end": "2026-12-25T02:59:00+07:00",
-   "reward": "Tối đa 780 Polychrome",
-   "recur": "Đổi kỳ mỗi 2 tuần, 04:00 giờ server",
-   "every": 14,
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense%2FCritical_Node%2F2026-12-11"
-  },
-  {
    "id": "zzz-ann-1368",
    "game": "zzz",
-   "start": "2026-12-11T11:00:00+07:00",
-   "end": "2026-12-19T02:59:00+07:00",
+   "start": "2026-12-10T22:00:00+07:00",
+   "end": "2026-12-18T13:59:00+07:00",
    "src": "official",
    "img": "img/zzz/b07d2513019654.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/14 04:00 (giờ server) - 2026/12/19 03:59 (giờ server)\n\nĐiều Kiện Tham Gia\nInter-Knot ≥ cấp 21 và hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\", đồng thời mở khóa \"Tuần Tra Khu Vực\" sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện \"Thưởng Tiên Phong: Tuần Tra Khu Vực\", Người Kết Nối vào \"Tuần Tra Khu Vực\" khiêu chiến và thành công vượt ải bất kỳ sẽ nhận gấp đôi phần thưởng!\n• Trong thời gian sự kiện, mỗi ngày có thể buff cho 2 trận chiến, hiệu quả buff sẽ được tái lập vào 04:00 mỗi ngày (giờ server).",
@@ -1949,6 +1921,20 @@
    "reward": "Nhân đôi thưởng Area Patrol",
    "summary": "Sự kiện \"Tuần Tra Khu Vực\" yêu cầu Inter-Knot cấp 21 trở lên và đã hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\" để mở khóa chế độ. Người Kết Nối vào \"Tuần Tra Khu Vực\" và vượt thành công bất kỳ ải nào sẽ nhận gấp đôi phần thưởng. Mỗi ngày có thể buff cho 2 trận chiến, và lượt buff được làm mới mỗi ngày.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/728097b0657f5d83bd9f9c890126f84a_1856435745019787076_transformed.png"
+  },
+  {
+   "id": "zzz-endgame-shiyu",
+   "game": "zzz",
+   "kind": "endgame",
+   "title": "Bảo Vệ Trụ Shiyu",
+   "titleEn": "Shiyu Defense",
+   "start": "2026-12-11T03:00:00+07:00",
+   "end": "2026-12-25T02:59:00+07:00",
+   "reward": "Tối đa 780 Polychrome",
+   "recur": "Đổi kỳ mỗi 2 tuần, 04:00 giờ server",
+   "every": 14,
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense%2FCritical_Node%2F2026-12-11"
   },
   {
    "end": "2027-01-04T02:59:00+07:00",
@@ -2109,6 +2095,17 @@
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "addedAt": "2026-12-11T05:45:32.683Z"
+  },
+  {
+   "game": "gi",
+   "code": "GS73XANLRT",
+   "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-12-09",
+   "src": "wiki",
+   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "addedAt": "2026-12-12T11:52:38.931Z"
   },
   {
    "game": "gi",
@@ -2571,39 +2568,6 @@
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
    "addedAt": "2026-12-08T12:01:44.580Z"
-  },
-  {
-   "game": "hsr",
-   "code": "IFYOUAREREADINGTHIS",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-11T22:47:15+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "FAREWELL",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-11T22:47:15+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "CREATIONNYMPH",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-11T22:47:15+07:00"
   }
  ],
  "upcoming": [
