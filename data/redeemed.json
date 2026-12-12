@@ -1,30 +1,30 @@
 {
- "updatedAt": "2026-12-12T13:38:37+07:00",
- "cookieStatus": "expired",
+ "updatedAt": "2026-12-12T15:51:02+07:00",
+ "cookieStatus": "ok",
  "daily": {
   "pp": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "status": "claimed",
-   "reward": "Xu ×50",
-   "at": "2026-12-11T15:34:51+07:00"
+   "reward": "Cháo Ngũ Cốc ×1",
+   "at": "2026-12-12T15:50:59+07:00"
   },
   "gi": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "status": "claimed",
-   "reward": "Gà Nấu Hoa Ngọt ×3",
-   "at": "2026-12-11T15:34:52+07:00"
+   "reward": "EXP Nhà Mạo Hiểm ×2",
+   "at": "2026-12-12T15:51:00+07:00"
   },
   "zzz": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "status": "claimed",
-   "reward": "Nguồn W-Engine Biến Tần ×3",
-   "at": "2026-12-11T15:34:53+07:00"
+   "reward": "Mô Đun Thuật Toán Bangboo ×1",
+   "at": "2026-12-12T15:51:01+07:00"
   },
   "hsr": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "status": "claimed",
-   "reward": "Nước Vui Vẻ Đóng Hộp ×1",
-   "at": "2026-12-11T15:34:55+07:00"
+   "reward": "Ngọc Ánh Sao ×20",
+   "at": "2026-12-12T15:51:02+07:00"
   }
  },
  "codes": {
