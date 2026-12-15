@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T16:59:00+07:00",
+ "updatedAt": "2026-12-15T23:02:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -71,7 +71,6 @@
     "Layla",
     "Sucrose"
    ],
-   "note": "Công bố trong livestream 7.3. Giờ mở/đóng ước tính theo quy luật",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg",
    "portrait": "img/gi/d59732f7e73b8a.webp"
   },
@@ -96,7 +95,6 @@
     "Layla",
     "Sucrose"
    ],
-   "note": "Công bố trong livestream 7.3. Giờ ước tính",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8e614600df055290f8356bfc39ecd61a_4872811624330493793_transformed.jpg",
    "portrait": "img/gi/239338ca9155d5.webp"
   },
@@ -222,23 +220,6 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/008c8ca4b90e6f8baa25f7fc94ef8bc3_526505639887133842_transformed.png"
   },
   {
-   "id": "gi-ann-21972",
-   "game": "gi",
-   "start": "2026-11-04T10:00:00+07:00",
-   "end": "2026-12-15T13:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/fa3fdd1a48bdf4.webp",
-   "notice": "Sau khi cập nhật phiên bản 7.2, Thiên Âm Nhã Tập sẽ thêm mới album \"Encounter: Interlude of the Long Journey\".\nHoàn thành nhiệm vụ diễn tấu tương ứng trong thời gian quy định sẽ nhận được phần thưởng thêm: Nguyên Thạch ×60.\n\n〓Thời Hạn Nhận Thưởng〓\nSau khi cập nhật phiên bản 7.2 - 2026/12/15 14:59",
-   "kind": "event",
-   "title": "Thiên Âm Nhã Tập",
-   "fullTitle": "Encounter: Interlude of the Long Journey: Cập Nhật Thiên Âm Nhã Tập",
-   "titleEn": "Repertoire of Myriad Melodies Update",
-   "free": true,
-   "reward": "Primogem ×60",
-   "summary": "Thiên Âm Nhã Tập bổ sung album \"Encounter: Interlude of the Long Journey\" sau khi cập nhật phiên bản 7.2. Người chơi hoàn thành nhiệm vụ diễn tấu tương ứng trong thời gian quy định để nhận thêm 60 Nguyên Thạch. Phần thưởng có thời hạn nhận riêng của sự kiện.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/f0a8559e51153ec7d343a37680a183b9_3529152938981906212_transformed.png"
-  },
-  {
    "id": "gi-ann-20834",
    "game": "gi",
    "start": "2026-11-04T10:00:00+07:00",
@@ -254,23 +235,6 @@
    "free": false,
    "summary": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện là sự kiện gồm 4 ải, mỗi ải có quy tắc đặc biệt riêng, yêu cầu Hạng mạo hiểm ≥32 và hoàn thành hai nhiệm vụ liên quan. Nhà Lữ Hành chọn ải và khiêu chiến với Tiểu Hoàng Tử tại Quán Rượu Đuôi Mèo, đánh bại quái để tích điểm; ở các hiệp giới hạn, đánh bại càng nhiều quái thì điểm càng cao. Đạt số điểm chỉ định sẽ nhận phần thưởng tương ứng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/11/05/519e9120b113a63c8312d5d9bc1420a8_7595432013148326660.jpg"
-  },
-  {
-   "id": "gi-ann-21168",
-   "game": "gi",
-   "start": "2026-11-11T09:00:00+07:00",
-   "end": "2026-12-15T02:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/dd6dbd82beb2e1.webp",
-   "notice": "〓Thưởng Sự Kiện〓\n\n〓Thời Gian Sự Kiện〓\nThời gian sự kiện: 2026/11/11 10:00 - 2026/12/15 03:59\nThời gian Bùng Nổ Nhiễu Loạn：2026/11/11 10:00 - 2026/11/21 03:59\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥20\nVà hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\"\n※Hoàn thành Nhiệm Vụ Ma Thần \"Lộ Trình Nguy Hiểm\" sẽ có trải nghiệm tốt hơn.\n\n〓Giới Thiệu Sự Kiện〓\n● Cách chơi khiêu chiến: Nhà Lữ Hành cần lựa chọn một loại độ khó để khiêu chiến. Sau khi vào khiêu chiến, cần liên tục hoàn thành 3 trận chiến hạn giờ, đánh bại toàn bộ kẻ địch trong thời gian giới hạn. Sau khi hoàn thành 3 trận chiến sẽ coi như khiêu chiến thành công.\n● Độ khó: Từ dễ đến khó, chia thành Thường, Nâng Cao, Khó, Hiểm Ác, Dũng Cảm, Tuyệt Cảnh.\nĐộ khó ban đầu được chọn càng cao thì quy tắc giới hạn trong khiêu chiến càng nhiều, áp lực khi đối đầu kẻ địch cũng càng lớn.\nBắt đầu từ độ khó \"Khó\", chỉ khi vượt qua khiêu chiến độ khó này mới có thể mở khóa độ khó tiếp theo.\n● Người Ban Ánh Sáng: Trong khiêu chiến, có tối đa 16 nhân vật trở thành Người Ban Ánh Sáng.\nNgười Ban Ánh Sáng sẽ nhận được buff, thêm vào đội sẽ giúp Nhà Lữ Hành hoàn thành khiêu chiến dễ dàng hơn.\nTối đa tồn tại 16 Người Ban Ánh Sáng, sẽ thay đổi theo tình hình khiêu chiến.\nỞ độ khó \"Tuyệt Cảnh\", Người Ban Ánh Sáng sẽ không nhận được buff nữa.\n● Thời gian Bùng Nổ Nhiễu Loạn: Trong 10 ngày sau khi mở khiêu chiến, Địa Mạch nhiễu loạn sẽ ở trạng thái bùng nổ.\nTrong thời gian Bùng Nổ Nhiễu Loạn, Nhà Lữ Hành có hạng mạo hiểm ≥45, sau khi hoàn thành chiến đấu trong khiêu chiến độ khó \"Khó\" trở lên, có thể tiêu hao Nhựa để nhận thưởng tự chọn Bí Cảnh Chúc Phúc, đồng thời sẽ tích lũy Uy Danh Kịch Chiến.\nUy Danh Kịch Chiến đạt mục tiêu tương ứng, có thể nhận thêm phần thưởng Thánh Di Vật và Bụi Khai Sáng.\nSau khi kết thúc thời gian bùng nổ, sau khi hoàn thành chiến đấu sẽ không thể tiêu hao Nhựa để nhận phần thưởng tự chọn Bí Cảnh Chúc Phúc nữa.\n● Nhận thưởng: Sau khi hoàn thành khiêu chiến độ khó cao hơn, có thể nhận ngay phần thưởng tương ứng của độ khó hiện tại và độ khó thấp hơn.\nỞ độ khó \"Dũng Cảm\", \"Tuyệt Cảnh\", chỉ khiêu chiến cá nhân thành công mới có thể nhận thưởng.\n● Khiêu chiến nhiều người: Tất cả độ khó đều có thể tiến hành khiêu chiến nhiều người, tối đa hỗ trợ 4 Nhà Lữ Hành cùng tiến hành khiêu chiến.\nTrong độ khó \"Thường\", \"Nâng Cao\", \"Khó\", có thể tiến hành ghép khiêu chiến hoặc khiêu chiến nhiều người trong cùng 1 thế giới.\nTrong độ khó \"Hiểm Ác\", \"Dũng Cảm\", \"Tuyệt Cảnh\", chỉ hỗ trợ khiêu chiến nhiều người trong cùng 1 thế giới.",
-   "kind": "endgame",
-   "title": "Ảo Cảnh Hiểm Ác",
-   "fullTitle": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
-   "titleEn": "Stygian Onslaught",
-   "free": true,
-   "reward": "450 Primogem",
-   "recur": "Mở theo từng phiên bản",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/6f9df0129c86401d4d357fd2cc162ef0_3064364988507720403_transformed.jpg"
   },
   {
    "id": "gi-endgame-abyss",
@@ -298,92 +262,6 @@
    "src": "official"
   },
   {
-   "id": "gi-ann-21980",
-   "game": "gi",
-   "start": "2026-11-24T17:00:00+07:00",
-   "end": "2026-12-15T13:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/7e0193d161f35c.webp",
-   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Nhân Vật (5 Sao)\n| Tăng Xác Suất Nhân Vật (4 Sao)\n|\n2026/11/24 18:00\n-\n2026/12/15 14:59\n| Ngựa Phi Suối Chảy - Zibai (Nham)\n| Đốm Lửa Đêm Ác Mộng - Illuga (Nham)\n|\nClinky-Clank Diệu Kỳ - Aino (Thủy)\n|\nYểm Nguyệt Thiên Quyền - Ningguang (Nham)\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 5 sao giới hạn Ngựa Phi Suối Chảy - Zibai (Nham) sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 4 sao Đốm Lửa Đêm Ác Mộng - Illuga (Nham), Clinky-Clank Diệu Kỳ - Aino (Thủy), Yểm Nguyệt Thiên Quyền - Ningguang (Nham) sẽ tăng mạnh!\n※ Trong các nhân vật ở trên, nhân vật giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n※ Lần cầu nguyện này là sự kiện Cầu Nguyện Nhân Vật, số lần đảm bảo của sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2 sẽ được tính chung, đồng thời được tích lũy trong sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n※ Trong thời gian mở cầu nguyện, sẽ mở sự kiện dùng thử nhân vật Thử Thân Thủ, Nhà Lữ Hành có thể sử dụng đội hình cố định có chứa nhân vật dùng thử để vượt ải chỉ định và thử nghiệm tính năng. Sau khi vượt qua thử thách sẽ nhận được phần thưởng tương ứng!\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Sung Túc Hài Hòa",
-   "titleEn": "Harmonious Abundance",
-   "featured": [
-    "Zibai"
-   ],
-   "fourStar": [
-    "Illuga",
-    "Aino",
-    "Ningguang"
-   ],
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a93b26e80afbfd1155699504fe69d065_6392537083750121171_transformed.png",
-   "portrait": "img/gi/7f9522d8c1e7b8.webp"
-  },
-  {
-   "id": "gi-ann-21981",
-   "game": "gi",
-   "start": "2026-11-24T17:00:00+07:00",
-   "end": "2026-12-15T13:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/5e972c48a9440f.webp",
-   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Nhân Vật (5 Sao)\n| Tăng Xác Suất Nhân Vật (4 Sao)\n|\n2026/11/24 18:00\n-\n2026/12/15 14:59\n| Lữ Khách Uyên Bác - Linnea (Nham)\n| Đốm Lửa Đêm Ác Mộng - Illuga (Nham)\n|\nClinky-Clank Diệu Kỳ - Aino (Thủy)\n|\nYểm Nguyệt Thiên Quyền - Ningguang (Nham)\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 5 sao giới hạn Lữ Khách Uyên Bác - Linnea (Nham) sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 4 sao Đốm Lửa Đêm Ác Mộng - Illuga (Nham), Clinky-Clank Diệu Kỳ - Aino (Thủy), Yểm Nguyệt Thiên Quyền - Ningguang (Nham) sẽ tăng mạnh!\n※ Trong các nhân vật ở trên, nhân vật giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n※ Lần cầu nguyện này là sự kiện Cầu Nguyện Nhân Vật-2, số lần đảm bảo của sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2 sẽ được tính chung, đồng thời được tích lũy trong sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n※ Trong thời gian mở cầu nguyện, sẽ mở sự kiện dùng thử nhân vật Thử Thân Thủ, Nhà Lữ Hành có thể sử dụng đội hình cố định có chứa nhân vật dùng thử để vượt ải chỉ định và thử nghiệm tính năng. Sau khi vượt qua thử thách sẽ nhận được phần thưởng tương ứng!\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Cẩm Nang Ya-hoho!",
-   "titleEn": "Ya-hoho! Compendium",
-   "featured": [
-    "Linnea"
-   ],
-   "fourStar": [
-    "Illuga",
-    "Aino",
-    "Ningguang"
-   ],
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d1b845b5d7464be2db4fb0d2d81e658e_6604684380523079272_transformed.png",
-   "portrait": "img/gi/18a50a0eac6305.webp"
-  },
-  {
-   "id": "gi-ann-21982",
-   "game": "gi",
-   "start": "2026-11-24T17:00:00+07:00",
-   "end": "2026-12-15T13:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/7341638d1c3c1c.webp",
-   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận nhiều vũ khí và nhân vật trong sự kiện cầu nguyện \"Thân Hình Thần Đúc\" để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Vũ Khí (5 Sao)\n| Tăng Xác Suất Vũ Khí (4 Sao)\n|\n2026/11/24 18:00\n-\n2026/12/15 14:59\n| Kiếm Đơn - Mảnh Trăng Ánh Sáng\n\nCung - Lời Thề Vàng Sương Giá\n| Trọng Kiếm - Máy Cưa Cầm Tay\n|\nCung - Máy Đo Cự Ly\n|\nKiếm Đơn - Kiếm Tế Lễ\n|\nVũ Khí Cán Dài - Thương Tây Phong\n|\nPháp Khí - Chiêu Tâm\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận vũ khí 5 sao giới hạn Kiếm Đơn - Mảnh Trăng Ánh Sáng, Cung - Lời Thề Vàng Sương Giá sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận vũ khí 4 sao giới hạn Trọng Kiếm - Máy Cưa Cầm Tay, Cung - Máy Đo Cự Ly, vũ khí 4 sao Kiếm Đơn - Kiếm Tế Lễ, Vũ Khí Cán Dài - Thương Tây Phong, Pháp Khí - Chiêu Tâm sẽ tăng mạnh!\n● Trong thời gian sự kiện, có thể sử dụng Định Chuẩn Thần Đúc để tiến hành định chuẩn đối với vũ khí UP 5 sao kỳ này là Kiếm Đơn - Mảnh Trăng Ánh Sáng hoặc Cung - Lời Thề Vàng Sương Giá, các thông tin khác về \"Định Chuẩn Thần Đúc\" có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.\n※ Trong các vũ khí ở trên, vũ khí giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
-   "kind": "banner",
-   "bannerType": "weapon",
-   "title": "Thân Hình Thần Đúc",
-   "titleEn": "Epitome Invocation",
-   "featured": [],
-   "fourStar": [],
-   "weapon": "Mảnh Trăng Ánh Sáng & Lời Thề Vàng Sương Giá",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/14a7f6967242da2dae2541dfac35b67d_8964060943421057427_transformed.png"
-  },
-  {
-   "id": "gi-ann-21983",
-   "game": "gi",
-   "start": "2026-11-24T17:00:00+07:00",
-   "end": "2026-12-15T13:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/560add9c11094c.webp",
-   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong Sử Ký Cầu Nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Nhân Vật 5 Sao Có Thể Định Chuẩn\n| Vũ Khí 5 Sao Có Thể Định Chuẩn\n|\n2026/11/24 18:00\n-\n2026/12/15 14:59\n| Sức Mạnh Nhàn Nhã - Varesa (Lôi)\n\nPhán Quyết Trên Cao - Chasca (Phong)\n\nLửa Nung Đúc Hồn - Xilonen (Nham)\n\nNgười Đuổi Theo Sóng - Mualani (Thủy)\n\nThợ Săn Hồi Hỏa - Kinich (Thảo)\n| Pháp Khí - Tâm Niệm Sắc Màu\n|\nCung - Xích Vũ Tinh Tựu\n|\nKiếm Đơn - Khúc Ca Núi Đá\n|\nPháp Khí - Thời Khắc Lướt Sóng\n|\nTrọng Kiếm - Nanh Sơn Vương\n|\n\n● Trong thời gian sự kiện, Nhà Lữ Hành có thể tùy chọn và định chuẩn 1 nhân vật 5 sao hoặc 1 vũ khí 5 sao trong tất cả vật phẩm 5 sao kỳ này để trở thành vật phẩm 5 sao được tăng tỷ lệ xuất hiện trong cầu nguyện \"Lửa Trời Đúc Tên\" kỳ này!\n● Trong thời gian sự kiện, nhân vật 5 sao giới hạn Sức Mạnh Nhàn Nhã - Varesa (Lôi), Phán Quyết Trên Cao - Chasca (Phong), Lửa Nung Đúc Hồn - Xilonen (Nham), Người Đuổi Theo Sóng - Mualani (Thủy), Thợ Săn Hồi Hỏa - Kinich (Thảo), vũ khí 5 sao giới hạn Pháp Khí - Tâm Niệm Sắc Màu, Cung - Xích Vũ Tinh Tựu, Kiếm Đơn - Khúc Ca Núi Đá, Pháp Khí - Thời Khắc Lướt Sóng, Trọng Kiếm - Nanh Sơn Vương, vũ khí 4 sao giới hạn Kiếm Đơn - Xương Cứng, Trọng Kiếm - Móc Trĩu Quả, Vũ Khí Cán Dài - Mũi Đinh Trấn Núi, Pháp Khí - Vòng Xoáy Cưỡi Sóng, Cung - Lông Vũ Thêu Hoa sẽ ra mắt hạn giờ.\n● Phạm vi tất cả vật phẩm 5 sao và 4 sao của Sử Ký Cầu Nguyện kỳ này:\nNhân vật 5 sao: Varesa/Chasca/Xilonen/Mualani/Kinich\nVũ khí 5 sao: Tâm Niệm Sắc Màu/Xích Vũ Tinh Tựu/Khúc Ca Núi Đá/Thời Khắc Lướt Sóng/Nanh Sơn Vương\nNhân vật 4 sao: Ifa/Iansan/Ororon/Kachina\nVũ khí 4 sao: Lông Vũ Thêu Hoa/Vòng Xoáy Cưỡi Sóng/Mũi Đinh Trấn Núi/Móc Trĩu Quả/Xương Cứng/Cung Rỉ Sét/Cung Tế Lễ/Tuyệt Huyền/Cung Tây Phong/Chiêu Tâm/Mảnh Chương Tế Lễ/Chương Nhạc Lang Thang/Tây Phong Mật Điển/Thương Tây Phong/Tai Ương Của Rồng/Vũ Tài/Đại Kiếm Tế Lễ/Kiếm Chuông/Đại Kiếm Tây Phong/Tiếng Hét Của Rồng/Kiếm Tế Lễ/Kiếm Sáo/Tây Phong Kiếm\n※ Lần cầu nguyện này là sự kiện Sử Ký Cầu Nguyện, số lần bảo đảm của Sử Ký Cầu Nguyện và Cầu Nguyện Vệt Sáng sẽ được tính chung, đồng thời sẽ luôn được tích lũy chung trong Sử Ký Cầu Nguyện và Cầu Nguyện Vệt Sáng, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
-   "kind": "banner",
-   "bannerType": "chronicled",
-   "title": "Lửa Trời Đúc Tên",
-   "titleEn": "Names Forged Beneath Blazing Skies",
-   "featured": [
-    "Varesa",
-    "Chasca",
-    "Xilonen",
-    "Mualani",
-    "Kinich"
-   ],
-   "fourStar": [],
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/80d0aaaff06a22c0092aa076dee3ef8a_5928784594061479711_transformed.png",
-   "portrait": "img/gi/de03304edd42b5.webp"
-  },
-  {
    "id": "gi-endgame-theater",
    "game": "gi",
    "kind": "endgame",
@@ -395,33 +273,6 @@
    "recur": "Reset ngày 1 hằng tháng, 04:00 giờ server",
    "every": 31,
    "src": "rule"
-  },
-  {
-   "id": "gi-ann-22023",
-   "game": "gi",
-   "start": "2026-12-03T23:00:00+07:00",
-   "end": "2026-12-15T22:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/0591873927e587.webp",
-   "url": "https://act.hoyoverse.com/ys/event/ys73preview7dlgjw/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261204preview&authkey_ver=1",
-   "kind": "event",
-   "title": "Đêm Dài",
-   "fullTitle": "Ra Mắt Sự Kiện Web \"Đêm Dài\", Đăng Ký Trước Phiên Bản Mới Và Thu Thập Đủ \"Hình Bóng Đêm Dài\" Của Bảy Đất Nước Để Nhận 120 Nguyên Thạch!",
-   "titleEn": "Long Night",
-   "free": true,
-   "reward": "120 Primogem",
-   "summary": "Đêm Dài là sự kiện web, Nhà Lữ Hành hoàn thành nhiệm vụ tương ứng để nhận Hình Bóng Đêm Dài ngẫu nhiên, sau đó dùng hình bóng để thắp sáng và nhận Nguyên Thạch; thắp sáng tất cả hình bóng sẽ nhận thêm nhiều Nguyên Thạch. Điều kiện tham gia là hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật trong game. Phần thưởng gửi qua thư trong game có hạn 30 ngày.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/59e48dfee839785c2c9dfd736c5712d8_7463876318247425127_transformed.jpg"
-  },
-  {
-   "id": "gi-live-7.3",
-   "game": "gi",
-   "kind": "livestream",
-   "title": "Livestream 7.3",
-   "start": "2026-12-04T19:00:00+07:00",
-   "end": "2026-12-04T21:00:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47629506"
   },
   {
    "id": "gi-ann-22034",
@@ -969,8 +820,8 @@
   {
    "id": "hsr-ann-1446",
    "game": "hsr",
-   "start": "2026-12-11T06:20:00+07:00",
-   "end": "2026-12-29T14:00:00+07:00",
+   "start": "2026-12-11T12:20:00+07:00",
+   "end": "2026-12-29T20:00:00+07:00",
    "src": "official",
    "img": "img/hsr/5e31bfd9e07292.webp",
    "url": "https://act.hoyoverse.com/puzzle/hkrpg/e20261204version_958882571e/index.html?game_biz=hkrpg_global&mode=fullscreen&win_mode=fullscreen&sign_type=2&auth_appid=rpg_version_page_480&authkey_ver=1&activity_id=X0DIHLL8ra",
@@ -1709,17 +1560,6 @@
    "rewardBy": "haiku"
   },
   {
-   "id": "ww-live-4.0",
-   "game": "ww",
-   "kind": "livestream",
-   "title": "Livestream 4.0",
-   "start": "2026-12-14T18:30:00+07:00",
-   "end": "2026-12-14T20:30:00+07:00",
-   "predicted": true,
-   "src": "rule",
-   "note": "Dự đoán: thường 8 ngày trước phiên bản"
-  },
-  {
    "id": "ww-v4.0",
    "game": "ww",
    "kind": "patch",
@@ -2035,7 +1875,6 @@
    "titleEn": "Unbelievable Heart!",
    "free": true,
    "reward": "Polychrome, Boopon",
-   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
    "summary": "Tấm Lòng Không Ngờ Đến! là sự kiện xem tổng cộng 14 Lời Nhắn Chân Thành tại chỗ Nữ Sinh Lên Kế Hoạch Sự Kiện ở Học Viện Aurelia. Mỗi ngày đăng nhập sẽ xem được 1 lời nhắn, còn lần đầu tiêu hao Điện Lượng mỗi ngày nhận 1 Thiệp Tâm Ý để xem thêm. Phần thưởng gồm Film Màu, Boopon và các loại nguyên liệu bồi dưỡng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/14/2de2ec6928ac3ba2bea1b76740cd8d16_2188124409369688653_transformed.png"
   },
@@ -2626,39 +2465,6 @@
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
    "addedAt": "2026-12-08T12:01:44.580Z"
-  },
-  {
-   "game": "hsr",
-   "code": "IFYOUAREREADINGTHIS",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-14T17:02:30+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "FAREWELL",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-14T17:02:30+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "CREATIONNYMPH",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-14T17:02:30+07:00"
   }
  ],
  "upcoming": [

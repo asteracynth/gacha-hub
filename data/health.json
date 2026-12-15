@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-14T09:59:54.544Z",
+ "updatedAt": "2026-12-15T16:02:21.907Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-14T09:59:54.544Z",
-   "lastRun": "2026-12-14T09:59:54.544Z",
+   "lastOk": "2026-12-15T16:02:21.907Z",
+   "lastRun": "2026-12-15T16:02:21.907Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 41 thông báo, 21 mục lịch",
+    "Thông báo trong game: 32 thông báo, 14 mục lịch",
     "HoYoLAB: 120 bài, đọc mới 8",
     "Wiki (code): 14 code còn hiệu lực trên wiki",
     "HoYo Codes: 8 code còn hiệu lực (hoyo-codes)"
@@ -17,12 +17,12 @@
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-14T09:59:54.544Z",
-   "lastRun": "2026-12-14T09:59:54.544Z",
+   "lastOk": "2026-12-15T16:02:21.907Z",
+   "lastRun": "2026-12-15T16:02:21.907Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 22 thông báo, 16 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 1",
+    "HoYoLAB: 120 bài, đọc mới 0",
     "Wiki (code): 7 code còn hiệu lực trên wiki",
     "HoYo Codes: 7 code còn hiệu lực (hoyo-codes)"
    ]
@@ -30,11 +30,11 @@
   "pp": {
    "source": "HoYoLAB + HoYo Codes + gameta.gg",
    "status": "ok",
-   "lastOk": "2026-12-14T09:59:54.544Z",
-   "lastRun": "2026-12-14T09:59:54.544Z",
+   "lastOk": "2026-12-15T16:02:21.907Z",
+   "lastRun": "2026-12-15T16:02:21.907Z",
    "note": "",
    "detail": [
-    "HoYoLAB: 98 bài, đọc mới 8",
+    "HoYoLAB: 98 bài, đọc mới 9",
     "HoYo Codes: 14 code còn hiệu lực (hoyo-codes)",
     "gameta.gg: 4 sự kiện có ngày, 7 chưa có ngày hoặc không hạn"
    ]
@@ -42,18 +42,18 @@
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-14T09:59:54.544Z",
-   "lastRun": "2026-12-14T09:59:54.544Z",
+   "lastOk": "2026-12-15T16:02:21.907Z",
+   "lastRun": "2026-12-15T16:02:21.907Z",
    "note": "",
    "detail": [
-    "Kuro Games: 735 bài, 6 banner, 1 trang event"
+    "Kuro Games: 738 bài, 6 banner, 1 trang event"
    ]
   },
   "idv": {
    "source": "Wiki Identity V",
    "status": "ok",
-   "lastOk": "2026-12-14T09:59:54.544Z",
-   "lastRun": "2026-12-14T09:59:54.544Z",
+   "lastOk": "2026-12-15T16:02:21.907Z",
+   "lastRun": "2026-12-15T16:02:21.907Z",
    "note": "",
    "detail": [
     "Wiki Identity V: 2 mùa, 0 event"
@@ -62,8 +62,8 @@
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-14T09:59:54.544Z",
-   "lastRun": "2026-12-14T09:59:54.544Z",
+   "lastOk": "2026-12-15T16:02:21.907Z",
+   "lastRun": "2026-12-15T16:02:21.907Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -72,11 +72,11 @@
   "hsr": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-14T09:59:54.544Z",
-   "lastRun": "2026-12-14T09:59:54.544Z",
+   "lastOk": "2026-12-15T16:02:21.907Z",
+   "lastRun": "2026-12-15T16:02:21.907Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 23 thông báo, 17 mục lịch",
+    "Thông báo trong game: 22 thông báo, 17 mục lịch",
     "HoYoLAB: 120 bài, đọc mới 1",
     "Wiki (code): 175 code còn hiệu lực trên wiki",
     "HoYo Codes: 12 code còn hiệu lực (hoyo-codes)"
@@ -85,7 +85,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-14T09:59:54.544Z",
+  "lastRun": "2026-12-15T16:02:21.907Z",
   "note": ""
  },
  "ai": {
@@ -97,9 +97,9 @@
    "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Special Program | Intel Report: 8 banner, thêm 4 (đã đọc trước đó)"
   ],
   "failed": [
-   "The Version 7.3 Event Calendar exclusive wallpaper is now available!: haiku-1 không đọc được event nào | haiku-2 không đọc được event nào | sonnet không đọc được event nào"
+   "The Version 7.3 Event Calendar exclusive wallpaper is now available!: haiku-1 Command failed: claude -p You read the official picture(s) of a gacha game announcement: \"The Version 7.3 Event Calendar exclusive wallpaper is now available!\".\nRead every one of these files first: p1.jpg, p2.jpg, p3.jpg.\nThey are consecutive slices of one long picture when there are several.\n\nReturn ONLY one JSON object, no prose:\n{\"events\":[{\"title\":\"\",\"start\":\"\",\"end\":\"\",\"rewards\":[{\"name\":\"\",\"qty\":null}],\"summary\":\"\"}]}\nRules:\n- One entry per event shown. Do not list wishes / banners / Convene / Signal Search as events. Skip permanent modes with no dates.\n- title: copy the event name exactly as printed (the big name, not a subtitle or the event type).\n- start, end: copy exactly as printed (\"12/16\", \"01/08\", \"2026-12-03 10:00\"). If only one date is printed, put it in start and leave end \"\". Never invent a year or time.\n- summary: 2 short sentences in Vietnamese, neutral tone, saying what the event is and how to take part, only from what the picture shows (empty if the picture has no description).\n- rewards: each reward shown for that event with the number printed on or next to its icon; qty null when no number is printed. Use the printed English name, or the plain item name (Primogem, Astrite, Polychrome, Mora...). --model claude-haiku-5-5 --output-format json --allowedTools Read --max-turns 20\nWarning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.\n | haiku-2 Command failed: claude -p You read the official picture(s) of a gacha game announcement: \"The Version 7.3 Event Calendar exclusive wallpaper is now available!\".\nRead every one of these files first: p1.jpg, p2.jpg, p3.jpg.\nThey are consecutive slices of one long picture when there are several.\n\nReturn ONLY one JSON object, no prose:\n{\"events\":[{\"title\":\"\",\"start\":\"\",\"end\":\"\",\"rewards\":[{\"name\":\"\",\"qty\":null}],\"summary\":\"\"}]}\nRules:\n- One entry per event shown. Do not list wishes / banners / Convene / Signal Search as events. Skip permanent modes with no dates.\n- title: copy the event name exactly as printed (the big name, not a subtitle or the event type).\n- start, end: copy exactly as printed (\"12/16\", \"01/08\", \"2026-12-03 10:00\"). If only one date is printed, put it in start and leave end \"\". Never invent a year or time.\n- summary: 2 short sentences in Vietnamese, neutral tone, saying what the event is and how to take part, only from what the picture shows (empty if the picture has no description).\n- rewards: each reward shown for that event with the number printed on or next to its icon; qty null when no number is printed. Use the printed English name, or the plain item name (Primogem, Astrite, Polychrome, Mora...). --model claude-haiku-5-5 --output-format json --allowedTools Read --max-turns 20\nWarning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.\n | sonnet Command failed: claude -p You read the official picture(s) of a gacha game announcement: \"The Version 7.3 Event Calendar exclusive wallpaper is now available!\".\nRead every one of these files first: p1.jpg, p2.jpg, p3.jpg.\nThey are consecutive slices of one long picture when there are several.\n\nReturn ONLY one JSON object, no prose:\n{\"events\":[{\"title\":\"\",\"start\":\"\",\"end\":\"\",\"rewards\":[{\"name\":\"\",\"qty\":null}],\"summary\":\"\"}]}\nRules:\n- One entry per event shown. Do not list wishes / banners / Convene / Signal Search as events. Skip permanent modes with no dates.\n- title: copy the event name exactly as printed (the big name, not a subtitle or the event type).\n- start, end: copy exactly as printed (\"12/16\", \"01/08\", \"2026-12-03 10:00\"). If only one date is printed, put it in start and leave end \"\". Never invent a year or time.\n- summary: 2 short sentences in Vietnamese, neutral tone, saying what the event is and how to take part, only from what the picture shows (empty if the picture has no description).\n- rewards: each reward shown for that event with the number printed on or next to its icon; qty null when no number is printed. Use the printed English name, or the plain item name (Primogem, Astrite, Polychrome, Mora...). --model claude-sonnet-5-5 --output-format json --allowedTools Read --max-turns 20\nWarning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.\n"
   ],
-  "summaries": "33 event có tóm tắt, mới 6 (Sonnet 1), lỗi 0, chờ 0",
-  "lastRun": "2026-12-14T09:59:54.544Z"
+  "summaries": "30 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
+  "lastRun": "2026-12-15T16:02:21.907Z"
  }
 }
