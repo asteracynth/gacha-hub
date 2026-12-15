@@ -2465,6 +2465,39 @@
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
    "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "IFYOUAREREADINGTHIS",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-15T23:03:58+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "FAREWELL",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-15T23:03:58+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "CREATIONNYMPH",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-15T23:03:58+07:00"
   }
  ],
  "upcoming": [
