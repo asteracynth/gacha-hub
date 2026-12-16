@@ -78,6 +78,13 @@ if (existsSync(redeemedUrl)) {
   }
 }
 
+// data/ is published on the public site: no login cookie or token may ever be in it
+import { readdirSync } from 'node:fs';
+const SECRET_RE = /\b(stoken(_v2)?|ltoken(_v2)?|cookie_token(_v2)?|login_ticket|account_mid_v2|ltmid_v2)\s*["=:]/i;
+for (const f of readdirSync(new URL('../data/', import.meta.url)).filter(f => f.endsWith('.json'))) {
+  const raw = readFileSync(new URL('../data/' + f, import.meta.url), 'utf8');
+  if (SECRET_RE.test(raw)) errors.push(`data/${f}: có dấu hiệu cookie/token đăng nhập, không được đăng công khai`);
+}
 for (const m of warn) console.log('cảnh báo:', m);
 for (const m of errors) console.error('lỗi:', m);
 console.log(errors.length ? `${errors.length} lỗi` : `Dữ liệu hợp lệ (${feed?.items?.length ?? 0} item, ${feed?.codes?.length ?? 0} code, ${feed?.upcoming?.length ?? 0} nhân vật sắp ra)`);

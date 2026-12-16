@@ -40,7 +40,7 @@ Tab Game hoặc Offline → **Cài đặt**:
 | Secret | Dùng cho |
 |---|---|
 | `CLAUDE_CODE_OAUTH_TOKEN` | AI đọc ảnh lịch event, gợi ý game (từ `claude setup-token`) |
-| `HOYO_COOKIES` | Gồm 6 cookie lấy từ Application → Cookies trên trình duyệt: `ltuid_v2`, `ltoken_v2`, `ltmid_v2` (từ `hoyolab.com`) + `cookie_token_v2`, `account_id_v2`, `account_mid_v2` (từ `planet.hoyoverse.com/en-us/redeem`) ghép dạng `k1=v1; k2=v2; ...` (hoặc JSON `{"default": "...", "pp": "...", "gi": "...", "zzz": "..."}`; `stoken_v2` là tuỳ chọn) |
+| `HOYO_COOKIES` | Cookie HoYoLAB có `stoken` (sống lâu, tự tạo lại `cookie_token_v2` mỗi lần chạy). Lấy **một lần** trên máy của bạn: `pip install -r scripts/requirements-redeem.txt` rồi `python scripts/hoyolab-login.py` (nhập email, mật khẩu ẩn, giải captcha hoặc mã email nếu được hỏi); script ghi thẳng vào secret bằng `gh`. Chỉ cần làm lại khi đổi mật khẩu hoặc đăng xuất mọi thiết bị. Cookie copy từ DevTools vẫn dùng được nhưng hết hạn sau vài ngày. **Repo này public: không bao giờ commit hay dán cookie ở đâu ngoài trang Secrets.** |
 | `HOYO_UIDS` | *(Tuỳ chọn)* JSON `{"pp": 123, "gi": 456, "zzz": 789}` nếu muốn ép UID thay vì tự nhận diện |
 
 

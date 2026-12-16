@@ -275,17 +275,29 @@ def format_cookie_dict(cookies: dict[str, str]) -> str:
 
 
 async def maybe_refresh_cookie(genshin: Any, cookie_str: str) -> str:
+    """Mint fresh ltoken_v2 + cookie_token_v2 from the long-lived stoken (from scripts/hoyolab-login.py).
+
+    cookie_token_v2 lives only a few days; with an stoken in HOYO_COOKIES it is renewed on every run,
+    so the secret never needs updating until the password changes. Only stoken and mid are sent.
+    """
     parsed = parse_cookie_str(cookie_str)
-    if "stoken_v2" not in parsed:
+    stoken = parsed.get("stoken") or parsed.get("stoken_v2")
+    mid = parsed.get("mid") or parsed.get("ltmid_v2") or parsed.get("account_mid_v2")
+    if not stoken or not mid:
         return cookie_str
     try:
-        new_cookies = await genshin.fetch_cookie_with_stoken_v2(parsed, token_types=[2, 4])
-        if isinstance(new_cookies, dict) and new_cookies:
-            parsed.update({str(k): str(v) for k, v in new_cookies.items()})
-            return format_cookie_dict(parsed)
+        new_cookies = await genshin.fetch_cookie_with_stoken_v2({"stoken": stoken, "mid": mid}, token_types=[2, 4])
     except Exception as exc:
-        print(f"[WARN] stoken_v2 cookie refresh skipped: {type(exc).__name__}")
-    return cookie_str
+        print(f"[WARN] stoken refresh failed: {type(exc).__name__}")
+        return cookie_str
+    if not new_cookies:
+        return cookie_str
+    for value in new_cookies.values():
+        # new tokens are not GitHub secrets: hide them from the run log in case anything ever prints them
+        if os.environ.get("GITHUB_ACTIONS") and value:
+            print(f"::add-mask::{value}")
+    parsed.update({str(k): str(v) for k, v in new_cookies.items()})
+    return format_cookie_dict(parsed)
 
 
 def prune_old_codes(codes_map: dict[str, Any]) -> bool:
