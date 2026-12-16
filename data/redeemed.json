@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T18:32:02+07:00",
+ "updatedAt": "2026-12-17T04:51:20+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -333,6 +333,12 @@
    "code": "2026HYFXOXO",
    "status": "already_claimed",
    "at": "2026-12-16T18:32:02+07:00"
+  },
+  "gi:ULBBS93Q1I7R": {
+   "game": "gi",
+   "code": "ULBBS93Q1I7R",
+   "status": "claimed",
+   "at": "2026-12-17T04:51:20+07:00"
   }
  }
 }
