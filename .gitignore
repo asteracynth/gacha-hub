@@ -8,3 +8,5 @@ crawler/node_modules/
 *.cookies
 cookies*.txt
 .env
+__pycache__/
+*.pyc
