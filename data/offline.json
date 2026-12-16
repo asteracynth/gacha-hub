@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "steam-1852363463723214",
+   "game": "inZOI",
+   "title": "Canvas Maintenance Notice",
+   "summary": "Hello, Creators.Canvas will be temporarily undergoing maintenance during the following period.Please check the information below for more details.◆ Details◽️ Maintenance Period: December 17, 2026 (Thu), 01:00 - 02:00 (UTC)※ The maintenance ",
+   "date": "2026-12-16",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723214",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
    "id": "steam-1851729137119677",
    "game": "inZOI",
    "title": "Checking In",
@@ -29,17 +40,6 @@
    "summary": "Hello, everyone.This is Kjun.I've read through all the feedback you've shared over the past week since the Spotlight update. Thank you for both your warm encouragement and your honest criticism.DevKit and City CreationMany of you expressed ",
    "date": "2026-12-04",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578632",
-   "source": "Steam",
-   "tag": "update",
-   "big": false
-  },
-  {
-   "id": "steam-1851095567576566",
-   "game": "inZOI",
-   "title": "[v0.12.1] Hotfix Patch Notice",
-   "summary": "Hello, Creators.We would like to inform you that a hotfix patch has been applied. Please check the information below for more details. ◆ Hotfix Details◽️ Patch Date: December 4, 2026 ◽️ Build Version: Windows PC Steam: 20261203.17797.WMac S",
-   "date": "2026-12-04",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576566",
    "source": "Steam",
    "tag": "update",
    "big": false
@@ -136,49 +136,49 @@
  ],
  "suggestions": [
   {
-   "name": "Ooblets",
-   "appid": 593150,
-   "why": "Nông trại và làm vườn nhẹ nhàng, pixel art nhiều chi tiết, nhịp chơi thư giãn.",
+   "name": "Coral Island",
+   "appid": 1158160,
+   "why": "Nông trại pixel art rực rỡ kết hợp với nhịp sống chậm rãi trên một hòn đảo nhiệt đới đầy bí ẩn.",
    "price": "385.000₫",
    "discount": 0,
-   "url": "https://store.steampowered.com/app/593150",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/593150/header.jpg?t=1696517972",
+   "url": "https://store.steampowered.com/app/1158160",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/b689ac556b173bd042921a339f50d45d031ac6f7/header_alt_assets_7.jpg?t=1796663532",
    "game": "steam",
-   "img": "img/steam/471cc406bc238a.webp"
+   "img": "img/steam/da556dc01b6693.webp"
   },
   {
-   "name": "Sun Haven",
-   "appid": 1432860,
-   "why": "Trang trại pixel art sinh động, kết hợp khám phá và các nhiệm vụ đời sống thường ngày.",
-   "price": "96.500₫",
-   "discount": 70,
-   "url": "https://store.steampowered.com/app/1432860",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/header.jpg?t=1741982676",
-   "game": "steam",
-   "img": "img/steam/6e6b084aa953ee.webp"
-  },
-  {
-   "name": "Cozy Grove",
-   "appid": 1458100,
-   "why": "Không khí ấm áp pha lẫn bí ẩn về linh hồn và các cư dân ma quái trên đảo.",
-   "price": "205.000₫",
+   "name": "Kynseed",
+   "appid": 758870,
+   "why": "Trò chơi nông trại 2D với khung cảnh hoang vắng, yên tĩnh và tông màu trầm lắng.",
+   "price": "321.000₫",
    "discount": 0,
-   "url": "https://store.steampowered.com/app/1458100",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458100/header.jpg?t=1784219383",
+   "url": "https://store.steampowered.com/app/758870",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/header.jpg?t=1784301962",
    "game": "steam",
-   "img": "img/steam/194d172ae6ac33.webp"
+   "img": "img/steam/1fc063e9231586.webp"
   },
   {
-   "name": "Graveyard Keeper",
-   "appid": 599140,
-   "why": "Quản lý nghĩa trang với giọng điệu u ám, tối màu và nhiều tình tiết bí ẩn.",
-   "price": "260.000₫",
+   "name": "Potion Permit",
+   "appid": 1337760,
+   "why": "Pixel art chi tiết, nhịp độ thư giãn và các yếu tố phép thuật pha chế trong một thị trấn nhỏ.",
+   "price": "275.000₫",
    "discount": 0,
-   "url": "https://store.steampowered.com/app/599140",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/07a4abf278d3029bec1bf7dcff9b2852bdde5250/header.jpg?t=1796125337",
+   "url": "https://store.steampowered.com/app/1337760",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337760/header.jpg?t=1792077050",
    "game": "steam",
-   "img": "img/steam/ecff66ea266f77.webp"
+   "img": "img/steam/553611fad1329c.webp"
+  },
+  {
+   "name": "Eastward",
+   "appid": 977880,
+   "why": "Pixel art giàu chi tiết, không khí huyền bí và cảm giác cô tịch trong thế giới hậu tận thế.",
+   "price": "321.000₫",
+   "discount": 0,
+   "url": "https://store.steampowered.com/app/977880",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/977880/header.jpg?t=1782290198",
+   "game": "steam",
+   "img": "img/steam/0acd9483009c70.webp"
   }
  ],
- "updatedAt": "2026-12-11T22:38:00+07:00"
+ "updatedAt": "2026-12-16T16:51:00+07:00"
 }

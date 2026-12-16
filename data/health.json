@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-11T15:38:38.514Z",
+ "updatedAt": "2026-12-16T09:51:08.668Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-11T15:38:38.514Z",
-   "lastRun": "2026-12-11T15:38:38.514Z",
+   "lastOk": "2026-12-16T09:51:08.668Z",
+   "lastRun": "2026-12-16T09:51:08.668Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 33 thông báo, 15 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 1",
-    "Wiki (code): 12 code còn hiệu lực trên wiki",
-    "HoYo Codes: 8 code còn hiệu lực (hoyo-codes)"
+    "Thông báo trong game: 33 thông báo, 13 mục lịch",
+    "HoYoLAB: 120 bài, đọc mới 9",
+    "Wiki (code): 16 code còn hiệu lực trên wiki",
+    "HoYo Codes: 7 code còn hiệu lực (hoyo-codes)"
    ]
   },
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-11T15:38:38.514Z",
-   "lastRun": "2026-12-11T15:38:38.514Z",
+   "lastOk": "2026-12-16T09:51:08.668Z",
+   "lastRun": "2026-12-16T09:51:08.668Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 21 thông báo, 15 mục lịch",
+    "Thông báo trong game: 22 thông báo, 16 mục lịch",
     "HoYoLAB: 120 bài, đọc mới 0",
     "Wiki (code): 7 code còn hiệu lực trên wiki",
     "HoYo Codes: 7 code còn hiệu lực (hoyo-codes)"
@@ -30,11 +30,11 @@
   "pp": {
    "source": "HoYoLAB + HoYo Codes + gameta.gg",
    "status": "ok",
-   "lastOk": "2026-12-11T15:38:38.514Z",
-   "lastRun": "2026-12-11T15:38:38.514Z",
+   "lastOk": "2026-12-16T09:51:08.668Z",
+   "lastRun": "2026-12-16T09:51:08.668Z",
    "note": "",
    "detail": [
-    "HoYoLAB: 98 bài, đọc mới 8",
+    "HoYoLAB: 99 bài, đọc mới 9",
     "HoYo Codes: 14 code còn hiệu lực (hoyo-codes)",
     "gameta.gg: 4 sự kiện có ngày, 7 chưa có ngày hoặc không hạn"
    ]
@@ -42,28 +42,28 @@
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-11T15:38:38.514Z",
-   "lastRun": "2026-12-11T15:38:38.514Z",
+   "lastOk": "2026-12-16T09:51:08.668Z",
+   "lastRun": "2026-12-16T09:51:08.668Z",
    "note": "",
    "detail": [
-    "Kuro Games: 733 bài, 6 banner, 1 trang event"
+    "Kuro Games: 738 bài, 6 banner, 1 trang event"
    ]
   },
   "idv": {
    "source": "Wiki Identity V",
    "status": "ok",
-   "lastOk": "2026-12-11T15:38:38.514Z",
-   "lastRun": "2026-12-11T15:38:38.514Z",
+   "lastOk": "2026-12-16T09:51:08.668Z",
+   "lastRun": "2026-12-16T09:51:08.668Z",
    "note": "",
    "detail": [
-    "Wiki Identity V: 2 mùa, 1 event"
+    "Wiki Identity V: 2 mùa, 0 event"
    ]
   },
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-11T15:38:38.514Z",
-   "lastRun": "2026-12-11T15:38:38.514Z",
+   "lastOk": "2026-12-16T09:51:08.668Z",
+   "lastRun": "2026-12-16T09:51:08.668Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -72,20 +72,20 @@
   "hsr": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-11T15:38:38.514Z",
-   "lastRun": "2026-12-11T15:38:38.514Z",
+   "lastOk": "2026-12-16T09:51:08.668Z",
+   "lastRun": "2026-12-16T09:51:08.668Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 23 thông báo, 17 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 0",
-    "Wiki (code): 176 code còn hiệu lực trên wiki",
-    "HoYo Codes: 15 code còn hiệu lực (hoyo-codes)"
+    "Thông báo trong game: 22 thông báo, 17 mục lịch",
+    "HoYoLAB: 120 bài, đọc mới 2",
+    "Wiki (code): 175 code còn hiệu lực trên wiki",
+    "HoYo Codes: 12 code còn hiệu lực (hoyo-codes)"
    ]
   }
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-11T15:38:38.514Z",
+  "lastRun": "2026-12-16T09:51:08.668Z",
   "note": ""
  },
  "ai": {
@@ -99,7 +99,7 @@
   "failed": [
    "The Version 7.3 Event Calendar exclusive wallpaper is now available!: haiku-1 không đọc được event nào | haiku-2 không đọc được event nào | sonnet không đọc được event nào"
   ],
-  "summaries": "29 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
-  "lastRun": "2026-12-11T15:38:38.514Z"
+  "summaries": "29 event có tóm tắt, mới 2 (Sonnet 0), lỗi 0, chờ 0",
+  "lastRun": "2026-12-16T09:51:08.668Z"
  }
 }
