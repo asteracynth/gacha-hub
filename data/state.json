@@ -1,6 +1,8 @@
 {
  "hoyolabSeen": {
   "gi": [
+   "47820217",
+   "47807626",
    "47787792",
    "47312224",
    "47306125",
@@ -39,8 +41,9 @@
    "41878073",
    "41877654",
    "41874586",
-   "41852048",
-   "41850966",
+   "47811352",
+   "47808675",
+   "47808674",
    "47663312",
    "47662629",
    "47660807",
@@ -78,9 +81,9 @@
    "45941004",
    "45858067",
    "45677715",
-   "45672915",
-   "45671219",
-   "45507794",
+   "47811503",
+   "47811355",
+   "47808673",
    "47801345",
    "47800870",
    "47800507",
@@ -116,10 +119,7 @@
    "47682678",
    "47677688",
    "47665232",
-   "47665080",
-   "47665078",
-   "47663960",
-   "47663783"
+   "47665080"
   ],
   "zzz": [
    "47788146",
@@ -284,6 +284,7 @@
    "46570568",
    "46450525",
    "46450489",
+   "47812011",
    "47654979",
    "47654556",
    "47653562",
@@ -424,6 +425,8 @@
    "41323754",
    "41318012",
    "41068376",
+   "47811354",
+   "47809826",
    "47798917",
    "47788144",
    "47767188",
@@ -461,9 +464,7 @@
    "47413467",
    "47413033",
    "47412533",
-   "47401368",
-   "47399652",
-   "47398071"
+   "47401368"
   ]
  },
  "steamIds": {
@@ -471,8 +472,8 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-15T16:02:21.907Z",
- "articles": 90,
+ "lastRun": "2026-12-16T09:51:08.668Z",
+ "articles": 88,
  "portraits": {
   "hsr:lc:Upon the First Echo of 'Aha'": {
    "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest/scale-to-width-down/480?cb=20261111034006",
@@ -501,8 +502,8 @@
    "referer": "https://genshin-impact.fandom.com/"
   },
   "gi:Danica": {
-   "src": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Danica_Card.png/revision/latest?cb=20261107040144",
-   "file": "File:Danica Card.png",
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/d/de/Character_Danica_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20261216043208",
+   "file": "File:Character Danica Full Wish.png",
    "page": "https://genshin-impact.fandom.com/wiki/Danica",
    "referer": "https://genshin-impact.fandom.com/"
   },
@@ -649,8 +650,8 @@
    "referer": "https://zenless-zone-zero.fandom.com/"
   },
   "gi:Anastasya": {
-   "src": "https://static.wikia.nocookie.net/gensin-impact/images/a/a2/Anastasya_Card.png/revision/latest?cb=20261106040227",
-   "file": "File:Anastasya Card.png",
+   "src": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Character_Anastasya_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20261216042303",
+   "file": "File:Character Anastasya Full Wish.png",
    "page": "https://genshin-impact.fandom.com/wiki/Anastasya",
    "referer": "https://genshin-impact.fandom.com/"
   }
