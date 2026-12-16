@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T16:53:41+07:00",
- "cookieStatus": "expired",
+ "updatedAt": "2026-12-16T18:32:02+07:00",
+ "cookieStatus": "ok",
  "daily": {
   "pp": {
    "date": "2026-12-16",
@@ -279,6 +279,60 @@
    "code": "NSJR3B97ZZ5X",
    "status": "expired",
    "at": "2026-12-08T19:09:53+07:00"
+  },
+  "pp:PTPLCOZYGIFT": {
+   "game": "pp",
+   "code": "PTPLCOZYGIFT",
+   "status": "already_claimed",
+   "at": "2026-12-16T18:31:11+07:00"
+  },
+  "gi:AMONGSNEZHNAYA": {
+   "game": "gi",
+   "code": "AMONGSNEZHNAYA",
+   "status": "claimed",
+   "at": "2026-12-16T18:31:18+07:00"
+  },
+  "gi:TSARITSASCALLTOARMS": {
+   "game": "gi",
+   "code": "TSARITSASCALLTOARMS",
+   "status": "claimed",
+   "at": "2026-12-16T18:31:24+07:00"
+  },
+  "gi:GS73XIABBB": {
+   "game": "gi",
+   "code": "GS73XIABBB",
+   "status": "already_claimed",
+   "at": "2026-12-16T18:31:30+07:00"
+  },
+  "gi:GS73XOQOTQ": {
+   "game": "gi",
+   "code": "GS73XOQOTQ",
+   "status": "already_claimed",
+   "at": "2026-12-16T18:31:37+07:00"
+  },
+  "gi:GS73XANLRT": {
+   "game": "gi",
+   "code": "GS73XANLRT",
+   "status": "already_claimed",
+   "at": "2026-12-16T18:31:43+07:00"
+  },
+  "gi:GS73XANALH": {
+   "game": "gi",
+   "code": "GS73XANALH",
+   "status": "already_claimed",
+   "at": "2026-12-16T18:31:49+07:00"
+  },
+  "hsr:REDVELVETFR1": {
+   "game": "hsr",
+   "code": "REDVELVETFR1",
+   "status": "already_claimed",
+   "at": "2026-12-16T18:31:56+07:00"
+  },
+  "hsr:2026HYFXOXO": {
+   "game": "hsr",
+   "code": "2026HYFXOXO",
+   "status": "already_claimed",
+   "at": "2026-12-16T18:32:02+07:00"
   }
  }
 }
