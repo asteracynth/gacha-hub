@@ -40,7 +40,7 @@ Tab Game hoặc Offline → **Cài đặt**:
 | Secret | Dùng cho |
 |---|---|
 | `CLAUDE_CODE_OAUTH_TOKEN` | AI đọc ảnh lịch event, gợi ý game (từ `claude setup-token`) |
-| `HOYO_COOKIES` | Cookie HoYoLAB có `stoken` (sống lâu, tự tạo lại `cookie_token_v2` mỗi lần chạy). Lấy **một lần** trên máy của bạn: `pip install -r scripts/requirements-redeem.txt` rồi `python scripts/hoyolab-login.py` (nhập email, mật khẩu ẩn, giải captcha hoặc mã email nếu được hỏi); script ghi thẳng vào secret bằng `gh`. Chỉ cần làm lại khi đổi mật khẩu hoặc đăng xuất mọi thiết bị. Cookie copy từ DevTools vẫn dùng được nhưng hết hạn sau vài ngày. **Repo này public: không bao giờ commit hay dán cookie ở đâu ngoài trang Secrets.** |
+| `HOYO_COOKIES` | Cookie HoYoLAB có `stoken` (sống lâu, tự tạo lại `cookie_token_v2` mỗi lần chạy). Lấy **một lần** trên máy của bạn: tải riêng file `scripts/hoyolab-login.py` (không cần clone), `py -m pip install "genshin[auth]"` rồi `py hoyolab-login.py` (nhập email, mật khẩu hiện dấu \*, giải captcha hoặc mã email nếu được hỏi); script ghi thẳng vào secret bằng `gh`, hoặc in chuỗi một lần để dán vào trang Secrets. Chỉ cần làm lại khi đổi mật khẩu hoặc đăng xuất mọi thiết bị. Cookie copy từ DevTools vẫn dùng được nhưng hết hạn sau vài ngày. **Repo này public: không bao giờ commit hay dán cookie ở đâu ngoài trang Secrets.** |
 | `HOYO_UIDS` | *(Tuỳ chọn)* JSON `{"pp": 123, "gi": 456, "zzz": 789}` nếu muốn ép UID thay vì tự nhận diện |
 
 
