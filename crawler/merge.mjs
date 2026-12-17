@@ -87,3 +87,196 @@ export function mergeCodes(oldCodes, results, now = new Date()) {
   }
   return out.filter(c => !c.expires || new Date(c.expires) > now);
 }
+
+const normChar = s => String(s || '')
+  .toLowerCase()
+  .normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '')
+  .replace(/đ/g, 'd')
+  .replace(/[^a-z0-9]+/g, '');
+
+const UPCOMING_STATUS_RANK = { leak: 1, beta: 2, official: 3 };
+const UPCOMING_SRC_RANK = { community: 1, wiki: 2, official: 3 };
+
+function sanitizeUpcomingSrc(status, src) {
+  if (status !== 'official' && src === 'official') return 'community';
+  return UPCOMING_SRC_RANK[src] ? src : (status === 'official' ? 'official' : 'community');
+}
+
+function earliestIso(a, b, fallback) {
+  const ta = Date.parse(a || ''), tb = Date.parse(b || '');
+  if (Number.isFinite(ta) && Number.isFinite(tb)) return ta <= tb ? a : b;
+  if (Number.isFinite(ta)) return a;
+  if (Number.isFinite(tb)) return b;
+  return fallback;
+}
+
+function stripUndef(obj) {
+  const out = {};
+  for (const [k, v] of Object.entries(obj)) {
+    if (v !== undefined) out[k] = v;
+  }
+  return out;
+}
+
+function combineUpcoming(prev, inc, nowIso) {
+  const prevSt = UPCOMING_STATUS_RANK[prev.status] || 0;
+  const incSt = UPCOMING_STATUS_RANK[inc.status] || 0;
+  const prevSrc = UPCOMING_SRC_RANK[prev.src] || 0;
+  const incSrc = UPCOMING_SRC_RANK[inc.src] || 0;
+  const statusUp = incSt > prevSt;
+  const srcUp = incSt === prevSt && incSrc > prevSrc;
+  const sameTier = incSt === prevSt && incSrc === prevSrc;
+  const stronger = statusUp || srcUp;
+  const preferInc = stronger || sameTier;
+
+  const status = statusUp ? inc.status : (UPCOMING_STATUS_RANK[prev.status] ? prev.status : (inc.status || 'leak'));
+  const src = sanitizeUpcomingSrc(status, stronger ? inc.src : (prev.src || inc.src));
+
+  const pick = key => {
+    const first = preferInc ? inc[key] : prev[key];
+    const second = preferInc ? prev[key] : inc[key];
+    if (first !== undefined && first !== null && first !== '') return first;
+    if (second !== undefined && second !== null && second !== '') return second;
+    return undefined;
+  };
+
+  const date = pick('date');
+  let when;
+  if (inc.date && !prev.date && inc.when) when = inc.when;
+  else if (prev.date && !inc.date && !stronger && prev.when) when = prev.when;
+  else when = pick('when');
+
+  const merged = {
+    ...prev,
+    id: prev.id || inc.id,
+    game: prev.game || inc.game,
+    name: String(prev.name || '').trim() ? prev.name : inc.name,
+    status,
+    src,
+    sourceName: pick('sourceName'),
+    url: pick('url'),
+    element: pick('element'),
+    path: pick('path'),
+    weapon: pick('weapon'),
+    rarity: pick('rarity'),
+    version: pick('version'),
+    date,
+    when,
+    note: pick('note'),
+    img: prev.img || inc.img,
+    imgSrc: prev.imgSrc || inc.imgSrc,
+    face: prev.face || inc.face,
+    referer: prev.referer || inc.referer,
+    wiki: prev.wiki || inc.wiki,
+    portraitV: prev.portraitV ?? inc.portraitV,
+    imgFile: prev.imgFile || inc.imgFile,
+    firstSeen: earliestIso(prev.firstSeen, inc.firstSeen, nowIso),
+    updatedAt: inc.updatedAt || nowIso
+  };
+  return stripUndef(merged);
+}
+
+// Pure merge for feed.upcoming[]:
+// - groups by (game, normalized name) ignoring accents, case and whitespace;
+// - promotes leak -> beta -> official (and community -> wiki -> official) when a stronger source
+//   confirms the same character, preserving firstSeen and id; never downgrades;
+// - drops characters that already have a running/past official character banner, or entries
+//   (including official article posts without a future banner date) not seen again for > staleDays (default 120);
+// - backfills missing firstSeen/updatedAt to now on first merge so they start counting rather than expiring immediately;
+// - leaves non-due games untouched.
+export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], now = new Date(), staleDays = 120 } = {}) {
+  const dueSet = due == null ? null : (due instanceof Set ? due : new Set(due));
+  const isDue = g => !dueSet || dueSet.has(g);
+  const nowDate = now instanceof Date ? now : new Date(now);
+  const nowMs = +nowDate;
+  const nowIso = isoVN(nowDate);
+
+  const releasedByGame = new Map();
+  for (const i of (Array.isArray(items) ? items : [])) {
+    if (!i || i.kind !== 'banner' || i.src !== 'official' || i.predicted) continue;
+    if (i.bannerType && i.bannerType !== 'character') continue;
+    const st = Date.parse(i.start);
+    if (!Number.isFinite(st) || st > nowMs) continue;
+    let set = releasedByGame.get(i.game);
+    if (!set) { set = new Set(); releasedByGame.set(i.game, set); }
+    for (const f of (i.featured || [])) {
+      const k = normChar(f);
+      if (k) set.add(k);
+    }
+  }
+
+  const isReleased = u => {
+    const set = releasedByGame.get(u.game);
+    if (!set || !set.size) return false;
+    const exact = normChar(u.name);
+    if (exact && set.has(exact)) return true;
+    if (!/\b(?:sp|alter|variant)\b/i.test(String(u.name || ''))) {
+      const base = normChar(String(u.name || '').replace(/\s*\([^)]*\)/g, ''));
+      if (base && set.has(base)) return true;
+    }
+    return false;
+  };
+
+  const kept = [];
+  const byKey = new Map();
+  const keyOf = u => {
+    const n = normChar(u.name);
+    return n ? `${u.game}:${n}` : `${u.game}:id:${u.id}`;
+  };
+
+  for (const u of (Array.isArray(oldUpcoming) ? oldUpcoming : [])) {
+    if (!u || !u.game || !u.name) continue;
+    if (!isDue(u.game)) { kept.push(u); continue; }
+    const item = { ...u };
+    if (!item.firstSeen) item.firstSeen = nowIso;
+    if (!item.updatedAt) item.updatedAt = nowIso;
+    const k = keyOf(item);
+    if (byKey.has(k)) byKey.set(k, combineUpcoming(byKey.get(k), item, nowIso));
+    else byKey.set(k, item);
+  }
+
+  for (const raw of (Array.isArray(incoming) ? incoming : [])) {
+    if (!raw || !raw.game || !raw.name) continue;
+    if (!isDue(raw.game)) continue;
+    const status = UPCOMING_STATUS_RANK[raw.status] ? raw.status : 'leak';
+    const src = sanitizeUpcomingSrc(status, raw.src);
+    const inc = stripUndef({
+      ...raw,
+      status,
+      src,
+      firstSeen: raw.firstSeen || nowIso,
+      updatedAt: raw.updatedAt || nowIso
+    });
+    const k = keyOf(inc);
+    if (byKey.has(k)) byKey.set(k, combineUpcoming(byKey.get(k), inc, nowIso));
+    else byKey.set(k, inc);
+  }
+
+  const dueOut = [];
+  for (const u of byKey.values()) {
+    if (isReleased(u)) continue;
+    if (staleDays > 0) {
+      const dateMs = Date.parse(u.date || '');
+      const isFutureBanner = u.status === 'official' && u.src === 'official' && Number.isFinite(dateMs) && dateMs > nowMs;
+      if (!isFutureBanner) {
+        const lastSeenMs = Date.parse(u.updatedAt || u.firstSeen || '');
+        if (Number.isFinite(lastSeenMs) && nowMs - lastSeenMs > staleDays * 864e5) continue;
+      }
+    }
+    dueOut.push(u);
+  }
+
+  const dateRank = u => {
+    const t = Date.parse(u.date || '');
+    return Number.isFinite(t) ? t : Infinity;
+  };
+  dueOut.sort((a, b) =>
+    a.game.localeCompare(b.game)
+    || (dateRank(a) - dateRank(b))
+    || ((UPCOMING_STATUS_RANK[b.status] || 0) - (UPCOMING_STATUS_RANK[a.status] || 0))
+    || a.name.localeCompare(b.name)
+  );
+
+  return [...kept, ...dueOut];
+}

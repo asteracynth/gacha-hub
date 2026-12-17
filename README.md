@@ -30,6 +30,13 @@ Giờ lưu dạng ISO có múi giờ, ví dụ `2026-12-16T11:00:00+07:00`. App 
 - Bảng tin tuân theo lịch cào từng game (chỉ cập nhật game đến hạn, giữ nguyên tin của game chưa đến hạn/đang tắt), lưu tối đa 60 tin trong 30 ngày gần nhất tại `data/news.json`.
 - Trên web có bộ lọc theo game (mặc định các game đang theo dõi `starred` nếu có, kèm nút **Tất cả**) và nút **Xem thêm**; bảng tin Offline (Steam) ở tab **Offline** giữ nguyên.
 
+## Nhân vật sắp ra
+
+- `crawler/sources/upcoming.mjs` gom nhân vật sắp ra cho các game đến hạn từ 2 lớp: lớp chính thức (không thêm request — tách tên từ bài HoYoLAB/Kuro/thông báo đã cào + banner tương lai của mọi game) và lớp wiki (MediaWiki `Category:Upcoming_Characters`; hiện chỉ bật Genshin Wiki đã kiểm chứng từ Actions, các wiki khác để tắt chờ kiểm chứng).
+- `mergeUpcoming` gộp theo game + tên chuẩn hoá, tự nâng hạng `leak → beta → official` (giữ `firstSeen`, không hạ hạng) và tự bỏ nhân vật đã lên banner chính thức hoặc tin không chính thức quá 120 ngày không thấy lại.
+- Tab **Nhân vật** phân biệt rõ tag màu **Chính thức** / **Beta** / **Wiki** / **Unofficial** (mục `leak`, `src:'community'` hoặc `src:'wiki'`), có công tắc **Ẩn/Hiện tin unofficial** (lưu `localStorage`, mặc định hiện), hiển thị nguồn + ngày thấy lần đầu và cảnh báo ngắn trong bảng kế hoạch tích lượt.
+- Banner chạy lại (rerun) của nhân vật cũ không tính là "sắp ra".
+
 ## Chạy thử trên máy
 
 ```sh

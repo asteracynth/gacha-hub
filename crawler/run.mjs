@@ -8,7 +8,7 @@ import { crawlHoyoCodes } from './sources/hoyo-codes.mjs';
 import { crawlGameta } from './sources/gameta.mjs';
 import { crawlSteam } from './sources/steam.mjs';
 import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
-import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
+import { mergeItems, mergeCodes, predictVersions, mergeUpcoming } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN, http, stripInternalKeys } from './lib/util.mjs';
 import { dueGames } from './lib/schedule.mjs';
@@ -23,6 +23,7 @@ import { applyAiEvents } from './ai/apply.mjs';
 import { suggestGames } from './sources/suggest.mjs';
 import { summarize, summarizeNews } from './ai/summarize.mjs';
 import { pickNews, mergeNews } from './sources/news.mjs';
+import { crawlUpcoming } from './sources/upcoming.mjs';
 let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
@@ -277,11 +278,16 @@ if (due.has('hsr')) {
     const hit = (covers.hsr || []).find(c => new RegExp(`Version ${b.warpVer.replace('.', '\\.')} Event Warp: Phase ${b.warpPhase}\\b`, 'i').test(c.title));
     if (hit) b.imgSrc = hit.cover;
   }
-  // Star Rail characters about to get a banner (announced, not live yet) are listed as upcoming; recomputed every run
-  feed.upcoming = (feed.upcoming || []).filter(u => !String(u.id).startsWith('hsr-up-'));
-  for (const b of items.filter(i => i.game === 'hsr' && i.kind === 'banner' && i.bannerType === 'character' && new Date(i.start) > now)) {
-    const name = (b.featured || [])[0]; if (!name || feed.upcoming.some(u => u.game === 'hsr' && u.name === name)) continue;
-    feed.upcoming.push({ id: `hsr-up-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'hsr', name, note: 'Banner đã công bố trên thông báo chính thức.', status: 'official', when: `Banner ${b.warpVer ? 'phiên bản ' + b.warpVer : 'mới'}, từ ${isoVN(new Date(b.start)).slice(8, 10)}/${isoVN(new Date(b.start)).slice(5, 7)}`, date: b.start, src: 'official' });
+}
+// Upcoming characters: official articles (drip/preview/showcase), future character banners, and verified wikis (due games only)
+if (dueGacha.length) {
+  try {
+    const upRes = await crawlUpcoming({ due, articles, items, now });
+    if (upRes.errors.length) for (const err of upRes.errors) log('LỖI  upcoming', err);
+    feed.upcoming = mergeUpcoming(feed.upcoming || [], upRes.upcoming, { due, items: [...keptItems, ...items], now });
+    log('OK   upcoming', upRes.note, `→ tổng ${feed.upcoming.length} nhân vật`);
+  } catch (e) {
+    log('LỖI  upcoming', e.message);
   }
 }
 // character portraits from the wikis for upcoming characters (only for due games)
@@ -390,7 +396,7 @@ if (dueGacha.length) {
 if (due.has('steam')) await write('offline.json', stripInternalKeys(offline));
 await write('health.json', health);
 await write('state.json', state);
-log(`xong: ${feed.items.length} mục lịch, ${feed.codes.length} code, ${newsItems.length} tin, ${articles.length} bài đã đọc`);
+log(`xong: ${feed.items.length} mục lịch, ${feed.codes.length} code, ${(feed.upcoming || []).length} sắp ra, ${newsItems.length} tin, ${articles.length} bài đã đọc`);
 
 // Petit Planet: gameta.gg events that the HoYoLAB posts already have (same title, or same first and last day)
 // are dropped; the official item keeps its hours and gets the reward list when it has none.

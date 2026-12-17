@@ -11,7 +11,7 @@ const G = {
   tft: {n:'TFT', c:'#9C88F0', t:'#E2DCFA'}
 };
 const BT = {character:'Nhân vật', weapon:'Vũ khí', lightcone:'Nón ánh sáng', chronicled:'Chronicled', outfit:'Trang phục', furniture:'Nội thất', costume:'Trang phục', essence:'Essence', bangboo:'Bangboo'};
-const STATUS = {official:['Chính thức','st-official'], beta:['Có trong beta','st-beta'], leak:['Leak, chưa xác nhận','st-leak']};
+const STATUS = {official:['Chính thức','st-official'], beta:['Beta','st-beta'], leak:['Unofficial','st-leak']};
 const SRC = {official:'nguồn chính thức', wiki:'wiki cộng đồng', community:'nguồn cộng đồng, chưa có bài chính thức', rule:'tính theo chu kỳ phiên bản', sample:'dữ liệu mẫu, chưa xác minh'};
 const TAGS = {update:['Bản cập nhật','#E2DCFA','#2E2370'], character:['Nhân vật','#FBDCEA','#7A1B47'], event:['Sự kiện','#DDF2E4','#1F6B3E'], media:['PV · Trailer','#FDE0D3','#7A2A08'], dev:['Dev Note','#D9E5FB','#1E3A7A'], release:['Ra mắt','#FDE0D3','#7A2A08'], sale:['Giảm giá','#DDF2E4','#1F6B3E'], news:['Tin tức','#F4D5DE','#6B1530']};
 const WD = ['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'];
@@ -21,7 +21,7 @@ const KIND = {patch:'phiên bản', banner:'banner', event:'sự kiện', endgam
 // ---------- local state (this device only) ----------
 const LS = 'gacha-radar';
 const load = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { return {}; } };
-const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, spend:{}, seen:null, gamePage:'gi'}, load());
+const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, spend:{}, seen:null, gamePage:'gi', showUnofficial:true}, load());
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(L)); } catch (e) {} };
 const S = {game:'all', charTab:'soon', newsGame:null, newsLimit:6, D:null, err:null, fresh:new Set(), sync:''};
 let NOW = new Date();
@@ -43,6 +43,20 @@ const gm = k => G[k] || {n:k || '?', c:'#C9C3DE', t:'#ECE8F6'};
 const tick = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const starSvg = on => `<svg width="22" height="22" viewBox="0 0 24 24" fill="${on?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>`;
 const newTag = id => S.fresh.has(id) ? '<span class="new">Mới</span>' : '';
+const isUnofficial = u => !!(u && (u.status === 'leak' || u.src === 'community' || u.src === 'wiki'));
+const upcomingTags = u => {
+  if (!u) return '';
+  if (u.status === 'leak' || u.src === 'community') return '<span class="tag st-leak">Unofficial</span>';
+  if (u.src === 'wiki') return '<span class="tag" style="background:var(--bg);color:var(--mut);border:1px solid var(--line)">Wiki</span>';
+  if (u.src === 'official') {
+    const st = STATUS[u.status] || STATUS.official;
+    return `<span class="tag ${st[1]}">${st[0]}</span>`;
+  }
+  return '<span class="tag st-leak">Unofficial</span>';
+};
+const upcomingSrcName = u => u.sourceName || (u.wiki ? 'Wiki' : u.src === 'official' ? 'Chính thức' : u.src === 'wiki' ? 'Wiki' : u.src === 'community' ? 'Cộng đồng' : '');
+const upcomingSrcUrl = u => safeUrl(u.url) || safeUrl(u.wiki);
+const upcomingMeta = u => [u.rarity, u.element, u.path || u.weapon].filter(Boolean).join(' · ');
 // official art when the crawler has downloaded it, a drawn placeholder otherwise
 const por = (game, name, w, h, img, face) => {
   // face: square crop centred on the character's face, made by the crawler
@@ -250,7 +264,8 @@ function codeCard(c) {
 function waitCard(u) {
   const g = gm(u.game), p = plan(u).total, on = u.d && u.d <= NOW, [n,un] = u.d ? left(u.d) : ['?',''];
   const pct = Math.min(100, p / 180 * 100), col = p >= 90 ? 'var(--ok)' : g.c;
-  return `<button class="wait card" data-plan="${esc(u.id)}">${por(u.game, u.name, 64, 76, u.img, u.face)}<div><div style="font-weight:600;line-height:1.25">${esc(u.name)}</div><div class="small">${esc(g.n)}, ${esc(u.when || '')}</div>${D().income.games[u.game] && u.d ? `<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:50%"></i></div><div class="small" style="margin-top:3px">Ngày ra có khoảng <b style="color:var(--ink)">${p} lượt</b>${p >= 180 ? ', đủ chắc chắn có' : p >= 90 ? ', đã qua mốc 90' : `, thiếu ${90 - p} lượt tới mốc 90`}</div>` : ''}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on ? 'Đang' : n}</div><div class="small">${on ? 'chạy' : u.d ? un + ' nữa' : 'chưa có ngày'}</div></div></button>`;
+  const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
+  return `<button class="wait card" data-plan="${esc(u.id)}">${por(u.game, u.name, 64, 76, u.img, u.face)}<div><div class="row" style="gap:6px;flex-wrap:wrap"><span style="font-weight:600;line-height:1.25">${esc(u.name)}</span>${isUnofficial(u) ? upcomingTags(u) : ''}</div><div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${D().income.games[u.game] && u.d ? `<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:50%"></i></div><div class="small" style="margin-top:3px">Ngày ra có khoảng <b style="color:var(--ink)">${p} lượt</b>${p >= 180 ? ', đủ chắc chắn có' : p >= 90 ? ', đã qua mốc 90' : `, thiếu ${90 - p} lượt tới mốc 90`}</div>` : ''}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on ? 'Đang' : n}</div><div class="small">${on ? 'chạy' : u.d ? un + ' nữa' : 'chưa có ngày'}</div></div></button>`;
 }
 
 // ---------- Lịch ----------
@@ -303,11 +318,21 @@ function viewCalendar() {
 
 // ---------- Nhân vật ----------
 function viewChars() {
-  const soon = D().upcoming.filter(u => inG(u.game) && (!u.d || u.d > NOW)).sort((a,b) => (a.d || Infinity) - (b.d || Infinity));
+  const allSoon = D().upcoming.filter(u => inG(u.game) && (!u.d || u.d > NOW)).sort((a,b) => (a.d || Infinity) - (b.d || Infinity));
+  const showU = L.showUnofficial !== false;
+  const unoffCnt = allSoon.filter(isUnofficial).length;
+  const soon = showU ? allSoon : allSoon.filter(u => !isUnofficial(u));
   const running = items().filter(i => i.kind === 'banner' && i.s <= NOW && inG(i.game));
   let h = `<div class="top"><div><h1>Nhân vật</h1><div class="sub">Chạm ngôi sao để theo dõi và lên kế hoạch tích lượt</div></div></div>${chips()}<div class="seg" role="group"><button data-ctab="soon" aria-pressed="${S.charTab === 'soon'}">Sắp ra (${soon.length})</button><button data-ctab="live" aria-pressed="${S.charTab === 'live'}">Đang có banner (${running.length})</button></div>`;
-  if (S.charTab === 'soon') h += soon.length ? `<div class="chargrid">${soon.map(u => { const st = STATUS[u.status] || STATUS.leak, on = isStar(u); return `<article class="ch">${por(u.game, u.name, '100%', 150, u.img, u.face)}<button class="star" data-star="${esc(u.id)}" aria-pressed="${on}" aria-label="Theo dõi ${esc(u.name)}">${starSvg(on)}</button><div class="info"><div class="row" style="gap:6px;flex-wrap:wrap"><span class="tag ${st[1]}">${st[0]}</span>${newTag(u.id)}</div><div class="nm">${esc(u.name)}</div><div class="small"><span class="dot" style="background:${gm(u.game).c};display:inline-block;margin-right:5px"></span>${esc(gm(u.game).n)}, ${esc(u.when || '')}</div><div class="small" style="color:var(--ink);font-weight:600">${u.d ? 'Từ ' + dd(u.d) : 'Chưa có ngày'}</div></div></article>`; }).join('')}</div>` : `<div class="empty">Chưa có nhân vật sắp ra cho game này.</div>`;
-  else h += running.length ? `<div class="bgrid">${running.map(bannerCard).join('')}</div>` : `<div class="empty">Không có banner nào đang chạy.</div>`;
+  if (S.charTab === 'soon') {
+    h += `<div class="chbar"><button class="chip utog" data-unofficial aria-pressed="${showU}"><span class="utog-dot" aria-hidden="true"></span>${showU ? 'Hiện tin unofficial' : 'Ẩn tin unofficial'}${unoffCnt ? ` (${unoffCnt})` : ''}</button></div>`;
+    h += soon.length ? `<div class="chargrid">${soon.map(u => {
+      const on = isStar(u), meta = upcomingMeta(u), sn = upcomingSrcName(u), su = upcomingSrcUrl(u), fs = P(u.firstSeen);
+      const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
+      const srcHtml = sn ? (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">${esc(sn)} ↗</a>` : `<span>${esc(sn)}</span>`) : (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">Nguồn ↗</a>` : '');
+      return `<article class="ch">${por(u.game, u.name, '100%', 150, u.img, u.face)}<button class="star" data-star="${esc(u.id)}" aria-pressed="${on}" aria-label="Theo dõi ${esc(u.name)}">${starSvg(on)}</button><div class="info"><div class="row" style="gap:5px;flex-wrap:wrap">${upcomingTags(u)}${newTag(u.id)}</div><button class="ch-nm nm" data-plan="${esc(u.id)}">${esc(u.name)}</button><div class="small"><span class="dot" style="background:${gm(u.game).c};display:inline-block;margin-right:5px"></span>${esc(gm(u.game).n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}<div class="small" style="color:var(--ink);font-weight:600">${u.d ? 'Từ ' + dd(u.d) : 'Chưa có ngày'}</div>${srcHtml || fs ? `<div class="small ch-src">${srcHtml}${fs ? `<span>Thấy ${dd(fs)}</span>` : ''}</div>` : ''}</div></article>`;
+    }).join('')}</div>` : `<div class="empty">${unoffCnt && !showU ? 'Các nhân vật sắp ra hiện đều là tin unofficial (đang ẩn).' : 'Chưa có nhân vật sắp ra cho game này.'}</div>`;
+  } else h += running.length ? `<div class="bgrid">${running.map(bannerCard).join('')}</div>` : `<div class="empty">Không có banner nào đang chạy.</div>`;
   return h;
 }
 
@@ -487,7 +512,11 @@ function planBox(u) {
 }
 function openPlan(id) {
   const u = D().upcoming.find(x => x.id === id); if (!u) return; const g = gm(u.game), inc = D().income.games[u.game], sp = spend(u.game);
-  openSheet(`<div class="row">${por(u.game, u.name, 72, 86, u.img, u.face)}<div><h2>${esc(u.name)}</h2><div class="small">${esc(g.n)}, ${esc(u.when || '')}${u.d ? ', từ ' + dd(u.d) : ''}</div></div></div>${u.note ? `<div class="small">${esc(u.note)}</div>` : ''}${inc && u.d ? `<label class="f" for="pl">Lượt quay hiện có (${esc(inc.currency)} chia 160, cộng vé quay)<input id="pl" type="number" min="0" inputmode="numeric" value="${L.pulls[u.id] ?? 0}" data-pulls="${esc(u.id)}"></label><div class="daily"><button class="dchk" data-spend="${u.game}:card:${esc(u.id)}" aria-pressed="${sp.card}"><span class="box" style="border-color:${g.c}">${sp.card ? tick : ''}</span><span>Có thẻ tháng<br><span class="small">${esc(inc.card[0])}</span></span></button><button class="dchk" data-spend="${u.game}:bp:${esc(u.id)}" aria-pressed="${sp.bp}"><span class="box" style="border-color:${g.c}">${sp.bp ? tick : ''}</span><span>Có battle pass<br><span class="small">${esc(inc.bp[0])}</span></span></button></div><div id="plb">${planBox(u)}</div><div class="small">Thu nhập đang là số ước tính. Quà event đã đánh dấu nhận không được cộng.</div>` : '<div class="small">Chưa có ngày ra hoặc game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${isStar(u) ? 'Bỏ theo dõi' : 'Theo dõi'}</button>`);
+  const meta = upcomingMeta(u), sn = upcomingSrcName(u), su = upcomingSrcUrl(u), fs = P(u.firstSeen);
+  const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
+  const unoffWarn = isUnofficial(u) ? `<div class="unoff-warn">Tin unofficial (chưa xác nhận chính thức) — thông tin và lịch ra mắt có thể thay đổi.</div>` : '';
+  const srcLine = sn || su || fs ? `<div class="small plan-src">${sn ? `Nguồn: ${su ? `<a href="${esc(su)}" target="_blank" rel="noopener">${esc(sn)} ↗</a>` : esc(sn)}` : (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">Xem nguồn ↗</a>` : '')}${fs ? `${sn || su ? ' · ' : ''}Thấy lần đầu ${dd(fs)}` : ''}</div>` : '';
+  openSheet(`<div class="row">${por(u.game, u.name, 72, 86, u.img, u.face)}<div class="grow"><div class="row" style="gap:5px;flex-wrap:wrap;margin-bottom:4px">${upcomingTags(u)}</div><h2>${esc(u.name)}</h2><div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}${u.d ? ', từ ' + dd(u.d) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}</div></div>${unoffWarn}${u.note ? `<div class="small">${esc(u.note)}</div>` : ''}${srcLine}${inc && u.d ? `<label class="f" for="pl">Lượt quay hiện có (${esc(inc.currency)} chia 160, cộng vé quay)<input id="pl" type="number" min="0" inputmode="numeric" value="${L.pulls[u.id] ?? 0}" data-pulls="${esc(u.id)}"></label><div class="daily"><button class="dchk" data-spend="${u.game}:card:${esc(u.id)}" aria-pressed="${sp.card}"><span class="box" style="border-color:${g.c}">${sp.card ? tick : ''}</span><span>Có thẻ tháng<br><span class="small">${esc(inc.card[0])}</span></span></button><button class="dchk" data-spend="${u.game}:bp:${esc(u.id)}" aria-pressed="${sp.bp}"><span class="box" style="border-color:${g.c}">${sp.bp ? tick : ''}</span><span>Có battle pass<br><span class="small">${esc(inc.bp[0])}</span></span></button></div><div id="plb">${planBox(u)}</div><div class="small">Thu nhập đang là số ước tính. Quà event đã đánh dấu nhận không được cộng.</div>` : '<div class="small">Chưa có ngày ra hoặc game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${isStar(u) ? 'Bỏ theo dõi' : 'Theo dõi'}</button>`);
 }
 
 // ---------- render + events ----------
@@ -525,6 +554,7 @@ document.addEventListener('click', e => {
   else if (ds.ngame) { S.newsGame = ds.ngame; S.newsLimit = 6; }
   else if (ds.newsMore !== undefined) { S.newsLimit += 6; }
   else if (ds.ctab) S.charTab = ds.ctab;
+  else if (ds.unofficial !== undefined) L.showUnofficial = L.showUnofficial === false;
   else if (ds.gp) L.gamePage = ds.gp;
   else if (ds.claim) L.claimed = tog(L.claimed, ds.claim);
   else if (ds.used) L.used = tog(L.used, ds.used);

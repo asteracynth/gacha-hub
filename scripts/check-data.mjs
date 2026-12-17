@@ -9,6 +9,7 @@ const GAMES = ['gi', 'zzz', 'hsr', 'ww', 'idv', 'pp', 'tft'];
 const KINDS = ['patch', 'banner', 'event', 'endgame', 'livestream'];
 const STATUS = ['official', 'beta', 'leak'];
 const SRC = ['official', 'wiki', 'community', 'rule', 'sample'];
+const UPCOMING_SRC = ['official', 'wiki', 'community'];
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(\.\d+)?([+-]\d{2}:\d{2}|Z)$/;
 
 const errors = [];
@@ -44,11 +45,25 @@ if (feed) {
     if (!GAMES.includes(c.game) || !c.code) errors.push(`code ${c.code}: thiếu game hoặc code`);
     if (c.expires != null) date(`code ${c.code}.expires`, c.expires);
   }
+  const upIds = new Set();
   for (const u of feed.upcoming || []) {
-    if (!u.id || !u.name || !GAMES.includes(u.game)) errors.push(`upcoming ${u.name}: thiếu id, name hoặc game`);
-    if (!STATUS.includes(u.status)) errors.push(`upcoming ${u.name}: status "${u.status}" không hợp lệ`);
-    if (u.date != null) date(`upcoming ${u.name}.date`, u.date);
-    if (u.status !== 'official' && u.src === 'official') errors.push(`upcoming ${u.name}: leak/beta không được ghi src official`);
+    const w = `upcoming ${u?.name || u?.id || '?'}`;
+    if (!u || typeof u !== 'object' || Array.isArray(u)) { errors.push('upcoming item không hợp lệ'); continue; }
+    if (!u.id || typeof u.id !== 'string' || !u.name || typeof u.name !== 'string' || !GAMES.includes(u.game)) errors.push(`${w}: thiếu id, name hoặc game`);
+    else if (upIds.has(u.id)) errors.push(`${w}: trùng id "${u.id}"`);
+    else upIds.add(u.id);
+    if (!STATUS.includes(u.status)) errors.push(`${w}: status "${u.status}" không hợp lệ`);
+    if (u.src !== undefined && !UPCOMING_SRC.includes(u.src)) errors.push(`${w}: src "${u.src}" không hợp lệ`);
+    if (u.status !== 'official' && u.src === 'official') errors.push(`${w}: leak/beta không được ghi src official`);
+    if (u.date != null) date(`${w}.date`, u.date);
+    if (u.firstSeen != null) date(`${w}.firstSeen`, u.firstSeen);
+    if (u.updatedAt != null) date(`${w}.updatedAt`, u.updatedAt);
+    if (u.url != null && u.url !== '' && (typeof u.url !== 'string' || !/^https?:\/\/\S+$/i.test(u.url))) errors.push(`${w}: url không hợp lệ "${u.url}"`);
+    if (u.imgSrc != null && u.imgSrc !== '' && (typeof u.imgSrc !== 'string' || !/^https?:\/\/\S+$/i.test(u.imgSrc))) errors.push(`${w}: imgSrc không hợp lệ "${u.imgSrc}"`);
+    if (u.rarity !== undefined && u.rarity !== null && typeof u.rarity !== 'string' && typeof u.rarity !== 'number') errors.push(`${w}: rarity không hợp lệ`);
+    for (const k of ['sourceName', 'version', 'element', 'path', 'weapon', 'img']) {
+      if (u[k] !== undefined && u[k] !== null && typeof u[k] !== 'string') errors.push(`${w}: ${k} phải là chuỗi`);
+    }
   }
   for (const p of findInternalKeys(feed, 'feed')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
 }
