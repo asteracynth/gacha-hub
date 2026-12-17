@@ -584,8 +584,7 @@
    "title": "Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc",
    "fullTitle": "Chi Tiết Sự Kiện Rút Thời Trang \"Mỹ Học Vũ Trụ - Sân Khấu Huyễn Lạc\"",
    "titleEn": "Cosmic Aesthetics: Phantasia Showstage",
-   "free": true,
-   "reward": "Stellar Jade ×100",
+   "free": false,
    "summary": "Sự kiện rút thời trang Sân Khấu Huyễn Lạc, dùng Thư Mời Thời Trang để quay 8 phần thưởng không trùng lặp. Lần rút đầu miễn phí, các lần sau tiêu hao Thư Mời tăng dần, và có thể đổi Ngọc Ánh Sao*100 lấy Thư Mời*1. Phần thưởng chính là thời trang Quay Thưởng Tinh Tú của Aeon ★ Aha; khi rút được thời trang này sẽ nhận toàn bộ phần thưởng còn lại trong kho, gồm Thời Trang Khai Phá lưng Đường Ray Tinh Cầu Ảo Nguyệt, Danh Thiếp và Khung Chat.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/6e4384123be4eb64b63fcb716564c7dd_4072452731087747414_transformed.png"
   },
@@ -2724,8 +2723,7 @@
    "title": "Bảy Ngày Thưởng Trà",
    "reward": "Còi Biển Kỳ Vật ×10",
    "url": "https://gameta.gg/petit-planet/vi/events/seven-cups-of-tea-beneath-the-boughs/",
-   "when": "Từ 04/12, kéo dài đến khi nhận hết phần thưởng",
-   "_text": "Bảy Ngày Thưởng Trà là sự kiện đăng nhập 7 ngày của Petit Planet, mở từ 4/12: đăng nhập 7 ngày để nhận tổng 10 Còi Biển Kỳ Vật."
+   "when": "Từ 04/12, kéo dài đến khi nhận hết phần thưởng"
   },
   {
    "id": "pp-gm-qua-truong-thanh-uom-sao",
@@ -2733,8 +2731,7 @@
    "title": "Quà Trưởng Thành Ươm Sao",
    "reward": "Còi Biển Nhỏ ×10",
    "url": "https://gameta.gg/petit-planet/vi/events/planet-growth-rewards/",
-   "when": "Từ 04/12, kéo dài đến khi nhận hết phần thưởng",
-   "_text": "Quà Trưởng Thành Ươm Sao tặng 10 Còi Biển Nhỏ trong Petit Planet khi Cây Luca đạt cấp 2, 7, 10, 15, 20, 25 và 30, mở từ 4/12."
+   "when": "Từ 04/12, kéo dài đến khi nhận hết phần thưởng"
   },
   {
    "id": "pp-gm-chu-tiem-dai-dien-cafe-hoang-da",

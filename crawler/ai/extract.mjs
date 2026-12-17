@@ -11,9 +11,10 @@ import { mkdir, writeFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { http, fromServer, isoVN, log } from '../lib/util.mjs';
+import { CURRENCY_NAMES, PULL_CURRENCY_EXACT_RE } from '../lib/currencies.mjs';
 import { askJson, HAIKU, SONNET } from './claude.mjs';
 
-const CUR = /^(primogems?|polychromes?|astrites?)$/i;
+export const FAIL_RETRY_DAYS = 7;
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
 
 const PROMPT = (title, files) => `You read the official picture(s) of a gacha game announcement: "${title}".
@@ -27,7 +28,7 @@ Rules:
 - title: copy the event name exactly as printed (the big name, not a subtitle or the event type).
 - start, end: copy exactly as printed ("12/16", "01/08", "2026-12-03 10:00"). If only one date is printed, put it in start and leave end "". Never invent a year or time.
 - summary: 2 short sentences in Vietnamese, neutral tone, saying what the event is and how to take part, only from what the picture shows (empty if the picture has no description).
-- rewards: each reward shown for that event with the number printed on or next to its icon; qty null when no number is printed. Use the printed English name, or the plain item name (Primogem, Astrite, Polychrome, Mora...).`;
+- rewards: each reward shown for that event with the number printed on or next to its icon; qty null when no number is printed. Use the printed English name, or the plain item name (${CURRENCY_NAMES.join(', ')}, Mora...).`;
 
 // ---- pictures: download, cut very tall ones into readable slices ----
 export async function prepare(urls, sharp, cap = 24) {
@@ -70,7 +71,7 @@ function resolve(str, ctx, isEnd) {
   return { d, timed: !!md[3] };
 }
 
-function clean(data, ctx) {
+export function clean(data, ctx) {
   const problems = [], events = [];
   if (!data || !Array.isArray(data.events)) return { problems: ['không có danh sách events'], events };
   for (const e of data.events) {
@@ -98,10 +99,43 @@ function clean(data, ctx) {
 }
 
 // what has to match between the two Haiku answers: titles, dates, currency amounts
-const signature = events => events.map(e => [norm(e.title), +e.start, e.end ? +e.end : 0, e.rewards.filter(r => CUR.test(r.name)).map(r => r.qty).sort().join('+')].join('|')).sort().join('\n');
+export const signature = events => events.map(e => [norm(e.title), +e.start, e.end ? +e.end : 0, e.rewards.filter(r => PULL_CURRENCY_EXACT_RE.test(r.name.trim())).map(r => r.qty).sort().join('+')].join('|')).sort().join('\n');
 
-export async function extractPictures({ key, title, urls, ctx, sharp, cache }) {
-  if (cache[key]) return { ...cache[key], cached: true };
+export const keyOf = urls => createHash('sha1').update(urls.join('|')).digest('hex').slice(0, 16);
+
+// Returns a usable cache entry or null when extraction should run.
+// Successful entries (including legacy ones without urlsHash) stay valid; failed entries cool down for failTtlMs
+// unless the post title or image URLs changed.
+export function getCachedExtraction(cache, key, { title, urls, now = Date.now(), failTtlMs = FAIL_RETRY_DAYS * 864e5 } = {}) {
+  const entry = cache?.[key];
+  if (!entry || typeof entry !== 'object') return null;
+  if (entry.ok !== false) return entry;
+  if (title && entry.title && entry.title !== title) return null;
+  if (urls && entry.urlsHash && entry.urlsHash !== keyOf(urls)) return null;
+  const at = Date.parse(entry.at);
+  if (!Number.isFinite(at)) return null;
+  const nowMs = now instanceof Date ? +now : +now;
+  return nowMs - at < failTtlMs ? entry : null;
+}
+
+export function recordExtraction(cache, key, { chosen, by = null, title = '', urls = [], tries = [], now = new Date() }) {
+  const nowIso = (now instanceof Date ? now : new Date(now)).toISOString();
+  const out = {
+    ok: !!chosen,
+    by,
+    title,
+    at: nowIso,
+    events: (chosen || []).map(e => ({ ...e, start: isoVN(e.start), end: e.end ? isoVN(e.end) : null })),
+    tries,
+    ...(chosen ? {} : { urlsHash: keyOf(urls) })
+  };
+  if (cache) cache[key] = out;
+  return out;
+}
+
+export async function extractPictures({ key, title, urls, ctx, sharp, cache, now = new Date(), failTtlMs = FAIL_RETRY_DAYS * 864e5 }) {
+  const hit = getCachedExtraction(cache, key, { title, urls, now, failTtlMs });
+  if (hit) return { ...hit, cached: true };
   const { dir, files } = await prepare(urls, sharp);
   const prompt = PROMPT(title, files);
   const tries = [];
@@ -120,10 +154,6 @@ export async function extractPictures({ key, title, urls, ctx, sharp, cache }) {
         if (!cs.problems.length) { chosen = cs.events; by = 'sonnet'; }
       } catch (e) { tries.push({ model: 'sonnet', problems: [e.message] }); }
     }
-    const out = { ok: !!chosen, by, title, at: new Date().toISOString(), events: (chosen || []).map(e => ({ ...e, start: isoVN(e.start), end: e.end ? isoVN(e.end) : null })), tries };
-    if (out.ok) cache[key] = out; // failures are retried next run
-    return out;
+    return recordExtraction(cache, key, { chosen, by, title, urls, tries, now });
   } finally { await rm(dir, { recursive: true, force: true }); }
 }
-
-export const keyOf = urls => createHash('sha1').update(urls.join('|')).digest('hex').slice(0, 16);

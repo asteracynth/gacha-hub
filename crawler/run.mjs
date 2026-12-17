@@ -10,13 +10,13 @@ import { crawlSteam } from './sources/steam.mjs';
 import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
-import { log, isoVN, http } from './lib/util.mjs';
+import { log, isoVN, http, stripInternalKeys } from './lib/util.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
 import { crawlIdv } from './sources/idv.mjs';
 import { endgameItems, livestreamItems, zzzEndgame, hsrEndgame } from './rules.mjs';
 import { aiAvailable, askJson } from './ai/claude.mjs';
-import { extractPictures, keyOf } from './ai/extract.mjs';
+import { extractPictures, keyOf, getCachedExtraction } from './ai/extract.mjs';
 import { extractBanners, applySummaryBanners } from './ai/banners.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
 import { suggestGames } from './sources/suggest.mjs';
@@ -138,14 +138,15 @@ else {
   let fresh = 0;
   for (const j of jobs) {
     const key = keyOf(j.images);
-    if (!aiCache[key] && fresh >= 4) continue; // keep each run small: plan quota is shared with chat
-    if (!aiCache[key]) fresh++;
+    const cached = getCachedExtraction(aiCache, key, { title: j.title, urls: j.images, now });
+    if (!cached && fresh >= 4) continue; // keep each run small: plan quota is shared with chat
+    if (!cached) fresh++;
     const patch = items.find(i => i.game === j.game && i.kind === 'patch' && j.ver && (i.title.match(/\d+\.\d+/) || [])[0] === j.ver);
     const anchor = patch ? new Date(patch.start) : new Date(j.created || now);
     const ctx = { anchor: new Date(+anchor + 20 * 864e5), window: patch ? [new Date(+new Date(patch.start) - 20 * 864e5), new Date(+new Date(patch.end) + 20 * 864e5)] : [new Date(+anchor - 30 * 864e5), new Date(+anchor + 90 * 864e5)] };
     try {
-      const res = await extractPictures({ key, title: j.title, urls: j.images, ctx, sharp, cache: aiCache });
-      if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}`); continue; }
+      const res = await extractPictures({ key, title: j.title, urls: j.images, ctx, sharp, cache: aiCache, now });
+      if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}${res.cached ? ' (đã cache lỗi, thử lại sau)' : ''}`); continue; }
       const r = applyAiEvents(items, { game: j.game, ver: j.ver, events: res.events, url: j.url, by: res.by });
       ai.done.push(`${j.title}: ${res.events.length} event, thêm ${r.added}, điền quà ${r.filled} (${res.cached ? 'đã đọc trước đó' : res.by})`);
       log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.events.length} event, +${r.added}, quà ${r.filled}`);
@@ -175,7 +176,7 @@ if (ai.status === 'ok') {
 }
 // Genshin: Stygian Onslaught is an endgame mode, not an ordinary event (also when read from a calendar picture)
 for (const i of items) if (i.game === 'gi' && /Stygian Onslaught|Ảo Cảnh Hiểm Ác/i.test(`${i.title} ${i.titleEn || ''}`)) { i.kind = 'endgame'; i.title = 'Ảo Cảnh Hiểm Ác'; i.titleEn = 'Stygian Onslaught'; i.recur = i.recur || 'Mở theo từng phiên bản'; }
-for (const i of items) { delete i._text; if (i.kind === 'endgame') delete i.summary; }
+for (const i of items) if (i.kind === 'endgame') delete i.summary;
 health.ai = { ...ai, lastRun: now.toISOString() };
 await write('ai-cache.json', aiCache);
 const codes = mergeCodes(feed.codes, codeRes, now);
@@ -273,7 +274,7 @@ const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offli
 for (const [u, r] of faceRecs) u.face = r.img || undefined;
 const icons = await localizeImages(iconRecs);
 for (const r of iconRecs) if (r.img) games[r._g] = { ...games[r._g], icon: r.img };
-await write('games.json', games);
+await write('games.json', stripInternalKeys(games));
 for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
 for (const i of items) { delete i.wide; delete i.clean; } // calendar art is not used
 for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
@@ -306,8 +307,8 @@ health.updatedAt = now.toISOString();
 state.lastRun = now.toISOString();
 state.articles = articles.length;
 
-await write('feed.json', feed);
-await write('offline.json', offline);
+await write('feed.json', stripInternalKeys(feed));
+await write('offline.json', stripInternalKeys(offline));
 await write('health.json', health);
 await write('state.json', state);
 log(`xong: ${feed.items.length} mục lịch, ${feed.codes.length} code, ${articles.length} bài đã đọc`);

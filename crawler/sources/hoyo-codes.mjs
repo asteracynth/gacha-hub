@@ -18,7 +18,7 @@ const REDEEM_URL = {
 function cleanReward(raw) {
   const s = String(raw || '').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
   if (!s) return '';
-  if (s.includes('*') && (s.includes(';') || /^[^,;]+\*\s*[\d,]+/.test(s))) {
+  if (s.includes('*') && (s.includes(';') || /^[^,;]+\*\s*\d+(?:,\d{3})*/.test(s))) {
     return s
       .split(';')
       .map(part => {

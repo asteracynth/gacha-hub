@@ -2,6 +2,7 @@
 // banner art. The list's start_time is when the notice appears, not when the event opens, so the
 // real start comes from the "Duration" text in the content. Times are server time (UTC+8).
 import { http, htmlToText, parseServer, findRange, isoVN, uniq, picturesWithText } from '../lib/util.mjs';
+import { CURRENCY_NAMES, TICKET_NAMES, REWARD_AMOUNT_RE, singularCurrency } from '../lib/currencies.mjs';
 
 const API = {
   gi: { base: 'https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/', q: 'game=hk4e&game_biz=hk4e_global&lang=en&bundle_id=hk4e_global&platform=pc&region=os_asia&level=60&uid=800000000', maint: 5 },
@@ -11,11 +12,52 @@ const API = {
 const PATCH_DAYS = 42;
 const SKIP = /new stages?\b|mission description|collaboration warp details|project astro-warp|survey|phishing|fair use|community|top-up center|known issues|compensation|gameplay rules|what's new|new content overview|social media|faq|renaming|notice|daily check-in|new stock|store|city fund|recommended devices|resolution regarding/i;
 const ELEM = 'Pyro|Hydro|Anemo|Electro|Dendro|Cryo|Geo';
-const CUR = /(Primogems?|Polychromes?|Intertwined Fates?|Encrypted Master Tapes?|Master Tapes?|Stellar Jades?|Star Rail (?:Special )?Passes?|Oneiric Shards?)\s*[×x]\s*([\d,]+)/gi;
+const pluralAlt = list => list.map(n => (/s$/i.test(n) ? `${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:es)?` : `${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}s?`)).join('|');
+const SPEND_CUR_ALT = pluralAlt([...CURRENCY_NAMES, 'Genesis Crystal', 'Oneiric Shard', 'Monochrome']);
+const SPEND_TICKET_ALT = pluralAlt(TICKET_NAMES);
 
-function rewardOf(text) {
-  const hits = [...text.matchAll(CUR)].map(m => `${m[1].replace(/s$/, '').replace(/Fate$/, 'Fate').trim()} ×${m[2].replace(/,/g, '')}`);
+const COST_BEFORE_RE = /\b(?:spend|consume|cost|costs|pay|exchange|use|using|requires?|requiring|refund|refunded|worth|price(?:\s+of)?|priced\s+at)\s+(?:up to\s+|a total of\s+|at least\s+)?$/i;
+const COST_AFTER_RE = /^\s*(?:(?:can be\s+|may be\s+|is\s+|are\s+|will be\s+)?(?:(?:exchanged|used|spent|consumed|required|needed)\s+(?:for|to\s+(?:exchange|obtain|get|draw|pull|buy|purchase|redeem))|refunded)\b|per\s+(?:draw|pull|attempt|spin|ticket|pass|invitation)\b|each\b)/i;
+
+export function rewardOf(text) {
+  const s = String(text || '');
+  const hits = [];
+  for (const m of s.matchAll(REWARD_AMOUNT_RE)) {
+    const start = m.index, end = start + m[0].length;
+    const before = s.slice(Math.max(0, start - 60), start).split(/[\n.!?]/).pop();
+    const after = s.slice(end, Math.min(s.length, end + 60)).split(/[\n.!?]/)[0];
+    if (COST_BEFORE_RE.test(before) || COST_AFTER_RE.test(after)) continue;
+    hits.push(`${singularCurrency(m[1])} ×${m[2].replace(/,/g, '')}`);
+  }
   return uniq(hits).slice(0, 3).join(', ');
+}
+
+const PAID_TITLE_RE = /\b(purchase|bundles?|top-?ups?|supply packs?|gift packs?|gift box(?:es)?|battle pass|nameless honor|gnostic hymn|outfit sale|spending event|(?:fashion|outfit|costume)\s+(?:draw|gacha|pull|raffle))\b|rút thời trang|rút trang phục|túi hỗ trợ|gói quà|nạp tích lũy|tích lũy nạp|mở bán hạn giờ|vinh dự vô danh|nhật ký hành trình/i;
+const PAID_TEXT_RE = new RegExp([
+  // "first draw/pull is free" or "subsequent draws consume/cost..."
+  String.raw`\bfirst\s+(?:draw|pull|attempt|spin|try)\s+(?:is|will be)\s+free\b`,
+  String.raw`\b(?:subsequent|following|additional)\s+(?:draws?|pulls?|attempts?|spins?)\s+(?:will\s+)?(?:consume|cost|require)\b`,
+  String.raw`lần\s+(?:rút|quay)\s+đầu(?:\s+tiên)?\s+(?:sẽ\s+)?miễn phí`,
+  String.raw`các\s+lần\s+(?:rút|quay)\s+sau\s+(?:cần\s+)?tiêu hao`,
+  // spending or exchanging pull/paid currency for draw items (tickets, passes, invitations) or pulls
+  String.raw`\b(?:\d+(?:,\d{3})*\s+)?(?:${SPEND_CUR_ALT})(?:\s*[×x*]\s*\d+(?:,\d{3})*)?\s+(?:can be\s+|may be\s+)?(?:(?:exchanged|spent|consumed)\s+(?:for|to\s+(?:exchange|obtain|get|purchase|buy|draw|pull))|used\s+(?:for\s+(?:draws?|pulls?|tickets?|pass(?:es)?|invitations?)|to\s+(?:draw|pull|purchase|buy|exchange)))`,
+  String.raw`\b(?:exchange|spend|consume|cost|costs|pay)\s+(?:\d+(?:,\d{3})*\s+)?(?:${SPEND_CUR_ALT})(?:\s*[×x*]\s*\d+(?:,\d{3})*)?\s+(?:for|per\s+(?:draw|pull|attempt|spin)|to\s+(?:draw|pull|spin|obtain|buy|purchase|exchange))`,
+  String.raw`(?:Ngọc Ánh Sao|Nguyên Thạch|Film Màu|Đá Sáng Thế|Mộng Ước Viễn Cổ)\s*[×x*]\s*\d+(?:[.,]\d{3})*\s+(?:có thể\s+)?đổi\b`,
+  // consuming pull tickets or purchasing draw tickets/passes/invitations
+  String.raw`\b(?:consume|spend|use)\s+(?:\d+(?:,\d{3})*\s+)?(?:${SPEND_TICKET_ALT})\s+(?:to\s+(?:draw|pull|participate|enter)|per\s+(?:draw|pull))\b`,
+  String.raw`\b(?:purchase|buy)\s+(?:[\w-]+\s+){0,3}(?:tickets?|pass(?:es)?|invitations?|vouchers?)\b`,
+  // escalating draw cost or max ticket/invitation consumption in gacha-draw rules
+  String.raw`\b(?:number|amount|quantity|cost)\s+of\s+["“]?[\w\s-]{0,30}\b(?:tickets?|pass(?:es)?|invitations?|vouchers?)["”]?\s+(?:consumed|required|needed|spent)\s+(?:will\s+)?increase`,
+  String.raw`\b(?:consume|spend)\s+(?:up to|at most|a maximum of)\s+["“]?[\w\s-]{0,30}\b(?:tickets?|pass(?:es)?|invitations?|vouchers?)["”]?\s*[×x*]?\s*\d+`,
+  String.raw`tiêu hao\s+(?:tối đa\s+)?["“]?[^"”\n]{1,35}(?:Thư Mời|Vé|Phiếu)[^"”\n]{0,15}["”]?\s*[×x*]\s*\d+`,
+  String.raw`số lượng\s+(?:["“][^"”\n]{1,35}["”]\s+)?(?:cần\s+)?tiêu hao\s+(?:sẽ\s+)?tăng dần`,
+  // direct shop purchase or paid battle pass unlock
+  String.raw`\b(?:available for purchase|purchase limit|limited-time (?:sale|discount)|discounted price|unlock\s+["“]?(?:Nameless Glory|Nameless Medal|Gnostic Hymn|Gnostic Chorus|New Eridu City Fund))\b`,
+  String.raw`giới hạn mua\s+\d+\s+lần|giá sau giảm|mở khóa\s+["“]?(?:Vinh Quang Khách Vô Danh|Huân Chương Khách Vô Danh|Nhật Ký Hành Trình Trân Châu|Bài Ca Trân Châu)`
+].join('|'), 'i');
+
+export function isPaidEvent(title, text = '', viTitle = '', viText = '') {
+  return PAID_TITLE_RE.test(`${title || ''}\n${viTitle || ''}`) || PAID_TEXT_RE.test(`${text || ''}\n${viText || ''}`);
 }
 const clean = s => htmlToText(s).replace(/\s+/g, ' ').trim();
 // 'Sự Kiện "Khung Hình Uy Thế": Khiêu Chiến Chụp Ảnh' -> 'Khung Hình Uy Thế'; 'Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết: Kế Sách' -> part before ':'
@@ -162,9 +204,10 @@ export async function crawlAnn(game) {
       const viWeapon = bannerType === 'weapon' ? (vt.split(/UP Xác Suất/i)[1] || '').split(',').map(x => x.split(' - ').pop().replace(/[!.]+$/, '').trim()).filter(Boolean).join(' & ') : '';
       items.push({ ...base, kind: 'banner', bannerType, title: viBanner || name, titleEn: name, featured: f.featured, fourStar: f.fourStar, weapon: viWeapon || f.weapon || undefined });
     } else {
-      const reward = rewardOf(text);
-      const vt = viTitle(a.ann_id);
-      const ev = { ...base, kind: 'event', title: (vt && shortTitleVi(vt)) || shortTitle(title), fullTitle: vt || title, titleEn: shortTitle(title), free: !!reward && !/purchase|bundle|top-up/i.test(title) };
+      const vt = viTitle(a.ann_id), viText = VI[a.ann_id]?.text || '';
+      const paid = isPaidEvent(title, text, vt, viText);
+      const reward = paid ? '' : rewardOf(text);
+      const ev = { ...base, kind: 'event', title: (vt && shortTitleVi(vt)) || shortTitle(title), fullTitle: vt || title, titleEn: shortTitle(title), free: !!reward && !paid };
       if (reward) ev.reward = reward;
       items.push(ev);
     }

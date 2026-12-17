@@ -26,7 +26,7 @@ function whenOf(text, now) {
 const dm = d => { const v = new Date(+d + 8 * 36e5).toISOString(); return `${v.slice(8, 10)}/${v.slice(5, 7)}`; };
 function rewardsOf(chunk) {
   const out = [];
-  for (const m of chunk.matchAll(/<span class="evri" title="([^"]*)">[\s\S]*?(?:<i>×?\s*([\d.,]+)<\/i>)?<\/span>/g)) out.push(`${strip(m[1])}${m[2] ? ' ×' + m[2] : ''}`);
+  for (const m of chunk.matchAll(/<span class="evri" title="([^"]*)">[\s\S]*?(?:<i>×?\s*(\d+(?:[.,]\d{3})*)<\/i>)?<\/span>/g)) out.push(`${strip(m[1])}${m[2] ? ' ×' + m[2] : ''}`);
   const more = (chunk.match(/<span class="evmore"[^>]*>\+(\d+)/) || [])[1];
   return { list: out, more: more ? +more : 0 };
 }

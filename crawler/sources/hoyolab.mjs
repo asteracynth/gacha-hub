@@ -13,6 +13,9 @@ const SUMMARIES = {
   gi: /^(?=.*\bVersion \d+\.\d+)(?=.*Special Program Overview).*$/i
 };
 const SEARCH = { zzz: 'Intel Report', gi: 'Special Program Overview' };
+// Exclude wallpaper, giveaway, sticker, download, merch, etc. posts that merely reference an Event Calendar
+const CALENDAR_EXCLUDE = /\b(wallpapers?|backgrounds?|lockscreens?|screensavers?|stickers?|emojis?|avatars?|frames?|badges?|widgets?|themes?|ringtones?|printables?|downloads?|downloadable|giveaways?|raffles?|contests?|fan\s*arts?|cosplays?|merch(?:andise)?|soundtracks?|ost)\b|hình nền|ảnh nền|tải về|quà tải/i;
+export const isCalendarPost = title => /\bEvent Calendar\b/i.test(String(title || '')) && !CALENDAR_EXCLUDE.test(String(title || ''));
 
 export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   const posts = [];
@@ -94,7 +97,7 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
   } catch (e) { console.log('livestream HSR lỗi', e.message); }
   // version event calendars: the picture lists every event of the version with its dates and rewards
   const calendars = [];
-  for (const p of posts.filter(p => /Event Calendar/i.test(p.title)).slice(0, 2)) {
+  for (const p of posts.filter(p => isCalendarPost(p.title)).slice(0, 2)) {
     try {
       const full = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: hdr() })).data?.post || {};
       const html = String(full.post?.content || '').replace(/&quot;/g, '"').replace(/&amp;/g, '&');

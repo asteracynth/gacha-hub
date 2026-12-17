@@ -88,3 +88,32 @@ export function picturesWithText(html) {
   parts.forEach((p, k) => { const m = p.match(/<img[^>]+src=["'](https:[^"']+)["']/i); if (m) { out.push({ src: m[1], before: htmlToText(parts.slice(since, k).join('')), after: htmlToText(parts[k + 1] || '').slice(0, 400) }); since = k + 1; } });
   return out;
 }
+
+// Recursively strips internal keys starting with '_' from plain objects/arrays before writing public JSON.
+export function stripInternalKeys(value) {
+  if (Array.isArray(value)) return value.map(stripInternalKeys);
+  if (value && typeof value === 'object') {
+    const out = {};
+    for (const [k, v] of Object.entries(value)) {
+      if (k.startsWith('_')) continue;
+      out[k] = stripInternalKeys(v);
+    }
+    return out;
+  }
+  return value;
+}
+
+// Finds dotted paths of any internal keys starting with '_' inside a JSON-like structure.
+export function findInternalKeys(value, path = '') {
+  const hits = [];
+  if (Array.isArray(value)) {
+    value.forEach((v, idx) => hits.push(...findInternalKeys(v, `${path}[${idx}]`)));
+  } else if (value && typeof value === 'object') {
+    for (const [k, v] of Object.entries(value)) {
+      const p = path ? `${path}.${k}` : k;
+      if (k.startsWith('_')) hits.push(p);
+      else hits.push(...findInternalKeys(v, p));
+    }
+  }
+  return hits;
+}

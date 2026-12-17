@@ -98,10 +98,13 @@ async function loadData() {
 }
 
 // ---------- pull planner ----------
-// '450 Primogem' or 'Primogem ×450' (several entries are summed)
+// '450 Primogem' or 'Primogem ×450' (several entries are summed).
+// Canonical pull currency list lives in crawler/lib/currencies.mjs and data/rules/income.json.
 const amt = r => {
   const t = String(r || ''), n = x => +String(x).replace(/[.,]/g, '');
-  const cur = [...t.matchAll(/([\d.,]+)\s*(?:Primogem|Polychrome|Astrite|Stellar Jade)|(?:Primogem|Polychrome|Astrite|Stellar Jade)s?\s*[×x]\s*([\d.,]+)/gi)].reduce((a, m) => a + n(m[1] || m[2]), 0);
+  const names = [...new Set(['Primogem', 'Polychrome', 'Astrite', 'Stellar Jade', ...Object.values(D()?.income?.games || {}).map(g => g.currency).filter(Boolean)])];
+  const alt = names.map(s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  const cur = [...t.matchAll(new RegExp(`([\\d.,]+)\\s*(?:${alt})|(?:${alt})s?\\s*[×x]\\s*([\\d.,]+)`, 'gi'))].reduce((a, m) => a + n(m[1] || m[2]), 0);
   // a Star Rail Pass is one pull (160 Stellar Jade)
   const pass = [...t.matchAll(/Star Rail (?:Special )?Passes?\s*[×x]\s*([\d.,]+)/gi)].reduce((a, m) => a + n(m[1]) * 160, 0);
   return cur + pass;
@@ -272,7 +275,8 @@ function viewGames() {
   const eg = all.filter(i => i.kind === 'endgame' && !i.cycle && i.e > NOW), ls = all.filter(i => i.kind === 'livestream' && i.e > NOW).sort((a,b) => a.s - b.s)[0];
   const bn = items().filter(i => i.game === k && i.kind === 'banner' && i.s <= NOW), codes = D().codes.filter(c => c.game === k && (!c.e || c.e > NOW));
   const hg = hl[k] || {}, ok = hg.status === 'ok' || hg.status === 'migrated';
-  let h = `<div class="top"><h1>Game</h1><button class="btn ink" data-settings style="height:40px">Cài đặt</button></div><div class="gicons" role="group" aria-label="Chọn game">${Object.entries(G).map(([kk,gg]) => { const ic = safeImg((D().games[kk] || {}).icon); return `<button class="gi" data-gp="${kk}" aria-pressed="${kk === k}" style="--gc:${gg.c}">${ic ? `<img src="${esc(ic)}" alt="" width="56" height="56">` : `<span class="gi-f" style="background:${gg.c}">${esc(gg.n.slice(0, 2))}</span>`}<span>${esc(gg.n)}</span></button>`; }).join('')}</div>`;
+  const games = Object.entries(G);
+  let h = `<div class="top"><h1>Game</h1><button class="btn ink" data-settings style="height:40px">Cài đặt</button></div><div class="gicons" role="group" aria-label="Chọn game" style="--n:${games.length}">${games.map(([kk,gg]) => { const ic = safeImg((D().games[kk] || {}).icon); return `<button class="gi" data-gp="${kk}" aria-pressed="${kk === k}" style="--gc:${gg.c}">${ic ? `<img src="${esc(ic)}" alt="" width="56" height="56">` : `<span class="gi-f" style="background:${gg.c}">${esc(gg.n.slice(0, 2))}</span>`}<span>${esc(gg.n)}</span></button>`; }).join('')}</div>`;
   const art = cur && safeImg(cur.img);
   h += `<section class="hero" style="background:${g.c}">${art ? `<img class="vart" src="${esc(art)}" alt="Art phiên bản ${esc(cur.title)}" loading="lazy">` : ''}<div class="row" style="justify-content:space-between;align-items:flex-start"><div><div style="font-size:13px;font-weight:600">${esc(g.n)} đang ở</div><div class="num" style="font-size:26px;line-height:1.1">${esc(cur ? cur.title : 'Chưa rõ phiên bản')}</div></div>${cur ? `<div style="text-align:right"><div class="num" style="font-size:34px;line-height:1">${left(cur.e)[0]}</div><div style="font-size:12px">${left(cur.e)[1]} còn lại</div></div>` : ''}</div>${cur ? `<div class="vbar" role="img" aria-label="Đã qua ${pct}% phiên bản"><span style="width:${pct}%"></span></div><div class="row" style="justify-content:space-between;font-size:13px"><span>${dd(cur.s)}</span><span>${dd(cur.e)}</span></div>` : ''}${next ? `<div style="font-size:14px">Tiếp theo: <b>${esc(next.title)}</b>, ${WD[vw(next.s)].toLowerCase()} ${dd(next.s)}${next.predicted ? ' (dự kiến)' : ''}</div>` : ''}</section>`;
   if (ls || eg.length) h += `<section class="card"><h2 style="margin-bottom:8px">Mốc quan trọng</h2><div class="kv">${ls ? `<span>${esc(ls.title)}${ls.predicted ? ' (dự kiến)' : ''}</span><b>${dd(ls.s)} ${hm(ls.s)}</b>` : ''}${eg.map(i => `<span>${esc(i.title)} kết thúc<br><span class="small">${esc(i.recur || '')}${i.reward ? ', ' + esc(i.reward) : ''}</span></span><b>${dd(i.e)}</b>`).join('')}</div></section>`;

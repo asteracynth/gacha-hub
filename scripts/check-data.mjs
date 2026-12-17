@@ -1,6 +1,7 @@
 // Validates data/*.json before deploy. Exit code 1 on any error.
 // Usage: node scripts/check-data.mjs
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { findInternalKeys } from '../crawler/lib/util.mjs';
 
 const GAMES = ['gi', 'zzz', 'hsr', 'ww', 'idv', 'pp', 'tft'];
 const KINDS = ['patch', 'banner', 'event', 'endgame', 'livestream'];
@@ -47,12 +48,22 @@ if (feed) {
     if (u.date != null) date(`upcoming ${u.name}.date`, u.date);
     if (u.status !== 'official' && u.src === 'official') errors.push(`upcoming ${u.name}: leak/beta không được ghi src official`);
   }
+  for (const p of findInternalKeys(feed, 'feed')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
 }
-read('data/offline.json');
+const offline = read('data/offline.json');
+if (offline) {
+  for (const p of findInternalKeys(offline, 'offline')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
+}
 read('data/prefs.json');
 read('data/health.json');
 read('data/rules/income.json');
 read('data/rules/daily.json');
+if (existsSync(new URL('../data/games.json', import.meta.url))) {
+  const games = read('data/games.json');
+  if (games) {
+    for (const p of findInternalKeys(games, 'games')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
+  }
+}
 
 const redeemedUrl = new URL('../data/redeemed.json', import.meta.url);
 if (existsSync(redeemedUrl)) {
@@ -79,7 +90,6 @@ if (existsSync(redeemedUrl)) {
 }
 
 // data/ is published on the public site: no login cookie or token may ever be in it
-import { readdirSync } from 'node:fs';
 const SECRET_RE = /\b(stoken(_v2)?|ltoken(_v2)?|cookie_token(_v2)?|login_ticket|account_mid_v2|ltmid_v2)\s*["=:]/i;
 for (const f of readdirSync(new URL('../data/', import.meta.url)).filter(f => f.endsWith('.json'))) {
   const raw = readFileSync(new URL('../data/' + f, import.meta.url), 'utf8');
