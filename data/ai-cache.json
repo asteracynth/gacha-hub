@@ -948,5 +948,179 @@
  "sum:gi-ann-20661:e298551533": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện là sự kiện khiêu chiến gồm 4 ải, mỗi ải có điều kiện thắng thua và quy tắc đặc biệt riêng. Nhà Lữ Hành cần hoàn thành các nhiệm vụ điều kiện, sau đó đến chỗ \"Tiểu Hoàng Tử\" trong Quán Rượu Đuôi Mèo để chọn ải, tận dụng quy tắc và tránh điều kiện thua. Hoàn thành mỗi ải sẽ nhận được phần thưởng tương ứng.",
  "sum:zzz-ann-1364:fdcde4ed1a": "Tấm Lòng Không Ngờ Đến! là sự kiện xem tổng cộng 14 Lời Nhắn Chân Thành tại chỗ Nữ Sinh Lên Kế Hoạch Sự Kiện ở Học Viện Aurelia. Mỗi ngày đăng nhập sẽ xem được 1 lời nhắn, còn lần đầu tiêu hao Điện Lượng mỗi ngày nhận 1 Thiệp Tâm Ý để xem thêm. Phần thưởng gồm Film Màu, Boopon và các loại nguyên liệu bồi dưỡng.",
  "sum:gi-ann-22076:21b289fed0": "Sự kiện web Băng Giá Sắp Tan yêu cầu hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật Genshin Impact. Hoàn thành nhiệm vụ trong các mục Chuẩn Bị Trước Chiến Đấu, Vận Động Chiến Đấu và Nhiệm Vụ Đặc Biệt (chỉ dành cho người chơi đăng ký mới hoặc trở về) để nhận Nguyên Thạch và Phiếu Tiếp Tế. Phiếu Tiếp Tế được dùng để quay thưởng nhận nhiều phần quà.",
- "sum:gi-ann-22044:25292b9289": "Sự kiện web Tìm Hiểu Nguyên Tắc Khác Biệt yêu cầu hạng mạo hiểm ≥20 và đã hoàn thành nhiệm vụ Ma Thần: Mở Đầu - Màn 3. Người chơi dùng máy chụp ảnh đặc biệt để xoay, phóng to hình ảnh lập thể, rồi tìm 7 điểm khác biệt giữa “Cảnh Ban Đầu” và “Cảnh Khác Biệt” trong mỗi ải. Sự kiện gồm 5 ải mở lần lượt, mỗi ải hoàn thành sẽ nhận phần thưởng tương ứng, tuy nhiên bài không nêu cụ thể loại thưởng."
+ "sum:gi-ann-22044:25292b9289": "Sự kiện web Tìm Hiểu Nguyên Tắc Khác Biệt yêu cầu hạng mạo hiểm ≥20 và đã hoàn thành nhiệm vụ Ma Thần: Mở Đầu - Màn 3. Người chơi dùng máy chụp ảnh đặc biệt để xoay, phóng to hình ảnh lập thể, rồi tìm 7 điểm khác biệt giữa “Cảnh Ban Đầu” và “Cảnh Khác Biệt” trong mỗi ải. Sự kiện gồm 5 ải mở lần lượt, mỗi ải hoàn thành sẽ nhận phần thưởng tương ứng, tuy nhiên bài không nêu cụ thể loại thưởng.",
+ "news:hsr-post-47838673": {
+  "text": "Giới thiệu nhân vật Astra Yao, mở đầu bằng truyền thuyết về 'âm nhạc tinh tú' được tạo ra vào ngày cuối cùng của vũ trụ. Bài viết lưu ý chỉ số trong bản demo chiến đấu chỉ mang tính tham khảo, còn bản phát hành chính thức là bản cuối cùng.",
+  "at": "2026-12-17T12:32:15.686Z"
+ },
+ "news:hsr-post-47838044": {
+  "text": "Bài xem trước nhân vật Astra Yao (Harmony: Quantum) và nón ánh sáng 'Shine Bright Like Her (Harmony)'.",
+  "at": "2026-12-17T12:32:15.686Z"
+ },
+ "news:gi-post-47832778": {
+  "text": "Phiên bản 7.3 'The World She Loves' đã ra mắt cùng sự kiện Discord Quest. Người chơi hoàn thành nhiệm vụ có cơ hội nhận Primogem và các phần thưởng giới hạn thời gian.",
+  "at": "2026-12-17T12:32:15.686Z"
+ },
+ "news:gi-post-47821413": {
+  "text": "Chương trình khuyến khích Miliastra Wonderland trong phiên bản 7.3 diễn ra từ 16/12/2026 đến 26/01/2027. Các tác giả có màn Wonderland được người chơi trải nghiệm sẽ đủ điều kiện nhận thu nhập từ sáng tạo.",
+  "at": "2026-12-17T12:32:15.686Z"
+ },
+ "news:pp-post-47812011": {
+  "text": "Sự kiện có thưởng 'Lời Chào Lễ Hội Quà Tinh Tú' cho phép người chơi tự viết thiệp mừng gửi bạn bè, hàng xóm hoặc chính mình. Việc hoàn thành thiệp sẽ mở khóa mã đổi quà lễ hội.",
+  "at": "2026-12-17T12:32:15.686Z"
+ },
+ "news:gi-post-47811503": {
+  "text": "Chương VII của nhiệm vụ Archon, gồm 'To a Dawn Unstained' và 'The World She Loves', đã có mặt trong game. Bài viết mang thông điệp về việc thoát khỏi lời nguyền để đón một bình minh không hoen ố.",
+  "at": "2026-12-17T12:32:15.686Z"
+ },
+ "news:gi-post-47811355": {
+  "text": "Sự kiện 'Tìm Hiểu Nguyên Tắc Khác Biệt: Thử Thách Đối Chiếu' diễn ra từ 18/12/2026 đến 28/12/2026. Người chơi cần đạt Hạng Phiêu Lưu 20 và hoàn thành nhiệm vụ Archon Prologue Hồi III, đồng thời nên hoàn thành Chương VII Hồi VIII và nhiệm vụ thế giới trước để có trải nghiệm tốt nhất.",
+  "at": "2026-12-17T12:32:15.686Z"
+ },
+ "offchar:gi:gi-ann-20661": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:gi:gi-post-47663312": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:gi:gi-ann-22034": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:zzz:zzz-ann-1385": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:zzz:zzz-post-47630002": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:zzz:zzz-post-47629675": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:zzz:zzz-post-47609690": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [
+   "Robin"
+  ],
+  "playable": null
+ },
+ "offchar:zzz:zzz-post-47597306": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:zzz:zzz-post-47577198": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [
+   "Robin"
+  ],
+  "playable": true
+ },
+ "offchar:zzz:zzz-post-47570535": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [
+   "Robin"
+  ],
+  "playable": true
+ },
+ "offchar:hsr:hsr-post-47710157": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:hsr:hsr-post-47507004": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:ww:ww-kuro-5903": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "names": [],
+  "playable": null
+ },
+ "tg:StarRailLeaks:14750": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14751": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14754": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14755": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": [
+   {
+    "name": "Hearthlorn",
+    "confidence": "low",
+    "postId": "14755"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14756": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": [
+   {
+    "name": "Xuanquan",
+    "confidence": "high",
+    "postId": "14756",
+    "version": "5.3"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14757": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14758": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14759": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14760": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14762": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14766": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14767": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": [
+   {
+    "name": "Firefly SP",
+    "confidence": "high",
+    "postId": "14767"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14768": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14769": {
+  "at": "2026-12-17T12:32:15.686Z",
+  "entries": []
+ }
 }
