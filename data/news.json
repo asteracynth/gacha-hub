@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T20:45:00+07:00",
+ "updatedAt": "2026-12-17T21:21:00+07:00",
  "items": [
   {
    "id": "hsr-post-47838673",
@@ -102,7 +102,7 @@
    "game": "hsr",
    "tag": "media",
    "title": "Honkai: Star Rail Tiến Đến Trời Sao - \"Ellen: Phép Thuật Đỉnh Cao Của Nội Trợ Cá Mập\"",
-   "summary": "After Keeping Up With Star Rail aired, viewers showed immense interest in Miss Ellen. Hence, an Interastral Peace Entertainment reporter immediately reached out to her for an exclusive interview.",
+   "summary": "Bài viết hài hước kể cảnh phóng viên đến phỏng vấn Ellen sau khi chương trình \"Keeping Up With Star Rail\" phát sóng, nhưng nhân vật liên tục ngủ và không trả lời. Bài cũng lưu ý chỉ số trong demo chiến đấu chỉ mang tính tham khảo, bản phát hành chính thức mới là bản cuối cùng.",
    "url": "https://www.hoyolab.com/article/47811354",
    "img": "img/hsr/659a4e6b987592.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/0231cfb04d19fc32e26a4e9ce3e48338_5541664450164373487.jpeg",
@@ -114,7 +114,7 @@
    "game": "gi",
    "tag": "event",
    "title": "Sự kiện web \"Băng Giá Sắp Tan\" mở hạn giờ",
-   "summary": ">> Click to Take Part in Event << 〓Event Duration〓 December 16, 2026 – December 29, 2026 23:59:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time.",
+   "summary": "Thông báo sự kiện web \"Băng Giá Sắp Tan\" sắp hết hạn, diễn ra từ 16/12/2026 đến 23:59:59 ngày 29/12/2026 (UTC+8). Phần thưởng không thể nhận sau khi sự kiện kết thúc, và người chơi từ Hạng Mạo Hiểm 1 trở lên được tham gia.",
    "url": "https://www.hoyolab.com/article/47811352",
    "img": "img/gi/6707e8e182789d.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/95436a33f468883f76f280865a279938_7376225233485543331.jpeg",
@@ -122,23 +122,11 @@
    "date": "2026-12-16T11:00:00+07:00"
   },
   {
-   "id": "gi-ann-22076",
-   "game": "gi",
-   "tag": "event",
-   "title": "Sự Kiện Web \"Băng Giá Sắp Tan\" Đã Mở, Tham Gia Chắc Chắn Nhận Nguyên Thạch Và Các Phần Thưởng Khác!",
-   "summary": "Sự kiện web \"Băng Giá Sắp Tan\" mở hạn giờ. >>Nhấn để tham gia sự kiện<< 〓Thời Gian Sự Kiện〓 2026/12/16 - 2026/12/29 23:59 *Sau khi kết thúc sự kiện sẽ không thể nhận thưởng, Nhà Lữ Hành hãy kịp thời…",
-   "url": "https://act.hoyoverse.com/ys/event/e20261216invite-1ng2vj/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261216snezhnaya&authkey_ver=1",
-   "img": "img/gi/6610be0daa3397.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/4e9ffa77457668487bedf6ed01362510_1354855672372873494_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-16T11:00:00+07:00"
-  },
-  {
    "id": "hsr-post-47809826",
    "game": "hsr",
    "tag": "character",
    "title": "Giới Thiệu Nhân Vật | Ellen",
-   "summary": "Hello, Trailblazers~ Today, we're bringing you a preview of the character Ellen (Destruction: Ice) and the Light Cone \"No Shifts on Rainy Days\" (Destruction)!",
+   "summary": "Giới thiệu nhân vật Ellen (thuộc đạo Hủy Diệt, hệ Băng) và Light Cone \"No Shifts on Rainy Days\" (đạo Hủy Diệt).",
    "url": "https://www.hoyolab.com/article/47809826",
    "img": "img/hsr/725f89ac2348d7.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/837dbab5dc712709e6c65d9a8ea46353_9095971320807812099.jpg",
@@ -150,7 +138,7 @@
    "game": "gi",
    "tag": "news",
    "title": "[Thưởng Nguyên Thạch] Tham Gia Thảo Luận Chủ Đề Anastasya, Danica Để Giành Nguyên Thạch",
-   "summary": "Olah! Hello, Traveler~ Join the discussion to get guaranteed avatar frames, and for a chance to win Primogems~ Anastasya Topic Discussion \"There is a plant in Snezhnaya called the Frostfairy Flower…",
+   "summary": "Hoạt động thảo luận có thưởng Nguyên Thạch và khung avatar, lấy chủ đề về Anastasya. Bài đăng trích dẫn đoạn nói về loài Hoa Sương Giá ở Snezhnaya, tượng trưng cho \"sự kiên cường\" và \"hy vọng không tắt\", rồi mời người chơi chia sẻ loài hoa mang ý nghĩa đặc biệt với họ.",
    "url": "https://www.hoyolab.com/article/47808674",
    "img": "img/gi/077ab4352bb0ad.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/1bd515812e4210888e04b9b4a555e3a9_4828933208180110677.jpg",
@@ -186,7 +174,7 @@
    "game": "gi",
    "tag": "update",
    "title": "Giới Thiệu Cập Nhật Phiên Bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\"",
-   "summary": "Dear Traveler, Below are the details of the Version 7.3 update \"The World She Loves\" and the update compensation.",
+   "summary": "Giới thiệu bản cập nhật 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\", bảo trì bắt đầu lúc 06:00 ngày 16/12/2026 (UTC+8), dự kiến kéo dài 5 giờ. Người chơi được bồi thường 300 Primogem cho bảo trì và 300 Primogem cho lỗi, đồng thời ra mắt nhân vật 5 sao Anastasya (Băng, cung thủ).",
    "url": "https://www.hoyolab.com/article/47807626",
    "img": "img/gi/b38c30d6358e72.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/d20040d4617c5c2d5a9480e7daf55ebb_3605570643565801068.png",
@@ -206,11 +194,23 @@
    "date": "2026-12-16T02:00:00+07:00"
   },
   {
+   "id": "gi-ann-22076",
+   "game": "gi",
+   "tag": "event",
+   "title": "Sự Kiện Web \"Băng Giá Sắp Tan\" Đã Mở, Tham Gia Chắc Chắn Nhận Nguyên Thạch Và Các Phần Thưởng Khác!",
+   "summary": "Thông báo mở sự kiện web \"Băng Giá Sắp Tan\" với cơ chế nhận Phiếu Tiếp Tế qua ba nhóm nhiệm vụ để đổi quà rút thưởng, tối đa 10, 25 và 14 phiếu cho từng nhóm. Người chơi mới hoặc quay lại nhận thêm tối đa 20 Nguyên Thạch, và sự kiện diễn ra từ 16/12 đến 29/12/2026.",
+   "url": "https://act.hoyoverse.com/ys/event/e20261216invite-1ng2vj/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261216snezhnaya&authkey_ver=1",
+   "img": "img/gi/6610be0daa3397.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/4e9ffa77457668487bedf6ed01362510_1354855672372873494_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-15T22:00:00+07:00"
+  },
+  {
    "id": "gi-post-47800507",
    "game": "gi",
    "tag": "news",
    "title": "Sưu Tầm Trang Phục - Hiên Ngang: Tham Gia Tùy Chọn Một Bộ Ngoại Hình Người Mẫu Trong Bộ \"Mũi Nhọn Băng Giá\"",
-   "summary": "〓Event Duration〓 After the Version 7.3 update – 2027/01/27 05:59 〓Event Rewards〓 A \"Frostline Carver\" Manekin Cosmetics Set of your choice and Geodes of Replication 〓Eligibility〓 After awakening your…",
+   "summary": "Sự kiện Manekin \"Mũi Nhọn Băng Giá\" sau bản cập nhật 7.3 đến 05:59 ngày 27/01/2027, người chơi cần đã thức tỉnh Manekin Miliastra Wonderland. Phần thưởng là một bộ trang phục \"Frostline Carver\" tự chọn và Geodes of Replication.",
    "url": "https://www.hoyolab.com/article/47800507",
    "img": "img/gi/2976f723cc9e18.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/230bcbd931b52da03811b1623ab3fa88_1083068448737393325.jpg",
@@ -222,7 +222,7 @@
    "game": "gi",
    "tag": "news",
    "title": "\"Kho Báu Kỳ Vực - Ánh Mây Mờ Sương\" Cập Nhật Ngoại Hình Người Mẫu",
-   "summary": "〓Event Ode Duration〓 After the Version 7.3 update — 2027/01/26 14:59 〓Event Ode Details〓 ● During the event, the limited Legendary (5-Star) Cosmetic \"Cloud Edge's Glory\" and Elite (4-Star) Cosmetics…",
+   "summary": "Sự kiện Manekin \"Kho Báu Kỳ Vực - Ánh Mây Mờ Sương\" đến 14:59 ngày 26/01/2027, có trang phục giới hạn 5 sao \"Cloud Edge's Glory\" và các trang phục 4 sao khác. Nhận trang phục 5 sao lần thứ hai cho cùng một Manekin sẽ mở khóa phiên bản thăng cấp \"Blazing Radiance\".",
    "url": "https://www.hoyolab.com/article/47800254",
    "img": "img/gi/8a2ea39c088daf.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/bdbe67d11c225d4383c3c38221c5016f_1319383705114077172.jpg",
@@ -314,6 +314,18 @@
    "date": "2026-12-14T11:10:00+07:00"
   },
   {
+   "id": "zzz-post-47788146",
+   "game": "zzz",
+   "tag": "event",
+   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
+   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
+   "url": "https://www.hoyolab.com/article/47788146",
+   "img": "img/zzz/50736b7e9148cf.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
    "id": "gi-post-47788145",
    "game": "gi",
    "tag": "update",
@@ -350,6 +362,18 @@
    "date": "2026-12-14T11:00:00+07:00"
   },
   {
+   "id": "ww-kuro-5903",
+   "game": "ww",
+   "tag": "news",
+   "title": "New Vehicle Revealed | Strider Mechsuit",
+   "summary": "You'll unlock the all-new Strider Mechsuit on your adventures in the New Federation. Here's what it can do!",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5903",
+   "img": "img/ww/6f1b14b664da56.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/35xnmsljvaer4k5p6d-1797216070455.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-14T09:46:00+07:00"
+  },
+  {
    "id": "gi-ann-22037",
    "game": "gi",
    "tag": "event",
@@ -359,7 +383,7 @@
    "img": "img/gi/531c733f3ff3cb.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg",
    "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
+   "date": "2026-12-13T22:00:00+07:00"
   },
   {
    "id": "gi-ann-22038",
@@ -371,7 +395,7 @@
    "img": "img/gi/8e75e6fd5a312b.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8e614600df055290f8356bfc39ecd61a_4872811624330493793_transformed.jpg",
    "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
+   "date": "2026-12-13T22:00:00+07:00"
   },
   {
    "id": "gi-ann-22043",
@@ -383,7 +407,7 @@
    "img": "img/gi/8a3bca7851150e.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/076de6bb31bf170b6cc119466f623a89_242021472982806498_transformed.jpg",
    "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
+   "date": "2026-12-13T22:00:00+07:00"
   },
   {
    "id": "gi-ann-22039",
@@ -395,7 +419,7 @@
    "img": "img/gi/8b7569e977ab53.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/cf550fba8c07670eacebbd1ebc7564c0_4309707257776844342_transformed.jpg",
    "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
+   "date": "2026-12-13T22:00:00+07:00"
   },
   {
    "id": "gi-ann-22040",
@@ -407,7 +431,7 @@
    "img": "img/gi/63037a70d986fb.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/51064be73d6781d9df9fb47f49a16609_9040920431975001183_transformed.jpg",
    "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
+   "date": "2026-12-13T22:00:00+07:00"
   },
   {
    "id": "gi-ann-20661",
@@ -419,31 +443,7 @@
    "img": "img/gi/73e6a32dafff6e.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/ef1122dd2ecbb781ac43a4b0965ef182_7095363590189262107.jpg",
    "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "zzz-post-47788146",
-   "game": "zzz",
-   "tag": "event",
-   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
-   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
-   "url": "https://www.hoyolab.com/article/47788146",
-   "img": "img/zzz/50736b7e9148cf.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5903",
-   "game": "ww",
-   "tag": "news",
-   "title": "New Vehicle Revealed | Strider Mechsuit",
-   "summary": "You'll unlock the all-new Strider Mechsuit on your adventures in the New Federation. Here's what it can do!",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5903",
-   "img": "img/ww/6f1b14b664da56.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/35xnmsljvaer4k5p6d-1797216070455.jpg",
-   "source": "Kuro Games",
-   "date": "2026-12-14T09:46:00+07:00"
+   "date": "2026-12-13T22:00:00+07:00"
   },
   {
    "id": "hsr-post-47767188",
@@ -674,18 +674,6 @@
    "date": "2026-12-11T18:50:00+07:00"
   },
   {
-   "id": "gi-post-47757008",
-   "game": "gi",
-   "tag": "news",
-   "title": "Số trời có thể đoán, cơ duyên sắp tới",
-   "summary": "",
-   "url": "https://www.hoyolab.com/article/47757008",
-   "img": "img/gi/ae5c51644e3912.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/f42890b3804b4e3bb3f0dd9eb4e4d0c8_5171992723372868809.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T17:00:00+07:00"
-  },
-  {
    "id": "pp-post-47757005",
    "game": "pp",
    "tag": "update",
@@ -694,6 +682,18 @@
    "url": "https://www.hoyolab.com/article/47757005",
    "img": "img/pp/4b3fa473658056.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/7f73bebdf57338020b5b3f8983bd3a1b_6830385719263527531.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-11T17:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47757008",
+   "game": "gi",
+   "tag": "news",
+   "title": "Số trời có thể đoán, cơ duyên sắp tới",
+   "summary": "",
+   "url": "https://www.hoyolab.com/article/47757008",
+   "img": "img/gi/ae5c51644e3912.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/f42890b3804b4e3bb3f0dd9eb4e4d0c8_5171992723372868809.jpeg",
    "source": "HoYoLAB",
    "date": "2026-12-11T17:00:00+07:00"
   },

@@ -472,8 +472,8 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-17T13:45:22.210Z",
- "articles": 140,
+ "lastRun": "2026-12-17T14:21:05.304Z",
+ "articles": 289,
  "portraits": {
   "hsr:lc:Upon the First Echo of 'Aha'": {
    "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest/scale-to-width-down/480?cb=20261111034006",
@@ -659,9 +659,9 @@
  "portraitsV": 4,
  "suggestAt": "2026-12-14T09:59:54.544Z",
  "lastGameRun": {
-  "gi": "2026-12-17T12:32:15.686Z",
+  "gi": "2026-12-17T14:21:05.304Z",
   "zzz": "2026-12-17T13:45:22.210Z",
-  "hsr": "2026-12-17T12:32:15.686Z",
+  "hsr": "2026-12-17T14:21:05.304Z",
   "pp": "2026-12-17T12:32:15.686Z",
   "ww": "2026-12-17T12:32:15.686Z",
   "tft": "2026-12-17T12:32:15.686Z",
@@ -685,5 +685,37 @@
    "14768",
    "14769"
   ]
+ },
+ "aliasLookup": {
+  "gi:pingmo": {
+   "at": "2026-12-17T14:21:05.304Z",
+   "alias": "Madame Ping",
+   "npcBefore": true
+  },
+  "gi:qingping": {
+   "at": "2026-12-17T14:21:05.304Z",
+   "alias": null,
+   "npcBefore": false
+  },
+  "hsr:ellen": {
+   "at": "2026-12-17T14:21:05.304Z",
+   "alias": null,
+   "npcBefore": false
+  },
+  "hsr:astrayao": {
+   "at": "2026-12-17T14:21:05.304Z",
+   "alias": null,
+   "npcBefore": false
+  },
+  "hsr:hearthlorn": {
+   "at": "2026-12-17T14:21:05.304Z",
+   "alias": null,
+   "npcBefore": false
+  },
+  "hsr:xuanquan": {
+   "at": "2026-12-17T14:21:05.304Z",
+   "alias": null,
+   "npcBefore": false
+  }
  }
 }
