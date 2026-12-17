@@ -267,3 +267,16 @@ input[type=text]::placeholder{text-transform:none}
 .crow-info{display:flex;flex-direction:column;gap:1px;min-width:0}
 .crow-name{display:flex;align-items:center;gap:6px;font-weight:600;font-size:14px}
 .crow select{height:36px;font-size:14px;flex:none;max-width:46%}
+/* ---- news feed (Today tab) ---- */
+.news-sec{display:flex;flex-direction:column;gap:10px}
+.news-sec .sechead{margin-bottom:0}
+.news-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.ncard{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.nimg{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--bg)}
+.nbody{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nmeta{gap:6px 8px;flex-wrap:wrap}
+.nmeta-g{display:inline-flex;align-items:center;gap:5px}
+.ntitle{font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.nlink{margin-top:auto;padding-top:2px;font-weight:600;align-self:flex-start}
+.nmore{align-self:center;min-width:160px}
+@media (min-width:900px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}

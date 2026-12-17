@@ -12,6 +12,7 @@ App cá nhân (PWA) theo dõi phiên bản, banner, event, endgame, code và nh�
 |---|---|
 | `web/` | PWA tĩnh: `index.html`, `styles.css`, `app.js`, service worker, manifest, icon |
 | `data/feed.json` | `items` (patch, banner, event, endgame, livestream), `codes`, `upcoming` |
+| `data/news.json` | bảng tin chọn lọc của các game gacha (tiêu đề, tóm tắt tiếng Việt, ảnh, link gốc) |
 | `data/offline.json` | giá Steam, bảng tin, gợi ý game |
 | `data/prefs.json` | `starred`, `wishlist`, `newsGames`: sửa thẳng file |
 | `data/health.json` | trạng thái nguồn dữ liệu của từng game |
@@ -21,6 +22,13 @@ App cá nhân (PWA) theo dõi phiên bản, banner, event, endgame, code và nh�
 | `scripts/auto-redeem.py` | tự động nhập code & điểm danh HoYo (`pp`, `gi`, `zzz`, `hsr`) qua `redeem.yml`: quét code 2 lần/ngày (08:23 và 20:23 giờ VN), chỉ cài thư viện và đăng nhập khi có code mới; điểm danh 1 lần/ngày lúc 00:17 giờ VN; chạy tay từ nút **Nhập ngay** trên app |
 
 Giờ lưu dạng ISO có múi giờ, ví dụ `2026-12-16T11:00:00+07:00`. App luôn hiển thị theo giờ Việt Nam.
+
+## Bảng tin
+
+- Tab **Hôm nay** có khối **Bảng tin** tổng hợp tin chọn lọc từ các nguồn crawler đã cào (HoYoLAB, thông báo trong game, Kuro Games, Riot Games): giữ PV/trailer, giới thiệu nhân vật, bản cập nhật, dev note, livestream; tự loại giveaway, khảo sát, bảo trì, lỗi kỹ thuật và hình nền.
+- Bài mới được tóm tắt 1–2 câu tiếng Việt bằng Haiku (cache theo `news:<id>` trong `data/ai-cache.json`, tối đa 8 bài mới/lần chạy; bài chưa tóm tắt dùng đoạn đầu cắt gọn ở ranh giới câu/từ), ảnh nén WebP lưu ở `data/img/`.
+- Bảng tin tuân theo lịch cào từng game (chỉ cập nhật game đến hạn, giữ nguyên tin của game chưa đến hạn/đang tắt), lưu tối đa 60 tin trong 30 ngày gần nhất tại `data/news.json`.
+- Trên web có bộ lọc theo game (mặc định các game đang theo dõi `starred` nếu có, kèm nút **Tất cả**) và nút **Xem thêm**; bảng tin Offline (Steam) ở tab **Offline** giữ nguyên.
 
 ## Chạy thử trên máy
 

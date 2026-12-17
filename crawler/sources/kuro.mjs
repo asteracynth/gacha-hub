@@ -3,17 +3,24 @@
 // - banners: "[Version X Featured Resonator/Weapon Convene: Phase N]" (plain text with exact times)
 // - events: "Upcoming Events in Wuthering Waves Version X" is one long picture, read by the AI step
 import { http, htmlToText, findRange, isoVN, parseServer, fromServer, uniq, picturesWithText } from '../lib/util.mjs';
+import { isNewsWorthy } from './news.mjs';
 
 const BASE = 'https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/en/';
 const MONTHS = { january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12 };
 const page = id => `https://wutheringwaves.kurogame.com/en/main/news/detail/${id}`;
-const article = async a => { const d = await http(`${BASE}article/${a.articleId}.json`); return { html: String(d.articleContent || d.content || ''), text: htmlToText(d.articleContent || d.content || '') }; };
 const imagesOf = html => [...new Set([...html.replace(/&quot;/g, '"').replace(/&amp;/g, '&').matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map(m => m[1]).filter(u => /^https:/.test(u)))];
 
 export async function crawlKuro() {
   const menu = await http(BASE + 'ArticleMenu.json');
   const list = (Array.isArray(menu) ? menu : menu.data || []).sort((x, y) => String(y.createTime).localeCompare(String(x.createTime)));
-  const items = [], pages = [], now = Date.now();
+  const items = [], pages = [], now = Date.now(), fetched = new Map();
+  const article = async a => {
+    if (fetched.has(a.articleId)) return fetched.get(a.articleId);
+    const d = await http(`${BASE}article/${a.articleId}.json`);
+    const res = { html: String(d.articleContent || d.content || ''), text: htmlToText(d.articleContent || d.content || '') };
+    fetched.set(a.articleId, res);
+    return res;
+  };
 
   // ---- versions ----
   const ver = t => (t.match(/Version (\d+\.\d+)/i) || [])[1];
@@ -74,5 +81,23 @@ export async function crawlKuro() {
     const { html } = await article(a);
     pages.push({ id: a.articleId, title: a.articleTitle, ver: ver(a.articleTitle), images: imagesOf(html), created: parseServer(a.createTime), url: page(a.articleId) });
   }
-  return { items, pages, note: `${list.length} bài, ${items.filter(i => i.kind === 'banner').length} banner, ${pages.length} trang event` };
+
+  // ---- recent articles for the news feed (reuses already-fetched bodies; at most a few extra CDN JSON reads) ----
+  const articles = [];
+  let extra = 0;
+  for (const a of list.slice(0, 35)) {
+    const created = parseServer(a.createTime);
+    if (!created || now - +created > 35 * 864e5) continue;
+    const title = String(a.articleTitle || '').trim();
+    if (!title) continue;
+    let body = fetched.get(a.articleId) || null;
+    const desc = htmlToText(a.articleDesc || '');
+    if (!body && !desc && extra < 6 && isNewsWorthy(title)) {
+      extra++;
+      body = await article(a).catch(() => null);
+    }
+    const img = a.suggestCover || (body ? imagesOf(body.html)[0] : '') || '';
+    articles.push({ id: `ww-kuro-${a.articleId}`, game: 'ww', title, text: body?.text || desc, img, url: page(a.articleId), date: created.toISOString(), source: 'Kuro Games' });
+  }
+  return { items, pages, articles, note: `${list.length} bài, ${items.filter(i => i.kind === 'banner').length} banner, ${pages.length} trang event` };
 }

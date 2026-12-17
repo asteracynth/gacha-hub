@@ -2,6 +2,7 @@
 // Starsea Call posts carry their dates in the text. For every game the posts are also kept as
 // articles for the AI extraction step.
 import { http, htmlToText, findRange, isoVN, uniq } from '../lib/util.mjs';
+import { classifyNews, NEWS_MAX_AGE_DAYS } from './news.mjs';
 
 const GID = { gi: 2, zzz: 8, hsr: 6, pp: 10 };
 const hdr = (lang = 'en-us') => ({ Origin: 'https://www.hoyolab.com', Referer: 'https://www.hoyolab.com/', 'x-rpc-language': lang, 'x-rpc-show-translated': 'false' });
@@ -17,26 +18,46 @@ const SEARCH = { zzz: 'Intel Report', gi: 'Special Program Overview' };
 const CALENDAR_EXCLUDE = /\b(wallpapers?|backgrounds?|lockscreens?|screensavers?|stickers?|emojis?|avatars?|frames?|badges?|widgets?|themes?|ringtones?|printables?|downloads?|downloadable|giveaways?|raffles?|contests?|fan\s*arts?|cosplays?|merch(?:andise)?|soundtracks?|ost)\b|hình nền|ảnh nền|tải về|quà tải/i;
 export const isCalendarPost = title => /\bEvent Calendar\b/i.test(String(title || '')) && !CALENDAR_EXCLUDE.test(String(title || ''));
 
-export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
+const deltaText = raw => {
+  if (!raw) return '';
+  try { return JSON.parse(raw).map(op => typeof op.insert === 'string' ? op.insert : '\n').join('').replace(/\n{3,}/g, '\n\n').trim(); } catch { return ''; }
+};
+
+export async function crawlHoyolab(game, { seen = new Set(), summarized = null, max = 20 } = {}) {
   const posts = [];
+  const listDesc = x => {
+    const raw = x?.post?.desc || (typeof x?.post?.content === 'string' && !/^\s*[\[{]/.test(x.post.content) ? x.post.content : '');
+    let t = htmlToText(raw);
+    if (t.length < 25 && x?.post?.structured_content) t = deltaText(x.post.structured_content);
+    return t.length >= 25 ? t : '';
+  };
   for (const type of [1, 2, 3]) {
     const r = await http(`${API}getNewsList?gids=${GID[game]}&page_size=40&type=${type}`, { headers: hdr() });
     if (r.retcode !== 0) throw new Error(`getNewsList retcode ${r.retcode}`);
-    for (const x of r.data?.list || []) posts.push({ type, id: String(x.post.post_id), title: x.post.subject, created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' });
+    for (const x of r.data?.list || []) posts.push({ type, id: String(x.post.post_id), title: x.post.subject, desc: listDesc(x), created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' });
   }
-  // full text only for posts not processed before, newest first
+  // full text only for posts not processed before, newest first; seen posts that already have a cached
+  // news:<id> summary skip getPostFull, while unsummarized news-worthy seen posts without desc share the max budget
   // Petit Planet schedule posts are read on every run; other posts only once
   const CALL = /Starsea Call|Gọi Thuyền Biển Sao/i, EVENT = /Event Details|Seasonal Creation Event|Chi Tiết Sự Kiện|Giới Thiệu Sự Kiện|Sự Kiện Sáng Tạo/i;
   const sched = p => game === 'pp' && (CALL.test(p.title) || EVENT.test(p.title));
-  const fresh = posts.filter(p => sched(p) || !seen.has(p.id)).sort((a, b) => b.created - a.created).slice(0, max + posts.filter(sched).length);
+  const schedPosts = posts.filter(sched);
+  const unseen = posts.filter(p => !sched(p) && !seen.has(p.id)).sort((a, b) => b.created - a.created).slice(0, max);
+  const cutoffMs = Date.now() - NEWS_MAX_AGE_DAYS * 864e5;
+  const backfillBudget = summarized ? Math.min(Math.max(0, max - unseen.length), 8) : 0;
+  const needsSummaryText = backfillBudget > 0
+    ? posts
+        .filter(p => !sched(p) && seen.has(p.id) && !p.desc && +p.created >= cutoffMs && !summarized.has(`${game}-post-${p.id}`) && classifyNews({ title: p.title }).keep)
+        .sort((a, b) => b.created - a.created)
+        .slice(0, backfillBudget)
+    : [];
+  const fresh = [...schedPosts, ...unseen, ...needsSummaryText];
   for (const p of fresh) {
     try {
       const post = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: hdr() })).data?.post?.post || {};
       p.text = htmlToText(post.content);
       // newer posts keep their text in structured_content (Quill delta); content is just a language tag
-      if (p.text.length < 40 && post.structured_content) {
-        try { p.text = JSON.parse(post.structured_content).map(op => typeof op.insert === 'string' ? op.insert : '\n').join('').replace(/\n{3,}/g, '\n\n').trim(); } catch {}
-      }
+      if (p.text.length < 40 && post.structured_content) p.text = deltaText(post.structured_content);
     }
     catch (e) { p.error = e.message; }
   }
@@ -67,14 +88,21 @@ export async function crawlHoyolab(game, { seen = new Set(), max = 20 } = {}) {
       }
     }
   }
-  const articles = posts.filter(p => p.text).map(p => ({ id: `${game}-post-${p.id}`, title: p.title, text: p.text, img: p.cover, url: `https://www.hoyolab.com/article/${p.id}`, date: p.created.toISOString() }));
+  const articles = posts.map(p => {
+    const t = twin(p);
+    return { id: `${game}-post-${p.id}`, game, title: p.title, viTitle: t?.title || '', text: p.text || p.desc || '', img: t?.cover || p.cover, url: `https://www.hoyolab.com/article/${p.id}`, date: p.created.toISOString(), source: 'HoYoLAB' };
+  });
   // Vietnamese covers first: art for versions that have no update notice yet
   // official livestream time: "Version 7.3 Special Program Preview … on 12/04/2026 at 07:00 AM (UTC-5)"
   const livestreams = [];
   for (const p of posts.filter(p => /Special Program/i.test(p.title) && /Version \d+\.\d+/i.test(p.title)).slice(0, 2)) {
     try {
-      const post = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: hdr() })).data?.post?.post || {};
-      let t = htmlToText(post.content); if (t.length < 40 && post.structured_content) t = JSON.parse(post.structured_content).map(o => typeof o.insert === 'string' ? o.insert : ' ').join('');
+      let t = p.text || '';
+      if (t.length < 40) {
+        const post = (await http(`${API}getPostFull?post_id=${p.id}`, { headers: hdr() })).data?.post?.post || {};
+        t = htmlToText(post.content);
+        if (t.length < 40 && post.structured_content) t = deltaText(post.structured_content);
+      }
       const m = t.match(/(\d{1,2})\/(\d{1,2})\/(\d{4}) at (\d{1,2}):(\d{2}) ?(AM|PM)? \(UTC([+-]\d{1,2})\)/i);
       if (!m) continue;
       let h = +m[4]; if (m[6]) { if (/PM/i.test(m[6]) && h < 12) h += 12; if (/AM/i.test(m[6]) && h === 12) h = 0; }

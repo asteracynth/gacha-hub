@@ -9,6 +9,11 @@ const API = {
   zzz: { base: 'https://sg-announcement-static.hoyoverse.com/common/nap_global/announcement/api/', q: 'game=nap&game_biz=nap_global&lang=en&bundle_id=nap_global&platform=pc&region=prod_gf_sg&level=60&uid=1300000000', maint: 5 },
   hsr: { base: 'https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/', q: 'game=hkrpg&game_biz=hkrpg_global&lang=en&bundle_id=hkrpg_global&platform=pc&region=prod_official_asia&level=70&uid=800000000', maint: 5 }
 };
+const NEWS_FALLBACK_URL = {
+  gi: 'https://genshin.hoyoverse.com/en/news',
+  zzz: 'https://zenless.hoyoverse.com/en-us/news',
+  hsr: 'https://hsr.hoyoverse.com/en-us/news'
+};
 const PATCH_DAYS = 42;
 const SKIP = /new stages?\b|mission description|collaboration warp details|project astro-warp|survey|phishing|fair use|community|top-up center|known issues|compensation|gameplay rules|what's new|new content overview|social media|faq|renaming|notice|daily check-in|new stock|store|city fund|recommended devices|resolution regarding/i;
 const ELEM = 'Pyro|Hydro|Anemo|Electro|Dendro|Cryo|Geo';
@@ -175,7 +180,10 @@ export async function crawlAnn(game) {
     const title = clean(a.title) || clean(a.subtitle) || clean(body[a.ann_id]?.title) || (text.split('\n')[0] || '').slice(0, 120);
     if (!title) continue;
     if (game === 'zzz' && /Limited-Time Channels/i.test(title)) { items.push(...zzzChannels(a, text, title)); continue; }
-    articles.push({ id: `${game}-ann-${a.ann_id}`, title, text, vi: VI[a.ann_id]?.text || "", img: art(a) });
+    const web = webLink(VI[a.ann_id]?.html || html) || webLink(html);
+    // getAnnList has no separate publish_time on most endpoints; start_time is when the notice starts displaying in-game
+    const annDate = listTime(a.publish_time || a.create_time || a.start_time);
+    articles.push({ id: `${game}-ann-${a.ann_id}`, game, title, viTitle: viTitle(a.ann_id), text, vi: VI[a.ann_id]?.text || '', img: art(a), url: web || NEWS_FALLBACK_URL[game] || '', date: annDate ? annDate.toISOString() : '', source: 'Thông báo game' });
     if (/Update (Details|Announcement)/i.test(title) || SKIP.test(title)) continue;
     if (a.group === 'Miliastra Wonderland' || /permanently (?:join|available)|Limited-Time Channels|Outstanding Partner|Creator Contest|Submission/i.test(title + ' ' + text.slice(0, 400))) continue;
     const listEnd = listTime(a.end_time);
@@ -192,7 +200,6 @@ export async function crawlAnn(game) {
     }
     const isWish = game === 'gi' ? /^Event Wish/i.test(title) : /Signal Search|Exclusive Channel|W-Engine Channel|Bangboo Channel|An Outstanding Partner|Channels?\b/i.test(title);
     const base = { id: `${game}-ann-${a.ann_id}`, game, start: isoVN(start), end: isoVN(end), src: 'official', img: art(a) };
-    const web = webLink(VI[a.ann_id]?.html || html) || webLink(html);
     if (web) base.url = web;
     // the in-game notice has no public web page: its official text goes with the item instead
     else base.notice = noticeText(VI[a.ann_id]?.text || text);

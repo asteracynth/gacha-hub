@@ -3,6 +3,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { findInternalKeys } from '../crawler/lib/util.mjs';
 import { CRAWL_GAMES, ALLOWED_HOURS } from '../crawler/lib/schedule.mjs';
+import { NEWS_TAGS } from '../crawler/sources/news.mjs';
 
 const GAMES = ['gi', 'zzz', 'hsr', 'ww', 'idv', 'pp', 'tft'];
 const KINDS = ['patch', 'banner', 'event', 'endgame', 'livestream'];
@@ -54,6 +55,38 @@ if (feed) {
 const offline = read('data/offline.json');
 if (offline) {
   for (const p of findInternalKeys(offline, 'offline')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
+}
+let news = null;
+const newsUrl = new URL('../data/news.json', import.meta.url);
+if (existsSync(newsUrl)) {
+  news = read('data/news.json');
+  if (news !== null) {
+    if (typeof news !== 'object' || Array.isArray(news)) {
+      errors.push('data/news.json: phải là JSON object');
+    } else {
+      if (news.updatedAt != null) date('news.updatedAt', news.updatedAt);
+      if (!Array.isArray(news.items)) {
+        errors.push('news.items: phải là mảng');
+      } else {
+        const newsIds = new Set();
+        for (const n of news.items) {
+          const w = `news ${n?.id || '?'}`;
+          if (!n || typeof n !== 'object' || Array.isArray(n)) { errors.push('news item không hợp lệ'); continue; }
+          if (!n.id || typeof n.id !== 'string') errors.push('news item thiếu id');
+          else if (newsIds.has(n.id)) errors.push(`${w}: trùng id`);
+          else newsIds.add(n.id);
+          if (!GAMES.includes(n.game)) errors.push(`${w}: game "${n.game}" không hợp lệ`);
+          if (!NEWS_TAGS.includes(n.tag)) errors.push(`${w}: tag "${n.tag}" không hợp lệ`);
+          if (!n.title || typeof n.title !== 'string') errors.push(`${w}: thiếu title`);
+          if (typeof n.url !== 'string' || !/^https?:\/\/\S+$/i.test(n.url)) errors.push(`${w}: url không hợp lệ "${n.url}"`);
+          date(`${w}.date`, n.date);
+          if (n.summary !== undefined && typeof n.summary !== 'string') errors.push(`${w}: summary phải là chuỗi`);
+          if (n.imgSrc && (typeof n.imgSrc !== 'string' || !/^https?:\/\/\S+$/i.test(n.imgSrc))) errors.push(`${w}: imgSrc không hợp lệ "${n.imgSrc}"`);
+        }
+      }
+      for (const p of findInternalKeys(news, 'news')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
+    }
+  }
 }
 const prefs = read('data/prefs.json');
 if (prefs && prefs.crawl !== undefined) {
@@ -125,5 +158,5 @@ for (const f of readdirSync(new URL('../data/', import.meta.url)).filter(f => f.
 }
 for (const m of warn) console.log('cảnh báo:', m);
 for (const m of errors) console.error('lỗi:', m);
-console.log(errors.length ? `${errors.length} lỗi` : `Dữ liệu hợp lệ (${feed?.items?.length ?? 0} item, ${feed?.codes?.length ?? 0} code, ${feed?.upcoming?.length ?? 0} nhân vật sắp ra)`);
+console.log(errors.length ? `${errors.length} lỗi` : `Dữ liệu hợp lệ (${feed?.items?.length ?? 0} item, ${feed?.codes?.length ?? 0} code, ${feed?.upcoming?.length ?? 0} nhân vật sắp ra, ${news?.items?.length ?? 0} tin)`);
 process.exit(errors.length ? 1 : 0);

@@ -36,3 +36,40 @@ export async function summarize(entries, cache, { max = 30 } = {}) {
   }
   return { summaries: out, done, sonnet, failed, waiting: Math.max(0, todo.length - max) };
 }
+
+const NEWS_PROMPT = list => `Tóm tắt từng tin game dưới đây bằng tiếng Việt, mỗi tin 1–2 câu ngắn gọn: nội dung chính hoặc điểm nổi bật của bài viết. Giọng trung tính, không xưng hô, không bịa thêm thông tin ngoài bài.
+Trả về DUY NHẤT JSON: {"summaries":{"<id>":"<tóm tắt>"}}
+
+${list.map(x => `### id: ${x.id}\nTiêu đề: ${x.title}\n${String(x.text || '').slice(0, 2000)}`).join('\n\n')}`;
+
+const goodNews = s => typeof s === 'string' && s.trim().length >= 20 && s.trim().length <= 320 && /[àáảãạăắằẳẵặâấầẩẫậđèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵ]/i.test(s) && (s.trim().match(/[.!?](\s|$)/g) || []).length <= 3;
+
+export async function summarizeNews(entries, cache, { max = 8, ask = askJson } = {}) {
+  const key = e => `news:${e.id}`;
+  const out = {}, todo = [];
+  for (const e of entries) {
+    if (!e || !e.id) continue;
+    const c = cache[key(e)];
+    if (c) out[e.id] = c;
+    else if ((e.text && e.text.length >= 25) || (e.title && e.title.length >= 15)) todo.push(e);
+  }
+  let done = 0, failed = 0;
+  for (let k = 0; k < Math.min(todo.length, max); k += 8) {
+    const batch = todo.slice(k, Math.min(k + 8, max));
+    try {
+      const { data } = await ask(HAIKU, NEWS_PROMPT(batch), tmpdir());
+      const sums = data?.summaries || {};
+      for (const e of batch) {
+        if (goodNews(sums[e.id])) {
+          out[e.id] = cache[key(e)] = sums[e.id].trim();
+          done++;
+        } else {
+          failed++;
+        }
+      }
+    } catch {
+      failed += batch.length;
+    }
+  }
+  return { summaries: out, done, failed, waiting: Math.max(0, todo.length - max) };
+}

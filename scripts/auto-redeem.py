@@ -109,7 +109,7 @@ def clean_reward(raw: str | None) -> str:
     return s
 
 
-def fetch_hoyo_codes(game: str) -> list[dict[str, str]]:
+def fetch_hoyo_codes(game: str) -> list[dict[str, str]] | None:
     param = GAME_CONFIG[game]["hoyo_codes_param"]
     url = f"https://hoyo-codes.seria.moe/codes?game={param}"
     req = urllib.request.Request(url, headers={"User-Agent": "gacha-radar-redeem/1.0"})
@@ -118,11 +118,15 @@ def fetch_hoyo_codes(game: str) -> list[dict[str, str]]:
             payload = json.loads(resp.read().decode("utf-8"))
     except Exception as exc:
         print(f"[WARN] Failed to fetch hoyo-codes for {game}: {exc}")
-        return []
+        return None
+
+    if not isinstance(payload, dict) or not isinstance(payload.get("codes"), list):
+        print(f"[WARN] Unexpected hoyo-codes payload for {game}")
+        return None
 
     out: list[dict[str, str]] = []
     seen: set[str] = set()
-    for item in payload.get("codes") or []:
+    for item in payload["codes"]:
         if not isinstance(item, dict) or not item.get("code"):
             continue
         status = item.get("status")
@@ -140,10 +144,10 @@ def collect_codes(
     games: list[str],
     feed: dict[str, Any],
     manual_code: str | None,
-) -> tuple[dict[str, list[str]], dict[str, list[dict[str, str]]]]:
+) -> tuple[dict[str, list[str]], dict[str, list[dict[str, str]] | None]]:
     now_dt = datetime.now(timezone.utc)
     by_game: dict[str, list[str]] = {g: [] for g in games}
-    hoyo_fetched: dict[str, list[dict[str, str]]] = {}
+    hoyo_fetched: dict[str, list[dict[str, str]] | None] = {}
 
     if manual_code:
         norm = manual_code.strip().upper()
@@ -157,7 +161,7 @@ def collect_codes(
 
         fetched = fetch_hoyo_codes(g)
         hoyo_fetched[g] = fetched
-        for entry in fetched:
+        for entry in (fetched or []):
             c = entry["code"]
             if c not in seen:
                 seen.add(c)
@@ -186,7 +190,7 @@ def collect_codes(
 
 def sync_discovered_codes(
     redeemed: dict[str, Any],
-    hoyo_fetched: dict[str, list[dict[str, str]]],
+    hoyo_fetched: dict[str, list[dict[str, str]] | None],
 ) -> bool:
     old_list = redeemed.get("discoveredCodes")
     if not isinstance(old_list, list):
@@ -197,9 +201,10 @@ def sync_discovered_codes(
         if isinstance(c, dict) and c.get("game") and c.get("code"):
             existing_by_key[(c["game"], str(c["code"]).strip().upper())] = c
 
-    # Only replace a game's entries when hoyo-codes returned at least one active code,
-    # so transient fetch failures keep previously discovered codes intact.
-    fetched_games = {g for g, entries in hoyo_fetched.items() if entries}
+    # Replace a game's entries whenever hoyo-codes succeeded (entries is a list,
+    # even if empty -> previously discovered codes have expired). When fetch failed
+    # (entries is None), keep previously discovered codes for that game intact.
+    fetched_games = {g for g, entries in hoyo_fetched.items() if isinstance(entries, list)}
     if not fetched_games:
         return False
 
@@ -211,7 +216,7 @@ def sync_discovered_codes(
     added_at = iso_vn()
 
     for game, entries in hoyo_fetched.items():
-        if game not in fetched_games:
+        if game not in fetched_games or not entries:
             continue
         redeem_url = GAME_CONFIG[game]["redeem_url"]
         for entry in entries:

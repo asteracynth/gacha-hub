@@ -21,7 +21,8 @@ import { extractPictures, keyOf, getCachedExtraction } from './ai/extract.mjs';
 import { extractBanners, applySummaryBanners } from './ai/banners.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
 import { suggestGames } from './sources/suggest.mjs';
-import { summarize } from './ai/summarize.mjs';
+import { summarize, summarizeNews } from './ai/summarize.mjs';
+import { pickNews, mergeNews } from './sources/news.mjs';
 let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
@@ -34,12 +35,18 @@ const offline = await read('offline.json', { prices: [], news: [], suggestions: 
 const prefs = await read('prefs.json', { wishlist: [], newsGames: [] });
 const health = await read('health.json', { games: {} });
 const state = await read('state.json', { hoyolabSeen: {}, steamIds: {} });
+const newsData = await read('news.json', { updatedAt: null, items: [] });
+const aiCache = await read('ai-cache.json', {});
+const summarizedNews = new Set([
+  ...Object.keys(aiCache).filter(k => k.startsWith('news:') && aiCache[k]).map(k => k.slice(5)),
+  ...(Array.isArray(newsData.items) ? newsData.items.filter(n => n && n.id && n.summary).map(n => n.id) : [])
+]);
 
 const SOURCES = {
-  gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  hsr: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []) })], ['HoYo Codes', g => crawlHoyoCodes(g)], ['gameta.gg', g => crawlGameta(g)]],
+  gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  hsr: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews })], ['HoYo Codes', g => crawlHoyoCodes(g)], ['gameta.gg', g => crawlGameta(g)]],
   ww: [['Kuro Games', () => crawlKuro()]],
   tft: [['Riot Games', () => crawlRiot()]],
   idv: [['Wiki Identity V', () => crawlIdv()]]
@@ -151,9 +158,15 @@ for (const [game, list] of Object.entries(livestreams)) for (const l of list) {
 }
 for (const l of livestreamItems(items, now).filter(i => due.has(i.game))) { items = items.filter(i => i.id !== l.id); items.push(l); }
 
+// ---- news feed: curated noteworthy posts from crawled articles (due games only) ----
+let newsItems = Array.isArray(newsData.items) ? newsData.items : [];
+if (dueGacha.length) {
+  const pickedNews = pickNews(articles, { now });
+  newsItems = mergeNews(newsItems, pickedNews, due, { now });
+}
+
 // ---- AI: version event calendars (gi, zzz) and the WuWa event page; Haiku x2, Sonnet as referee ----
 if (dueGacha.length) {
-  const aiCache = await read('ai-cache.json', {});
   const ai = { status: 'off', done: [], failed: [] };
   const jobs = [];
   for (const [game, list] of Object.entries(calendars)) for (const c of list) if (c.images.length) jobs.push({ game, ...c });
@@ -200,6 +213,22 @@ if (dueGacha.length) {
     if (entries.length) {
       try { const r = await summarize(entries, aiCache); for (const i of items) if (r.summaries[i.id]) i.summary = r.summaries[i.id]; ai.summaries = `${Object.keys(r.summaries).length} event có tóm tắt, mới ${r.done} (Sonnet ${r.sonnet}), lỗi ${r.failed}, chờ ${r.waiting}`; log('AI tóm tắt:', ai.summaries); }
       catch (e) { ai.failed.push('tóm tắt: ' + e.message); }
+    }
+  }
+  // short Vietnamese summaries of news articles (Haiku only, cached by news:<id>, max 8 new/run)
+  if (newsItems.length) {
+    for (const n of newsItems) if (aiCache[`news:${n.id}`]) n.summary = aiCache[`news:${n.id}`];
+    const textById = Object.fromEntries(articles.map(a => [a.id, a.vi || a.text || '']));
+    const newsEntries = newsItems
+      .filter(n => due.has(n.game) && (aiCache[`news:${n.id}`] || (textById[n.id] || n.summary || '').length >= 25))
+      .map(n => ({ id: n.id, title: n.title, text: textById[n.id] || n.summary || '' }));
+    if (aiAvailable() && newsEntries.length) {
+      try {
+        const nr = await summarizeNews(newsEntries, aiCache, { max: 8 });
+        for (const n of newsItems) if (nr.summaries[n.id]) n.summary = nr.summaries[n.id];
+        ai.newsSummaries = `${Object.keys(nr.summaries).length} tin có tóm tắt, mới ${nr.done}, lỗi ${nr.failed}, chờ ${nr.waiting}`;
+        log('AI tóm tắt tin:', ai.newsSummaries);
+      } catch (e) { ai.failed.push('tóm tắt tin: ' + e.message); log('LỖI  AI tóm tắt tin', e.message); }
     }
   }
   // Genshin: Stygian Onslaught is an endgame mode, not an ordinary event (also when read from a calendar picture)
@@ -308,8 +337,10 @@ if (due.has('steam')) {
 for (const i of items) i.imgW = i.kind === 'patch' || i.kind === 'banner' || i.kind === 'event' ? 1280 : 720;
 const dueUpcoming = (feed.upcoming || []).filter(u => due.has(u.game));
 for (const u of dueUpcoming) u.imgW = 640;
+const dueNews = newsItems.filter(n => due.has(n.game));
+for (const n of dueNews) if (n.imgSrc) n.imgW = 640;
 const faceRecs = dueUpcoming.filter(u => u.imgSrc).map(u => [u, { game: u.game, imgSrc: u.imgSrc, referer: u.referer, faceCrop: true }]);
-const imgTargets = [...items, ...dueUpcoming, ...(due.has('steam') ? [...(offline.prices || []), ...(offline.suggestions || [])] : []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)];
+const imgTargets = [...items, ...dueUpcoming, ...dueNews, ...(due.has('steam') ? [...(offline.prices || []), ...(offline.suggestions || [])] : []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)];
 const imgs = imgTargets.length ? await localizeImages(imgTargets, { ask: aiAvailable() ? askJson : null }) : { fetched: 0, failed: 0 };
 for (const [u, r] of faceRecs) u.face = r.img || undefined;
 const icons = iconRecs.length ? await localizeImages(iconRecs) : { fetched: 0, failed: 0 };
@@ -317,7 +348,7 @@ for (const r of iconRecs) if (r.img) games[r._g] = { ...games[r._g], icon: r.img
 if (dueGacha.length) await write('games.json', stripInternalKeys(games));
 for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
 for (const i of items) { delete i.wide; delete i.clean; } // calendar art is not used
-for (const r of [...items, ...dueUpcoming]) delete r.imgW;
+for (const r of [...items, ...dueUpcoming, ...dueNews]) delete r.imgW;
 
 // events without a date, or with no end (kept until the rewards are claimed): listed on the game page only
 // Petit Planet: events read from the HoYoLAB calendar picture have English names; gameta.gg knows them in Vietnamese
@@ -338,7 +369,7 @@ if (floatRes.pp) {
   items = items.filter(i => !gone.has(i.id));
 }
 const allItems = [...keptItems, ...items];
-const removed = await pruneImages([...allItems, ...allItems.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
+const removed = await pruneImages([...allItems, ...allItems.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...newsItems, ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
 feed.floating = [...(feed.floating || []).filter(f => !(f.game in floatRes)), ...Object.values(floatRes).flat()];
@@ -350,11 +381,16 @@ state.lastRun = now.toISOString();
 for (const g of crawledOk) state.lastGameRun[g] = now.toISOString();
 if (dueGacha.length) state.articles = articles.length;
 
-if (dueGacha.length) await write('feed.json', stripInternalKeys(feed));
+if (dueGacha.length) {
+  await write('feed.json', stripInternalKeys(feed));
+  newsData.items = newsItems;
+  newsData.updatedAt = isoVN(now);
+  await write('news.json', stripInternalKeys(newsData));
+}
 if (due.has('steam')) await write('offline.json', stripInternalKeys(offline));
 await write('health.json', health);
 await write('state.json', state);
-log(`xong: ${feed.items.length} mục lịch, ${feed.codes.length} code, ${articles.length} bài đã đọc`);
+log(`xong: ${feed.items.length} mục lịch, ${feed.codes.length} code, ${newsItems.length} tin, ${articles.length} bài đã đọc`);
 
 // Petit Planet: gameta.gg events that the HoYoLAB posts already have (same title, or same first and last day)
 // are dropped; the official item keeps its hours and gets the reward list when it has none.

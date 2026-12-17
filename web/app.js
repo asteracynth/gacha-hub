@@ -13,7 +13,7 @@ const G = {
 const BT = {character:'Nhân vật', weapon:'Vũ khí', lightcone:'Nón ánh sáng', chronicled:'Chronicled', outfit:'Trang phục', furniture:'Nội thất', costume:'Trang phục', essence:'Essence', bangboo:'Bangboo'};
 const STATUS = {official:['Chính thức','st-official'], beta:['Có trong beta','st-beta'], leak:['Leak, chưa xác nhận','st-leak']};
 const SRC = {official:'nguồn chính thức', wiki:'wiki cộng đồng', community:'nguồn cộng đồng, chưa có bài chính thức', rule:'tính theo chu kỳ phiên bản', sample:'dữ liệu mẫu, chưa xác minh'};
-const TAGS = {update:['Bản cập nhật','#E2DCFA','#2E2370'], release:['Ra mắt','#FDE0D3','#7A2A08'], sale:['Giảm giá','#DDF2E4','#1F6B3E'], news:['Tin tức','#F4D5DE','#6B1530']};
+const TAGS = {update:['Bản cập nhật','#E2DCFA','#2E2370'], character:['Nhân vật','#FBDCEA','#7A1B47'], event:['Sự kiện','#DDF2E4','#1F6B3E'], media:['PV · Trailer','#FDE0D3','#7A2A08'], dev:['Dev Note','#D9E5FB','#1E3A7A'], release:['Ra mắt','#FDE0D3','#7A2A08'], sale:['Giảm giá','#DDF2E4','#1F6B3E'], news:['Tin tức','#F4D5DE','#6B1530']};
 const WD = ['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'];
 const NO_BANNER = ['idv'];
 const KIND = {patch:'phiên bản', banner:'banner', event:'sự kiện', endgame:'endgame', livestream:'livestream'};
@@ -23,7 +23,7 @@ const LS = 'gacha-radar';
 const load = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { return {}; } };
 const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, spend:{}, seen:null, gamePage:'gi'}, load());
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(L)); } catch (e) {} };
-const S = {game:'all', charTab:'soon', D:null, err:null, fresh:new Set(), sync:''};
+const S = {game:'all', charTab:'soon', newsGame:null, newsLimit:6, D:null, err:null, fresh:new Set(), sync:''};
 let NOW = new Date();
 
 // ---------- helpers ----------
@@ -63,24 +63,28 @@ const isUsed = c => L.used.includes(c.id) || DONE.includes(autoCode(c)?.status);
 const isDead = c => !L.used.includes(c.id) && DEAD.includes(autoCode(c)?.status);
 const vnDay = d => new Date(+d + 8 * 36e5).toISOString().slice(0, 10); // HoYoLAB counts days in UTC+8
 
-function mergeDisplayCodes(feedCodes, discoveredCodes) {
+const DISCOVERED_MAX_AGE_MS = 14 * 864e5;
+function mergeDisplayCodes(feedCodes, discoveredCodes, now = NOW) {
   const map = new Map();
   for (const raw of (feedCodes || [])) {
     if (!raw || !raw.game || !raw.code) continue;
     const code = String(raw.code).trim().toUpperCase();
     map.set(raw.game + ':' + code, Object.assign({}, raw, {code, e:P(raw.expires), id:'code-' + raw.game + '-' + code}));
   }
+  const nowMs = +(now || new Date());
   for (const raw of (discoveredCodes || [])) {
     if (!raw || !raw.game || !raw.code) continue;
     const code = String(raw.code).trim().toUpperCase();
     const key = raw.game + ':' + code, prev = map.get(key);
     if (prev) { if (!prev.reward && raw.reward) prev.reward = raw.reward; continue; }
+    const added = P(raw.addedAt);
+    if (added && nowMs - +added > DISCOVERED_MAX_AGE_MS) continue;
     map.set(key, Object.assign({}, raw, {code, e:P(raw.expires), id:'code-' + raw.game + '-' + code}));
   }
   return [...map.values()];
 }
 
-function normalize(feed, offline, prefs, health, income, daily, games, redeemed) {
+function normalize(feed, offline, prefs, health, income, daily, games, redeemed, news) {
   // Identity V: seasons and events only, no essence banners or character tracking
   const its = (feed.items || []).filter(i => !(NO_BANNER.includes(i.game) && i.kind === 'banner')).map(i => Object.assign({}, i, {s:P(i.start), e:P(i.end)})).filter(i => i.s && i.e && i.e > i.s);
   // an endgame mode runs without a break: the next rounds follow on from the current one (about 2 months ahead)
@@ -91,7 +95,8 @@ function normalize(feed, offline, prefs, health, income, daily, games, redeemed)
   const feedCodes = feed.codes || [];
   const codes = mergeDisplayCodes(feedCodes, redeemed && redeemed.discoveredCodes);
   const upcoming = (feed.upcoming || []).filter(u => !NO_BANNER.includes(u.game)).map(u => Object.assign({}, u, {d:P(u.date)}));
-  return {updatedAt:P(feed.updatedAt), items:its, codes, feedCodes, upcoming, floating:feed.floating || [], offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[], crawl:{}}, prefs), health:(health && health.games) || {}, steamHealth:(health && health.steam) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
+  const newsItems = Array.isArray(news?.items) ? news.items.filter(n => n && n.id && n.title).map(n => Object.assign({}, n, {d:P(n.date)})).sort((a,b) => (b.d || 0) - (a.d || 0)) : [];
+  return {updatedAt:P(feed.updatedAt), items:its, codes, feedCodes, upcoming, floating:feed.floating || [], news:newsItems, offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[], crawl:{}}, prefs), health:(health && health.games) || {}, steamHealth:(health && health.steam) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
 }
 
 async function fetchJson(path) {
@@ -102,8 +107,8 @@ async function fetchJson(path) {
 
 async function loadData() {
   try {
-    const [feed, offline, prefs, health, income, daily, games, redeemed] = await Promise.all(['feed','offline','prefs','health','rules/income','rules/daily','games','redeemed'].map(p => fetchJson('data/' + p + '.json').catch(e => p === 'feed' ? Promise.reject(e) : null)));
-    S.D = normalize(feed, offline, prefs, health, income, daily, games, redeemed);
+    const [feed, offline, prefs, health, income, daily, games, redeemed, news] = await Promise.all(['feed','offline','prefs','health','rules/income','rules/daily','games','redeemed','news'].map(p => fetchJson('data/' + p + '.json').catch(e => p === 'feed' ? Promise.reject(e) : null)));
+    S.D = normalize(feed, offline, prefs, health, income, daily, games, redeemed, news);
     S.err = null;
     // "Mới": ids not present the last time the app was opened
     const ids = [...S.D.items.filter(i => !i.cycle).map(i => i.id), ...S.D.codes.map(c => c.id), ...S.D.upcoming.map(u => u.id)];
@@ -168,7 +173,35 @@ function viewToday() {
   const stamps = autoStamps();
   if (stamps) colB += stamps;
   if (codes.length) colB += codeSection(open, used, dead, 'Code đổi quà');
-  return h + `<div class="split"><div class="col">${colA}</div><div class="col">${colB}</div></div>`;
+  return h + `<div class="split"><div class="col">${colA}</div><div class="col">${colB}</div></div>` + newsSection();
+}
+function starredNewsGames() {
+  const gs = new Set();
+  for (const u of (D().upcoming || [])) if (isStar(u) && G[u.game]) gs.add(u.game);
+  for (const s of (D().prefs?.starred || [])) if (G[s]) gs.add(s);
+  return [...gs];
+}
+function newsCard(n) {
+  const g = gm(n.game), t = TAGS[n.tag] || TAGS.news, img = safeImg(n.img), url = safeUrl(n.url);
+  return `<article class="card ncard">${img ? `<img class="nimg" src="${esc(img)}" alt="" loading="lazy">` : ''}<div class="nbody"><div class="row nmeta"><span class="tag" style="background:${t[1]};color:${t[2]}">${esc(t[0])}</span><span class="small nmeta-g"><span class="dot" style="background:${g.c}"></span>${esc(g.n)}</span>${n.d ? `<span class="small">${dd(n.d)}</span>` : ''}</div><div class="ntitle">${esc(n.title)}</div>${n.summary ? `<div class="small clamp">${esc(n.summary)}</div>` : ''}${url ? `<a class="small nlink" href="${esc(url)}" target="_blank" rel="noopener">Đọc bài gốc ↗</a>` : ''}</div></article>`;
+}
+function newsSection() {
+  const all = D().news || [];
+  if (!all.length) return '';
+  const present = Object.keys(G).filter(k => all.some(n => n.game === k));
+  const starG = starredNewsGames().filter(k => present.includes(k));
+  let active = S.newsGame;
+  if (!active) active = S.game !== 'all' ? S.game : (starG.length ? 'starred' : 'all');
+  if (active === 'starred' && !starG.length) active = 'all';
+  const filtered = active === 'all' ? all : active === 'starred' ? all.filter(n => starG.includes(n.game)) : all.filter(n => n.game === active);
+  const shown = filtered.slice(0, S.newsLimit);
+  const rem = Math.max(0, filtered.length - shown.length);
+  const filterBtns = [
+    ...(starG.length ? [['starred', 'Đang theo dõi', null]] : []),
+    ['all', 'Tất cả', null],
+    ...present.map(k => [k, G[k].n, G[k].c])
+  ];
+  return `<section class="news-sec"><div class="sechead"><h2>Bảng tin</h2><span class="small">${filtered.length} tin</span></div><div class="chips" role="group" aria-label="Lọc bảng tin theo game">${filterBtns.map(([k, lab, col]) => `<button class="chip" data-ngame="${k}" aria-pressed="${active === k}">${col ? `<span class="dot" style="background:${col}"></span>` : ''}${esc(lab)}</button>`).join('')}</div>${shown.length ? `<div class="news-grid">${shown.map(newsCard).join('')}</div>${rem ? `<button class="btn soft nmore" data-news-more>Xem thêm (còn ${rem} tin)</button>` : ''}` : '<div class="empty">Chưa có tin mới cho game này.</div>'}</section>`;
 }
 const ICON = {
   copy: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>',
@@ -488,7 +521,9 @@ document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return; const ds = t.dataset;
   if (ds.close !== undefined) { document.getElementById('dlg').close(); return; }
   if (ds.reload !== undefined) { S.err = null; loadData(); return; }
-  if (ds.game) S.game = ds.game;
+  if (ds.game) { S.game = ds.game; S.newsGame = null; S.newsLimit = 6; }
+  else if (ds.ngame) { S.newsGame = ds.ngame; S.newsLimit = 6; }
+  else if (ds.newsMore !== undefined) { S.newsLimit += 6; }
   else if (ds.ctab) S.charTab = ds.ctab;
   else if (ds.gp) L.gamePage = ds.gp;
   else if (ds.claim) L.claimed = tog(L.claimed, ds.claim);

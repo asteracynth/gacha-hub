@@ -38,5 +38,52 @@ export async function crawlRiot() {
     if (path) img = ((await http('https://teamfighttactics.leagueoflegends.com' + path, { as: 'text' }).catch(() => '')).match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) || [])[1] || '';
     items.push({ id: `tft-s${set}`, game: 'tft', kind: 'patch', title: `Set ${set}${name ? ` "${name}"` : ''}`, start: isoVN(s), end: isoVN(end), src: 'official', img: img || art, url: path ? 'https://teamfighttactics.leagueoflegends.com' + path : NEWS, ...(later ? {} : { approxEnd: true, note: `Ngày kết thúc dự kiến (mỗi Set khoảng ${Math.round(SET_DAYS / 30)} tháng)` }) });
   }
-  return { items, note: `${notes.length} patch notes, lịch ${days.length} patch` };
+  const articles = extractRiotArticles([newsHtml, newsAll], notes, art);
+  return { items, articles, note: `${notes.length} patch notes, lịch ${days.length} patch` };
+}
+
+function extractRiotArticles(htmlList, notes = [], fallbackImg = '') {
+  const ORIGIN = 'https://teamfighttactics.leagueoflegends.com';
+  const slugOf = s => String(s || '').toLowerCase().replace(/^https?:\/\/[^/]+/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+  const byId = new Map();
+  const add = rec => {
+    if (!rec.title || !rec.url || !rec.date) return;
+    const id = rec.id || `tft-riot-${(rec.url !== NEWS ? slugOf(rec.url) : '') || slugOf(rec.title)}`;
+    if (!byId.has(id)) byId.set(id, { id, game: 'tft', source: 'Riot Games', ...rec });
+  };
+  for (const html of htmlList) {
+    if (!html) continue;
+    const m = html.match(/<script[^>]+id=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/i);
+    if (!m) continue;
+    try {
+      const root = JSON.parse(m[1]);
+      const stack = [root];
+      while (stack.length) {
+        const cur = stack.pop();
+        if (!cur || typeof cur !== 'object') continue;
+        if (Array.isArray(cur)) { for (const x of cur) stack.push(x); continue; }
+        const rawUrl = cur.action?.payload?.url || (typeof cur.url === 'string' ? cur.url : '');
+        const rawDate = cur.publishedAt || cur.published_at || cur.date;
+        if (typeof cur.title === 'string' && typeof rawDate === 'string' && typeof rawUrl === 'string' && /\/news\//i.test(rawUrl)) {
+          const url = rawUrl.startsWith('http') ? rawUrl : ORIGIN + (rawUrl.startsWith('/') ? rawUrl : '/' + rawUrl);
+          const d = new Date(rawDate);
+          if (!isNaN(d)) {
+            const img = cur.media?.url || cur.banner?.url || cur.image?.url || '';
+            const desc = typeof cur.description === 'string' ? cur.description : cur.description?.body || '';
+            add({ title: cur.title.trim(), text: htmlToText(desc), img: /^https?:\/\//.test(img) ? img : '', url, date: d.toISOString() });
+          }
+        }
+        for (const v of Object.values(cur)) if (v && typeof v === 'object') stack.push(v);
+      }
+    } catch {}
+  }
+  // Fallback from already-parsed patch notes list when __NEXT_DATA__ is absent or changed.
+  const allHtml = htmlList.filter(Boolean).join('\n');
+  for (const n of notes.slice(-4)) {
+    const vPat = n.v.replace('.', '[-.]');
+    const href = (allHtml.match(new RegExp(`href=["'](/en-us/news/[^"']*patch-${vPat}[^"']*)["']`, 'i')) || [])[1];
+    const url = href ? ORIGIN + href : NEWS;
+    add({ title: `Teamfight Tactics patch ${n.v}`, text: '', img: fallbackImg, url, date: n.notes.toISOString() });
+  }
+  return [...byId.values()];
 }
