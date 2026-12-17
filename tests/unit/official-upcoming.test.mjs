@@ -729,7 +729,8 @@ test('released filter drops already-released official characters (Firefly/Kafka 
   const zzzNames = crawled.upcoming.filter(u => u.game === 'zzz').map(u => u.name);
   assert.deepEqual(zzzNames, ['Kafka']);
 
-  // SP / Alter variants remain kept in filterReleasedUpcoming and mergeUpcoming
+  // SP / Alter variants remain kept in filterReleasedUpcoming and mergeUpcoming; "Firefly SP" folds into the
+  // single unreleased "Firefly • Afterflare" (leak name for the same character), "Kafka Alter" has no such target
   const variants = [
     { id: 'hsr-up-ff', game: 'hsr', name: 'Firefly', status: 'official', src: 'official', version: '5.0', confirmedPlayable: false },
     { id: 'hsr-up-kf', game: 'hsr', name: 'Kafka', status: 'official', src: 'official', version: '5.0', confirmedPlayable: false },
@@ -741,7 +742,7 @@ test('released filter drops already-released official characters (Firefly/Kafka 
   const merged = mergeUpcoming([], variants, { due: new Set(['hsr', 'zzz']), released, now: NOW });
   assert.deepEqual(
     merged.map(u => `${u.game}:${u.name}`),
-    ['hsr:Firefly • Afterflare', 'hsr:Firefly SP', 'hsr:Kafka Alter', 'zzz:Kafka']
+    ['hsr:Firefly • Afterflare', 'hsr:Kafka Alter', 'zzz:Kafka']
   );
 });
 

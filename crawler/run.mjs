@@ -7,7 +7,8 @@ import { crawlWikiCodes } from './sources/wiki-codes.mjs';
 import { crawlHoyoCodes } from './sources/hoyo-codes.mjs';
 import { crawlGameta } from './sources/gameta.mjs';
 import { crawlSteam } from './sources/steam.mjs';
-import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
+import { findPortrait, findWikiAlias, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
+import { enrichAliases } from './alias.mjs';
 import { mergeItems, mergeCodes, predictVersions, mergeUpcoming } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN, http, stripInternalKeys } from './lib/util.mjs';
@@ -481,9 +482,16 @@ if (dueGacha.length) {
   }
   if (cachePrune.removed > 0) log('AI dọn cache:', `xoá ${cachePrune.removed} khoá >60 ngày`);
 
+  // alias lookup (wiki page name of the same person) so one character with several names merges into one entry
+  state.aliasLookup = state.aliasLookup && typeof state.aliasLookup === 'object' ? state.aliasLookup : {};
+  const incomingAll = [...filteredBase, ...nanokaRes.upcoming, ...tgRes.upcoming];
+  try {
+    const nAlias = await enrichAliases([...(feed.upcoming || []), ...incomingAll], state.aliasLookup, findWikiAlias, { due, now });
+    if (nAlias) log('OK   bí danh nhân vật', nAlias);
+  } catch (e) { log('LỖI  bí danh', e.message); }
   feed.upcoming = mergeUpcoming(
     feed.upcoming || [],
-    [...filteredBase, ...nanokaRes.upcoming, ...tgRes.upcoming],
+    incomingAll,
     { due, items: allBannerItems, released: releasedByGame, crawledArticles: crawledArticleUrls, now }
   );
 

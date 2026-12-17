@@ -56,6 +56,10 @@ const upcomingTags = u => {
 };
 const upcomingSrcName = u => u.sourceName || (u.wiki ? 'Wiki' : u.src === 'official' ? 'Chính thức' : u.src === 'wiki' ? 'Wiki' : u.src === 'community' ? 'Cộng đồng' : '');
 const upcomingSrcUrl = u => safeUrl(u.url) || safeUrl(u.wiki);
+const upcomingAka = u => {
+  const al = (Array.isArray(u.aliases) ? u.aliases : []).map(a => String(a || '').trim()).filter(Boolean);
+  return (al.length ? `<div class="small">Còn gọi là ${al.map(esc).join(', ')}</div>` : '') + (u.npcBefore ? '<div class="small">Tên lúc ra mắt có thể khác</div>' : '');
+};
 const upcomingMeta = u => [u.rarity, u.element, u.path || u.weapon].filter(Boolean).join(' · ');
 // official art when the crawler has downloaded it, a drawn placeholder otherwise
 const por = (game, name, w, h, img, face) => {
@@ -69,7 +73,10 @@ const chips = () => `<div class="chips" role="group" aria-label="Lọc theo game
 // ---------- data ----------
 const D = () => S.D;
 const items = () => D().items.filter(i => i.e > NOW);
-const isStar = u => L.starred.includes(u.id) || (D().prefs.starred || []).includes(u.name);
+const idsOf = u => [u.id, ...(Array.isArray(u.ids) ? u.ids : [])];
+const namesOfU = u => [u.name, ...(Array.isArray(u.aliases) ? u.aliases : [])];
+const pullsOf = u => { for (const i of idsOf(u)) if (L.pulls[i] !== undefined) return L.pulls[i]; return 0; };
+const isStar = u => idsOf(u).some(i => L.starred.includes(i)) || namesOfU(u).some(n => (D().prefs.starred || []).includes(n));
 const autoCode = c => (D().redeemed?.codes || {})[c.game + ':' + c.code] || null;
 const DONE = ['claimed', 'already_claimed'], DEAD = ['region_locked', 'invalid', 'expired'];
 const isUsed = c => L.used.includes(c.id) || DONE.includes(autoCode(c)?.status);
@@ -148,7 +155,7 @@ const amt = r => {
 };
 const spend = g => Object.assign({card:false, bp:false}, L.spend[g]);
 function plan(u) {
-  const inc = D().income.games[u.game], have = L.pulls[u.id] ?? 0;
+  const inc = D().income.games[u.game], have = pullsOf(u);
   if (!inc || !u.d) return {have, total:have, parts:[]};
   const days = Math.max(0, (u.d - NOW) / 864e5), sp = spend(u.game), parts = [];
   parts.push(['Nhiệm vụ hằng ngày', inc.daily * days]);
@@ -265,7 +272,7 @@ function waitCard(u) {
   const g = gm(u.game), p = plan(u).total, on = u.d && u.d <= NOW, [n,un] = u.d ? left(u.d) : ['?',''];
   const pct = Math.min(100, p / 180 * 100), col = p >= 90 ? 'var(--ok)' : g.c;
   const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
-  return `<button class="wait card" data-plan="${esc(u.id)}">${por(u.game, u.name, 64, 76, u.img, u.face)}<div><div class="row" style="gap:6px;flex-wrap:wrap"><span style="font-weight:600;line-height:1.25">${esc(u.name)}</span>${isUnofficial(u) ? upcomingTags(u) : ''}</div><div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${D().income.games[u.game] && u.d ? `<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:50%"></i></div><div class="small" style="margin-top:3px">Ngày ra có khoảng <b style="color:var(--ink)">${p} lượt</b>${p >= 180 ? ', đủ chắc chắn có' : p >= 90 ? ', đã qua mốc 90' : `, thiếu ${90 - p} lượt tới mốc 90`}</div>` : ''}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on ? 'Đang' : n}</div><div class="small">${on ? 'chạy' : u.d ? un + ' nữa' : 'chưa có ngày'}</div></div></button>`;
+  return `<button class="wait card" data-plan="${esc(u.id)}">${por(u.game, u.name, 64, 76, u.img, u.face)}<div><div class="row" style="gap:6px;flex-wrap:wrap"><span style="font-weight:600;line-height:1.25">${esc(u.name)}</span>${isUnofficial(u) ? upcomingTags(u) : ''}</div>${upcomingAka(u)}<div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${D().income.games[u.game] && u.d ? `<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:50%"></i></div><div class="small" style="margin-top:3px">Ngày ra có khoảng <b style="color:var(--ink)">${p} lượt</b>${p >= 180 ? ', đủ chắc chắn có' : p >= 90 ? ', đã qua mốc 90' : `, thiếu ${90 - p} lượt tới mốc 90`}</div>` : ''}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on ? 'Đang' : n}</div><div class="small">${on ? 'chạy' : u.d ? un + ' nữa' : 'chưa có ngày'}</div></div></button>`;
 }
 
 // ---------- Lịch ----------
@@ -332,7 +339,7 @@ function viewChars() {
       const srcCntHtml = srcs.length > 1 ? `<span title="${esc(srcs.join(', '))}">${srcs.length} nguồn</span>` : '';
       const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
       const srcHtml = sn ? (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">${esc(sn)} ↗</a>` : `<span>${esc(sn)}</span>`) : (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">Nguồn ↗</a>` : '');
-      return `<article class="ch">${por(u.game, u.name, '100%', 150, u.img, u.face)}<button class="star" data-star="${esc(u.id)}" aria-pressed="${on}" aria-label="Theo dõi ${esc(u.name)}">${starSvg(on)}</button><div class="info"><div class="row" style="gap:5px;flex-wrap:wrap">${upcomingTags(u)}${newTag(u.id)}</div><button class="ch-nm nm" data-plan="${esc(u.id)}">${esc(u.name)}</button><div class="small"><span class="dot" style="background:${gm(u.game).c};display:inline-block;margin-right:5px"></span>${esc(gm(u.game).n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}<div class="small" style="color:var(--ink);font-weight:600">${u.d ? 'Từ ' + dd(u.d) : 'Chưa có ngày'}</div>${srcHtml || srcCntHtml || fs ? `<div class="small ch-src">${srcHtml}${srcCntHtml}${fs ? `<span>Thấy ${dd(fs)}</span>` : ''}</div>` : ''}</div></article>`;
+      return `<article class="ch">${por(u.game, u.name, '100%', 150, u.img, u.face)}<button class="star" data-star="${esc(u.id)}" aria-pressed="${on}" aria-label="Theo dõi ${esc(u.name)}">${starSvg(on)}</button><div class="info"><div class="row" style="gap:5px;flex-wrap:wrap">${upcomingTags(u)}${newTag(u.id)}</div><button class="ch-nm nm" data-plan="${esc(u.id)}">${esc(u.name)}</button>${upcomingAka(u)}<div class="small"><span class="dot" style="background:${gm(u.game).c};display:inline-block;margin-right:5px"></span>${esc(gm(u.game).n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}<div class="small" style="color:var(--ink);font-weight:600">${u.d ? 'Từ ' + dd(u.d) : 'Chưa có ngày'}</div>${srcHtml || srcCntHtml || fs ? `<div class="small ch-src">${srcHtml}${srcCntHtml}${fs ? `<span>Thấy ${dd(fs)}</span>` : ''}</div>` : ''}</div></article>`;
     }).join('')}</div>` : `<div class="empty">${unoffCnt && !showU ? 'Các nhân vật sắp ra hiện đều là tin unofficial (đang ẩn). <a href="#settings">Bật lại trong Cài đặt</a>.' : 'Chưa có nhân vật sắp ra cho game này.'}</div>`;
   } else h += running.length ? `<div class="bgrid">${running.map(bannerCard).join('')}</div>` : `<div class="empty">Không có banner nào đang chạy.</div>`;
   return h;
@@ -548,7 +555,7 @@ function openPlan(id) {
   const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
   const unoffWarn = isUnofficial(u) ? `<div class="unoff-warn">Tin unofficial (chưa xác nhận chính thức) — thông tin và lịch ra mắt có thể thay đổi.</div>` : '';
   const srcLine = sn || su || fs ? `<div class="small plan-src">${sn ? `Nguồn: ${su ? `<a href="${esc(su)}" target="_blank" rel="noopener">${esc(sn)} ↗</a>` : esc(sn)}${srcListTxt}` : (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">Xem nguồn ↗</a>${srcListTxt}` : '')}${fs ? `${sn || su ? ' · ' : ''}Thấy lần đầu ${dd(fs)}` : ''}</div>` : '';
-  openSheet(`<div class="row">${por(u.game, u.name, 72, 86, u.img, u.face)}<div class="grow"><div class="row" style="gap:5px;flex-wrap:wrap;margin-bottom:4px">${upcomingTags(u)}</div><h2>${esc(u.name)}</h2><div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}${u.d ? ', từ ' + dd(u.d) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}</div></div>${unoffWarn}${u.note ? `<div class="small">${esc(u.note)}</div>` : ''}${srcLine}${inc && u.d ? `<label class="f" for="pl">Lượt quay hiện có (${esc(inc.currency)} chia 160, cộng vé quay)<input id="pl" type="number" min="0" inputmode="numeric" value="${L.pulls[u.id] ?? 0}" data-pulls="${esc(u.id)}"></label><div class="daily"><button class="dchk" data-spend="${u.game}:card:${esc(u.id)}" aria-pressed="${sp.card}"><span class="box" style="border-color:${g.c}">${sp.card ? tick : ''}</span><span>Có thẻ tháng<br><span class="small">${esc(inc.card[0])}</span></span></button><button class="dchk" data-spend="${u.game}:bp:${esc(u.id)}" aria-pressed="${sp.bp}"><span class="box" style="border-color:${g.c}">${sp.bp ? tick : ''}</span><span>Có battle pass<br><span class="small">${esc(inc.bp[0])}</span></span></button></div><div id="plb">${planBox(u)}</div><div class="small">Thu nhập đang là số ước tính. Quà event đã đánh dấu nhận không được cộng.</div>` : '<div class="small">Chưa có ngày ra hoặc game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${isStar(u) ? 'Bỏ theo dõi' : 'Theo dõi'}</button>`);
+  openSheet(`<div class="row">${por(u.game, u.name, 72, 86, u.img, u.face)}<div class="grow"><div class="row" style="gap:5px;flex-wrap:wrap;margin-bottom:4px">${upcomingTags(u)}</div><h2>${esc(u.name)}</h2>${upcomingAka(u)}<div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}${u.d ? ', từ ' + dd(u.d) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}</div></div>${unoffWarn}${u.note ? `<div class="small">${esc(u.note)}</div>` : ''}${srcLine}${inc && u.d ? `<label class="f" for="pl">Lượt quay hiện có (${esc(inc.currency)} chia 160, cộng vé quay)<input id="pl" type="number" min="0" inputmode="numeric" value="${pullsOf(u)}" data-pulls="${esc(u.id)}"></label><div class="daily"><button class="dchk" data-spend="${u.game}:card:${esc(u.id)}" aria-pressed="${sp.card}"><span class="box" style="border-color:${g.c}">${sp.card ? tick : ''}</span><span>Có thẻ tháng<br><span class="small">${esc(inc.card[0])}</span></span></button><button class="dchk" data-spend="${u.game}:bp:${esc(u.id)}" aria-pressed="${sp.bp}"><span class="box" style="border-color:${g.c}">${sp.bp ? tick : ''}</span><span>Có battle pass<br><span class="small">${esc(inc.bp[0])}</span></span></button></div><div id="plb">${planBox(u)}</div><div class="small">Thu nhập đang là số ước tính. Quà event đã đánh dấu nhận không được cộng.</div>` : '<div class="small">Chưa có ngày ra hoặc game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${isStar(u) ? 'Bỏ theo dõi' : 'Theo dõi'}</button>`);
 }
 
 // ---------- render + events ----------
@@ -602,10 +609,11 @@ document.addEventListener('click', e => {
   else if (ds.used) L.used = tog(L.used, ds.used);
   else if (ds.star) {
     const u = D().upcoming.find(x => x.id === ds.star), on = u && isStar(u);
-    L.starred = on ? L.starred.filter(x => x !== ds.star) : [...new Set([...L.starred, ds.star])];
+    const uIds = u ? idsOf(u) : [ds.star], uNames = u ? namesOfU(u) : [];
+    L.starred = on ? L.starred.filter(x => !uIds.includes(x)) : [...new Set([...L.starred, ds.star])];
     // with a token the list lives in data/prefs.json, shared by every device and the crawler
-    if (u && token()) changePrefs(p => { p.starred = on ? (p.starred || []).filter(n => n !== u.name) : [...new Set([...(p.starred || []), u.name])]; }, on ? 'Đã bỏ theo dõi' : 'Đã theo dõi, đồng bộ mọi máy');
-    else if (u && on) D().prefs.starred = (D().prefs.starred || []).filter(n => n !== u.name);
+    if (u && token()) changePrefs(p => { p.starred = on ? (p.starred || []).filter(n => !uNames.includes(n)) : [...new Set([...(p.starred || []), u.name])]; }, on ? 'Đã bỏ theo dõi' : 'Đã theo dõi, đồng bộ mọi máy');
+    else if (u && on) D().prefs.starred = (D().prefs.starred || []).filter(n => !uNames.includes(n));
     if (document.getElementById('dlg').open) document.getElementById('dlg').close();
   }
   else if (ds.settings !== undefined) { if (location.hash === '#settings') leaveSettings(); else { S.canBack = true; location.hash = '#settings'; } return; }

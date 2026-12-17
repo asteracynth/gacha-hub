@@ -216,6 +216,9 @@ function collapsePrefixDuplicates(entries, nowIso) {
       const shortItem = meta[shortIdx].item;
       if (longItem) {
         const combined = combineUpcoming(longItem, shortItem, nowIso);
+        combined.name = longItem.name; // full name wins over a truncated one; the short form is not an alias
+        const al = mergeAliases(longItem.name, longItem.aliases, shortItem.aliases);
+        if (al) combined.aliases = al; else delete combined.aliases;
         combined.updatedAt = latestIso(longItem.updatedAt, shortItem.updatedAt, nowIso);
         mergedByRoot.set(rootIdx, combined);
       }
@@ -349,6 +352,72 @@ function isLegacyJunkUpcoming(u) {
   return !hasValidName;
 }
 
+// Union of every known name for one character except the display name itself (compared by normChar).
+function mergeAliases(displayName, ...lists) {
+  const seen = new Set([normChar(displayName)]);
+  const out = [];
+  for (const l of lists) {
+    for (const a of (Array.isArray(l) ? l : [l])) {
+      const t = String(a || '').trim();
+      const k = normChar(t);
+      if (!t || k.length < 3 || seen.has(k)) continue;
+      seen.add(k);
+      out.push(t);
+    }
+  }
+  return out.length ? out : undefined;
+}
+
+// "Firefly SP", "Firefly (SP)", "Nicole (bản SP)", "SP Firefly", "X Alter" -> base character "Firefly".
+export function parseLeakVariantBase(name) {
+  const s = String(name || '').trim();
+  // the marker must be a separate word or sit in a matching bracket (never glued: Walter, Wisp, Gasp are not variants)
+  const m = s.match(/^(.+?)\s+(?:bản\s+|ban\s+)?(?:SP|Alter)$/i)
+    || s.match(/^(.+?)\s*[(（]\s*(?:bản\s+|ban\s+)?(?:SP|Alter)\s*[)）]$/i)
+    || s.match(/^(?:SP|Alter)\s+(.+)$/i);
+  if (!m) return null;
+  const base = m[1].trim();
+  return base && !/[•·]/.test(base) ? base : null;
+}
+
+// Leaks call a variant "X SP"; official sources call it "X • <title>". Same game, same base character and
+// exactly ONE unreleased "X • …" variant -> same character: keep the official name, collect the leak name as alias.
+function collapseLeakVariants(entries, nowIso, isReleased) {
+  const byGame = new Map();
+  for (const item of entries) {
+    if (!byGame.has(item.game)) byGame.set(item.game, []);
+    byGame.get(item.game).push(item);
+  }
+  const out = [];
+  for (const list of byGame.values()) {
+    const dropped = new Set();
+    const replace = new Map();
+    for (const s of list) {
+      const base = parseLeakVariantBase(s.name);
+      const baseKey = base ? normChar(base) : '';
+      if (!baseKey) continue;
+      const cands = list.filter(c => c !== s && !dropped.has(c) && /[•·]/.test(c.name)
+        && !parseLeakVariantBase(c.name)
+        && normChar(String(c.name).split(/[•·]/)[0]) === baseKey
+        && !isReleased(c));
+      if (cands.length !== 1) continue;
+      const target = replace.get(cands[0]) || cands[0];
+      const combined = combineUpcoming(target, s, nowIso);
+      combined.name = target.name;
+      combined.aliases = mergeAliases(target.name, target.aliases, s.aliases, s.name);
+      if (combined.aliases === undefined) delete combined.aliases;
+      combined.updatedAt = latestIso(target.updatedAt, s.updatedAt, nowIso);
+      replace.set(cands[0], combined);
+      dropped.add(s);
+    }
+    for (const item of list) {
+      if (dropped.has(item)) continue;
+      out.push(replace.get(item) || item);
+    }
+  }
+  return out;
+}
+
 function combineUpcoming(prev, inc, nowIso) {
   const prevSt = UPCOMING_STATUS_RANK[prev.status] || 0;
   const incSt = UPCOMING_STATUS_RANK[inc.status] || 0;
@@ -382,11 +451,24 @@ function combineUpcoming(prev, inc, nowIso) {
     : (prev.confirmedPlayable === false || inc.confirmedPlayable === false ? false : undefined);
 
   const usePrevImg = !!prev.imgSrc;
+  // Display name: the most official source wins when the names differ (e.g. datamine codename -> official name);
+  // every other name the character is known by goes to `aliases`.
+  let name = String(prev.name || '').trim() ? prev.name : inc.name;
+  if (stronger && String(inc.name || '').trim() && normChar(inc.name) !== normChar(prev.name)) name = inc.name;
+  const aliases = mergeAliases(name, prev.aliases, inc.aliases, prev.name, inc.name);
+  // the entry seen first keeps its id (stars/pull counts are keyed by it); the other id stays in `ids`
+  const incOlder = Date.parse(inc.firstSeen || '') < Date.parse(prev.firstSeen || '');
+  const id = (incOlder ? (inc.id || prev.id) : (prev.id || inc.id));
+  const ids = [...new Set([prev.id, inc.id, ...(prev.ids || []), ...(inc.ids || [])].filter(x => x && x !== id))];
+  const npcBefore = (prev.npcBefore === true || inc.npcBefore === true) ? true : undefined;
   const merged = {
     ...prev,
-    id: prev.id || inc.id,
+    id,
+    ids: ids.length ? ids : undefined,
     game: prev.game || inc.game,
-    name: String(prev.name || '').trim() ? prev.name : inc.name,
+    name,
+    aliases,
+    npcBefore,
     status,
     src,
     via: pick('via'),
@@ -465,6 +547,33 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
     const n = normChar(u.name);
     return n ? `${u.game}:${n}` : `${u.game}:id:${u.id}`;
   };
+  // Every name/alias of a stored character points to its key, so a character known by several names is one entry.
+  const nameIdx = new Map();
+  const namesOf = u => [u.name, ...(Array.isArray(u.aliases) ? u.aliases : [])]
+    .map(n => normChar(n)).filter(n => n.length >= 3).map(n => `${u.game}:${n}`);
+  const upsert = u => {
+    let k = keyOf(u);
+    if (!byKey.has(k)) {
+      for (const nk of namesOf(u)) {
+        const hit = nameIdx.get(nk);
+        if (!hit || !byKey.has(hit)) continue;
+        const t = byKey.get(hit);
+        // two official entries with different dates are different banners, never merge them on a name alias
+        if (t.status === 'official' && u.status === 'official' && t.date && u.date && t.date !== u.date) continue;
+        k = hit; break;
+      }
+    }
+    const merged = byKey.has(k) ? combineUpcoming(byKey.get(k), u, nowIso) : u;
+    byKey.set(k, merged);
+    nameIdx.set(keyOf(merged), k);
+    const own = new Set([`${merged.game}:${normChar(merged.name)}`, `${u.game}:${normChar(u.name)}`]);
+    for (const nk of [...namesOf(merged), ...namesOf(u)]) {
+      // an alias never takes over a name that is another entry's own name
+      const prevK = nameIdx.get(nk);
+      if (!own.has(nk) && prevK && prevK !== k && byKey.has(prevK) && `${byKey.get(prevK).game}:${normChar(byKey.get(prevK).name)}` === nk) continue;
+      nameIdx.set(nk, k);
+    }
+  };
 
   for (const u of (Array.isArray(oldUpcoming) ? oldUpcoming : [])) {
     if (!u || !u.game || !u.name) continue;
@@ -494,9 +603,7 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
       }
     }
 
-    const k = keyOf(item);
-    if (byKey.has(k)) byKey.set(k, combineUpcoming(byKey.get(k), item, nowIso));
-    else byKey.set(k, item);
+    upsert(item);
   }
 
   for (const raw of (Array.isArray(incoming) ? incoming : [])) {
@@ -512,9 +619,7 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
       firstSeen: raw.firstSeen || nowIso,
       updatedAt: raw.updatedAt || nowIso
     });
-    const k = keyOf(inc);
-    if (byKey.has(k)) byKey.set(k, combineUpcoming(byKey.get(k), inc, nowIso));
-    else byKey.set(k, inc);
+    upsert(inc);
   }
 
   const nonJunk = [];
@@ -523,7 +628,7 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
     nonJunk.push(u);
   }
 
-  const collapsed = collapsePrefixDuplicates(nonJunk, nowIso);
+  const collapsed = collapseLeakVariants(collapsePrefixDuplicates(nonJunk, nowIso), nowIso, isReleased);
   const dueOut = [];
   for (const u of collapsed) {
     if (isReleased(u)) continue;

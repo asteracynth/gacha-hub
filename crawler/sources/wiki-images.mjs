@@ -47,3 +47,30 @@ export async function findPortrait(game, name, { width = 900 } = {}) {
   }
   return src ? { src, file, page: `https://${host}/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`, referer: `https://${host}/` } : null;
 }
+
+// A datamine/leak codename is often a different name from the wiki page of the same person
+// (nanoka "Pingmo" = wiki "Madame Ping", a long-standing NPC). Rule: a full-text phrase search of the exact
+// name must hit EXACTLY ONE wiki page whose title differs from the name; that title becomes an alias.
+// A page in Category:NPCs means the person existed before becoming playable (`npcBefore`).
+// One search (+1 category call on a hit) per name; the caller caches the result.
+// Returns null for a clean miss; THROWS on a network/API error so the caller does not cache it as "not found".
+// Guards: main-namespace non-subpage titles only, never an already-playable character page (a name merely
+// mentioned in another character's lore/voice-over must not become an alias).
+export async function findWikiAlias(game, name, { fetchJson = http } = {}) {
+  const host = WIKI[game], q = wikiName(name);
+  if (!host || !q || q.length < 4) return null;
+  {
+    const r = await fetchJson(`https://${host}/api.php?action=query&list=search&srsearch=${encodeURIComponent(`"${q}"`)}&srwhat=text&srlimit=3&srnamespace=0&format=json`);
+    const hits = r?.query?.search || [];
+    if (hits.length !== 1) return null;
+    const title = String(hits[0].title || '').trim();
+    const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '');
+    if (!title || norm(title) === norm(q) || /\/|^(?:List of|Category:|Template:)/i.test(title)) return null;
+    const c = await fetchJson(`https://${host}/api.php?action=query&titles=${encodeURIComponent(title)}&prop=categories&cllimit=100&format=json`);
+    const cats = (Object.values(c?.query?.pages || {})[0]?.categories || []).map(x => String(x.title || ''));
+    if (cats.some(t => /^Category:(?:Playable Characters|Playable Agents|Playable Resonators)$/i.test(t))) return null;
+    if (!cats.some(t => /^Category:(?:Characters|Agents|Resonators|NPCs)$/i.test(t))) return null;
+    const npcBefore = cats.some(t => /^Category:(?:NPCs|Open-World NPCs)$/i.test(t));
+    return { alias: title, npcBefore, page: `https://${host}/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}` };
+  }
+}

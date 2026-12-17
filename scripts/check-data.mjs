@@ -65,6 +65,9 @@ if (feed) {
     for (const k of ['sourceName', 'version', 'element', 'path', 'weapon', 'img']) {
       if (u[k] !== undefined && u[k] !== null && typeof u[k] !== 'string') errors.push(`${w}: ${k} phải là chuỗi`);
     }
+    if (u.aliases !== undefined && (!Array.isArray(u.aliases) || u.aliases.some(x => typeof x !== 'string' || !x.trim()))) errors.push(`${w}: aliases phải là mảng chuỗi không rỗng`);
+    if (u.ids !== undefined && (!Array.isArray(u.ids) || u.ids.some(x => typeof x !== 'string' || !x))) errors.push(`${w}: ids phải là mảng chuỗi`);
+    if (u.npcBefore !== undefined && typeof u.npcBefore !== 'boolean') errors.push(`${w}: npcBefore phải là boolean`);
     if (u.sources !== undefined) {
       if (!Array.isArray(u.sources) || u.sources.some(s => typeof s !== 'string' || !s.trim())) {
         errors.push(`${w}: sources phải là mảng chuỗi không rỗng`);
