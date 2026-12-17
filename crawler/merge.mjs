@@ -1,4 +1,5 @@
 import { isoVN } from './lib/util.mjs';
+import { isValidCharacterName, isVariantName } from './sources/upcoming.mjs';
 
 // Merge rules (plan §6):
 // - a game whose sources failed keeps its previous data untouched;
@@ -88,7 +89,7 @@ export function mergeCodes(oldCodes, results, now = new Date()) {
   return out.filter(c => !c.expires || new Date(c.expires) > now);
 }
 
-const normChar = s => String(s || '')
+export const normChar = s => String(s || '')
   .toLowerCase()
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
@@ -101,6 +102,24 @@ const UPCOMING_SRC_RANK = { community: 1, wiki: 2, official: 3 };
 function sanitizeUpcomingSrc(status, src) {
   if (status !== 'official' && src === 'official') return 'community';
   return UPCOMING_SRC_RANK[src] ? src : (status === 'official' ? 'official' : 'community');
+}
+
+function mergeSources(prev, inc) {
+  const seen = new Set();
+  const out = [];
+  const add = val => {
+    const s = String(val || '').trim();
+    if (!s) return;
+    const k = s.toLowerCase();
+    if (seen.has(k)) return;
+    seen.add(k);
+    out.push(s);
+  };
+  for (const s of (Array.isArray(prev?.sources) ? prev.sources : [])) add(s);
+  add(prev?.sourceName);
+  for (const s of (Array.isArray(inc?.sources) ? inc.sources : [])) add(s);
+  add(inc?.sourceName);
+  return out.length ? out : undefined;
 }
 
 function earliestIso(a, b, fallback) {
@@ -117,6 +136,16 @@ function stripUndef(obj) {
     if (v !== undefined) out[k] = v;
   }
   return out;
+}
+
+function isLegacyJunkUpcoming(u) {
+  const hasUrl = typeof u.url === 'string' && u.url.trim().length > 0;
+  const hasSourceName = typeof u.sourceName === 'string' && u.sourceName.trim().length > 0;
+  const hasSources = Array.isArray(u.sources) && u.sources.some(s => typeof s === 'string' && s.trim().length > 0);
+  if (hasUrl || hasSourceName || hasSources) return false;
+  const hasValidName = isValidCharacterName(u.name)
+    || (isVariantName(u.name) && isValidCharacterName(String(u.name || '').replace(/\s*\([^)]*\)/g, '').trim()));
+  return !hasValidName;
 }
 
 function combineUpcoming(prev, inc, nowIso) {
@@ -147,6 +176,7 @@ function combineUpcoming(prev, inc, nowIso) {
   else if (prev.date && !inc.date && !stronger && prev.when) when = prev.when;
   else when = pick('when');
 
+  const usePrevImg = !!prev.imgSrc;
   const merged = {
     ...prev,
     id: prev.id || inc.id,
@@ -155,6 +185,7 @@ function combineUpcoming(prev, inc, nowIso) {
     status,
     src,
     sourceName: pick('sourceName'),
+    sources: mergeSources(prev, inc),
     url: pick('url'),
     element: pick('element'),
     path: pick('path'),
@@ -165,12 +196,12 @@ function combineUpcoming(prev, inc, nowIso) {
     when,
     note: pick('note'),
     img: prev.img || inc.img,
-    imgSrc: prev.imgSrc || inc.imgSrc,
+    imgSrc: usePrevImg ? prev.imgSrc : inc.imgSrc,
     face: prev.face || inc.face,
-    referer: prev.referer || inc.referer,
+    referer: usePrevImg ? prev.referer : inc.referer,
     wiki: prev.wiki || inc.wiki,
     portraitV: prev.portraitV ?? inc.portraitV,
-    imgFile: prev.imgFile || inc.imgFile,
+    imgFile: usePrevImg ? prev.imgFile : inc.imgFile,
     firstSeen: earliestIso(prev.firstSeen, inc.firstSeen, nowIso),
     updatedAt: inc.updatedAt || nowIso
   };
@@ -178,14 +209,17 @@ function combineUpcoming(prev, inc, nowIso) {
 }
 
 // Pure merge for feed.upcoming[]:
-// - groups by (game, normalized name) ignoring accents, case and whitespace;
+// - groups by (game, normalized name) ignoring accents, case, whitespace and dashes/punctuation;
 // - promotes leak -> beta -> official (and community -> wiki -> official) when a stronger source
 //   confirms the same character, preserving firstSeen and id; never downgrades;
-// - drops characters that already have a running/past official character banner, or entries
-//   (including official article posts without a future banner date) not seen again for > staleDays (default 120);
+// - collects deduplicated `sources: [sourceName...]` across merged sources;
+// - drops characters that already have a running/past official character banner or appear in
+//   `released` (e.g. nanoka character.json past releases), keeping variants ("X • Y", SP/Alter);
+// - drops entries (including official article posts without a future banner date) not seen again
+//   for > staleDays (default 120);
 // - backfills missing firstSeen/updatedAt to now on first merge so they start counting rather than expiring immediately;
 // - leaves non-due games untouched.
-export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], now = new Date(), staleDays = 120 } = {}) {
+export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], released = null, now = new Date(), staleDays = 120 } = {}) {
   const dueSet = due == null ? null : (due instanceof Set ? due : new Set(due));
   const isDue = g => !dueSet || dueSet.has(g);
   const nowDate = now instanceof Date ? now : new Date(now);
@@ -193,17 +227,26 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], n
   const nowIso = isoVN(nowDate);
 
   const releasedByGame = new Map();
+  const addReleased = (game, rawName) => {
+    if (!game) return;
+    const k = normChar(rawName);
+    if (!k) return;
+    let set = releasedByGame.get(game);
+    if (!set) { set = new Set(); releasedByGame.set(game, set); }
+    set.add(k);
+  };
   for (const i of (Array.isArray(items) ? items : [])) {
     if (!i || i.kind !== 'banner' || i.src !== 'official' || i.predicted) continue;
     if (i.bannerType && i.bannerType !== 'character') continue;
     const st = Date.parse(i.start);
     if (!Number.isFinite(st) || st > nowMs) continue;
-    let set = releasedByGame.get(i.game);
-    if (!set) { set = new Set(); releasedByGame.set(i.game, set); }
-    for (const f of (i.featured || [])) {
-      const k = normChar(f);
-      if (k) set.add(k);
-    }
+    for (const f of (i.featured || [])) addReleased(i.game, f);
+    for (const f of (i.fourStar || [])) addReleased(i.game, f);
+  }
+  if (released instanceof Map) {
+    for (const [g, names] of released.entries()) for (const n of (names || [])) addReleased(g, n);
+  } else if (released && typeof released === 'object') {
+    for (const [g, names] of Object.entries(released)) for (const n of (names || [])) addReleased(g, n);
   }
 
   const isReleased = u => {
@@ -211,7 +254,7 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], n
     if (!set || !set.size) return false;
     const exact = normChar(u.name);
     if (exact && set.has(exact)) return true;
-    if (!/\b(?:sp|alter|variant)\b/i.test(String(u.name || ''))) {
+    if (!/[•·]|\b(?:sp|alter|variant)\b/i.test(String(u.name || ''))) {
       const base = normChar(String(u.name || '').replace(/\s*\([^)]*\)/g, ''));
       if (base && set.has(base)) return true;
     }
@@ -231,6 +274,8 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], n
     const item = { ...u };
     if (!item.firstSeen) item.firstSeen = nowIso;
     if (!item.updatedAt) item.updatedAt = nowIso;
+    const srcs = mergeSources(item, null);
+    if (srcs) item.sources = srcs;
     const k = keyOf(item);
     if (byKey.has(k)) byKey.set(k, combineUpcoming(byKey.get(k), item, nowIso));
     else byKey.set(k, item);
@@ -245,6 +290,7 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], n
       ...raw,
       status,
       src,
+      sources: mergeSources(raw, null),
       firstSeen: raw.firstSeen || nowIso,
       updatedAt: raw.updatedAt || nowIso
     });
@@ -255,6 +301,7 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], n
 
   const dueOut = [];
   for (const u of byKey.values()) {
+    if (isLegacyJunkUpcoming(u)) continue;
     if (isReleased(u)) continue;
     if (staleDays > 0) {
       const dateMs = Date.parse(u.date || '');

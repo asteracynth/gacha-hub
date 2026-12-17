@@ -214,41 +214,72 @@ test('upcomingFromFutureBanners works for all tracked games and skips running, w
   assert.equal(out[1].date, items[1].start);
 });
 
-test('WIKI_UPCOMING_CONFIG enables only verified GI wiki and crawlWikiUpcoming isolates errors with 1 request/game', async () => {
+test('WIKI_UPCOMING_CONFIG enables verified GI/HSR/ZZZ/WW wikis and crawlWikiUpcoming isolates errors and respects due', async () => {
   assert.equal(WIKI_UPCOMING_CONFIG.gi.enabled, true);
-  assert.equal(WIKI_UPCOMING_CONFIG.hsr.enabled, false);
-  assert.equal(WIKI_UPCOMING_CONFIG.zzz.enabled, false);
-  assert.equal(WIKI_UPCOMING_CONFIG.ww.enabled, false);
+  assert.equal(WIKI_UPCOMING_CONFIG.hsr.enabled, true);
+  assert.equal(WIKI_UPCOMING_CONFIG.zzz.enabled, true);
+  assert.equal(WIKI_UPCOMING_CONFIG.ww.enabled, true);
   assert.equal(WIKI_UPCOMING_CONFIG.pp.enabled, false);
 
   const calls = [];
   const fakeFetch = async (url) => {
     calls.push(url);
-    return {
-      query: {
-        categorymembers: [
-          { title: 'Dainsleif' },
-          { title: 'Skirk (Character)' },
-          { title: 'List of Upcoming Characters' },
-          { title: 'Anastasya/Lore' }
-        ]
-      }
-    };
+    if (url.includes('prop=imageinfo')) {
+      return {
+        query: {
+          pages: {
+            10: {
+              title: 'File:Character Hearthlorn Icon.png',
+              imageinfo: [{ url: 'https://static.wikia.nocookie.net/houkai-star-rail/images/3/36/Character_Hearthlorn_Icon.png' }]
+            }
+          }
+        }
+      };
+    }
+    if (url.includes('genshin-impact.fandom.com')) {
+      return {
+        query: {
+          categorymembers: [
+            { title: 'Dainsleif' },
+            { title: 'Skirk (Character)' },
+            { title: 'List of Upcoming Characters' },
+            { title: 'Anastasya/Lore' }
+          ]
+        }
+      };
+    }
+    if (url.includes('honkai-star-rail.fandom.com')) {
+      return {
+        query: {
+          categorymembers: [
+            { title: 'Hearthlorn' },
+            { title: 'Firefly • Afterflare' },
+            { title: 'Trailblazer' }
+          ]
+        }
+      };
+    }
+    return { query: { categorymembers: [] } };
   };
 
-  // Non-due gi -> 0 requests
-  const skipped = await crawlWikiUpcoming({ due: new Set(['hsr', 'zzz']), now: NOW, fetchJson: fakeFetch });
+  // Non-due enabled wikis -> 0 requests (pp is disabled)
+  const skipped = await crawlWikiUpcoming({ due: new Set(['pp']), now: NOW, fetchJson: fakeFetch });
   assert.equal(calls.length, 0);
   assert.equal(skipped.upcoming.length, 0);
 
-  // Due gi + hsr + zzz -> only 1 request (gi), non-character pages filtered out
-  const okRes = await crawlWikiUpcoming({ due: new Set(['gi', 'hsr', 'zzz']), now: NOW, fetchJson: fakeFetch });
-  assert.equal(calls.length, 1);
+  // Due gi + hsr -> queries gi category, hsr category + hsr imageinfo; filters Trailblazer & non-character pages
+  const okRes = await crawlWikiUpcoming({ due: new Set(['gi', 'hsr']), now: NOW, fetchJson: fakeFetch });
+  assert.equal(calls.length, 3);
   assert.ok(calls[0].includes('genshin-impact.fandom.com'));
   assert.ok(calls[0].includes('Category%3AUpcoming_Characters'));
-  assert.deepEqual(okRes.upcoming.map(u => u.name), ['Dainsleif', 'Skirk']);
+  assert.ok(calls[1].includes('honkai-star-rail.fandom.com'));
+  assert.ok(calls[2].includes('prop=imageinfo'));
+  assert.deepEqual(okRes.upcoming.map(u => u.name), ['Dainsleif', 'Skirk', 'Hearthlorn', 'Firefly • Afterflare']);
   assert.equal(okRes.upcoming[0].src, 'wiki');
   assert.equal(okRes.upcoming[0].status, 'beta');
+  const hearth = okRes.upcoming.find(u => u.name === 'Hearthlorn');
+  assert.equal(hearth.imgSrc, 'https://static.wikia.nocookie.net/houkai-star-rail/images/3/36/Character_Hearthlorn_Icon.png');
+  assert.equal(hearth.referer, 'https://honkai-star-rail.fandom.com/');
   assert.equal(okRes.errors.length, 0);
 
   // Network/timeout failure in wiki does not break crawlUpcoming
@@ -454,4 +485,41 @@ test('mergeUpcoming drops released characters & stale entries (>120d incl. artic
   assert.equal(sanitized.status, 'leak');
   assert.equal(sanitized.src, 'community');
   assert.deepEqual(findInternalKeys(merged, 'upcoming'), []);
+});
+
+test('mergeUpcoming drops legacy junk without url/sources and invalid character name', () => {
+  const old = [
+    {
+      id: 'gi-up-legacy-junk',
+      game: 'gi',
+      name: '2 nhân vật mới (5★ Pyro cung, 4★ Dendro)',
+      status: 'leak',
+      src: 'community',
+      firstSeen: daysAgo(10),
+      updatedAt: daysAgo(10)
+    },
+    {
+      id: 'gi-up-valid-name',
+      game: 'gi',
+      name: 'Columbina',
+      status: 'leak',
+      src: 'community',
+      firstSeen: daysAgo(10),
+      updatedAt: daysAgo(10)
+    },
+    {
+      id: 'gi-up-has-source',
+      game: 'gi',
+      name: '2 nhân vật mới (5★ Pyro cung)',
+      status: 'leak',
+      src: 'community',
+      sourceName: 'Forum',
+      url: 'https://example.com/leak',
+      firstSeen: daysAgo(10),
+      updatedAt: daysAgo(10)
+    }
+  ];
+
+  const merged = mergeUpcoming(old, [], { due: new Set(['gi']), now: NOW });
+  assert.deepEqual(merged.map(u => u.id), ['gi-up-has-source', 'gi-up-valid-name']);
 });

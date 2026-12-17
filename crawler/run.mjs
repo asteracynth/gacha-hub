@@ -16,14 +16,15 @@ import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
 import { crawlIdv } from './sources/idv.mjs';
 import { endgameItems, livestreamItems, zzzEndgame, hsrEndgame } from './rules.mjs';
-import { aiAvailable, askJson } from './ai/claude.mjs';
+import { aiAvailable, askJson, pruneAiCache } from './ai/claude.mjs';
 import { extractPictures, keyOf, getCachedExtraction } from './ai/extract.mjs';
 import { extractBanners, applySummaryBanners } from './ai/banners.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
 import { suggestGames } from './sources/suggest.mjs';
-import { summarize, summarizeNews } from './ai/summarize.mjs';
+import { summarize, summarizeNews, readNewsCache } from './ai/summarize.mjs';
 import { pickNews, mergeNews } from './sources/news.mjs';
-import { crawlUpcoming } from './sources/upcoming.mjs';
+import { crawlUpcoming, filterReleasedUpcoming } from './sources/upcoming.mjs';
+import { LEAK_SOURCES, crawlNanoka, crawlTelegramLeaks } from './sources/leaks.mjs';
 let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
@@ -35,11 +36,12 @@ const feed = await read('feed.json', { items: [], codes: [], upcoming: [] });
 const offline = await read('offline.json', { prices: [], news: [], suggestions: [] });
 const prefs = await read('prefs.json', { wishlist: [], newsGames: [] });
 const health = await read('health.json', { games: {} });
-const state = await read('state.json', { hoyolabSeen: {}, steamIds: {} });
+const state = await read('state.json', { hoyolabSeen: {}, steamIds: {}, telegramSeen: {} });
+state.telegramSeen = state.telegramSeen && typeof state.telegramSeen === 'object' ? state.telegramSeen : {};
 const newsData = await read('news.json', { updatedAt: null, items: [] });
 const aiCache = await read('ai-cache.json', {});
 const summarizedNews = new Set([
-  ...Object.keys(aiCache).filter(k => k.startsWith('news:') && aiCache[k]).map(k => k.slice(5)),
+  ...Object.keys(aiCache).filter(k => k.startsWith('news:') && readNewsCache(aiCache[k])).map(k => k.slice(5)),
   ...(Array.isArray(newsData.items) ? newsData.items.filter(n => n && n.id && n.summary).map(n => n.id) : [])
 ]);
 
@@ -218,14 +220,17 @@ if (dueGacha.length) {
   }
   // short Vietnamese summaries of news articles (Haiku only, cached by news:<id>, max 8 new/run)
   if (newsItems.length) {
-    for (const n of newsItems) if (aiCache[`news:${n.id}`]) n.summary = aiCache[`news:${n.id}`];
+    for (const n of newsItems) {
+      const cached = readNewsCache(aiCache[`news:${n.id}`]);
+      if (cached) n.summary = cached;
+    }
     const textById = Object.fromEntries(articles.map(a => [a.id, a.vi || a.text || '']));
     const newsEntries = newsItems
-      .filter(n => due.has(n.game) && (aiCache[`news:${n.id}`] || (textById[n.id] || n.summary || '').length >= 25))
+      .filter(n => due.has(n.game) && (readNewsCache(aiCache[`news:${n.id}`]) || (textById[n.id] || n.summary || '').length >= 25))
       .map(n => ({ id: n.id, title: n.title, text: textById[n.id] || n.summary || '' }));
     if (aiAvailable() && newsEntries.length) {
       try {
-        const nr = await summarizeNews(newsEntries, aiCache, { max: 8 });
+        const nr = await summarizeNews(newsEntries, aiCache, { max: 8, now });
         for (const n of newsItems) if (nr.summaries[n.id]) n.summary = nr.summaries[n.id];
         ai.newsSummaries = `${Object.keys(nr.summaries).length} tin có tóm tắt, mới ${nr.done}, lỗi ${nr.failed}, chờ ${nr.waiting}`;
         log('AI tóm tắt tin:', ai.newsSummaries);
@@ -279,16 +284,155 @@ if (due.has('hsr')) {
     if (hit) b.imgSrc = hit.cover;
   }
 }
-// Upcoming characters: official articles (drip/preview/showcase), future character banners, and verified wikis (due games only)
+// Upcoming characters: official articles/banners, verified Fandom wikis, nanoka datamine, and Telegram leaks (due games only)
 if (dueGacha.length) {
+  const prevLeaks = health.leaks?.sources && typeof health.leaks.sources === 'object' ? health.leaks.sources : {};
+  const leakSourcesHealth = { ...prevLeaks };
+  const allBannerItems = [...keptItems, ...items];
+  const incomingUpcoming = [];
+  let releasedByGame = new Map();
+  let rawWikiNames = new Map();
+  let wikiErrors = [];
+
   try {
-    const upRes = await crawlUpcoming({ due, articles, items, now });
-    if (upRes.errors.length) for (const err of upRes.errors) log('LỖI  upcoming', err);
-    feed.upcoming = mergeUpcoming(feed.upcoming || [], upRes.upcoming, { due, items: [...keptItems, ...items], now });
-    log('OK   upcoming', upRes.note, `→ tổng ${feed.upcoming.length} nhân vật`);
+    const upRes = await crawlUpcoming({
+      due,
+      articles,
+      items: allBannerItems,
+      wikiEnabled: LEAK_SOURCES.wiki,
+      now
+    });
+    rawWikiNames = upRes.rawWikiNames || new Map();
+    wikiErrors = upRes.errors || [];
+    if (wikiErrors.length) for (const err of wikiErrors) log('LỖI  upcoming', err);
+    incomingUpcoming.push(...upRes.upcoming);
+    const wikiStatus = !LEAK_SOURCES.wiki ? 'off'
+      : !upRes.checkedWikis.length ? 'skipped'
+      : wikiErrors.length && !upRes.wikiUpcoming.length ? 'error'
+      : wikiErrors.length ? 'warn' : 'ok';
+    if (wikiStatus !== 'skipped') {
+      leakSourcesHealth.wiki = {
+        enabled: LEAK_SOURCES.wiki,
+        status: wikiStatus,
+        lastRun: now.toISOString(),
+        count: upRes.wikiUpcoming.length,
+        note: wikiErrors.join('; ')
+      };
+    }
+    log('OK   upcoming', upRes.note);
   } catch (e) {
+    wikiErrors = [e.message];
+    leakSourcesHealth.wiki = { enabled: LEAK_SOURCES.wiki, status: 'error', lastRun: now.toISOString(), count: 0, note: e.message };
     log('LỖI  upcoming', e.message);
   }
+
+  let nanokaRes = { upcoming: [], releasedByGame: new Map(), errors: [], checked: [], status: 'skipped', note: '' };
+  try {
+    const wikiNamesForNanoka = new Map(rawWikiNames);
+    for (const u of (feed.upcoming || [])) {
+      if (!u || !due.has(u.game) || u.src !== 'wiki') continue;
+      if (rawWikiNames.has(u.game)) continue;
+      const hadWikiErr = wikiErrors.some(err => err.startsWith(`wiki ${u.game} `)) || !LEAK_SOURCES.wiki;
+      if (!hadWikiErr) continue;
+      let arr = wikiNamesForNanoka.get(u.game);
+      if (!arr) { arr = []; wikiNamesForNanoka.set(u.game, arr); }
+      arr.push(u.name);
+    }
+    nanokaRes = await crawlNanoka({
+      due,
+      now,
+      wikiNamesByGame: wikiNamesForNanoka,
+      enabled: LEAK_SOURCES.nanoka
+    });
+    releasedByGame = nanokaRes.releasedByGame || new Map();
+    if (nanokaRes.errors.length) for (const err of nanokaRes.errors) log('LỖI  nanoka', err);
+    if (nanokaRes.status !== 'skipped') {
+      leakSourcesHealth.nanoka = {
+        enabled: LEAK_SOURCES.nanoka,
+        status: nanokaRes.status,
+        lastRun: now.toISOString(),
+        count: nanokaRes.upcoming.length,
+        note: nanokaRes.errors.join('; ') || nanokaRes.note
+      };
+    }
+    if (nanokaRes.status !== 'skipped') log('OK   nanoka', nanokaRes.note);
+  } catch (e) {
+    leakSourcesHealth.nanoka = { enabled: LEAK_SOURCES.nanoka, status: 'error', lastRun: now.toISOString(), count: 0, note: e.message };
+    log('LỖI  nanoka', e.message);
+  }
+
+  // Filter wiki/official candidates using nanoka released dates + running/past banners (keeps variants like "X • Y")
+  const filteredBase = filterReleasedUpcoming(incomingUpcoming, { items: allBannerItems, released: releasedByGame, now });
+  const corroboratedByGame = new Map();
+  const addCorrob = (g, n) => {
+    if (!g || !n) return;
+    let arr = corroboratedByGame.get(g);
+    if (!arr) { arr = []; corroboratedByGame.set(g, arr); }
+    arr.push(n);
+  };
+  for (const u of (feed.upcoming || [])) {
+    if (!due.has(u.game)) continue;
+    const srcs = Array.isArray(u.sources) ? u.sources : (u.sourceName ? [u.sourceName] : []);
+    if (srcs.length && srcs.every(s => /telegram/i.test(s))) continue;
+    addCorrob(u.game, u.name);
+  }
+  for (const u of filteredBase) addCorrob(u.game, u.name);
+  for (const u of nanokaRes.upcoming) addCorrob(u.game, u.name);
+
+  let tgRes = { upcoming: [], processedByChannel: {}, aiCalls: 0, errors: [], checked: [], status: 'skipped', note: '' };
+  try {
+    tgRes = await crawlTelegramLeaks({
+      due,
+      now,
+      enabled: LEAK_SOURCES.telegram,
+      seenByChannel: state.telegramSeen,
+      aiCache,
+      corroboratedNamesByGame: corroboratedByGame
+    });
+    if (tgRes.errors.length) for (const err of tgRes.errors) log('LỖI  telegram', err);
+    for (const [ch, ids] of Object.entries(tgRes.processedByChannel || {})) {
+      state.telegramSeen[ch] = [...new Set([...(state.telegramSeen[ch] || []), ...ids])].slice(-300);
+    }
+    if (tgRes.status !== 'skipped') {
+      leakSourcesHealth.telegram = {
+        enabled: LEAK_SOURCES.telegram,
+        status: tgRes.status,
+        lastRun: now.toISOString(),
+        count: tgRes.upcoming.length,
+        aiCalls: tgRes.aiCalls,
+        note: tgRes.errors.join('; ') || tgRes.note
+      };
+      log('OK   telegram', tgRes.note);
+    }
+  } catch (e) {
+    leakSourcesHealth.telegram = { enabled: LEAK_SOURCES.telegram, status: 'error', lastRun: now.toISOString(), count: 0, aiCalls: 0, note: e.message };
+    log('LỖI  telegram', e.message);
+  }
+
+  const cachePrune = pruneAiCache(aiCache, { now });
+  if (tgRes.aiCalls > 0 || cachePrune.removed > 0 || cachePrune.backfilled > 0) {
+    await write('ai-cache.json', aiCache);
+  }
+  if (cachePrune.removed > 0) log('AI dọn cache:', `xoá ${cachePrune.removed} khoá >60 ngày`);
+
+  feed.upcoming = mergeUpcoming(
+    feed.upcoming || [],
+    [...filteredBase, ...nanokaRes.upcoming, ...tgRes.upcoming],
+    { due, items: allBannerItems, released: releasedByGame, now }
+  );
+
+  const leakErrs = [...wikiErrors, ...nanokaRes.errors, ...tgRes.errors];
+  const activeStatuses = Object.values(leakSourcesHealth).map(s => s?.status).filter(s => s && s !== 'off' && s !== 'skipped');
+  const leakOverall = activeStatuses.length && activeStatuses.every(s => s === 'error') ? 'error'
+    : (leakErrs.length || activeStatuses.some(s => s === 'warn' || s === 'error')) ? 'warn'
+    : 'ok';
+  health.leaks = {
+    status: leakOverall,
+    lastRun: now.toISOString(),
+    note: leakErrs.join('; '),
+    sources: leakSourcesHealth
+  };
+  log('OK   upcoming tổng', `${feed.upcoming.length} nhân vật`);
 }
 // character portraits from the wikis for upcoming characters (only for due games)
 let portraits = 0;

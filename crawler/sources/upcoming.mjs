@@ -1,45 +1,57 @@
 // Upcoming characters crawler:
 // Layer 1 (official, 0 extra requests): extracts announced characters from already-crawled
 //   articles (HoYoLAB / Kuro / in-game notices) and future official character banners.
-// Layer 2 (wiki): queries MediaWiki Category:Upcoming_Characters (1 request/game, timeout-bounded,
-//   error-isolated). Only wikis verified from GitHub Actions (reports/source-spike/report.md) are
-//   enabled by default; unverified wikis stay disabled with a clear note.
+// Layer 2 (wiki): queries MediaWiki Category:Upcoming_* (timeout-bounded, error-isolated).
+//   GI, HSR, ZZZ, and WW wikis are verified from GitHub Actions (.out/leak-spike-actions.md).
 import { http, isoVN, uniq } from '../lib/util.mjs';
 import { classifyNews } from './news.mjs';
 
+export const RADAR_UA = 'gacha-radar/1.0 (+https://github.com/asteracynth/gacha-hub)';
 export const UPCOMING_GAMES = ['gi', 'zzz', 'hsr', 'ww', 'pp'];
 const GAME_SET = new Set(UPCOMING_GAMES);
 
+// Launch protagonists that are always released from 1.0 (base page only; variants like "X • Y" stay separate).
+export const LAUNCH_PROTAGONISTS = {
+  gi: ['Traveler'],
+  hsr: ['Trailblazer'],
+  ww: ['Rover']
+};
+
 export const WIKI_UPCOMING_CONFIG = {
   gi: {
-    enabled: true, // đã kiểm chứng OK từ GitHub Actions (reports/source-spike/report.md: wiki-gi-upcoming)
+    enabled: true, // đã kiểm chứng OK từ GitHub Actions (reports/source-spike/report.md + .out/leak-spike-actions.md)
     host: 'genshin-impact.fandom.com',
     category: 'Category:Upcoming_Characters',
-    sourceName: 'Genshin Impact Wiki'
+    sourceName: 'Genshin Impact Wiki',
+    iconFile: null
   },
   hsr: {
-    enabled: false, // chưa kiểm chứng
+    enabled: true, // đã kiểm chứng OK từ GitHub Actions (.out/leak-spike-actions.md)
     host: 'honkai-star-rail.fandom.com',
     category: 'Category:Upcoming_Characters',
-    sourceName: 'Honkai: Star Rail Wiki'
+    sourceName: 'Honkai: Star Rail Wiki',
+    iconFile: name => `File:Character_${String(name || '').trim().replace(/ /g, '_')}_Icon.png`
   },
   zzz: {
-    enabled: false, // chưa kiểm chứng
+    enabled: true, // đã kiểm chứng OK từ GitHub Actions (.out/leak-spike-actions.md)
     host: 'zenless-zone-zero.fandom.com',
     category: 'Category:Upcoming_Agents',
-    sourceName: 'Zenless Zone Zero Wiki'
+    sourceName: 'Zenless Zone Zero Wiki',
+    iconFile: null
   },
   ww: {
-    enabled: false, // chưa kiểm chứng
+    enabled: true, // đã kiểm chứng OK từ GitHub Actions (.out/leak-spike-actions.md)
     host: 'wutheringwaves.fandom.com',
     category: 'Category:Upcoming_Resonators',
-    sourceName: 'Wuthering Waves Wiki'
+    sourceName: 'Wuthering Waves Wiki',
+    iconFile: null
   },
   pp: {
     enabled: false, // chưa kiểm chứng
     host: 'petit-planet.fandom.com',
     category: 'Category:Upcoming_Characters',
-    sourceName: 'Petit Planet Wiki'
+    sourceName: 'Petit Planet Wiki',
+    iconFile: null
   }
 };
 
@@ -313,6 +325,7 @@ export function upcomingFromArticles(articles, { due = null, now = new Date(), m
         status: 'official',
         src: 'official',
         sourceName,
+        sources: [sourceName],
         url,
         when: version ? `Phiên bản ${version}` : 'Đã công bố chính thức',
         note: `Công bố qua bài "${a.viTitle || a.title}"`,
@@ -329,10 +342,12 @@ export function upcomingFromArticles(articles, { due = null, now = new Date(), m
 }
 
 // Layer 1b: Future official character banners (start > now) for every game that has them.
-export function upcomingFromFutureBanners(items, { due = null, now = new Date() } = {}) {
+// Reruns of already-released characters (from running/past banners or `released`) are excluded.
+export function upcomingFromFutureBanners(items, { due = null, now = new Date(), released = null, includeProtagonists = true } = {}) {
   const dueSet = due == null ? null : (due instanceof Set ? due : new Set(due));
   const nowDate = now instanceof Date ? now : new Date(now);
   const nowIso = isoVN(nowDate);
+  const releasedByGame = buildReleasedMap({ items, released, now: nowDate, includeProtagonists });
   const out = [];
 
   for (const b of (Array.isArray(items) ? items : [])) {
@@ -349,6 +364,7 @@ export function upcomingFromFutureBanners(items, { due = null, now = new Date() 
     for (const rawName of (b.featured || [])) {
       const name = String(rawName || '').trim();
       if (!isValidCharacterName(name)) continue;
+      if (isReleasedCharacter(b.game, name, releasedByGame)) continue;
       const rec = {
         id: upcomingId(b.game, name),
         game: b.game,
@@ -356,6 +372,7 @@ export function upcomingFromFutureBanners(items, { due = null, now = new Date() 
         status: 'official',
         src: 'official',
         sourceName: 'Thông báo banner chính thức',
+        sources: ['Thông báo banner chính thức'],
         url,
         date: b.start,
         when,
@@ -370,22 +387,116 @@ export function upcomingFromFutureBanners(items, { due = null, now = new Date() 
   return out;
 }
 
-const WIKI_SKIP_TITLE_RE = /^(?:List of\b|Upcoming\b|Category:|Template:|User:|File:|Talk:|Help:|Module:|MediaWiki:|Portal:)|\/|\(Disambiguation\)/i;
+const WIKI_SKIP_TITLE_RE = /^(?:List of\b|Upcoming\b|Category:|Template:|User:|File:|Talk:|Help:|Module:|MediaWiki:|Portal:)|\/|\((?:Disambiguation|NPC|Boss|Enemy|Faction|Location|Quest|Event|Weapon|Item)\)|\b(?:Characters|Agents|Resonators|NPCs?|Enemies|Bosses|Factions?|Locations?|Playable|Unplayable|Gallery|Timeline|Disambiguation)\b/i;
 
-// Layer 2: MediaWiki Category:Upcoming_Characters (1 request/game, timeout-bounded, error-isolated).
+export function isVariantName(name) {
+  return /[•·]|\b(?:sp|alter|variant)\b/i.test(String(name || ''));
+}
+
+// Builds Map<game, Set<normUpcomingName>> of already-released characters from:
+//   1. running/past official character banners in `items` (featured + fourStar),
+//   2. external released lists (e.g. nanoka character.json entries with release < now),
+//   3. launch protagonists (base page only; variants like "X • Y" stay separate).
+export function buildReleasedMap({ items = [], released = null, now = new Date(), includeProtagonists = true } = {}) {
+  const nowMs = now instanceof Date ? +now : +new Date(now);
+  const byGame = new Map();
+  const add = (game, rawName) => {
+    if (!game) return;
+    const k = normUpcomingName(rawName);
+    if (!k) return;
+    let set = byGame.get(game);
+    if (!set) { set = new Set(); byGame.set(game, set); }
+    set.add(k);
+  };
+
+  if (includeProtagonists) {
+    for (const [game, names] of Object.entries(LAUNCH_PROTAGONISTS)) {
+      for (const n of names) add(game, n);
+    }
+  }
+
+  for (const i of (Array.isArray(items) ? items : [])) {
+    if (!i || i.kind !== 'banner' || i.src !== 'official' || i.predicted) continue;
+    if (i.bannerType && i.bannerType !== 'character') continue;
+    const st = Date.parse(i.start);
+    if (!Number.isFinite(st) || st > nowMs) continue;
+    for (const f of (i.featured || [])) add(i.game, f);
+    for (const f of (i.fourStar || [])) add(i.game, f);
+  }
+
+  if (released instanceof Map) {
+    for (const [game, names] of released.entries()) {
+      for (const n of (names || [])) add(game, n);
+    }
+  } else if (released && typeof released === 'object') {
+    for (const [game, names] of Object.entries(released)) {
+      for (const n of (names || [])) add(game, n);
+    }
+  }
+
+  return byGame;
+}
+
+export function isReleasedCharacter(game, name, releasedByGame) {
+  if (!releasedByGame) return false;
+  const set = releasedByGame.get(game);
+  if (!set || !set.size) return false;
+  const exact = normUpcomingName(name);
+  if (exact && set.has(exact)) return true;
+  if (!isVariantName(name)) {
+    const base = normUpcomingName(String(name || '').replace(/\s*\([^)]*\)/g, ''));
+    if (base && set.has(base)) return true;
+  }
+  return false;
+}
+
+export function filterReleasedUpcoming(list, { items = [], released = null, now = new Date(), includeProtagonists = true } = {}) {
+  const releasedByGame = buildReleasedMap({ items, released, now, includeProtagonists });
+  return (Array.isArray(list) ? list : []).filter(u => u && !isReleasedCharacter(u.game, u.name, releasedByGame));
+}
+
+async function fetchWikiIcons(host, iconPairs, { fetchJson, timeout }) {
+  const out = new Map();
+  if (!iconPairs.length) return out;
+  const titles = iconPairs.map(([, fileTitle]) => fileTitle);
+  const url = `https://${host}/api.php?action=query&titles=${encodeURIComponent(titles.join('|'))}&prop=imageinfo&iiprop=url&format=json`;
+  const data = await fetchJson(url, { timeout, tries: 2, headers: { 'User-Agent': RADAR_UA } });
+  const pages = Object.values(data?.query?.pages || {});
+  const byFileKey = new Map();
+  for (const p of pages) {
+    const imgUrl = p?.imageinfo?.[0]?.url;
+    if (!p?.title || !isHttpUrl(imgUrl)) continue;
+    byFileKey.set(String(p.title).replace(/_/g, ' ').toLowerCase(), { url: imgUrl.trim(), file: String(p.title) });
+  }
+  for (const [cleanName, fileTitle] of iconPairs) {
+    const hit = byFileKey.get(String(fileTitle).replace(/_/g, ' ').toLowerCase());
+    if (hit) out.set(cleanName, hit);
+  }
+  return out;
+}
+
+// Layer 2: MediaWiki Category:Upcoming_* (timeout-bounded, error-isolated).
 export async function crawlWikiUpcoming({
   due = null,
   now = new Date(),
   config = WIKI_UPCOMING_CONFIG,
+  enabled = true,
+  items = [],
+  released = null,
+  includeProtagonists = true,
   fetchJson = (url, opts) => http(url, opts),
   timeout = 12000
 } = {}) {
   const dueSet = due == null ? null : (due instanceof Set ? due : new Set(due));
   const nowDate = now instanceof Date ? now : new Date(now);
   const nowIso = isoVN(nowDate);
+  const releasedByGame = buildReleasedMap({ items, released, now: nowDate, includeProtagonists });
   const upcoming = [];
   const errors = [];
   const checked = [];
+  const rawNamesByGame = new Map();
+
+  if (!enabled) return { upcoming, errors, checked, rawNamesByGame };
 
   for (const [game, cfg] of Object.entries(config || {})) {
     if (!GAME_SET.has(game) || !cfg || !cfg.enabled) continue;
@@ -393,21 +504,27 @@ export async function crawlWikiUpcoming({
     checked.push(game);
     const apiUrl = `https://${cfg.host}/api.php?action=query&list=categorymembers&cmtitle=${encodeURIComponent(cfg.category)}&cmnamespace=0&cmlimit=50&format=json`;
     try {
-      const data = await fetchJson(apiUrl, { timeout, tries: 2 });
+      const data = await fetchJson(apiUrl, { timeout, tries: 2, headers: { 'User-Agent': RADAR_UA } });
       const members = data?.query?.categorymembers || [];
+      const gameRecs = [];
+      const rawNames = [];
       for (const m of members) {
         const title = String(m?.title || '').trim();
         if (!title || WIKI_SKIP_TITLE_RE.test(title)) continue;
         const cleanName = title.replace(/\s*\((?:Character|Playable|Agent|Resonator)\)\s*$/i, '').trim();
         if (!isValidCharacterName(cleanName)) continue;
+        rawNames.push(cleanName);
+        if (isReleasedCharacter(game, cleanName, releasedByGame)) continue;
         const wikiUrl = `https://${cfg.host}/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
-        upcoming.push({
+        const srcName = cfg.sourceName || `${cfg.host}`;
+        gameRecs.push({
           id: upcomingId(game, cleanName),
           game,
           name: cleanName,
           status: 'beta',
           src: 'wiki',
-          sourceName: cfg.sourceName || `${cfg.host}`,
+          sourceName: srcName,
+          sources: [srcName],
           url: wikiUrl,
           wiki: wikiUrl,
           when: 'Sắp ra mắt',
@@ -415,12 +532,32 @@ export async function crawlWikiUpcoming({
           updatedAt: nowIso
         });
       }
+      if (rawNames.length) rawNamesByGame.set(game, rawNames);
+
+      if (typeof cfg.iconFile === 'function' && gameRecs.length) {
+        try {
+          const pairs = gameRecs.map(r => [r.name, cfg.iconFile(r.name)]).filter(([, f]) => !!f);
+          const icons = await fetchWikiIcons(cfg.host, pairs, { fetchJson, timeout });
+          for (const rec of gameRecs) {
+            const ic = icons.get(rec.name);
+            if (ic) {
+              rec.imgSrc = ic.url;
+              rec.referer = `https://${cfg.host}/`;
+              rec.imgFile = ic.file;
+            }
+          }
+        } catch {
+          // Icon fetch is best-effort; omit images on failure without breaking the wiki crawl.
+        }
+      }
+
+      upcoming.push(...gameRecs);
     } catch (e) {
       errors.push(`wiki ${game} (${cfg.host}): ${e.message}`);
     }
   }
 
-  return { upcoming, errors, checked };
+  return { upcoming, errors, checked, rawNamesByGame };
 }
 
 // Unified entrypoint for crawler/run.mjs: runs only for due games, never throws on wiki failure.
@@ -428,21 +565,26 @@ export async function crawlUpcoming({
   due = null,
   articles = [],
   items = [],
+  released = null,
+  wikiEnabled = true,
   now = new Date(),
   config = WIKI_UPCOMING_CONFIG,
   fetchJson,
   timeout = 12000
 } = {}) {
   const fromArticles = upcomingFromArticles(articles, { due, now });
-  const fromBanners = upcomingFromFutureBanners(items, { due, now });
+  const fromBanners = upcomingFromFutureBanners(items, { due, now, released });
   const wiki = await crawlWikiUpcoming({
     due,
     now,
     config,
+    enabled: wikiEnabled,
+    items,
+    released,
     ...(fetchJson ? { fetchJson } : {}),
     timeout
   });
   const upcoming = [...fromArticles, ...fromBanners, ...wiki.upcoming];
   const note = `bài ${fromArticles.length}, banner ${fromBanners.length}, wiki ${wiki.upcoming.length}${wiki.errors.length ? ` (${wiki.errors.length} lỗi wiki)` : ''}`;
-  return { upcoming, errors: wiki.errors, checkedWikis: wiki.checked, note };
+  return { upcoming, wikiUpcoming: wiki.upcoming, rawWikiNames: wiki.rawNamesByGame, errors: wiki.errors, checkedWikis: wiki.checked, note };
 }

@@ -236,19 +236,27 @@ test('summarizeNews caches by news:<id>, caps batch at max (<=8), and tolerates 
     }))
   ];
   let calledIds = [];
-  const fakeAsk = async (_model, prompt) => {
+  let seenPrompt = '';
+  let seenOpts = null;
+  const fakeAsk = async (_model, prompt, _cwd, opts) => {
+    seenPrompt = prompt;
+    seenOpts = opts;
     calledIds = [...prompt.matchAll(/### id: ([^\n]+)/g)].map(m => m[1]);
     const summaries = Object.fromEntries(calledIds.map(id => [id, `Tóm tắt tiếng Việt ngắn gọn cho bài viết ${id}.`]));
     return { data: { summaries } };
   };
 
-  const res = await summarizeNews(entries, cache, { max: 8, ask: fakeAsk });
+  const res = await summarizeNews(entries, cache, { max: 8, ask: fakeAsk, now: NOW });
   assert.equal(calledIds.length, 8);
+  assert.deepEqual(seenOpts, { turns: 1, allowedTools: [] });
+  assert.ok(seenPrompt.includes('<<<UNTRUSTED_NEWS_DATA>>>'));
+  assert.ok(seenPrompt.includes('<<<END_UNTRUSTED_NEWS_DATA>>>'));
   assert.equal(res.done, 8);
   assert.equal(res.waiting, 2);
   assert.equal(res.failed, 0);
   assert.equal(res.summaries['gi-cached'], 'Bản tóm tắt đã có sẵn trong bộ nhớ đệm.');
-  assert.equal(cache['news:gi-new-0'], 'Tóm tắt tiếng Việt ngắn gọn cho bài viết gi-new-0.');
+  assert.equal(cache['news:gi-new-0'].text, 'Tóm tắt tiếng Việt ngắn gọn cho bài viết gi-new-0.');
+  assert.equal(cache['news:gi-new-0'].at, NOW.toISOString());
 
   // Error handling: AI failure must not throw
   const failRes = await summarizeNews(

@@ -64,6 +64,11 @@ if (feed) {
     for (const k of ['sourceName', 'version', 'element', 'path', 'weapon', 'img']) {
       if (u[k] !== undefined && u[k] !== null && typeof u[k] !== 'string') errors.push(`${w}: ${k} phải là chuỗi`);
     }
+    if (u.sources !== undefined) {
+      if (!Array.isArray(u.sources) || u.sources.some(s => typeof s !== 'string' || !s.trim())) {
+        errors.push(`${w}: sources phải là mảng chuỗi không rỗng`);
+      }
+    }
   }
   for (const p of findInternalKeys(feed, 'feed')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
 }

@@ -5,13 +5,76 @@ import { promisify } from 'node:util';
 const run = promisify(execFile);
 
 export const HAIKU = 'claude-haiku-5-5', SONNET = 'claude-sonnet-5-5';
+export const AI_CACHE_TTL_DAYS = 60;
 export const aiAvailable = () => !!process.env.CLAUDE_CODE_OAUTH_TOKEN;
 
-export async function askJson(model, prompt, cwd, { turns = 20 } = {}) {
+export function buildClaudeArgs(model, prompt, { turns = 20, allowedTools = ['Read'] } = {}) {
+  const args = ['-p', prompt, '--model', model, '--output-format', 'json'];
+  const tools = Array.isArray(allowedTools)
+    ? allowedTools.filter(Boolean).map(String)
+    : (allowedTools ? [String(allowedTools)] : []);
+  if (tools.length) args.push('--allowedTools', ...tools);
+  args.push('--max-turns', String(turns));
+  return args;
+}
+
+export async function askJson(model, prompt, cwd, { turns = 20, allowedTools = ['Read'] } = {}) {
   const t0 = Date.now();
-  const { stdout } = await run('claude', ['-p', prompt, '--model', model, '--output-format', 'json', '--allowedTools', 'Read', '--max-turns', String(turns)], { cwd, maxBuffer: 20e6, timeout: 420000, env: process.env });
+  const args = buildClaudeArgs(model, prompt, { turns, allowedTools });
+  const { stdout } = await run('claude', args, { cwd, maxBuffer: 20e6, timeout: 420000, env: process.env });
   const res = JSON.parse(stdout);
   const m = String(res.result || '').match(/\{[\s\S]*\}/);
   if (!m) throw new Error('model không trả JSON');
   return { data: JSON.parse(m[0]), ms: Date.now() - t0, usd: res.total_cost_usd || 0, model };
+}
+
+// Prunes `tg:*` and `news:*` entries in ai-cache.json older than maxAgeDays (default 60).
+// Legacy entries missing a valid `at` timestamp are stamped with `now` so they start counting.
+export function pruneAiCache(cache, { now = new Date(), maxAgeDays = AI_CACHE_TTL_DAYS, prefixes = ['tg:', 'news:'] } = {}) {
+  if (!cache || typeof cache !== 'object') return { removed: 0, backfilled: 0, kept: 0 };
+  const nowDate = now instanceof Date ? now : new Date(now);
+  const nowMs = +nowDate;
+  const nowIso = nowDate.toISOString();
+  const maxAgeMs = maxAgeDays * 864e5;
+  let removed = 0;
+  let backfilled = 0;
+  let kept = 0;
+
+  for (const k of Object.keys(cache)) {
+    if (!prefixes.some(p => k.startsWith(p))) continue;
+    const val = cache[k];
+    if (val == null) {
+      delete cache[k];
+      removed++;
+      continue;
+    }
+    if (Array.isArray(val)) {
+      cache[k] = { at: nowIso, entries: val };
+      backfilled++;
+      kept++;
+      continue;
+    }
+    if (typeof val === 'string') {
+      cache[k] = { at: nowIso, text: val };
+      backfilled++;
+      kept++;
+      continue;
+    }
+    if (typeof val === 'object') {
+      const atMs = Date.parse(val.at || '');
+      if (!Number.isFinite(atMs)) {
+        cache[k] = { ...val, at: nowIso };
+        backfilled++;
+        kept++;
+        continue;
+      }
+      if (nowMs - atMs > maxAgeMs) {
+        delete cache[k];
+        removed++;
+      } else {
+        kept++;
+      }
+    }
+  }
+  return { removed, backfilled, kept };
 }
