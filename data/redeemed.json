@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T09:29:09+07:00",
+ "updatedAt": "2026-12-17T19:38:44+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -346,5 +346,458 @@
    "status": "already_claimed",
    "at": "2026-12-17T09:29:09+07:00"
   }
- }
+ },
+ "discoveredCodes": [
+  {
+   "game": "pp",
+   "code": "EB6BZW2FK4YV",
+   "reward": "60 lucasprouts and one sea whistle",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204",
+   "reward": "ten curio sea whistles",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204COZY",
+   "reward": "60 lucasprouts",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "CUPTPL1204",
+   "reward": "one quartz, ten stone, and 100 dough",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204WINX",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204SMURFS",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204MUFFIN",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204CHIITAN",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204LIFESIM",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204LOOPY",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204MIRALA",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204GA",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL1204PLANET",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPLCOZYGIFT",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "AMONGSNEZHNAYA",
+   "reward": "Mora ×20000, Hero's Wit ×3, Rimecurrant Ice Cream, Mint Jelly",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "TSARITSASCALLTOARMS",
+   "reward": "Primogem ×40, Mora ×20000, Hero's Wit ×3",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "ULBBS93Q1I7R",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "BDDXLL2RKD9S",
+   "reward": "Primogem ×60, Adventurer's Experience ×5",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "PJ2KEBRAYSRM",
+   "reward": "Primogem ×60, Adventurer's Experience ×5",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "ANASTASYA",
+   "reward": "Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "QYJWFB784MFL",
+   "reward": "Primogem ×60, Adventurer's Experience ×5",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "gi",
+   "code": "GS73XIABBB",
+   "reward": "Mora ×30000, Hero's Wit ×3, Mystic Enhancement Ore ×5",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "RETURN2ZZZ",
+   "reward": "Polychrome ×60, Denny ×6,666",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "ZENLESSGIFT",
+   "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "ZZZ34SUNBRINGER",
+   "reward": "Polychrome ×60, Denny ×6,666",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "INKSHIFT34",
+   "reward": "Polychrome ×20, Denny ×2,222",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "HOLLOWRUN34",
+   "reward": "Polychrome ×20, Denny ×2,222",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "LEVELUP34",
+   "reward": "Polychrome ×20, Denny ×2,222",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "ZZZHSRCOLLAB",
+   "reward": "Polychrome ×50",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "REDVELVETFR1",
+   "reward": "60 stellar jade",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "2026HYFXOXO",
+   "reward": "60 stellar jade",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "5S6ZHRWTDNJB",
+   "reward": "60 stellar jade",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "4TKSX77Y58QK",
+   "reward": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "STARRAILGIFT",
+   "reward": "50 stellar jade, 10k credits, two traveler’s guides, and five bottled soda",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "IFYOUAREREADINGTHIS",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "FAREWELL",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "CTK5DRQVT48F",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "CREATIONNYMPH",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "OMEGA",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "AEONAHA",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "7B4VU9SSYEVT",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-17T19:38:44+07:00"
+  }
+ ]
 }
