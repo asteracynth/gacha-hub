@@ -523,3 +523,602 @@ test('mergeUpcoming drops legacy junk without url/sources and invalid character 
   const merged = mergeUpcoming(old, [], { due: new Set(['gi']), now: NOW });
   assert.deepEqual(merged.map(u => u.id), ['gi-up-has-source', 'gi-up-valid-name']);
 });
+
+test('extractCharacterNamesFromTitle strips leading bracketed tags before matching series patterns', () => {
+  const cases = [
+    ['(Catchy) Agent Record | Hugie', ['Hugie']],
+    ['Agent Record | Cecilia', ['Cecilia']],
+    ['[ZZZ] Agent Record | Cecilia', ['Cecilia']],
+    ['【Official】 Agent Record | Hugie', ['Hugie']],
+    ['Zenless Zone Zero | (Catchy) Agent Record | Hugie', ['Hugie']],
+    ['(Catchy) Robin Character Demo - "Intermission Flight"', ['Robin']]
+  ];
+  for (const [title, expected] of cases) {
+    assert.deepEqual(
+      extractCharacterNamesFromTitle(title),
+      expected,
+      `failed to strip leading tag from "${title}"`
+    );
+  }
+});
+
+test('mergeUpcoming merges unique word-prefix short/full names in same game while keeping variants and ambiguous names separate', () => {
+  const earlier = '2026-11-10T10:00:00+07:00';
+  const later = '2026-12-16T10:00:00+07:00';
+
+  const incoming = [
+    {
+      id: 'zzz-up-cecilia',
+      game: 'zzz',
+      name: 'Cecilia',
+      status: 'official',
+      src: 'official',
+      sourceName: 'HoYoLAB',
+      sources: ['HoYoLAB'],
+      url: 'https://www.hoyolab.com/article/47586380',
+      firstSeen: later,
+      updatedAt: later
+    },
+    {
+      id: 'zzz-up-cecilia-lorei',
+      game: 'zzz',
+      name: 'Cecilia Lorei',
+      status: 'beta',
+      src: 'wiki',
+      sourceName: 'Zenless Zone Zero Wiki',
+      sources: ['Zenless Zone Zero Wiki'],
+      url: 'https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei',
+      firstSeen: earlier,
+      updatedAt: later
+    },
+    {
+      id: 'zzz-up-hugie',
+      game: 'zzz',
+      name: 'Hugie',
+      status: 'official',
+      src: 'official',
+      sourceName: 'HoYoLAB',
+      sources: ['HoYoLAB'],
+      url: 'https://www.hoyolab.com/article/47586385',
+      firstSeen: later,
+      updatedAt: later
+    },
+    {
+      id: 'zzz-up-hugie-hermond',
+      game: 'zzz',
+      name: 'Hugie Hermond',
+      status: 'beta',
+      src: 'community',
+      sourceName: 'Nanoka',
+      sources: ['Nanoka'],
+      url: 'https://zzz.nanoka.cc/character/hugie',
+      firstSeen: earlier,
+      updatedAt: later
+    },
+    // Variant must NOT merge with base name
+    {
+      id: 'hsr-up-firefly',
+      game: 'hsr',
+      name: 'Firefly',
+      status: 'official',
+      src: 'official',
+      sourceName: 'HoYoLAB',
+      url: 'https://www.hoyolab.com/article/ff1',
+      firstSeen: earlier,
+      updatedAt: later
+    },
+    {
+      id: 'hsr-up-firefly-afterflare',
+      game: 'hsr',
+      name: 'Firefly • Afterflare',
+      status: 'beta',
+      src: 'wiki',
+      sourceName: 'Honkai: Star Rail Wiki',
+      url: 'https://honkai-star-rail.fandom.com/wiki/Firefly_Afterflare',
+      firstSeen: later,
+      updatedAt: later
+    },
+    // Ambiguous prefix ("Yi" matches both "Yi Xuan" and "Yi Ren") must NOT merge
+    {
+      id: 'zzz-up-yi',
+      game: 'zzz',
+      name: 'Yi',
+      status: 'official',
+      src: 'official',
+      sourceName: 'HoYoLAB',
+      url: 'https://www.hoyolab.com/article/yi',
+      firstSeen: later,
+      updatedAt: later
+    },
+    {
+      id: 'zzz-up-yi-xuan',
+      game: 'zzz',
+      name: 'Yi Xuan',
+      status: 'beta',
+      src: 'wiki',
+      sourceName: 'Zenless Zone Zero Wiki',
+      url: 'https://zenless-zone-zero.fandom.com/wiki/Yi_Xuan',
+      firstSeen: earlier,
+      updatedAt: later
+    },
+    {
+      id: 'zzz-up-yi-ren',
+      game: 'zzz',
+      name: 'Yi Ren',
+      status: 'beta',
+      src: 'wiki',
+      sourceName: 'Zenless Zone Zero Wiki',
+      url: 'https://zenless-zone-zero.fandom.com/wiki/Yi_Ren',
+      firstSeen: earlier,
+      updatedAt: later
+    }
+  ];
+
+  const merged = mergeUpcoming([], incoming, { due: new Set(['zzz', 'hsr']), now: NOW });
+
+  const zzzNames = merged.filter(u => u.game === 'zzz').map(u => u.name);
+  assert.deepEqual(zzzNames, ['Cecilia Lorei', 'Hugie Hermond', 'Yi', 'Yi Ren', 'Yi Xuan']);
+
+  const cecilia = merged.find(u => u.game === 'zzz' && u.name === 'Cecilia Lorei');
+  assert.equal(cecilia.status, 'official');
+  assert.equal(cecilia.src, 'official');
+  assert.equal(cecilia.url, 'https://www.hoyolab.com/article/47586380');
+  assert.equal(cecilia.firstSeen, earlier);
+  assert.deepEqual(cecilia.sources.slice().sort(), ['HoYoLAB', 'Zenless Zone Zero Wiki']);
+
+  const hugie = merged.find(u => u.game === 'zzz' && u.name === 'Hugie Hermond');
+  assert.equal(hugie.status, 'official');
+  assert.equal(hugie.src, 'official');
+  assert.equal(hugie.url, 'https://www.hoyolab.com/article/47586385');
+  assert.equal(hugie.firstSeen, earlier);
+  assert.deepEqual(hugie.sources.slice().sort(), ['HoYoLAB', 'Nanoka']);
+
+  const hsrNames = merged.filter(u => u.game === 'hsr').map(u => u.name);
+  assert.deepEqual(hsrNames, ['Firefly', 'Firefly • Afterflare']);
+
+  // Pre-existing duplicates in old feed are also collapsed on next merge even with empty incoming
+  const oldDupes = [
+    {
+      id: 'zzz-up-cecilia',
+      game: 'zzz',
+      name: 'Cecilia',
+      status: 'official',
+      src: 'official',
+      sourceName: 'HoYoLAB',
+      sources: ['HoYoLAB'],
+      url: 'https://www.hoyolab.com/article/47586380',
+      firstSeen: later,
+      updatedAt: later
+    },
+    {
+      id: 'zzz-up-cecilia-lorei',
+      game: 'zzz',
+      name: 'Cecilia Lorei',
+      status: 'beta',
+      src: 'wiki',
+      sourceName: 'Zenless Zone Zero Wiki',
+      sources: ['Zenless Zone Zero Wiki'],
+      url: 'https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei',
+      firstSeen: earlier,
+      updatedAt: earlier
+    },
+    {
+      id: 'zzz-up-nicole',
+      game: 'zzz',
+      name: 'Nicole',
+      status: 'beta',
+      src: 'wiki',
+      sourceName: 'Zenless Zone Zero Wiki',
+      url: 'https://zenless-zone-zero.fandom.com/wiki/Nicole',
+      firstSeen: earlier,
+      updatedAt: later
+    },
+    {
+      id: 'zzz-up-nicole-sp',
+      game: 'zzz',
+      name: 'Nicole (bản SP)',
+      status: 'leak',
+      src: 'community',
+      sourceName: 'Leak',
+      url: 'https://example.com/nicole-sp',
+      firstSeen: later,
+      updatedAt: later
+    }
+  ];
+
+  const cleanedOld = mergeUpcoming(oldDupes, [], { due: new Set(['zzz']), now: NOW });
+  assert.deepEqual(cleanedOld.map(u => u.name), ['Cecilia Lorei', 'Nicole', 'Nicole (bản SP)']);
+  const oldCecilia = cleanedOld.find(u => u.name === 'Cecilia Lorei');
+  assert.equal(oldCecilia.status, 'official');
+  assert.equal(oldCecilia.url, 'https://www.hoyolab.com/article/47586380');
+  assert.equal(oldCecilia.firstSeen, earlier);
+  assert.equal(oldCecilia.updatedAt, later);
+  assert.deepEqual(oldCecilia.sources.slice().sort(), ['HoYoLAB', 'Zenless Zone Zero Wiki']);
+});
+
+test('mergeUpcoming re-validates old article-sourced entries against re-crawled articles', async () => {
+  const articleUrl = 'https://www.hoyolab.com/article/47586385';
+  const kuroUrl = 'https://wutheringwaves.kurogame.com/en/main/news/detail/9999';
+  const oldCatchy = {
+    id: 'zzz-up-catchy',
+    game: 'zzz',
+    name: 'Catchy',
+    status: 'official',
+    src: 'official',
+    sourceName: 'HoYoLAB',
+    sources: ['HoYoLAB'],
+    url: articleUrl,
+    firstSeen: daysAgo(15),
+    updatedAt: daysAgo(10)
+  };
+  const oldMultiSource = {
+    id: 'zzz-up-phantom',
+    game: 'zzz',
+    name: 'Phantom',
+    status: 'official',
+    src: 'official',
+    sourceName: 'HoYoLAB',
+    sources: ['HoYoLAB', 'Zenless Zone Zero Wiki'],
+    url: articleUrl,
+    wiki: 'https://zenless-zone-zero.fandom.com/wiki/Phantom',
+    firstSeen: daysAgo(15),
+    updatedAt: daysAgo(10)
+  };
+  const oldKuroMulti = {
+    id: 'ww-up-kuro-multi',
+    game: 'ww',
+    name: 'Lucielle',
+    status: 'official',
+    src: 'official',
+    sourceName: 'Kuro Games',
+    sources: ['Kuro Games', 'Nanoka'],
+    url: kuroUrl,
+    firstSeen: daysAgo(12),
+    updatedAt: daysAgo(8)
+  };
+
+  // 1. End-to-end via crawlUpcoming: article 47586385 is in this run and only extracts "Hugie"
+  const upRes = await crawlUpcoming({
+    due: new Set(['zzz']),
+    wikiEnabled: false,
+    articles: [
+      {
+        id: 'zzz-post-47586385',
+        game: 'zzz',
+        title: '(Catchy) Agent Record | Hugie',
+        url: articleUrl,
+        date: daysAgo(2),
+        source: 'HoYoLAB'
+      }
+    ],
+    now: NOW
+  });
+  assert.ok(upRes.crawledArticleUrls.get('zzz')?.has(articleUrl));
+
+  const mergedRecrawled = mergeUpcoming(
+    [oldCatchy, oldMultiSource, oldKuroMulti],
+    upRes.upcoming,
+    {
+      due: new Set(['zzz']),
+      crawledArticles: upRes.crawledArticleUrls,
+      now: NOW
+    }
+  );
+  // "Catchy" (sole source = re-crawled article 47586385) is removed; "Hugie" is added
+  assert.equal(mergedRecrawled.find(u => u.game === 'zzz' && u.name === 'Catchy'), undefined);
+  assert.ok(mergedRecrawled.find(u => u.game === 'zzz' && u.name === 'Hugie'));
+  // Multi-source entry stays, losing only the HoYoLAB article source
+  const phantom = mergedRecrawled.find(u => u.game === 'zzz' && u.name === 'Phantom');
+  assert.ok(phantom);
+  assert.deepEqual(phantom.sources, ['Zenless Zone Zero Wiki']);
+  assert.equal(phantom.sourceName, 'Zenless Zone Zero Wiki');
+  assert.equal(phantom.url, 'https://zenless-zone-zero.fandom.com/wiki/Phantom');
+  // Non-due game ("ww") is completely untouched
+  const untouchedWw = mergedRecrawled.find(u => u.game === 'ww' && u.name === 'Lucielle');
+  assert.deepEqual(untouchedWw, oldKuroMulti);
+
+  // 2. Article NOT in this crawl run (drifted off feed) -> "Catchy" is kept as before
+  const mergedNotCrawled = mergeUpcoming(
+    [oldCatchy],
+    [],
+    {
+      due: new Set(['zzz']),
+      crawledArticles: new Map([['zzz', new Set(['https://www.hoyolab.com/article/99999999'])]]),
+      now: NOW
+    }
+  );
+  assert.equal(mergedNotCrawled.length, 1);
+  assert.equal(mergedNotCrawled[0].name, 'Catchy');
+
+  // 3. Default (no crawledArticles) -> backward-compatible, keeps "Catchy"
+  const mergedDefault = mergeUpcoming([oldCatchy], [], { due: new Set(['zzz']), now: NOW });
+  assert.equal(mergedDefault.length, 1);
+  assert.equal(mergedDefault[0].name, 'Catchy');
+
+  // 4. Non-due game with its article present in crawledArticles -> untouched
+  const mergedNonDue = mergeUpcoming(
+    [oldCatchy],
+    [],
+    {
+      due: new Set(['gi']),
+      crawledArticles: new Map([['zzz', new Set([articleUrl])]]),
+      now: NOW
+    }
+  );
+  assert.equal(mergedNonDue.length, 1);
+  assert.deepEqual(mergedNonDue[0], oldCatchy);
+
+  // 5. Kuro multi-source entry when ww is due and kuroUrl yields nothing -> drops only "Kuro Games"
+  const mergedWwDue = mergeUpcoming(
+    [oldKuroMulti],
+    [],
+    {
+      due: new Set(['ww']),
+      crawledArticles: new Map([['ww', new Set([kuroUrl])]]),
+      now: NOW
+    }
+  );
+  assert.equal(mergedWwDue.length, 1);
+  assert.deepEqual(mergedWwDue[0].sources, ['Nanoka']);
+  assert.equal(mergedWwDue[0].sourceName, 'Nanoka');
+  assert.equal(mergedWwDue[0].url, undefined);
+});
+
+test('mergeUpcoming distinguishes via (title/text/ai) and only prunes when the article was sufficiently re-checked', async () => {
+  const catchyUrl = 'https://www.hoyolab.com/article/47586385';
+  const textUrl = 'https://www.hoyolab.com/article/5001';
+  const aiUrl = 'https://www.hoyolab.com/article/5002';
+  const giveawayUrl = 'https://www.hoyolab.com/article/5003';
+
+  const textArticleFull = {
+    id: 'hsr-post-5001',
+    game: 'hsr',
+    title: 'Amphoreus Saga | Mydei',
+    text: 'English VA: Gabriel Warburton. New 5-Star character Mydei joins the Chrysos Heirs in Amphoreus.',
+    url: textUrl,
+    date: daysAgo(2),
+    source: 'HoYoLAB'
+  };
+  const aiArticleFull = {
+    id: 'hsr-post-5002',
+    game: 'hsr',
+    title: 'Astral Dispatch — Meet a New Playable Ally',
+    text: 'Voice Actor: Kana Hanazawa. A mysterious new ally named Nyxia appears in the upcoming story chapter.',
+    url: aiUrl,
+    date: daysAgo(2),
+    source: 'HoYoLAB'
+  };
+
+  // 0. Verify via tags produced by crawlUpcoming: 'title', 'text', 'ai'
+  const initCache = {};
+  const initRes = await crawlUpcoming({
+    due: new Set(['zzz', 'hsr']),
+    wikiEnabled: false,
+    aiEnabled: true,
+    aiCache: initCache,
+    aiReady: () => true,
+    ask: async () => ({ data: { posts: [{ postId: 'hsr-post-5002', names: ['Nyxia'], playable: true }] } }),
+    articles: [
+      {
+        id: 'zzz-post-47586385',
+        game: 'zzz',
+        title: '(Catchy) Agent Record | Hugie',
+        url: catchyUrl,
+        date: daysAgo(2),
+        source: 'HoYoLAB'
+      },
+      textArticleFull,
+      aiArticleFull
+    ],
+    now: NOW
+  });
+  assert.equal(initRes.upcoming.find(u => u.name === 'Hugie')?.via, 'title');
+  assert.equal(initRes.upcoming.find(u => u.name === 'Mydei')?.via, 'text');
+  assert.equal(initRes.upcoming.find(u => u.name === 'Nyxia')?.via, 'ai');
+
+  const oldMydeiText = {
+    id: 'hsr-up-mydei',
+    game: 'hsr',
+    name: 'Mydei',
+    status: 'official',
+    src: 'official',
+    via: 'text',
+    sourceName: 'HoYoLAB',
+    sources: ['HoYoLAB'],
+    url: textUrl,
+    firstSeen: daysAgo(15),
+    updatedAt: daysAgo(10)
+  };
+  const oldLegacyNoVia = {
+    id: 'hsr-up-legacy',
+    game: 'hsr',
+    name: 'LegacyTextChar',
+    status: 'official',
+    src: 'official',
+    sourceName: 'HoYoLAB',
+    sources: ['HoYoLAB'],
+    url: textUrl,
+    firstSeen: daysAgo(15),
+    updatedAt: daysAgo(10)
+  };
+  const oldNyxiaAi = {
+    id: 'hsr-up-nyxia',
+    game: 'hsr',
+    name: 'Nyxia',
+    status: 'official',
+    src: 'official',
+    via: 'ai',
+    sourceName: 'HoYoLAB',
+    sources: ['HoYoLAB'],
+    url: aiUrl,
+    firstSeen: daysAgo(15),
+    updatedAt: daysAgo(10)
+  };
+  const oldCatchyViaTitle = {
+    id: 'zzz-up-catchy',
+    game: 'zzz',
+    name: 'Catchy',
+    status: 'official',
+    src: 'official',
+    via: 'title',
+    sourceName: 'HoYoLAB',
+    sources: ['HoYoLAB'],
+    url: catchyUrl,
+    firstSeen: daysAgo(15),
+    updatedAt: daysAgo(10)
+  };
+
+  // 1. Title-only article (no body text) -> keeps via:'text' and legacy non-pattern entries
+  const titleOnlyRes = await crawlUpcoming({
+    due: new Set(['hsr']),
+    wikiEnabled: false,
+    articles: [{ ...textArticleFull, text: '' }],
+    now: NOW
+  });
+  const textInfo = titleOnlyRes.crawledArticleUrls.get('hsr')?.get(textUrl);
+  assert.equal(textInfo?.text, false);
+  assert.equal(textInfo?.full, false);
+  const keptText = mergeUpcoming(
+    [oldMydeiText, oldLegacyNoVia],
+    titleOnlyRes.upcoming,
+    { due: new Set(['hsr']), crawledArticles: titleOnlyRes.crawledArticleUrls, now: NOW }
+  );
+  assert.ok(keptText.find(u => u.name === 'Mydei'));
+  assert.ok(keptText.find(u => u.name === 'LegacyTextChar'));
+
+  // 2. AI did not run (aiEnabled:false or AI error) -> keeps via:'ai'
+  const noAiRes = await crawlUpcoming({
+    due: new Set(['hsr']),
+    wikiEnabled: false,
+    aiEnabled: false,
+    aiCache: {},
+    articles: [aiArticleFull],
+    now: NOW
+  });
+  assert.equal(noAiRes.crawledArticleUrls.get('hsr')?.get(aiUrl)?.ai, false);
+  const keptNoAi = mergeUpcoming(
+    [oldNyxiaAi],
+    noAiRes.upcoming,
+    { due: new Set(['hsr']), crawledArticles: noAiRes.crawledArticleUrls, now: NOW }
+  );
+  assert.ok(keptNoAi.find(u => u.name === 'Nyxia'));
+
+  const aiErrRes = await crawlUpcoming({
+    due: new Set(['hsr']),
+    wikiEnabled: false,
+    aiEnabled: true,
+    aiCache: {},
+    aiReady: () => true,
+    ask: async () => { throw new Error('rate limit'); },
+    articles: [aiArticleFull],
+    now: NOW
+  });
+  assert.equal(aiErrRes.crawledArticleUrls.get('hsr')?.get(aiUrl)?.ai, false);
+  const keptAiErr = mergeUpcoming(
+    [oldNyxiaAi],
+    aiErrRes.upcoming,
+    { due: new Set(['hsr']), crawledArticles: aiErrRes.crawledArticleUrls, now: NOW }
+  );
+  assert.ok(keptAiErr.find(u => u.name === 'Nyxia'));
+
+  // 3. AI ran on article with body text and returned no name -> deletes via:'ai' (fresh & cached)
+  const emptyAiCache = {};
+  const aiEmptyRes = await crawlUpcoming({
+    due: new Set(['hsr']),
+    wikiEnabled: false,
+    aiEnabled: true,
+    aiCache: emptyAiCache,
+    aiReady: () => true,
+    ask: async () => ({ data: { posts: [{ postId: 'hsr-post-5002', names: [], playable: null }] } }),
+    articles: [aiArticleFull],
+    now: NOW
+  });
+  assert.equal(aiEmptyRes.aiCalls, 1);
+  assert.equal(aiEmptyRes.crawledArticleUrls.get('hsr')?.get(aiUrl)?.ai, true);
+  assert.equal(aiEmptyRes.crawledArticleUrls.get('hsr')?.get(aiUrl)?.full, true);
+  const prunedAi = mergeUpcoming(
+    [oldNyxiaAi],
+    aiEmptyRes.upcoming,
+    { due: new Set(['hsr']), crawledArticles: aiEmptyRes.crawledArticleUrls, now: NOW }
+  );
+  assert.equal(prunedAi.find(u => u.name === 'Nyxia'), undefined);
+
+  const aiCachedRes = await crawlUpcoming({
+    due: new Set(['hsr']),
+    wikiEnabled: false,
+    aiEnabled: true,
+    aiCache: emptyAiCache,
+    aiReady: () => true,
+    ask: async () => { throw new Error('should not call AI on valid cache'); },
+    articles: [aiArticleFull],
+    now: NOW
+  });
+  assert.equal(aiCachedRes.aiCalls, 0);
+  assert.equal(aiCachedRes.crawledArticleUrls.get('hsr')?.get(aiUrl)?.ai, true);
+  const prunedAiCached = mergeUpcoming(
+    [oldNyxiaAi],
+    aiCachedRes.upcoming,
+    { due: new Set(['hsr']), crawledArticles: aiCachedRes.crawledArticleUrls, now: NOW }
+  );
+  assert.equal(prunedAiCached.find(u => u.name === 'Nyxia'), undefined);
+
+  // 4. Catchy (via:'title') and denied title-only post: via:'title' deleted without body, via:'text' kept
+  const titlePruneRes = await crawlUpcoming({
+    due: new Set(['zzz']),
+    wikiEnabled: false,
+    articles: [
+      {
+        id: 'zzz-post-47586385',
+        game: 'zzz',
+        title: '(Catchy) Agent Record | Hugie',
+        url: catchyUrl,
+        date: daysAgo(2),
+        source: 'HoYoLAB'
+      },
+      {
+        id: 'zzz-post-5003',
+        game: 'zzz',
+        title: 'Character Teaser Giveaway: Share to Win Primogems!',
+        url: giveawayUrl,
+        date: daysAgo(2),
+        source: 'HoYoLAB'
+      }
+    ],
+    now: NOW
+  });
+  const oldGiveawayTitle = {
+    id: 'zzz-up-badtitle',
+    game: 'zzz',
+    name: 'BadTitle',
+    status: 'official',
+    src: 'official',
+    via: 'title',
+    sourceName: 'HoYoLAB',
+    sources: ['HoYoLAB'],
+    url: giveawayUrl,
+    firstSeen: daysAgo(10),
+    updatedAt: daysAgo(5)
+  };
+  const oldGiveawayText = {
+    id: 'zzz-up-badtext',
+    game: 'zzz',
+    name: 'BadText',
+    status: 'official',
+    src: 'official',
+    via: 'text',
+    sourceName: 'HoYoLAB',
+    sources: ['HoYoLAB'],
+    url: giveawayUrl,
+    firstSeen: daysAgo(10),
+    updatedAt: daysAgo(5)
+  };
+  const prunedTitle = mergeUpcoming(
+    [oldCatchyViaTitle, oldGiveawayTitle, oldGiveawayText],
+    titlePruneRes.upcoming,
+    { due: new Set(['zzz']), crawledArticles: titlePruneRes.crawledArticleUrls, now: NOW }
+  );
+  assert.equal(prunedTitle.find(u => u.name === 'Catchy'), undefined);
+  assert.ok(prunedTitle.find(u => u.name === 'Hugie'));
+  assert.equal(prunedTitle.find(u => u.name === 'BadTitle'), undefined);
+  assert.ok(prunedTitle.find(u => u.name === 'BadText'));
+});

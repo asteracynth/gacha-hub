@@ -4,7 +4,8 @@ import { isoVN } from '../lib/util.mjs';
 import {
   detectOfficialCharacterArticles,
   extractGenericSeriesCandidate,
-  hasCharacterTextSignal
+  hasCharacterTextSignal,
+  stripLeadingBracketTags
 } from './upcoming.mjs';
 
 export const NEWS_GAMES = ['gi', 'zzz', 'hsr', 'ww', 'idv', 'pp', 'tft'];
@@ -67,7 +68,7 @@ const NON_CHAR_WORD_RE = new RegExp([
 ].join('|'), 'i');
 
 function isCharacterEpithet(raw) {
-  const s = String(raw || '').trim();
+  const s = stripLeadingBracketTags(raw);
   if (!s || !CHAR_EPITHET_RE.test(s)) return false;
   const [head, epithet = ''] = s.split(/\s*(?::|—|–)\s*/);
   if (NON_CHAR_WORD_RE.test(head)) return false;

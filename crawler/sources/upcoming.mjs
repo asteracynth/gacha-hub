@@ -9,12 +9,13 @@
 //   GI, HSR, ZZZ, and WW wikis are verified from GitHub Actions (.out/leak-spike-actions.md).
 import { http, isoVN, uniq } from '../lib/util.mjs';
 import { isDroppedNewsTitle } from './news.mjs';
-import { extractOfficialCharFallback } from '../ai/official-chars.mjs';
+import { extractOfficialCharFallback, readOfficialCharCache } from '../ai/official-chars.mjs';
 
 export const RADAR_UA = 'gacha-radar/1.0 (+https://github.com/asteracynth/gacha-hub)';
 export const UPCOMING_GAMES = ['gi', 'zzz', 'hsr', 'ww', 'pp'];
 export const CLUSTER_MIN_NAMES = 3;
 export const CLUSTER_WINDOW_HOURS = 72;
+export const MIN_ARTICLE_TEXT_LEN = 40;
 const GAME_SET = new Set(UPCOMING_GAMES);
 
 // Launch protagonists that are always released from 1.0 (base page only; variants like "X • Y" stay separate).
@@ -98,6 +99,12 @@ const NON_UPCOMING_RE = new RegExp([
 ].join('|'), 'i');
 
 const TRAILING_BRAND_RE = /\s*(?:[|–—-]\s*(?:Genshin\s*Impact|Honkai:\s*Star\s*Rail|Zenless\s*Zone\s*Zero|Wuthering\s*Waves|Petit\s*Planet|HoYoLAB|Official)(?:\s*Version\s*\d+\.\d+)?|\((?:Genshin\s*Impact|Honkai:\s*Star\s*Rail|Zenless\s*Zone\s*Zero|Wuthering\s*Waves|Petit\s*Planet)\))\s*$/i;
+const LEADING_BRACKET_TAG_RE = /^(?:(?:\([^()]{1,60}\)|（[^（）]{1,60}）|\[[^\[\]]{1,60}\]|【[^【】]{1,60}】)\s*(?:[|:—–-]\s*)?)+(?=\S)/;
+const STANDALONE_BRACKET_TAG_RE = /^(?:\([^()]*\)|（[^（）]*）|\[[^\[\]]*\]|【[^【】]*】)$/;
+
+export function stripLeadingBracketTags(raw) {
+  return String(raw || '').trim().replace(LEADING_BRACKET_TAG_RE, '').trim();
+}
 
 // Ordered announcement prefix matchers: { re, kind }
 // kind: 'review' expects "<Epithet> — <Name>" after the prefix; 'prefix' expects "<Name(s)>".
@@ -270,6 +277,13 @@ export function hasCharacterTextSignal(article) {
   return CHAR_TEXT_SIGNAL_RE.test(body);
 }
 
+function hasReadableArticleText(article) {
+  if (!article || typeof article !== 'object') return false;
+  const tLen = String(article.text || '').trim().length;
+  const vLen = String(article.vi || '').trim().length;
+  return Math.max(tLen, vLen) >= MIN_ARTICLE_TEXT_LEN;
+}
+
 // Generic series parser: "<any series> | <right>" or "<any series>: <right>".
 // Returns { series, seriesKey, names } or null. Does NOT accept on title shape alone — callers
 // must additionally require at least one anti-junk signal (cluster / corroboration / text signal).
@@ -284,7 +298,7 @@ export function extractGenericSeriesCandidate(title, viTitle = '') {
   if (GENERIC_TITLE_BLOCK_RE.test(combined)) return null;
 
   for (const candidate of [t, vt].filter(Boolean)) {
-    const stripped = candidate.replace(TRAILING_BRAND_RE, '').trim();
+    const stripped = stripLeadingBracketTags(candidate.replace(TRAILING_BRAND_RE, '').trim());
     if (TRAILING_NOISE_RE.test(stripped.replace(/[\s"'“”‘’()\[\]!?.]+$/, ''))) continue;
 
     let rawSeries = '';
@@ -308,7 +322,7 @@ export function extractGenericSeriesCandidate(title, viTitle = '') {
     }
 
     if (!rawSeries || !rawRight) continue;
-    const series = unwrapQuotes(rawSeries).replace(/^[\s"'“”‘’()\[\]:;,.—–-]+|[\s"'“”‘’()\[\]:;,.—–-]+$/g, '').trim();
+    const series = unwrapQuotes(stripLeadingBracketTags(rawSeries)).replace(/^[\s"'“”‘’()\[\]:;,.—–-]+|[\s"'“”‘’()\[\]:;,.—–-]+$/g, '').trim();
     const seriesKey = normSeriesKey(series);
     if (seriesKey.length < 3) continue;
     if (GENERIC_SERIES_BLOCK_RE.test(series)) continue;
@@ -528,7 +542,7 @@ export function extractCharacterNamesFromTitle(title, viTitle = '') {
 
   // Try English title first (canonical character names for wiki portraits & banner matching), then Vietnamese
   for (const candidate of [t, vt].filter(Boolean)) {
-    const stripped = candidate.replace(TRAILING_BRAND_RE, '').trim();
+    const stripped = stripLeadingBracketTags(candidate.replace(TRAILING_BRAND_RE, '').trim());
     if (TRAILING_NOISE_RE.test(stripped.replace(/[\s"'“”‘’()\[\]!?.]+$/, ''))) continue;
     for (const { kind, re } of TITLE_PATTERNS) {
       const m = stripped.match(re);
@@ -539,8 +553,10 @@ export function extractCharacterNamesFromTitle(title, viTitle = '') {
       // When a valid character name precedes the pattern (e.g. `Robin Character Demo - "Intermission Flight"`),
       // that preceding name is the character and the trailing part is the video/episode subtitle.
       if (kind === 'prefix' && m.index > 0) {
-        const prefixBefore = stripped.slice(0, m.index).trim();
-        if (prefixBefore) {
+        const rawBefore = stripped.slice(0, m.index).trim();
+        const segBefore = rawBefore.includes('|') ? rawBefore.split('|').pop().trim() : rawBefore;
+        const prefixBefore = stripLeadingBracketTags(segBefore);
+        if (prefixBefore && !STANDALONE_BRACKET_TAG_RE.test(prefixBefore)) {
           const beforeName = cleanSingleSegment(prefixBefore);
           if (isValidCharacterName(beforeName)) return [beforeName];
         }
@@ -711,6 +727,7 @@ export function detectOfficialCharacterArticles(articles, {
   const genericPool = [];
   const seriesGroups = new Map();
   const resolvedArticles = new Set();
+  const patternResolvedArticles = new Set();
 
   // Pass 1: Fast path (TITLE_PATTERNS + CHAR_EPITHET_RE)
   for (const a of eligible) {
@@ -726,6 +743,7 @@ export function detectOfficialCharacterArticles(articles, {
       };
       detections.push(det);
       resolvedArticles.add(a);
+      patternResolvedArticles.add(a);
       if (a.id) { byArticleId.set(String(a.id), det); articleIds.add(String(a.id)); }
       continue;
     }
@@ -802,8 +820,39 @@ export function detectOfficialCharacterArticles(articles, {
 
   // Remaining unresolved articles carrying character hints (candidates for Layer 1b AI fallback)
   const unresolvedHints = eligible.filter(a => !resolvedArticles.has(a) && hasOfficialAiHint(a));
+  const unresolvedHintSet = new Set(unresolvedHints);
 
-  return { detections, byArticleId, articleIds, unresolvedHints };
+  // Per-article coverage metadata for safe stale-entry pruning in mergeUpcoming
+  const crawledArticleUrls = new Map();
+  for (const a of eligible) {
+    if (!isHttpUrl(a.url)) continue;
+    const url = a.url.trim();
+    const hasTitle = Boolean(String(a.title || '').trim() || String(a.viTitle || '').trim());
+    const hasText = hasReadableArticleText(a);
+    const needsAi = unresolvedHintSet.has(a);
+    const resolvedByTitle = patternResolvedArticles.has(a);
+    const next = {
+      title: hasTitle,
+      text: hasText,
+      needsAi,
+      ai: false,
+      full: hasText && !needsAi,
+      resolvedByTitle
+    };
+    let map = crawledArticleUrls.get(a.game);
+    if (!map) { map = new Map(); crawledArticleUrls.set(a.game, map); }
+    const prev = map.get(url);
+    map.set(url, prev ? {
+      title: Boolean(prev.title || next.title),
+      text: Boolean(prev.text || next.text),
+      needsAi: Boolean(prev.needsAi && next.needsAi),
+      ai: Boolean(prev.ai || next.ai),
+      full: Boolean(prev.full || next.full),
+      resolvedByTitle: Boolean(prev.resolvedByTitle || next.resolvedByTitle)
+    } : next);
+  }
+
+  return { detections, byArticleId, articleIds, unresolvedHints, crawledArticleUrls };
 }
 
 function extractRarity(title) {
@@ -837,6 +886,11 @@ function buildOfficialRecords(detections, nowDate) {
     const url = isHttpUrl(a.url) ? a.url.trim() : '';
     const imgSrc = names.length === 1 && isHttpUrl(a.img) ? a.img.trim() : undefined;
     const sourceName = String(a.source || 'Thông báo chính thức').trim();
+    const via = det.method === 'ai' || det.signal === 'ai'
+      ? 'ai'
+      : det.signal === 'text'
+        ? 'text'
+        : 'title';
 
     for (const name of names) {
       const rec = {
@@ -845,6 +899,7 @@ function buildOfficialRecords(detections, nowDate) {
         name,
         status: 'official',
         src: 'official',
+        via,
         sourceName,
         sources: [sourceName],
         url,
@@ -1231,6 +1286,19 @@ export async function crawlUpcoming({
       if (!res.ok) {
         errors.push(`official AI ${game}: ${res.error || 'lỗi trích xuất'}`);
       }
+      const processedSet = new Set(res.processedIds || []);
+      const gameCrawled = detected.crawledArticleUrls.get(game);
+      for (const post of posts) {
+        const id = String(post.id).trim();
+        const hasValidCache = readOfficialCharCache(aiCache[`offchar:${game}:${id}`]) !== null;
+        if (processedSet.has(id) || hasValidCache) {
+          const info = isHttpUrl(post.url) ? gameCrawled?.get(post.url.trim()) : null;
+          if (info) {
+            info.ai = true;
+            info.full = Boolean(info.text);
+          }
+        }
+      }
       for (const entry of (res.entries || [])) {
         const article = articleById.get(entry.postId);
         if (!article || !entry.names?.length) continue;
@@ -1264,6 +1332,7 @@ export async function crawlUpcoming({
     upcoming,
     wikiUpcoming,
     rawWikiNames: wiki.rawNamesByGame || new Map(),
+    crawledArticleUrls: detected.crawledArticleUrls,
     errors,
     checkedWikis: wiki.checked || [],
     characterArticleIds,

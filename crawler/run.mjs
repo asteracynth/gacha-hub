@@ -395,6 +395,7 @@ if (dueGacha.length) {
 
   let officialAiCalls = 0;
   let officialErrors = [...wikiErrors];
+  let crawledArticleUrls = new Map();
   try {
     const upRes = await crawlUpcoming({
       due,
@@ -410,6 +411,7 @@ if (dueGacha.length) {
     });
     officialAiCalls = upRes.aiCalls || 0;
     officialErrors = upRes.errors || [];
+    crawledArticleUrls = upRes.crawledArticleUrls || new Map();
     for (const err of officialErrors.filter(e => !wikiErrors.includes(e))) log('LỖI  upcoming', err);
     incomingUpcoming.push(...upRes.upcoming);
     // Upgrade news items tagged 'news' to 'character' when recognized via cross-source or Layer 1b AI
@@ -482,7 +484,7 @@ if (dueGacha.length) {
   feed.upcoming = mergeUpcoming(
     feed.upcoming || [],
     [...filteredBase, ...nanokaRes.upcoming, ...tgRes.upcoming],
-    { due, items: allBannerItems, released: releasedByGame, now }
+    { due, items: allBannerItems, released: releasedByGame, crawledArticles: crawledArticleUrls, now }
   );
 
   const leakErrs = [...officialErrors, ...nanokaRes.errors, ...tgRes.errors];

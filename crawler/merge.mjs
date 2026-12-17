@@ -130,12 +130,213 @@ function earliestIso(a, b, fallback) {
   return fallback;
 }
 
+function latestIso(a, b, fallback) {
+  const ta = Date.parse(a || ''), tb = Date.parse(b || '');
+  if (Number.isFinite(ta) && Number.isFinite(tb)) return ta >= tb ? a : b;
+  if (Number.isFinite(ta)) return a;
+  if (Number.isFinite(tb)) return b;
+  return fallback;
+}
+
+function normCharWords(s) {
+  return String(s || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+function isPrefixMergeExcluded(name) {
+  const s = String(name || '');
+  return isVariantName(s) || /[()（）]/.test(s);
+}
+
+function isStrictWordPrefix(shortWords, longWords) {
+  if (!shortWords.length || shortWords.length >= longWords.length) return false;
+  for (let i = 0; i < shortWords.length; i++) {
+    if (shortWords[i] !== longWords[i]) return false;
+  }
+  return true;
+}
+
+function collapsePrefixDuplicates(entries, nowIso) {
+  const byGame = new Map();
+  for (const item of entries) {
+    let arr = byGame.get(item.game);
+    if (!arr) { arr = []; byGame.set(item.game, arr); }
+    arr.push(item);
+  }
+
+  const out = [];
+  for (const list of byGame.values()) {
+    const meta = list.map((item, idx) => ({
+      idx,
+      item,
+      excluded: isPrefixMergeExcluded(item.name),
+      words: normCharWords(item.name)
+    }));
+
+    const mergeInto = new Map();
+    for (const a of meta) {
+      if (a.excluded || !a.words.length) continue;
+      let matchIdx = -1;
+      let matchCount = 0;
+      for (const b of meta) {
+        if (b.idx === a.idx || b.excluded) continue;
+        if (isStrictWordPrefix(a.words, b.words)) {
+          matchIdx = b.idx;
+          matchCount++;
+          if (matchCount > 1) break;
+        }
+      }
+      if (matchCount === 1) {
+        mergeInto.set(a.idx, matchIdx);
+      }
+    }
+
+    const mergedByRoot = new Map();
+    for (const m of meta) {
+      if (!mergeInto.has(m.idx)) {
+        mergedByRoot.set(m.idx, m.item);
+      }
+    }
+
+    for (const [shortIdx, targetIdx] of mergeInto.entries()) {
+      let rootIdx = targetIdx;
+      const visited = new Set([shortIdx]);
+      while (mergeInto.has(rootIdx) && !visited.has(rootIdx)) {
+        visited.add(rootIdx);
+        rootIdx = mergeInto.get(rootIdx);
+      }
+      const longItem = mergedByRoot.get(rootIdx);
+      const shortItem = meta[shortIdx].item;
+      if (longItem) {
+        const combined = combineUpcoming(longItem, shortItem, nowIso);
+        combined.updatedAt = latestIso(longItem.updatedAt, shortItem.updatedAt, nowIso);
+        mergedByRoot.set(rootIdx, combined);
+      }
+    }
+
+    out.push(...mergedByRoot.values());
+  }
+
+  return out;
+}
+
 function stripUndef(obj) {
   const out = {};
   for (const [k, v] of Object.entries(obj)) {
     if (v !== undefined) out[k] = v;
   }
   return out;
+}
+
+const OFFICIAL_ARTICLE_URL_RE = /^https?:\/\/(?:www\.)?(?:hoyolab\.com\/article\/\d+|(?:[a-z0-9-]+\.)?kurogame\.com\/[^?#]*\/news\/detail\/\d+)/i;
+
+function normalizeArticleUrl(url) {
+  const s = String(url || '').trim();
+  if (!s) return '';
+  return s.replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase();
+}
+
+function isOfficialArticleUrl(url) {
+  return OFFICIAL_ARTICLE_URL_RE.test(normalizeArticleUrl(url));
+}
+
+function isArticleSourceName(name, url) {
+  const s = String(name || '').trim().toLowerCase();
+  if (!s) return false;
+  if (s === 'thông báo chính thức') return true;
+  if (/hoyolab\.com\/article\/\d+/i.test(url)) return s === 'hoyolab';
+  if (/kurogame\.com\/[^?#]*\/news\/detail\/\d+/i.test(url)) return s === 'kuro games' || s === 'kuro';
+  return false;
+}
+
+const FULL_CRAWLED_INFO = { title: true, text: true, ai: true, full: true, resolvedByTitle: true };
+
+function normalizeCrawledInfo(raw) {
+  if (!raw || typeof raw !== 'object') return FULL_CRAWLED_INFO;
+  const title = raw.title !== undefined ? Boolean(raw.title) : true;
+  const text = Boolean(raw.text);
+  const ai = Boolean(raw.ai);
+  const needsAi = Boolean(raw.needsAi);
+  const full = raw.full !== undefined ? Boolean(raw.full) : (text && (!needsAi || ai));
+  const resolvedByTitle = Boolean(raw.resolvedByTitle);
+  return { title, text, ai, full, resolvedByTitle };
+}
+
+function mergeCrawledInfo(prev, next) {
+  if (!prev) return next;
+  return {
+    title: Boolean(prev.title || next.title),
+    text: Boolean(prev.text || next.text),
+    ai: Boolean(prev.ai || next.ai),
+    full: Boolean(prev.full || next.full),
+    resolvedByTitle: Boolean(prev.resolvedByTitle || next.resolvedByTitle)
+  };
+}
+
+function canPruneArticleEntry(item, info) {
+  if (!info) return false;
+  if (item.via === 'title') return Boolean(info.title);
+  if (item.via === 'text') return Boolean(info.full);
+  if (item.via === 'ai') return Boolean(info.full && info.ai);
+  return Boolean(info.full || info.resolvedByTitle);
+}
+
+function buildCrawledArticleMap(crawledArticles) {
+  const byGame = new Map();
+  if (!crawledArticles) return byGame;
+  const add = (game, url, info = FULL_CRAWLED_INFO) => {
+    if (!game) return;
+    const normUrl = normalizeArticleUrl(url);
+    if (!normUrl || !isOfficialArticleUrl(normUrl)) return;
+    let map = byGame.get(game);
+    if (!map) { map = new Map(); byGame.set(game, map); }
+    map.set(normUrl, mergeCrawledInfo(map.get(normUrl), info));
+  };
+  const addGameEntries = (game, entries) => {
+    if (!entries) return;
+    if (entries instanceof Map) {
+      for (const [u, info] of entries.entries()) add(game, u, normalizeCrawledInfo(info));
+    } else if (entries instanceof Set || Array.isArray(entries)) {
+      for (const u of entries) {
+        if (typeof u === 'string') add(game, u, FULL_CRAWLED_INFO);
+        else if (u && typeof u === 'object') add(game, u.url, normalizeCrawledInfo(u));
+      }
+    } else if (typeof entries === 'object') {
+      for (const [u, info] of Object.entries(entries)) add(game, u, normalizeCrawledInfo(info));
+    }
+  };
+  if (Array.isArray(crawledArticles)) {
+    for (const a of crawledArticles) {
+      if (a && typeof a === 'object') add(a.game, a.url, normalizeCrawledInfo(a));
+    }
+  } else if (crawledArticles instanceof Map) {
+    for (const [game, entries] of crawledArticles.entries()) addGameEntries(game, entries);
+  } else if (typeof crawledArticles === 'object') {
+    for (const [game, entries] of Object.entries(crawledArticles)) addGameEntries(game, entries);
+  }
+  return byGame;
+}
+
+function isProducedByArticle(u, normUrl, incomingByArticle) {
+  const list = incomingByArticle.get(`${u.game}:${normUrl}`);
+  if (!list || !list.length) return false;
+  const uNorm = normChar(u.name);
+  const uWords = normCharWords(u.name);
+  const uExcluded = isPrefixMergeExcluded(u.name);
+  for (const inc of list) {
+    if (uNorm && inc.norm === uNorm) return true;
+    if (!uExcluded && !inc.excluded && uWords.length && inc.words.length) {
+      if (isStrictWordPrefix(inc.words, uWords) || isStrictWordPrefix(uWords, inc.words)) return true;
+    }
+  }
+  return false;
 }
 
 function isLegacyJunkUpcoming(u) {
@@ -188,6 +389,7 @@ function combineUpcoming(prev, inc, nowIso) {
     name: String(prev.name || '').trim() ? prev.name : inc.name,
     status,
     src,
+    via: pick('via'),
     sourceName: pick('sourceName'),
     sources: mergeSources(prev, inc),
     url: pick('url'),
@@ -223,8 +425,11 @@ function combineUpcoming(prev, inc, nowIso) {
 // - drops entries (including official article posts without a future banner date) not seen again
 //   for > staleDays (default 120);
 // - backfills missing firstSeen/updatedAt to now on first merge so they start counting rather than expiring immediately;
+// - drops entries whose sole source is an official article (HoYoLAB/Kuro) that was re-crawled
+//   in this run (`crawledArticles`) but no longer yields that character; multi-source entries
+//   only lose the article source;
 // - leaves non-due games untouched.
-export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], released = null, now = new Date(), staleDays = 120 } = {}) {
+export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], released = null, crawledArticles = null, now = new Date(), staleDays = 120 } = {}) {
   const dueSet = due == null ? null : (due instanceof Set ? due : new Set(due));
   const isDue = g => !dueSet || dueSet.has(g);
   const nowDate = now instanceof Date ? now : new Date(now);
@@ -233,6 +438,26 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
 
   const releasedByGame = buildReleasedMap({ items, released, now: nowDate });
   const isReleased = u => isReleasedCharacter(u.game, u.name, releasedByGame);
+
+  const crawledByGame = buildCrawledArticleMap(crawledArticles);
+  const incomingByArticle = new Map();
+  if (crawledByGame.size) {
+    for (const raw of (Array.isArray(incoming) ? incoming : [])) {
+      if (!raw || !raw.game || !raw.name || !isDue(raw.game)) continue;
+      const normUrl = normalizeArticleUrl(raw.url);
+      if (!normUrl || !isOfficialArticleUrl(normUrl)) continue;
+      const rawSources = mergeSources(raw, null) || [];
+      if (rawSources.length && !rawSources.some(s => isArticleSourceName(s, normUrl))) continue;
+      const key = `${raw.game}:${normUrl}`;
+      let arr = incomingByArticle.get(key);
+      if (!arr) { arr = []; incomingByArticle.set(key, arr); }
+      arr.push({
+        norm: normChar(raw.name),
+        words: normCharWords(raw.name),
+        excluded: isPrefixMergeExcluded(raw.name)
+      });
+    }
+  }
 
   const kept = [];
   const byKey = new Map();
@@ -249,6 +474,26 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
     if (!item.updatedAt) item.updatedAt = nowIso;
     const srcs = mergeSources(item, null);
     if (srcs) item.sources = srcs;
+
+    const crawledMap = crawledByGame.get(item.game);
+    const normUrl = normalizeArticleUrl(item.url);
+    const articleInfo = crawledMap && normUrl && isOfficialArticleUrl(normUrl) ? crawledMap.get(normUrl) : null;
+    if (articleInfo && canPruneArticleEntry(item, articleInfo)) {
+      const itemSources = Array.isArray(item.sources) ? item.sources : [];
+      const hasArticleSrc = !itemSources.length || itemSources.some(s => isArticleSourceName(s, normUrl));
+      if (hasArticleSrc && !isProducedByArticle(item, normUrl, incomingByArticle)) {
+        const otherSources = itemSources.filter(s => !isArticleSourceName(s, normUrl));
+        if (!otherSources.length) continue;
+        item.sources = otherSources;
+        if (isArticleSourceName(item.sourceName, normUrl)) {
+          item.sourceName = otherSources[0];
+        }
+        if (item.wiki) item.url = item.wiki;
+        else delete item.url;
+        delete item.via;
+      }
+    }
+
     const k = keyOf(item);
     if (byKey.has(k)) byKey.set(k, combineUpcoming(byKey.get(k), item, nowIso));
     else byKey.set(k, item);
@@ -272,9 +517,15 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
     else byKey.set(k, inc);
   }
 
-  const dueOut = [];
+  const nonJunk = [];
   for (const u of byKey.values()) {
     if (isLegacyJunkUpcoming(u)) continue;
+    nonJunk.push(u);
+  }
+
+  const collapsed = collapsePrefixDuplicates(nonJunk, nowIso);
+  const dueOut = [];
+  for (const u of collapsed) {
     if (isReleased(u)) continue;
     if (staleDays > 0) {
       const dateMs = Date.parse(u.date || '');
