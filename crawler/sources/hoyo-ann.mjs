@@ -2,7 +2,7 @@
 // banner art. The list's start_time is when the notice appears, not when the event opens, so the
 // real start comes from the "Duration" text in the content. Times are server time (UTC+8).
 import { http, htmlToText, parseServer, findRange, isoVN, uniq, picturesWithText } from '../lib/util.mjs';
-import { CURRENCY_NAMES, TICKET_NAMES, REWARD_AMOUNT_RE, singularCurrency } from '../lib/currencies.mjs';
+import { CURRENCY_NAMES, PAID_CURRENCY_NAMES, CURRENCY_NAMES_VI, TICKET_NAMES, REWARD_AMOUNT_RE, singularCurrency } from '../lib/currencies.mjs';
 
 const API = {
   gi: { base: 'https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/', q: 'game=hk4e&game_biz=hk4e_global&lang=en&bundle_id=hk4e_global&platform=pc&region=os_asia&level=60&uid=800000000', maint: 5 },
@@ -12,8 +12,10 @@ const API = {
 const PATCH_DAYS = 42;
 const SKIP = /new stages?\b|mission description|collaboration warp details|project astro-warp|survey|phishing|fair use|community|top-up center|known issues|compensation|gameplay rules|what's new|new content overview|social media|faq|renaming|notice|daily check-in|new stock|store|city fund|recommended devices|resolution regarding/i;
 const ELEM = 'Pyro|Hydro|Anemo|Electro|Dendro|Cryo|Geo';
-const pluralAlt = list => list.map(n => (/s$/i.test(n) ? `${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:es)?` : `${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}s?`)).join('|');
-const SPEND_CUR_ALT = pluralAlt([...CURRENCY_NAMES, 'Genesis Crystal', 'Oneiric Shard', 'Monochrome']);
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const pluralAlt = list => list.map(n => (/s$/i.test(n) ? `${escRe(n)}(?:es)?` : `${escRe(n)}s?`)).join('|');
+const SPEND_CUR_ALT = pluralAlt([...CURRENCY_NAMES, ...PAID_CURRENCY_NAMES]);
+const SPEND_CUR_VI_ALT = CURRENCY_NAMES_VI.map(escRe).join('|');
 const SPEND_TICKET_ALT = pluralAlt(TICKET_NAMES);
 
 const COST_BEFORE_RE = /\b(?:spend|consume|cost|costs|pay|exchange|use|using|requires?|requiring|refund|refunded|worth|price(?:\s+of)?|priced\s+at)\s+(?:up to\s+|a total of\s+|at least\s+)?$/i;
@@ -42,7 +44,7 @@ const PAID_TEXT_RE = new RegExp([
   // spending or exchanging pull/paid currency for draw items (tickets, passes, invitations) or pulls
   String.raw`\b(?:\d+(?:,\d{3})*\s+)?(?:${SPEND_CUR_ALT})(?:\s*[×x*]\s*\d+(?:,\d{3})*)?\s+(?:can be\s+|may be\s+)?(?:(?:exchanged|spent|consumed)\s+(?:for|to\s+(?:exchange|obtain|get|purchase|buy|draw|pull))|used\s+(?:for\s+(?:draws?|pulls?|tickets?|pass(?:es)?|invitations?)|to\s+(?:draw|pull|purchase|buy|exchange)))`,
   String.raw`\b(?:exchange|spend|consume|cost|costs|pay)\s+(?:\d+(?:,\d{3})*\s+)?(?:${SPEND_CUR_ALT})(?:\s*[×x*]\s*\d+(?:,\d{3})*)?\s+(?:for|per\s+(?:draw|pull|attempt|spin)|to\s+(?:draw|pull|spin|obtain|buy|purchase|exchange))`,
-  String.raw`(?:Ngọc Ánh Sao|Nguyên Thạch|Film Màu|Đá Sáng Thế|Mộng Ước Viễn Cổ)\s*[×x*]\s*\d+(?:[.,]\d{3})*\s+(?:có thể\s+)?đổi\b`,
+  String.raw`(?:${SPEND_CUR_VI_ALT})\s*[×x*]\s*\d+(?:[.,]\d{3})*\s+(?:có thể\s+)?đổi\b`,
   // consuming pull tickets or purchasing draw tickets/passes/invitations
   String.raw`\b(?:consume|spend|use)\s+(?:\d+(?:,\d{3})*\s+)?(?:${SPEND_TICKET_ALT})\s+(?:to\s+(?:draw|pull|participate|enter)|per\s+(?:draw|pull))\b`,
   String.raw`\b(?:purchase|buy)\s+(?:[\w-]+\s+){0,3}(?:tickets?|pass(?:es)?|invitations?|vouchers?)\b`,

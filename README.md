@@ -33,7 +33,10 @@ python3 -m http.server -d _site 8000   # mở http://localhost:8000
 ## Cài đặt trên app
 
 Tab Game hoặc Offline → **Cài đặt**:
-- **GitHub token** (fine-grained, chỉ repo `gacha-hub`, Contents: Read and write; thêm Actions: Read and write nếu muốn dùng nút **Nhập code ngay**) để sửa wishlist, ngưỡng giảm giá, game theo dõi tin, nhân vật đang chờ và kích hoạt nhập code ngay trên app. Thay đổi ghi vào `data/prefs.json`, mọi máy và crawler dùng chung. Token chỉ lưu trên máy.
+- **Lịch cập nhật từng game**: chọn tần suất cào riêng cho từng game và Steam (**Tắt**, **12 giờ**, **Hằng ngày**, **3 ngày**, **Hằng tuần**), lưu ở `crawl` trong `data/prefs.json` (mặc định bật, 24 giờ).
+  - Workflow `crawl.yml` kiểm tra hạn 2 lần/ngày (05:17 và 17:17 giờ VN) trước khi cài thư viện; game tắt hoặc chưa tới hạn được bỏ qua và giữ nguyên dữ liệu cũ, giúp tiết kiệm thời gian Actions và quota AI.
+  - Khi cần chạy tay từ tab Actions (`workflow_dispatch`), có thể bật `force` (ép cào hết game đang bật) hoặc nhập `only` (vd `gi,hsr,steam`) để ép cào riêng vài game.
+- **GitHub token** (fine-grained, chỉ repo `gacha-hub`, Contents: Read and write; thêm Actions: Read and write nếu muốn dùng nút **Nhập code ngay**) để sửa wishlist, lịch cập nhật, ngưỡng giảm giá, game theo dõi tin, nhân vật đang chờ và kích hoạt nhập code ngay trên app. Thay đổi ghi vào `data/prefs.json`, mọi máy và crawler dùng chung. Token chỉ lưu trên máy.
 
 ## Secrets của repo
 

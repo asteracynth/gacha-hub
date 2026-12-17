@@ -10,5 +10,39 @@
   "Stardew Valley",
   "Graveyard Keeper 2"
  ],
- "taste": "nông trại thư giãn, pixel art chi tiết, không khí lạnh và huyền bí"
+ "taste": "nông trại thư giãn, pixel art chi tiết, không khí lạnh và huyền bí",
+ "crawl": {
+  "gi": {
+   "enabled": true,
+   "everyHours": 24
+  },
+  "zzz": {
+   "enabled": true,
+   "everyHours": 24
+  },
+  "hsr": {
+   "enabled": true,
+   "everyHours": 24
+  },
+  "pp": {
+   "enabled": true,
+   "everyHours": 24
+  },
+  "ww": {
+   "enabled": true,
+   "everyHours": 24
+  },
+  "idv": {
+   "enabled": true,
+   "everyHours": 24
+  },
+  "tft": {
+   "enabled": true,
+   "everyHours": 24
+  },
+  "steam": {
+   "enabled": true,
+   "everyHours": 24
+  }
+ }
 }

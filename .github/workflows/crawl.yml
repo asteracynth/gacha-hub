@@ -2,8 +2,17 @@ name: Cập nhật dữ liệu hằng ngày
 
 on:
   schedule:
-    - cron: '17 22 * * *'   # 05:17 giờ VN
+    - cron: '17 10,22 * * *'   # 05:17 và 17:17 giờ VN
   workflow_dispatch:
+    inputs:
+      force:
+        description: 'Ép cào tất cả game đang bật (bỏ qua hạn)'
+        type: boolean
+        default: false
+      only:
+        description: 'Chỉ cào các game này (cách nhau dấu phẩy, vd: gi,hsr,steam)'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -19,29 +28,59 @@ jobs:
   crawl:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    outputs:
+      ran: ${{ steps.due.outputs.run }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - id: due
+        name: Kiểm tra game đến hạn cào
+        env:
+          CRAWL_FORCE: ${{ inputs.force && '1' || '' }}
+          CRAWL_ONLY: ${{ inputs.only || '' }}
+        run: |
+          node --input-type=module -e '
+            import { readFileSync, appendFileSync } from "node:fs";
+            import { dueGames } from "./crawler/lib/schedule.mjs";
+            const read = (p, fb) => { try { return JSON.parse(readFileSync(p, "utf8")); } catch { return fb; } };
+            const prefs = read("data/prefs.json", {});
+            const state = read("data/state.json", {});
+            const force = /^(1|true|yes)$/i.test(String(process.env.CRAWL_FORCE || "").trim());
+            const only = String(process.env.CRAWL_ONLY || "").trim();
+            const games = dueGames(prefs, state.lastGameRun || {}, new Date(), { force, only });
+            console.log(games.length ? "Cần cào: " + games.join(", ") : "Không có game nào đến hạn, bỏ qua.");
+            if (process.env.GITHUB_OUTPUT) {
+              appendFileSync(process.env.GITHUB_OUTPUT, "run=" + (games.length > 0) + "\ngames=" + games.join(",") + "\n");
+            }
+          '
       # downloads are cached: no repeated downloading of sharp, opencv and the Claude CLI
       - uses: actions/cache@v4
+        if: steps.due.outputs.run == 'true'
         with:
           path: ~/.npm
           key: npm-${{ hashFiles('crawler/package.json') }}-claude
           restore-keys: npm-
       - name: Cài thư viện crawler
+        if: steps.due.outputs.run == 'true'
         working-directory: crawler
         run: npm install --no-audit --no-fund --prefer-offline
       - name: Cài Claude Code CLI (AI đọc ảnh lịch event)
+        if: steps.due.outputs.run == 'true'
         run: npm i -g @anthropic-ai/claude-code --prefer-offline --no-audit --no-fund >/dev/null 2>&1 || echo "không cài được Claude CLI, bỏ qua bước AI"
       - name: Lấy dữ liệu từ nguồn
+        if: steps.due.outputs.run == 'true'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CRAWL_FORCE: ${{ inputs.force && '1' || '' }}
+          CRAWL_ONLY: ${{ inputs.only || '' }}
         run: node crawler/run.mjs
       - name: Kiểm tra dữ liệu
+        if: steps.due.outputs.run == 'true'
         run: node scripts/check-data.mjs
       - name: Lưu dữ liệu
+        if: steps.due.outputs.run == 'true'
         run: |
           git config user.name "gacha-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -54,15 +93,15 @@ jobs:
       # a code found by this crawl is entered right away, not at the next scheduled scan
       - id: newcodes
         name: Có code mới chưa nhập?
-        if: github.ref == 'refs/heads/main'
+        if: steps.due.outputs.run == 'true' && github.ref == 'refs/heads/main'
         run: python3 scripts/auto-redeem.py --check-new --games pp,gi,zzz,hsr
       - name: Gọi nhập code ngay
-        if: steps.newcodes.outputs.new == 'true'
+        if: steps.due.outputs.run == 'true' && steps.newcodes.outputs.new == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/redeem.yml/dispatches" -f ref=main -f "inputs[run_daily]=false"
 
   deploy:
     needs: crawl
-    if: github.ref == 'refs/heads/main'
+    if: needs.crawl.outputs.ran == 'true' && github.ref == 'refs/heads/main'
     uses: ./.github/workflows/pages.yml

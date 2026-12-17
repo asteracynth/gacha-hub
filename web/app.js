@@ -73,7 +73,7 @@ function normalize(feed, offline, prefs, health, income, daily, games, redeemed)
   }
   const codes = (feed.codes || []).map(c => Object.assign({}, c, {e:P(c.expires), id:'code-' + c.game + '-' + c.code}));
   const upcoming = (feed.upcoming || []).filter(u => !NO_BANNER.includes(u.game)).map(u => Object.assign({}, u, {d:P(u.date)}));
-  return {updatedAt:P(feed.updatedAt), items:its, codes, upcoming, floating:feed.floating || [], offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[]}, prefs), health:(health && health.games) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
+  return {updatedAt:P(feed.updatedAt), items:its, codes, upcoming, floating:feed.floating || [], offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[], crawl:{}}, prefs), health:(health && health.games) || {}, steamHealth:(health && health.steam) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
 }
 
 async function fetchJson(path) {
@@ -338,14 +338,33 @@ async function ghJson(path, change) {
 // local change first so the screen answers at once, then the repository
 function changePrefs(change, okMsg) {
   change(D().prefs); render();
-  if (!token()) return;
+  if (!token()) return Promise.resolve({ok:false});
   S.sync = 'Đang lưu…'; render();
-  ghPrefs(change).then(p => { S.D.prefs = Object.assign({starred:[], wishlist:[], newsGames:[]}, p); S.sync = okMsg || 'Đã lưu, máy khác thấy sau khoảng 1 phút'; render(); })
-    .catch(e => { S.sync = 'Chưa lưu được: ' + e.message; render(); });
+  return ghPrefs(change).then(p => { S.D.prefs = Object.assign({starred:[], wishlist:[], newsGames:[], crawl:{}}, p); S.sync = okMsg || 'Đã lưu, máy khác thấy sau khoảng 1 phút'; render(); return {ok:true, prefs:p}; })
+    .catch(e => { S.sync = 'Chưa lưu được: ' + e.message; render(); return {ok:false, error:e.message}; });
 }
+const CRAWL_OPTS = [['off','Tắt'], ['12','12 giờ'], ['24','Hằng ngày'], ['72','3 ngày'], ['168','Hằng tuần']];
+const CRAWL_LIST = [...Object.entries(G).map(([k, g]) => [k, g.n, g.c]), ['steam', 'Steam (Offline)', '#66C0F4']];
+const crawlVal = k => {
+  const c = (D()?.prefs?.crawl || {})[k];
+  if (c && c.enabled === false) return 'off';
+  return [12, 24, 72, 168].includes(c?.everyHours) ? String(c.everyHours) : '24';
+};
+const lastCrawlOf = k => k === 'steam' ? P(D()?.steamHealth?.lastRun || D()?.offline?.updatedAt) : P(D()?.health?.[k]?.lastRun || D()?.health?.[k]?.lastOk);
 function openSettings() {
   const t = token();
-  openSheet(`<h2>Cài đặt</h2><p class="small" style="margin:0">Để sửa wishlist, game theo dõi và nhân vật đang chờ ngay trên app, app cần một GitHub token chỉ có quyền với repo này. Token chỉ lưu trên máy này.</p>
+  const rows = CRAWL_LIST.map(([k, name, col]) => {
+    const val = crawlVal(k), last = lastCrawlOf(k);
+    return `<div class="crow"><div class="crow-info"><span class="crow-name"><span class="dot" style="background:${col}"></span>${esc(name)}</span>${last ? `<span class="small">Lần cào gần nhất: ${hm(last)} ${dd(last)}</span>` : '<span class="small">Chưa có lịch sử cào</span>'}</div><select data-crawl="${k}" aria-label="Lịch cập nhật ${esc(name)}"${t ? '' : ' disabled'}>${CRAWL_OPTS.map(([v, lab]) => `<option value="${v}"${val === v ? ' selected' : ''}>${lab}</option>`).join('')}</select></div>`;
+  }).join('');
+  openSheet(`<h2>Cài đặt</h2>
+  <div style="font-weight:700;font-size:16px">Lịch cập nhật từng game</div>
+  <p class="small" style="margin:0">Chọn tần suất cào dữ liệu cho từng game, hoặc tắt để giữ nguyên dữ liệu cũ.${t ? '' : ' Cần lưu GitHub token bên dưới để thay đổi.'}</p>
+  <div class="csched">${rows}</div>
+  <div class="small" id="crawlmsg" role="status"></div>
+  <div style="border-top:1px solid var(--line);margin:4px 0"></div>
+  <div style="font-weight:700;font-size:16px">GitHub token</div>
+  <p class="small" style="margin:0">Để sửa wishlist, lịch cập nhật, game theo dõi và nhân vật đang chờ ngay trên app, app cần một GitHub token chỉ có quyền với repo này. Token chỉ lưu trên máy này.</p>
   <ol class="small" style="margin:0;padding-left:18px"><li>Mở GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li><li>Repository access: chỉ chọn <b>asteracynth/gacha-hub</b>. Permissions → Contents: <b>Read and write</b> (thêm <b>Actions: Read and write</b> nếu muốn dùng nút Nhập code ngay).</li><li>Dán token vào ô dưới.</li></ol>
   <label class="f" for="tok">GitHub token<input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(t)}" style="height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px"></label>
   <div class="row" style="gap:8px"><button class="btn ink" data-toksave>Lưu và kiểm tra</button>${t ? '<button class="btn soft" data-tokclear>Xoá token</button>' : ''}</div><div class="small" id="tokmsg">${t ? 'Đã có token trên máy này.' : 'Chưa có token.'}</div>`);
@@ -469,7 +488,7 @@ document.addEventListener('click', e => {
   else if (ds.float !== undefined) { openFloat(ds.float); return; }
   else if (ds.redeemRun !== undefined) { dispatchRedeem('pp,gi,zzz,hsr', '', true); return; }
   else if (ds.redeemOne !== undefined) { const g = document.getElementById('rdg').value, c = document.getElementById('rdc').value.trim().toUpperCase(); if (!c) { document.getElementById('rdmsg').textContent = 'Nhập mã code trước.'; return; } dispatchRedeem(g, c, false); return; }
-  else if (ds.toksave !== undefined) { const t = document.getElementById('tok').value.trim(), m = document.getElementById('tokmsg'); m.textContent = 'Đang kiểm tra…'; checkToken(t).then(() => { try { localStorage.setItem(TK, t); } catch (e) {} m.textContent = 'Token dùng được. Đã lưu trên máy này.'; render(); }).catch(e => { m.textContent = 'Không dùng được: ' + e.message; }); return; }
+  else if (ds.toksave !== undefined) { const t = document.getElementById('tok').value.trim(), m = document.getElementById('tokmsg'); m.textContent = 'Đang kiểm tra…'; checkToken(t).then(() => { try { localStorage.setItem(TK, t); } catch (e) {} m.textContent = 'Token dùng được. Đã lưu trên máy này.'; document.querySelectorAll('[data-crawl]').forEach(el => { el.disabled = false; }); render(); }).catch(e => { m.textContent = 'Không dùng được: ' + e.message; }); return; }
   else if (ds.tokclear !== undefined) { try { localStorage.removeItem(TK); } catch (e) {} document.getElementById('dlg').close(); }
   else if (ds.wrm !== undefined) { const w = (D().prefs.wishlist || [])[+ds.wrm]; if (w) changePrefs(p => { p.wishlist = (p.wishlist || []).filter(x => x.name !== w.name); }, `Đã bỏ ${w.name} khỏi wishlist`); return; }
   else if (ds.wsug !== undefined) { const g = (D().offline.suggestions || [])[+ds.wsug]; if (g) changePrefs(p => { if (!(p.wishlist || []).some(x => x.name.toLowerCase() === g.name.toLowerCase())) p.wishlist = [...(p.wishlist || []), {name:g.name, threshold:30}]; }, `Đã thêm ${g.name} vào wishlist`); return; }
@@ -483,7 +502,25 @@ document.addEventListener('click', e => {
   else return;
   save(); render();
 });
-document.addEventListener('change', e => { const k = e.target.dataset.th; if (k === undefined) return; const w = (D().prefs.wishlist || [])[+k], v = +e.target.value; if (w) changePrefs(p => { (p.wishlist || []).forEach(x => { if (x.name === w.name) x.threshold = v; }); }, `Báo ${w.name} khi giảm từ ${v}%`); });
+document.addEventListener('change', e => {
+  const cr = e.target.dataset.crawl;
+  if (cr) {
+    const v = e.target.value, info = CRAWL_LIST.find(([k]) => k === cr), name = info ? info[1] : cr, lab = (CRAWL_OPTS.find(([x]) => x === v) || [])[1] || v;
+    const msg = document.getElementById('crawlmsg');
+    if (msg) msg.textContent = 'Đang lưu…';
+    changePrefs(p => {
+      p.crawl = Object.assign({}, p.crawl);
+      const prevH = [12, 24, 72, 168].includes(p.crawl[cr]?.everyHours) ? p.crawl[cr].everyHours : 24;
+      p.crawl[cr] = v === 'off' ? {enabled:false, everyHours:prevH} : {enabled:true, everyHours:+v};
+    }, `Đã đổi lịch ${name}: ${lab}`).then(r => {
+      if (msg) msg.textContent = r.ok ? `Đã lưu lịch ${name}: ${lab}.` : r.error ? 'Chưa lưu được: ' + r.error : '';
+    });
+    return;
+  }
+  const k = e.target.dataset.th; if (k === undefined) return;
+  const w = (D().prefs.wishlist || [])[+k], v = +e.target.value;
+  if (w) changePrefs(p => { (p.wishlist || []).forEach(x => { if (x.name === w.name) x.threshold = v; }); }, `Báo ${w.name} khi giảm từ ${v}%`);
+});
 document.addEventListener('submit', e => { if (e.target.id !== 'wadd') return; e.preventDefault(); const v = document.getElementById('waddn').value.trim(); if (v) changePrefs(p => { if (!(p.wishlist || []).some(x => x.name.toLowerCase() === v.toLowerCase())) p.wishlist = [...(p.wishlist || []), {name:v, threshold:30}]; }, `Đã thêm ${v}, giá có sau lần cập nhật tiếp theo`); });
 document.addEventListener('input', e => { const id = e.target.dataset.pulls; if (!id) return; L.pulls[id] = Math.max(0, +e.target.value || 0); save(); const u = D().upcoming.find(x => x.id === id), r = document.getElementById('plb'); if (u && r) r.innerHTML = planBox(u); });
 document.getElementById('dlg').addEventListener('close', render);

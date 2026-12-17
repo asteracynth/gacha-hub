@@ -133,7 +133,7 @@ nav.tabs a[aria-current=page] span{display:inline}
 .kv b{font-family:'Baloo 2',sans-serif;font-size:17px;white-space:nowrap;text-align:right}
 .health{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut)}
 .hdot{width:10px;height:10px;border-radius:5px;flex:none}
-dialog{border:0;border-radius:22px;padding:0;max-width:min(94vw,480px);width:100%;background:var(--card);color:var(--ink)}
+dialog{border:0;border-radius:22px;padding:0;max-width:min(94vw,480px);max-height:90dvh;overflow:auto;width:100%;background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(20,18,40,.45)}
 .sheet{padding:18px;display:flex;flex-direction:column;gap:10px}
 input[type=number]{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px;width:100%}
@@ -261,3 +261,9 @@ input[type=text]{height:44px;border-radius:12px;border:1px solid var(--line);bac
 .prog i.on{background:var(--teal)}
 .btn:disabled{opacity:.6;cursor:default}
 input[type=text]::placeholder{text-transform:none}
+/* ---- per-game crawl schedule in settings ---- */
+.csched{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.crow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.crow-info{display:flex;flex-direction:column;gap:1px;min-width:0}
+.crow-name{display:flex;align-items:center;gap:6px;font-weight:600;font-size:14px}
+.crow select{height:36px;font-size:14px;flex:none;max-width:46%}

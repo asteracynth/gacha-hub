@@ -24,10 +24,12 @@ function whenOf(text, now) {
 }
 // dd/mm of a server-time (UTC+8) moment
 const dm = d => { const v = new Date(+d + 8 * 36e5).toISOString(); return `${v.slice(8, 10)}/${v.slice(5, 7)}`; };
-function rewardsOf(chunk) {
+const QTY_RE = /\d+(?:(?:\.\d{3})+(?:,\d+)?|(?:,\d{3})+(?:\.\d+)?|[.,]\d+)?/;
+export function rewardsOf(chunk) {
   const out = [];
-  for (const m of chunk.matchAll(/<span class="evri" title="([^"]*)">[\s\S]*?(?:<i>×?\s*(\d+(?:[.,]\d{3})*)<\/i>)?<\/span>/g)) out.push(`${strip(m[1])}${m[2] ? ' ×' + m[2] : ''}`);
-  const more = (chunk.match(/<span class="evmore"[^>]*>\+(\d+)/) || [])[1];
+  const re = new RegExp(`<span class="evri" title="([^"]*)">[\\s\\S]*?(?:<i>×?\\s*(${QTY_RE.source})\\s*<\\/i>)?\\s*<\\/span>`, 'g');
+  for (const m of String(chunk || '').matchAll(re)) out.push(`${strip(m[1])}${m[2] ? ' ×' + m[2] : ''}`);
+  const more = (String(chunk || '').match(/<span class="evmore"[^>]*>\+(\d+)/) || [])[1];
   return { list: out, more: more ? +more : 0 };
 }
 

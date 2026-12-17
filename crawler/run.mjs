@@ -11,6 +11,7 @@ import { findPortrait, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { mergeItems, mergeCodes, predictVersions } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN, http, stripInternalKeys } from './lib/util.mjs';
+import { dueGames } from './lib/schedule.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
 import { crawlIdv } from './sources/idv.mjs';
@@ -44,8 +45,21 @@ const SOURCES = {
   idv: [['Wiki Identity V', () => crawlIdv()]]
 };
 
+const force = /^(1|true|yes)$/i.test(String(process.env.CRAWL_FORCE || '').trim());
+const only = String(process.env.CRAWL_ONLY || '').trim();
+state.lastGameRun = state.lastGameRun && typeof state.lastGameRun === 'object' ? state.lastGameRun : {};
+const dueList = dueGames(prefs, state.lastGameRun, now, { force, only, games: [...Object.keys(SOURCES), 'steam'] });
+const due = new Set(dueList);
+if (!due.size) {
+  log('không có game nào đến hạn cào, bỏ qua');
+  process.exit(0);
+}
+log('game đến hạn cào:', dueList.join(', '));
+const crawledOk = new Set();
+
 const viTitles = {}, floatRes = {}, itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, summaries = {}, eventPages = [];
 for (const [game, list] of Object.entries(SOURCES)) {
+  if (!due.has(game)) continue;
   const ok = [], bad = [], notes = [];
   let items = [], codeMap = null;
   for (const [name, fn] of list) {
@@ -82,6 +96,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
   }
   // schedule data counts as fresh only when the main source worked
   const mainOk = ok.includes(list[0][0]);
+  if (mainOk) crawledOk.add(game);
   if (game === 'pp') items = mergeGameta(items);
   itemRes[game] = { ok: mainOk && items.length > 0, items };
   if (codeMap) codeRes[game] = { ok: true, codes: [...codeMap.values()] };
@@ -95,12 +110,17 @@ for (const [game, list] of Object.entries(SOURCES)) {
     detail: notes
   };
 }
-// games without a crawler yet keep the migrated data, marked as such
+// games without a crawler yet, disabled, or not due yet keep their previous data untouched
+const dueGacha = Object.keys(SOURCES).filter(g => due.has(g));
+const keptItems = (feed.items || []).filter(i => !due.has(i.game));
+const dueOldItems = (feed.items || []).filter(i => due.has(i.game));
 
-let items = mergeItems(feed.items, itemRes, now).filter(i => !/^tft-v\d/.test(i.id)); // TFT is tracked by Set now, not by patch
+let items = dueGacha.length ? mergeItems(dueOldItems, itemRes, now).filter(i => !/^tft-v\d/.test(i.id)) : []; // TFT is tracked by Set now, not by patch
 // Identity V: only seasons and events are tracked (essence banners run all season)
-items = items.filter(i => !(i.game === 'idv' && i.kind === 'banner'));
-feed.upcoming = (feed.upcoming || []).filter(u => u.game !== 'idv');
+if (due.has('idv')) {
+  items = items.filter(i => !(i.game === 'idv' && i.kind === 'banner'));
+  feed.upcoming = (feed.upcoming || []).filter(u => u.game !== 'idv');
+}
 // a version name still in English (announced on HoYoLAB before the in-game notice) gets its official
 // Vietnamese name from a Vietnamese post of the official account: 'Phiên Bản 7.3 "Thế Giới Mà Cô Ấy Yêu Thương"'
 for (const p of items.filter(i => i.kind === 'patch' && viTitles[i.game])) {
@@ -109,77 +129,88 @@ for (const p of items.filter(i => i.kind === 'patch' && viTitles[i.game])) {
   const vi = viTitles[p.game].map(t => (t.match(new RegExp(`Phiên Bản ${v.replace('.', '\\.')}\\s*["“]([^"”]+)["”]`, 'i')) || [])[1]).find(Boolean);
   if (vi) { p.titleEn = p.titleEn || cur; p.title = p.title.replace(`"${cur}"`, `"${vi}"`); }
 }
-items = predictVersions(items, { gi: 42, zzz: 42, ww: 42, hsr: 42 }, now);
+const dueCycles = Object.fromEntries(Object.entries({ gi: 42, zzz: 42, ww: 42, hsr: 42 }).filter(([g]) => due.has(g)));
+items = predictVersions(items, dueCycles, now);
 // sample data from the old artifact is replaced by rules and real sources
 items = items.filter(i => i.src !== 'sample');
-items.push(...endgameItems(now));
+for (const e of endgameItems(now).filter(i => due.has(i.game))) { items = items.filter(i => i.id !== e.id); items.push(e); }
 // ZZZ endgame from the wiki cycle pages, corrected by the version notice
-try { const notice = articles.filter(a => a.id.startsWith('zzz-ann-')).map(a => a.text).join('\n'); items = items.filter(i => !(i.game === 'zzz' && i.kind === 'endgame')); items.push(...await zzzEndgame(notice, now)); }
-catch (e) { log('LỖI  endgame ZZZ', e.message); }
+if (due.has('zzz')) {
+  try { const notice = articles.filter(a => a.id.startsWith('zzz-ann-')).map(a => a.text).join('\n'); items = items.filter(i => !(i.game === 'zzz' && i.kind === 'endgame')); items.push(...await zzzEndgame(notice, now)); }
+  catch (e) { log('LỖI  endgame ZZZ', e.message); }
+}
 // Honkai: Star Rail endgame from the wiki season pages (kept as it was when the wiki is unreachable)
-try { const eg = await hsrEndgame(now); if (eg.length) { items = items.filter(i => !(i.game === 'hsr' && i.kind === 'endgame' && !eg.some(e => e.id === i.id) && i.id.startsWith('hsr-endgame-'))); for (const e of eg) { items = items.filter(i => i.id !== e.id); items.push(e); } } }
-catch (e) { log('LỖI  endgame HSR', e.message); }
+if (due.has('hsr')) {
+  try { const eg = await hsrEndgame(now); if (eg.length) { items = items.filter(i => !(i.game === 'hsr' && i.kind === 'endgame' && !eg.some(e => e.id === i.id) && i.id.startsWith('hsr-endgame-'))); for (const e of eg) { items = items.filter(i => i.id !== e.id); items.push(e); } } }
+  catch (e) { log('LỖI  endgame HSR', e.message); }
+}
 for (const [game, list] of Object.entries(livestreams)) for (const l of list) {
   const id = `${game}-live-${l.ver}`;
   items = items.filter(i => i.id !== id);
   items.push({ id, game, kind: 'livestream', title: `Livestream ${l.ver}`, start: isoVN(l.start), end: isoVN(new Date(+l.start + 2 * 36e5)), src: 'official', url: l.url });
 }
-items.push(...livestreamItems(items, now));
+for (const l of livestreamItems(items, now).filter(i => due.has(i.game))) { items = items.filter(i => i.id !== l.id); items.push(l); }
 
 // ---- AI: version event calendars (gi, zzz) and the WuWa event page; Haiku x2, Sonnet as referee ----
-const aiCache = await read('ai-cache.json', {});
-const ai = { status: 'off', done: [], failed: [] };
-const jobs = [];
-for (const [game, list] of Object.entries(calendars)) for (const c of list) if (c.images.length) jobs.push({ game, ...c });
-for (const p of eventPages) if (p.images.length) jobs.push(p);
-if (!aiAvailable() || !sharp) ai.status = !sharp ? 'thiếu sharp' : 'chưa có CLAUDE_CODE_OAUTH_TOKEN';
-else {
-  ai.status = 'ok';
-  let fresh = 0;
-  for (const j of jobs) {
-    const key = keyOf(j.images);
-    const cached = getCachedExtraction(aiCache, key, { title: j.title, urls: j.images, now });
-    if (!cached && fresh >= 4) continue; // keep each run small: plan quota is shared with chat
-    if (!cached) fresh++;
-    const patch = items.find(i => i.game === j.game && i.kind === 'patch' && j.ver && (i.title.match(/\d+\.\d+/) || [])[0] === j.ver);
-    const anchor = patch ? new Date(patch.start) : new Date(j.created || now);
-    const ctx = { anchor: new Date(+anchor + 20 * 864e5), window: patch ? [new Date(+new Date(patch.start) - 20 * 864e5), new Date(+new Date(patch.end) + 20 * 864e5)] : [new Date(+anchor - 30 * 864e5), new Date(+anchor + 90 * 864e5)] };
+if (dueGacha.length) {
+  const aiCache = await read('ai-cache.json', {});
+  const ai = { status: 'off', done: [], failed: [] };
+  const jobs = [];
+  for (const [game, list] of Object.entries(calendars)) for (const c of list) if (c.images.length) jobs.push({ game, ...c });
+  for (const p of eventPages) if (p.images.length) jobs.push(p);
+  if (!aiAvailable() || !sharp) ai.status = !sharp ? 'thiếu sharp' : 'chưa có CLAUDE_CODE_OAUTH_TOKEN';
+  else {
+    ai.status = 'ok';
+    let fresh = 0;
+    for (const j of jobs) {
+      const key = keyOf(j.images);
+      const cached = getCachedExtraction(aiCache, key, { title: j.title, urls: j.images, now });
+      if (!cached && fresh >= 4) continue; // keep each run small: plan quota is shared with chat
+      if (!cached) fresh++;
+      const patch = items.find(i => i.game === j.game && i.kind === 'patch' && j.ver && (i.title.match(/\d+\.\d+/) || [])[0] === j.ver);
+      const anchor = patch ? new Date(patch.start) : new Date(j.created || now);
+      const ctx = { anchor: new Date(+anchor + 20 * 864e5), window: patch ? [new Date(+new Date(patch.start) - 20 * 864e5), new Date(+new Date(patch.end) + 20 * 864e5)] : [new Date(+anchor - 30 * 864e5), new Date(+anchor + 90 * 864e5)] };
+      try {
+        const res = await extractPictures({ key, title: j.title, urls: j.images, ctx, sharp, cache: aiCache, now });
+        if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}${res.cached ? ' (đã cache lỗi, thử lại sau)' : ''}`); continue; }
+        const r = applyAiEvents(items, { game: j.game, ver: j.ver, events: res.events, url: j.url, by: res.by });
+        ai.done.push(`${j.title}: ${res.events.length} event, thêm ${r.added}, điền quà ${r.filled} (${res.cached ? 'đã đọc trước đó' : res.by})`);
+        log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.events.length} event, +${r.added}, quà ${r.filled}`);
+      } catch (e) { ai.failed.push(`${j.title}: ${e.message}`); log('LỖI  AI', j.title, e.message); }
+    }
+  }
+  // livestream summaries: the whole banner plan of the version, read once per post (cached)
+  if (ai.status === 'ok') for (const [game, list] of Object.entries(summaries)) for (const j of list) {
+    const patch = items.find(i => i.game === game && i.kind === 'patch' && j.ver && (i.title.match(/\d+\.\d+/) || [])[0] === j.ver);
+    if (!patch || new Date(patch.end) < now) continue; // only the current or the next version
+    const ps = new Date(patch.start), pe = new Date(patch.end);
+    const ctx = { anchor: new Date(+ps + 21 * 864e5), afterUpdate: new Date(+ps + 5 * 36e5), window: [new Date(+ps - 2 * 864e5), new Date(+pe + 30 * 864e5)] };
     try {
-      const res = await extractPictures({ key, title: j.title, urls: j.images, ctx, sharp, cache: aiCache, now });
-      if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}${res.cached ? ' (đã cache lỗi, thử lại sau)' : ''}`); continue; }
-      const r = applyAiEvents(items, { game: j.game, ver: j.ver, events: res.events, url: j.url, by: res.by });
-      ai.done.push(`${j.title}: ${res.events.length} event, thêm ${r.added}, điền quà ${r.filled} (${res.cached ? 'đã đọc trước đó' : res.by})`);
-      log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.events.length} event, +${r.added}, quà ${r.filled}`);
+      const res = await extractBanners({ key: 'ban:' + keyOf(j.images), title: j.title, urls: j.images, ctx, sharp, cache: aiCache });
+      if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}`); continue; }
+      const r = applySummaryBanners(items, { game, ver: j.ver, banners: res.banners, url: j.url });
+      ai.done.push(`${j.title}: ${res.banners.length} banner, thêm ${r.added} (${res.cached ? 'đã đọc trước đó' : res.by})`);
+      log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.banners.length} banner, +${r.added}`);
     } catch (e) { ai.failed.push(`${j.title}: ${e.message}`); log('LỖI  AI', j.title, e.message); }
   }
+  // short Vietnamese summaries of events (official Vietnamese text first)
+  if (ai.status === 'ok') {
+    const text = Object.fromEntries(articles.map(a => [a.id, a.vi || a.text]));
+    const entries = items.filter(i => i.kind === 'event' && new Date(i.end) > now).map(i => ({ id: i.id, title: i.title, text: i._text || text[i.id] || '' })).filter(e => e.text);
+    if (entries.length) {
+      try { const r = await summarize(entries, aiCache); for (const i of items) if (r.summaries[i.id]) i.summary = r.summaries[i.id]; ai.summaries = `${Object.keys(r.summaries).length} event có tóm tắt, mới ${r.done} (Sonnet ${r.sonnet}), lỗi ${r.failed}, chờ ${r.waiting}`; log('AI tóm tắt:', ai.summaries); }
+      catch (e) { ai.failed.push('tóm tắt: ' + e.message); }
+    }
+  }
+  // Genshin: Stygian Onslaught is an endgame mode, not an ordinary event (also when read from a calendar picture)
+  for (const i of items) if (i.game === 'gi' && /Stygian Onslaught|Ảo Cảnh Hiểm Ác/i.test(`${i.title} ${i.titleEn || ''}`)) { i.kind = 'endgame'; i.title = 'Ảo Cảnh Hiểm Ác'; i.titleEn = 'Stygian Onslaught'; i.recur = i.recur || 'Mở theo từng phiên bản'; }
+  for (const i of items) if (i.kind === 'endgame') delete i.summary;
+  health.ai = { ...ai, lastRun: now.toISOString() };
+  await write('ai-cache.json', aiCache);
 }
-// livestream summaries: the whole banner plan of the version, read once per post (cached)
-if (ai.status === 'ok') for (const [game, list] of Object.entries(summaries)) for (const j of list) {
-  const patch = items.find(i => i.game === game && i.kind === 'patch' && j.ver && (i.title.match(/\d+\.\d+/) || [])[0] === j.ver);
-  if (!patch || new Date(patch.end) < now) continue; // only the current or the next version
-  const ps = new Date(patch.start), pe = new Date(patch.end);
-  const ctx = { anchor: new Date(+ps + 21 * 864e5), afterUpdate: new Date(+ps + 5 * 36e5), window: [new Date(+ps - 2 * 864e5), new Date(+pe + 30 * 864e5)] };
-  try {
-    const res = await extractBanners({ key: 'ban:' + keyOf(j.images), title: j.title, urls: j.images, ctx, sharp, cache: aiCache });
-    if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}`); continue; }
-    const r = applySummaryBanners(items, { game, ver: j.ver, banners: res.banners, url: j.url });
-    ai.done.push(`${j.title}: ${res.banners.length} banner, thêm ${r.added} (${res.cached ? 'đã đọc trước đó' : res.by})`);
-    log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.banners.length} banner, +${r.added}`);
-  } catch (e) { ai.failed.push(`${j.title}: ${e.message}`); log('LỖI  AI', j.title, e.message); }
-}
-// short Vietnamese summaries of events (official Vietnamese text first)
-if (ai.status === 'ok') {
-  const text = Object.fromEntries(articles.map(a => [a.id, a.vi || a.text]));
-  const entries = items.filter(i => i.kind === 'event' && new Date(i.end) > now).map(i => ({ id: i.id, title: i.title, text: i._text || text[i.id] || '' })).filter(e => e.text);
-  try { const r = await summarize(entries, aiCache); for (const i of items) if (r.summaries[i.id]) i.summary = r.summaries[i.id]; ai.summaries = `${Object.keys(r.summaries).length} event có tóm tắt, mới ${r.done} (Sonnet ${r.sonnet}), lỗi ${r.failed}, chờ ${r.waiting}`; log('AI tóm tắt:', ai.summaries); }
-  catch (e) { ai.failed.push('tóm tắt: ' + e.message); }
-}
-// Genshin: Stygian Onslaught is an endgame mode, not an ordinary event (also when read from a calendar picture)
-for (const i of items) if (i.game === 'gi' && /Stygian Onslaught|Ảo Cảnh Hiểm Ác/i.test(`${i.title} ${i.titleEn || ''}`)) { i.kind = 'endgame'; i.title = 'Ảo Cảnh Hiểm Ác'; i.titleEn = 'Stygian Onslaught'; i.recur = i.recur || 'Mở theo từng phiên bản'; }
-for (const i of items) if (i.kind === 'endgame') delete i.summary;
-health.ai = { ...ai, lastRun: now.toISOString() };
-await write('ai-cache.json', aiCache);
-const codes = mergeCodes(feed.codes, codeRes, now);
+const keptCodes = (feed.codes || []).filter(c => !due.has(c.game));
+const dueOldCodes = (feed.codes || []).filter(c => due.has(c.game));
+const codes = [...keptCodes, ...(dueGacha.length ? mergeCodes(dueOldCodes, codeRes, now) : [])];
 
 // version key art: the update notice banner, else the cover of an official post about that version
 for (const p of items.filter(i => i.kind === 'patch' && i.game !== 'pp' && /upload-os-bbs\.hoyolab\.com/.test(i.imgSrc || ''))) { delete p.img; delete p.imgSrc; } // re-chosen every run
@@ -204,26 +235,30 @@ for (const p of items.filter(i => i.game === 'pp' && i.kind === 'patch' && !i.im
 const PLAY = { gi: 'com.miHoYo.GenshinImpact', zzz: 'com.HoYoverse.Nap', hsr: 'com.HoYoverse.hkrpgoversea', ww: 'com.kurogame.wutheringwaves.global', idv: 'com.netease.idv.googleplay', pp: 'com.HoYoverse.Planet', tft: 'com.riotgames.league.teamfighttactics' };
 const games = await read('games.json', {});
 for (const [g, id] of Object.entries(PLAY)) {
+  if (!due.has(g)) continue;
   if (games[g]?.iconSrc && now - new Date(games[g].at || 0) < 30 * 864e5) continue;
   try { const h = await http(`https://play.google.com/store/apps/details?id=${id}&hl=en`, { as: 'text' }); const og = (h.match(/<meta property="og:image" content="([^"]+)"/) || [])[1]; if (og) games[g] = { iconSrc: og.replace(/=s\d+.*$/, '=s256'), at: now.toISOString() }; }
   catch (e) { log('icon lỗi', g, e.message); }
 }
-const iconRecs = Object.entries(games).map(([g, v]) => ({ game: 'icons', imgSrc: v.iconSrc, imgW: 192, _g: g }));
+const iconRecs = Object.entries(games).filter(([g, v]) => due.has(g) && v?.iconSrc).map(([g, v]) => ({ game: 'icons', imgSrc: v.iconSrc, imgW: 192, _g: g }));
 
 // Star Rail Warp banners: the notice has no picture, the HoYoLAB post of the same Warp phase does
-for (const b of items.filter(i => i.game === 'hsr' && i.kind === 'banner' && !i.img && !i.imgSrc && i.warpVer)) {
-  const hit = (covers.hsr || []).find(c => new RegExp(`Version ${b.warpVer.replace('.', '\\.')} Event Warp: Phase ${b.warpPhase}\\b`, 'i').test(c.title));
-  if (hit) b.imgSrc = hit.cover;
+if (due.has('hsr')) {
+  for (const b of items.filter(i => i.game === 'hsr' && i.kind === 'banner' && !i.img && !i.imgSrc && i.warpVer)) {
+    const hit = (covers.hsr || []).find(c => new RegExp(`Version ${b.warpVer.replace('.', '\\.')} Event Warp: Phase ${b.warpPhase}\\b`, 'i').test(c.title));
+    if (hit) b.imgSrc = hit.cover;
+  }
+  // Star Rail characters about to get a banner (announced, not live yet) are listed as upcoming; recomputed every run
+  feed.upcoming = (feed.upcoming || []).filter(u => !String(u.id).startsWith('hsr-up-'));
+  for (const b of items.filter(i => i.game === 'hsr' && i.kind === 'banner' && i.bannerType === 'character' && new Date(i.start) > now)) {
+    const name = (b.featured || [])[0]; if (!name || feed.upcoming.some(u => u.game === 'hsr' && u.name === name)) continue;
+    feed.upcoming.push({ id: `hsr-up-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'hsr', name, note: 'Banner đã công bố trên thông báo chính thức.', status: 'official', when: `Banner ${b.warpVer ? 'phiên bản ' + b.warpVer : 'mới'}, từ ${isoVN(new Date(b.start)).slice(8, 10)}/${isoVN(new Date(b.start)).slice(5, 7)}`, date: b.start, src: 'official' });
+  }
 }
-// Star Rail characters about to get a banner (announced, not live yet) are listed as upcoming; recomputed every run
-feed.upcoming = (feed.upcoming || []).filter(u => !String(u.id).startsWith('hsr-up-'));
-for (const b of items.filter(i => i.game === 'hsr' && i.kind === 'banner' && i.bannerType === 'character' && new Date(i.start) > now)) {
-  const name = (b.featured || [])[0]; if (!name || feed.upcoming.some(u => u.game === 'hsr' && u.name === name)) continue;
-  feed.upcoming.push({ id: `hsr-up-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, game: 'hsr', name, note: 'Banner đã công bố trên thông báo chính thức.', status: 'official', when: `Banner ${b.warpVer ? 'phiên bản ' + b.warpVer : 'mới'}, từ ${isoVN(new Date(b.start)).slice(8, 10)}/${isoVN(new Date(b.start)).slice(5, 7)}`, date: b.start, src: 'official' });
-}
-// character portraits from the wikis for upcoming characters
+// character portraits from the wikis for upcoming characters (only for due games)
 let portraits = 0;
 for (const u of feed.upcoming || []) {
+  if (!due.has(u.game)) continue;
   // drip-marketing cards are replaced by splash art once the wiki has it
   if (u.imgSrc && u.portraitV === PORTRAIT_VERSION && !/Card/i.test(u.imgFile || '')) continue;
   u.portraitV = PORTRAIT_VERSION;
@@ -246,40 +281,43 @@ for (const b of items.filter(i => i.kind === 'banner' && i.bannerType !== 'light
     if ((!b.img && !b.imgSrc) || /nocookie/.test(b.imgSrc || '')) { b.imgSrc = f.src; b.referer = f.referer; }
   } catch (e) { log('ảnh banner lỗi', name, e.message); }
 }
-log('ảnh nhân vật tìm thấy', portraits);
+if (dueGacha.length) log('ảnh nhân vật tìm thấy', portraits);
 
 // Steam
-try {
-  const s = await crawlSteam(prefs, state.steamIds);
-  state.steamIds = s.ids;
-  if (s.prices.length) offline.prices = s.prices.map(p => ({ ...p, game: 'steam' }));
-  const keep = (offline.news || []).filter(n => !String(n.id || '').startsWith('steam-') && (now - new Date(n.date)) < 45 * 864e5);
-  offline.news = [...s.news, ...keep].sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 20);
-  offline.updatedAt = isoVN(now);
-  health.steam = { status: s.errors.length ? 'warn' : 'ok', lastRun: now.toISOString(), note: s.errors.join('; ') };
-  log('OK   steam', s.prices.length, 'giá,', s.news.length, 'tin', s.errors.length ? 'lỗi: ' + s.errors.join('; ') : '');
-} catch (e) { health.steam = { status: 'error', lastRun: now.toISOString(), note: e.message }; log('LỖI  steam', e.message); }
+if (due.has('steam')) {
+  try {
+    const s = await crawlSteam(prefs, state.steamIds);
+    state.steamIds = s.ids;
+    if (s.prices.length) offline.prices = s.prices.map(p => ({ ...p, game: 'steam' }));
+    const keep = (offline.news || []).filter(n => !String(n.id || '').startsWith('steam-') && (now - new Date(n.date)) < 45 * 864e5);
+    offline.news = [...s.news, ...keep].sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 20);
+    offline.updatedAt = isoVN(now);
+    health.steam = { status: s.errors.length ? 'warn' : 'ok', lastRun: now.toISOString(), note: s.errors.join('; ') };
+    crawledOk.add('steam');
+    log('OK   steam', s.prices.length, 'giá,', s.news.length, 'tin', s.errors.length ? 'lỗi: ' + s.errors.join('; ') : '');
+  } catch (e) { health.steam = { status: 'error', lastRun: now.toISOString(), note: e.message }; log('LỖI  steam', e.message); }
 
-// weekly suggestions (AI proposes, Steam confirms)
-if (aiAvailable() && (!state.suggestAt || now - new Date(state.suggestAt) > 7 * 864e5 || !(offline.suggestions || []).some(x => x.appid))) {
-  try { offline.suggestions = await suggestGames(prefs, offline.suggestions || []); state.suggestAt = now.toISOString(); log('gợi ý game:', offline.suggestions.map(x => x.name).join(', ')); }
-  catch (e) { log('LỖI  gợi ý game', e.message); }
+  // weekly suggestions (AI proposes, Steam confirms)
+  if (aiAvailable() && (!state.suggestAt || now - new Date(state.suggestAt) > 7 * 864e5 || !(offline.suggestions || []).some(x => x.appid))) {
+    try { offline.suggestions = await suggestGames(prefs, offline.suggestions || []); state.suggestAt = now.toISOString(); log('gợi ý game:', offline.suggestions.map(x => x.name).join(', ')); }
+    catch (e) { log('LỖI  gợi ý game', e.message); }
+  }
 }
 
-// images: official art and Steam headers, stored once
+// images: official art and Steam headers, stored once (only fetch/process for due games)
 for (const i of items) i.imgW = i.kind === 'patch' || i.kind === 'banner' || i.kind === 'event' ? 1280 : 720;
-for (const u of feed.upcoming || []) u.imgW = 640;
-const faceRecs = (feed.upcoming || []).filter(u => u.imgSrc).map(u => [u, { game: u.game, imgSrc: u.imgSrc, referer: u.referer, faceCrop: true }]);
-const imgs = await localizeImages([...items, ...(feed.upcoming || []), ...(offline.prices || []), ...(offline.suggestions || []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)], { ask: aiAvailable() ? askJson : null });
+const dueUpcoming = (feed.upcoming || []).filter(u => due.has(u.game));
+for (const u of dueUpcoming) u.imgW = 640;
+const faceRecs = dueUpcoming.filter(u => u.imgSrc).map(u => [u, { game: u.game, imgSrc: u.imgSrc, referer: u.referer, faceCrop: true }]);
+const imgTargets = [...items, ...dueUpcoming, ...(due.has('steam') ? [...(offline.prices || []), ...(offline.suggestions || [])] : []), ...portraitRecs.map(([, r]) => r), ...faceRecs.map(([, r]) => r)];
+const imgs = imgTargets.length ? await localizeImages(imgTargets, { ask: aiAvailable() ? askJson : null }) : { fetched: 0, failed: 0 };
 for (const [u, r] of faceRecs) u.face = r.img || undefined;
-const icons = await localizeImages(iconRecs);
+const icons = iconRecs.length ? await localizeImages(iconRecs) : { fetched: 0, failed: 0 };
 for (const r of iconRecs) if (r.img) games[r._g] = { ...games[r._g], icon: r.img };
-await write('games.json', stripInternalKeys(games));
+if (dueGacha.length) await write('games.json', stripInternalKeys(games));
 for (const [b, r] of portraitRecs) b.portrait = r.img || undefined;
 for (const i of items) { delete i.wide; delete i.clean; } // calendar art is not used
-for (const r of [...items, ...(feed.upcoming || [])]) delete r.imgW;
-const removed = await pruneImages([...items, ...items.map(i => ({ img: i.portrait })),  ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
-log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
+for (const r of [...items, ...dueUpcoming]) delete r.imgW;
 
 // events without a date, or with no end (kept until the rewards are claimed): listed on the game page only
 // Petit Planet: events read from the HoYoLAB calendar picture have English names; gameta.gg knows them in Vietnamese
@@ -299,16 +337,21 @@ if (floatRes.pp) {
   floatRes.pp = floatRes.pp.filter(f => !gone.has(f.id));
   items = items.filter(i => !gone.has(i.id));
 }
+const allItems = [...keptItems, ...items];
+const removed = await pruneImages([...allItems, ...allItems.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
+log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
+
 feed.floating = [...(feed.floating || []).filter(f => !(f.game in floatRes)), ...Object.values(floatRes).flat()];
-feed.items = items.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));
+feed.items = allItems.sort((a, b) => a.game.localeCompare(b.game) || new Date(a.start) - new Date(b.start));
 feed.codes = codes;
-feed.updatedAt = isoVN(now);
+if (dueGacha.length || !feed.updatedAt) feed.updatedAt = isoVN(now);
 health.updatedAt = now.toISOString();
 state.lastRun = now.toISOString();
-state.articles = articles.length;
+for (const g of crawledOk) state.lastGameRun[g] = now.toISOString();
+if (dueGacha.length) state.articles = articles.length;
 
-await write('feed.json', stripInternalKeys(feed));
-await write('offline.json', stripInternalKeys(offline));
+if (dueGacha.length) await write('feed.json', stripInternalKeys(feed));
+if (due.has('steam')) await write('offline.json', stripInternalKeys(offline));
 await write('health.json', health);
 await write('state.json', state);
 log(`xong: ${feed.items.length} mục lịch, ${feed.codes.length} code, ${articles.length} bài đã đọc`);

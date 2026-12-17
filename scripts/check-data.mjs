@@ -2,6 +2,7 @@
 // Usage: node scripts/check-data.mjs
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { findInternalKeys } from '../crawler/lib/util.mjs';
+import { CRAWL_GAMES, ALLOWED_HOURS } from '../crawler/lib/schedule.mjs';
 
 const GAMES = ['gi', 'zzz', 'hsr', 'ww', 'idv', 'pp', 'tft'];
 const KINDS = ['patch', 'banner', 'event', 'endgame', 'livestream'];
@@ -54,7 +55,19 @@ const offline = read('data/offline.json');
 if (offline) {
   for (const p of findInternalKeys(offline, 'offline')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
 }
-read('data/prefs.json');
+const prefs = read('data/prefs.json');
+if (prefs && prefs.crawl !== undefined) {
+  if (!prefs.crawl || typeof prefs.crawl !== 'object' || Array.isArray(prefs.crawl)) {
+    errors.push('prefs.crawl: phải là JSON object');
+  } else {
+    for (const [g, cfg] of Object.entries(prefs.crawl)) {
+      if (!CRAWL_GAMES.includes(g)) { errors.push(`prefs.crawl.${g}: game không hợp lệ`); continue; }
+      if (!cfg || typeof cfg !== 'object' || Array.isArray(cfg)) { errors.push(`prefs.crawl.${g}: phải là object`); continue; }
+      if (cfg.enabled !== undefined && typeof cfg.enabled !== 'boolean') errors.push(`prefs.crawl.${g}.enabled: phải là boolean`);
+      if (cfg.everyHours !== undefined && !ALLOWED_HOURS.includes(cfg.everyHours)) errors.push(`prefs.crawl.${g}.everyHours: phải thuộc [${ALLOWED_HOURS.join(', ')}]`);
+    }
+  }
+}
 read('data/health.json');
 read('data/rules/income.json');
 read('data/rules/daily.json');
