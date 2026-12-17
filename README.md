@@ -74,7 +74,7 @@ Mục **Cài đặt** (`#settings`) nằm cố định trên thanh điều hư�
 ## Kiểm thử
 
 ```sh
-node --test tests/unit/
+node --test 'tests/unit/*.test.mjs'
 node scripts/check-data.mjs
 mkdir -p _site && cp -r web/. _site/ && cp -r data _site/data && python3 -m http.server -d _site 8765 &
 BASE=http://localhost:8765 node tests/e2e.cjs   # cần Playwright

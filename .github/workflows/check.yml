@@ -33,7 +33,7 @@ jobs:
         with:
           node-version: 22
       - name: Chạy unit test
-        run: node --test tests/unit/
+        run: node --test 'tests/unit/*.test.mjs'
       - name: Kiểm tra dữ liệu
         run: node scripts/check-data.mjs
 

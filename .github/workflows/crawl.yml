@@ -57,7 +57,7 @@ jobs:
           '
       - name: Chạy unit test
         if: steps.due.outputs.run == 'true'
-        run: node --test tests/unit/
+        run: node --test 'tests/unit/*.test.mjs'
       # downloads are cached: no repeated downloading of sharp, opencv and the Claude CLI
       - uses: actions/cache@v4
         if: steps.due.outputs.run == 'true'
