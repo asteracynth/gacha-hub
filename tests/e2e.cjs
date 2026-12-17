@@ -29,7 +29,7 @@ ok('chưa có token: hiện lời nhắc, ẩn nút sửa',(await p.locator('.of
 // settings: save token
 await p.click('[data-settings]');await p.fill('#tok','github_pat_test');await p.click('[data-toksave]');await p.waitForTimeout(400);
 ok('lưu token và kiểm tra quyền',(await p.textContent('#tokmsg')).includes('dùng được'));
-await p.click('[data-close]');await p.waitForTimeout(300);
+await p.click('[data-back]');await p.waitForTimeout(300);
 // wishlist add
 await p.fill('#waddn','Hades II');await p.click('#wadd button');await p.waitForTimeout(600);
 ok('thêm wishlist ghi vào prefs.json',prefs.wishlist.some(w=>w.name==='Hades II'));

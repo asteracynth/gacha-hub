@@ -23,7 +23,7 @@ const LS = 'gacha-radar';
 const load = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { return {}; } };
 const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, spend:{}, seen:null, gamePage:'gi', showUnofficial:true}, load());
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(L)); } catch (e) {} };
-const S = {game:'all', charTab:'soon', newsGame:null, newsLimit:6, D:null, err:null, fresh:new Set(), sync:'', crawlMsg:null, thWarn:null, tokMsg:null, focusTok:false};
+const S = {game:'all', charTab:'soon', newsGame:null, newsLimit:6, D:null, err:null, fresh:new Set(), sync:'', crawlMsg:null, thWarn:null, tokMsg:null, focusTok:false, prevTab:'today', canBack:false};
 let NOW = new Date();
 
 // ---------- helpers ----------
@@ -441,13 +441,17 @@ function focusToken() {
   }
   if (inp) inp.focus({preventScroll:true});
 }
+function leaveSettings() {
+  if (S.canBack) { S.canBack = false; history.back(); }
+  else location.hash = '#' + (S.prevTab || 'today');
+}
 function viewSettings() {
   const t = token(), showU = L.showUnofficial !== false;
   const rows = CRAWL_LIST.map(([k, name, col]) => {
     const val = crawlVal(k), last = lastCrawlOf(k), cm = S.crawlMsg && S.crawlMsg.key === k ? S.crawlMsg : null;
     return `<div class="crow"><div class="crow-info"><span class="crow-name"><span class="dot" style="background:${col}"></span>${esc(name)}</span>${last ? `<span class="small">Lần cào gần nhất: ${hm(last)} ${dd(last)}</span>` : '<span class="small">Chưa có lịch sử cào</span>'}</div><select data-crawl="${k}" aria-label="Lịch cập nhật ${esc(name)}">${CRAWL_OPTS.map(([v, lab]) => `<option value="${v}"${val === v ? ' selected' : ''}>${lab}</option>`).join('')}</select>${cm ? `<div class="crow-msg ${cm.warn ? 'warn' : cm.ok ? 'ok' : 'small'}" role="status">${esc(cm.text)}</div>` : ''}</div>`;
   }).join('');
-  return `<div class="top"><div><h1>Cài đặt</h1><div class="sub">Hiển thị, lịch cập nhật và đồng bộ GitHub</div></div></div>
+  return `<div class="top"><div class="row" style="gap:10px;align-items:flex-start"><button type="button" class="back-btn" data-back aria-label="Quay lại"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><div><h1>Cài đặt</h1><div class="sub">Hiển thị, lịch cập nhật và đồng bộ GitHub</div></div></div></div>
   <div class="set-wrap">
     <section class="card set-sec">
       <h2>Hiển thị</h2>
@@ -556,7 +560,10 @@ function status() {
 function render() {
   NOW = new Date();
   const v = ['today','calendar','chars','games','offline','settings'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'today';
+  if (v !== 'settings') S.prevTab = v;
   document.querySelectorAll('nav.tabs a').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  const sb = document.querySelector('[data-settings]');
+  if (sb) { if (v === 'settings') sb.setAttribute('aria-current', 'page'); else sb.removeAttribute('aria-current'); }
   const app = document.getElementById('app');
   if (!S.D) { app.innerHTML = S.err ? `<div class="top"><h1>Gacha Radar</h1></div><div class="empty">${esc(S.err)} Kiểm tra kết nối mạng rồi thử lại.</div><button class="btn ink" data-reload>Thử lại</button>` : app.innerHTML; return; }
   const gw = document.getElementById('gw'), sx = gw ? gw.scrollLeft : null;
@@ -576,6 +583,7 @@ function render() {
   }
 }
 document.addEventListener('click', e => {
+  if (e.target.closest('a[href="#settings"]') && location.hash !== '#settings') S.canBack = true;
   if (e.target.closest('[data-goto-token]')) {
     S.focusTok = true;
     if (location.hash === '#settings') { e.preventDefault(); focusToken(); }
@@ -600,7 +608,8 @@ document.addEventListener('click', e => {
     else if (u && on) D().prefs.starred = (D().prefs.starred || []).filter(n => n !== u.name);
     if (document.getElementById('dlg').open) document.getElementById('dlg').close();
   }
-  else if (ds.settings !== undefined) { location.hash = '#settings'; return; }
+  else if (ds.settings !== undefined) { if (location.hash === '#settings') leaveSettings(); else { S.canBack = true; location.hash = '#settings'; } return; }
+  else if (ds.back !== undefined) { leaveSettings(); return; }
   else if (ds.redeemOpen !== undefined) { openRedeemSheet(); return; }
   else if (ds.float !== undefined) { openFloat(ds.float); return; }
   else if (ds.redeemRun !== undefined) { dispatchRedeem('pp,gi,zzz,hsr', '', true); return; }
@@ -655,7 +664,7 @@ document.addEventListener('change', e => {
 document.addEventListener('submit', e => { if (e.target.id !== 'wadd') return; e.preventDefault(); const v = document.getElementById('waddn').value.trim(); if (v) changePrefs(p => { if (!(p.wishlist || []).some(x => x.name.toLowerCase() === v.toLowerCase())) p.wishlist = [...(p.wishlist || []), {name:v, threshold:30}]; }, `Đã thêm ${v}, giá có sau lần cập nhật tiếp theo`); });
 document.addEventListener('input', e => { const id = e.target.dataset.pulls; if (!id) return; L.pulls[id] = Math.max(0, +e.target.value || 0); save(); const u = D().upcoming.find(x => x.id === id), r = document.getElementById('plb'); if (u && r) r.innerHTML = planBox(u); });
 document.getElementById('dlg').addEventListener('close', render);
-window.addEventListener('hashchange', () => { S.crawlMsg = null; S.thWarn = null; if (location.hash !== '#settings') S.tokMsg = null; render(); if (!S.focusTok) window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { S.crawlMsg = null; S.thWarn = null; if (location.hash !== '#settings') { S.tokMsg = null; S.canBack = false; } render(); if (!S.focusTok) window.scrollTo(0, 0); });
 window.addEventListener('online', loadData);
 window.addEventListener('offline', render);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && S.D) render(); });
