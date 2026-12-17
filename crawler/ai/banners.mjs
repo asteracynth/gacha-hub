@@ -12,13 +12,13 @@ const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ
 const PROMPT = (title, files) => `You read the official livestream summary pictures of a gacha game: "${title}".
 Read every one of these files first: ${files.join(', ')}. They are consecutive slices of long pictures.
 
-Find the limited banner sections (Signal Search / channels / wishes / Convene: "Kênh Hạn Giờ", "Kênh Trở Lại", "Cầu Nguyện"...).
-Each section prints a period and one or more featured S-Rank / 5-star agents, characters or weapons (W-Engine).
+Find the limited banner sections (Signal Search / channels / wishes / Event Warp / Convene: "Kênh Hạn Giờ", "Kênh Trở Lại", "Cầu Nguyện", "Bước Nhảy Sự Kiện"...).
+Each section prints a period and one or more featured S-Rank / 5-star agents, characters or weapons (W-Engine / Light Cone / "Nón Ánh Sáng").
 Return ONLY one JSON object, no prose:
 {"banners":[{"featured":"","type":"character","start":{"after_update":false,"day":0,"month":0,"hour":0,"minute":0},"end":{"day":0,"month":0,"hour":0,"minute":0}}]}
 Rules:
-- One entry per featured S-Rank / 5-star (an agent and its W-Engine in the same section are two entries with the same dates).
-- featured: the name exactly as printed. type: "character" for an agent/character, "weapon" for a W-Engine/weapon.
+- One entry per featured S-Rank / 5-star (an agent/character and its W-Engine/Light Cone/weapon in the same section are two entries with the same dates).
+- featured: the name exactly as printed. type: "character" for an agent/character, "weapon" for a W-Engine/Light Cone/weapon.
 - Dates in these pictures are written day/month (Vietnamese), e.g. "12:00 01/01 - 14:59 21/01" is day 1 month 1 12:00 to day 21 month 1 14:59.
 - When the period starts "after the version update" ("sau khi cập nhật"), set start.after_update true and leave the numbers 0.
 - Copy times exactly as printed (server time). Never invent a date: skip a section whose period is not printed.`;
@@ -91,7 +91,8 @@ export function applySummaryBanners(items, { game, ver, banners: raw, url }) {
       && (b.type === 'character' ? (i.featured || []).some(f => norm(f) === norm(b.featured)) : norm(i.weapon || '').includes(norm(b.featured)) || norm(i.title).includes(norm(b.featured)));
     if (items.some(hit)) continue;
     const id = `${game}-sum-${ver}-${norm(b.featured).slice(0, 30)}`;
-    fresh.push({ id, game, kind: 'banner', bannerType: b.type, title: channel.get(norm(b.featured)) || b.featured, featured: b.type === 'character' ? [b.featured] : [], weapon: b.type === 'weapon' ? b.featured : undefined, start: b.start, end: b.end, src: 'official', url, note: 'Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game' });
+    const bannerType = b.type === 'weapon' && game === 'hsr' ? 'lightcone' : b.type;
+    fresh.push({ id, game, kind: 'banner', bannerType, title: channel.get(norm(b.featured)) || b.featured, featured: b.type === 'character' ? [b.featured] : [], weapon: b.type === 'weapon' ? b.featured : undefined, start: b.start, end: b.end, src: 'official', url, note: 'Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game' });
     added++;
   }
   // a channel expected from the version notice is replaced by the same S-Rank read from the summary

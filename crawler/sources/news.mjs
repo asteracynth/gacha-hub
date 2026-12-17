@@ -1,6 +1,11 @@
 // Curated gacha news: selects noteworthy posts from already-crawled articles,
 // assigns fixed tags, deduplicates, truncates fallback summaries cleanly, and merges by crawl schedule.
 import { isoVN } from '../lib/util.mjs';
+import {
+  detectOfficialCharacterArticles,
+  extractGenericSeriesCandidate,
+  hasCharacterTextSignal
+} from './upcoming.mjs';
 
 export const NEWS_GAMES = ['gi', 'zzz', 'hsr', 'ww', 'idv', 'pp', 'tft'];
 export const NEWS_TAGS = ['update', 'character', 'event', 'media', 'dev', 'news'];
@@ -56,7 +61,10 @@ const TAG_RULES = [
 ];
 
 const CHAR_EPITHET_RE = /^[A-ZÀ-Ỹ][a-zà-ỹ'’-]{2,18}(?:\s+[A-ZÀ-Ỹ][a-zà-ỹ'’-]{2,18})?\s*(?::|—|–)\s*(?:The\s+)?[A-ZÀ-Ỹ][A-Za-zÀ-ỹ'’\s-]{2,40}$/;
-const NON_CHAR_WORD_RE = /\b(?:Genshin|Honkai|Zenless|Wuthering|Identity|Petit|Teamfight|TFT|HoYoLAB|HoYoFair|Kuro|Riot|Version|Patch|Update|Event|Notice|Guide|Dev|Developer|Special|Season|Set|Livestream|Trailer|Teaser|Preview|Announcement|Roadmap|Collab|Anniversary|Concert|Tournament|Championship|Main|Story|Archon|Trailblaze|New|Upcoming|Limited|Official|Global|Closed|Open|Beta|Server|Client|Launcher|Summer|Winter|Spring|Autumn|Soundtrack|Album|Music|OST|World|Region|Area|Map|Mode|System|Feature|Gameplay|Combat|Quest|Mission|Chapter|Festival|Carnival|Expo|Report|Summary|Recap|Highlights|Notes|Letter|Diary|Chronicle|Archive|Collection|Series|Journey|Travel|Awards|Cup|League|Finals|Schedule|Calendar|PlayStation|Xbox|Steam|Mobile|Cloud|Phiên|Cập|Sự|Thông|Hướng|Lịch|Tổng|Chi|Giới|Nhật|Ghi|Chương|Phát|Kỷ|Hợp|Giải)\b/i;
+const NON_CHAR_WORD_RE = new RegExp([
+  String.raw`\b(?:Genshin|Honkai|Zenless|Wuthering|Identity|Petit|Teamfight|TFT|HoYoLAB|HoYoFair|Kuro|Riot|Version|Patch|Update|Event|Notice|Guide|Dev|Developer|Special|Season|Set|Livestream|Trailer|Teaser|Preview|Announcement|Roadmap|Collab|Anniversary|Concert|Tournament|Championship|Main|Story|Archon|Trailblaze|New|Upcoming|Limited|Official|Global|Closed|Open|Beta|Server|Client|Launcher|Summer|Winter|Spring|Autumn|Soundtrack|Album|Music|OST|World|Region|Area|Map|Mode|System|Feature|Gameplay|Combat|Quest|Mission|Chapter|Festival|Carnival|Expo|Report|Summary|Recap|Highlights|Notes|Letter|Diary|Chronicle|Archive|Collection|Series|Journey|Travel|Awards|Cup|League|Finals|Schedule|Calendar|PlayStation|Xbox|Steam|Mobile|Cloud)\b`,
+  String.raw`(?<![A-Za-zÀ-ỹ])(?:Phiên\s+Bản|Cập\s+Nhật|Sự\s+Kiện|Thông\s+Báo|Hướng\s+Dẫn|Lịch\s+(?:Trình|Sự\s+Kiện)|Tổng\s+Quan|Chi\s+Tiết|Giới\s+Thiệu|Nhật\s+Ký|Ghi\s+Chú|Chương\s+Trình|Phát\s+Sóng|Kỷ\s+Niệm|Hợp\s+Tác|Giải\s+Đấu|Chế\s+Độ|Hệ\s+Thống|Nội\s+Dung)(?![A-Za-zÀ-ỹ])`
+].join('|'), 'i');
 
 function isCharacterEpithet(raw) {
   const s = String(raw || '').trim();
@@ -78,7 +86,12 @@ export function normalizeNewsTitle(title) {
     .trim();
 }
 
-export function classifyNews(article) {
+export function isDroppedNewsTitle(title, viTitle = '') {
+  const combined = [String(title || '').trim(), String(viTitle || '').trim()].filter(Boolean).join(' | ');
+  return !combined || DROP_RE.test(combined);
+}
+
+export function classifyNews(article, { isOfficialCharacter = false } = {}) {
   const title = String(article?.title || '').trim();
   const viTitle = String(article?.viTitle || '').trim();
   const combined = [title, viTitle].filter(Boolean).join(' | ');
@@ -87,7 +100,10 @@ export function classifyNews(article) {
   for (const [tag, re] of TAG_RULES) {
     if (re.test(combined)) return { keep: true, tag };
   }
-  if (isCharacterEpithet(title) || isCharacterEpithet(viTitle)) {
+  if (isOfficialCharacter || isCharacterEpithet(title) || isCharacterEpithet(viTitle)) {
+    return { keep: true, tag: 'character' };
+  }
+  if (hasCharacterTextSignal(article) && extractGenericSeriesCandidate(title, viTitle)) {
     return { keep: true, tag: 'character' };
   }
   return { keep: true, tag: 'news' };
@@ -127,10 +143,31 @@ export function excerptSummary(text, maxLen = NEWS_SUMMARY_MAX_LEN) {
 
 const isHttpUrl = u => typeof u === 'string' && /^https?:\/\/\S+$/i.test(u.trim());
 
-export function pickNews(articles, { now = new Date(), maxAgeDays = NEWS_MAX_AGE_DAYS, maxItems = NEWS_MAX_ITEMS, maxSummaryLen = NEWS_SUMMARY_MAX_LEN } = {}) {
-  const nowMs = now instanceof Date ? +now : +new Date(now);
+export function pickNews(articles, {
+  now = new Date(),
+  maxAgeDays = NEWS_MAX_AGE_DAYS,
+  maxItems = NEWS_MAX_ITEMS,
+  maxSummaryLen = NEWS_SUMMARY_MAX_LEN,
+  corroborated = null,
+  items = [],
+  characterArticleIds = null
+} = {}) {
+  const nowDate = now instanceof Date ? now : new Date(now);
+  const nowMs = +nowDate;
   const cutoffMs = nowMs - maxAgeDays * 864e5;
   const maxFutureMs = nowMs + 2 * 864e5;
+
+  // Reuse shared official character detector so cluster/corroborated/text-signal posts get tag 'character'.
+  const charDet = detectOfficialCharacterArticles(articles, {
+    now: nowDate,
+    maxAgeDays: Math.max(maxAgeDays, 90),
+    corroborated,
+    items
+  });
+  const charIds = new Set(charDet.articleIds);
+  if (characterArticleIds) {
+    for (const id of characterArticleIds) if (id) charIds.add(String(id).trim());
+  }
 
   const valid = (Array.isArray(articles) ? articles : [])
     .map(a => {
@@ -153,7 +190,7 @@ export function pickNews(articles, { now = new Date(), maxAgeDays = NEWS_MAX_AGE
     const id = String(a.id).trim();
     if (!id || seenIds.has(id)) continue;
 
-    const cls = classifyNews(a);
+    const cls = classifyNews(a, { isOfficialCharacter: charIds.has(id) });
     if (!cls.keep) continue;
 
     const normEn = normalizeNewsTitle(a.title);

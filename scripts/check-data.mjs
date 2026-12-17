@@ -61,6 +61,7 @@ if (feed) {
     if (u.url != null && u.url !== '' && (typeof u.url !== 'string' || !/^https?:\/\/\S+$/i.test(u.url))) errors.push(`${w}: url không hợp lệ "${u.url}"`);
     if (u.imgSrc != null && u.imgSrc !== '' && (typeof u.imgSrc !== 'string' || !/^https?:\/\/\S+$/i.test(u.imgSrc))) errors.push(`${w}: imgSrc không hợp lệ "${u.imgSrc}"`);
     if (u.rarity !== undefined && u.rarity !== null && typeof u.rarity !== 'string' && typeof u.rarity !== 'number') errors.push(`${w}: rarity không hợp lệ`);
+    if (u.confirmedPlayable !== undefined && typeof u.confirmedPlayable !== 'boolean') errors.push(`${w}: confirmedPlayable phải là boolean`);
     for (const k of ['sourceName', 'version', 'element', 'path', 'weapon', 'img']) {
       if (u[k] !== undefined && u[k] !== null && typeof u[k] !== 'string') errors.push(`${w}: ${k} phải là chuỗi`);
     }

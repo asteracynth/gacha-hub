@@ -23,7 +23,7 @@ const LS = 'gacha-radar';
 const load = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { return {}; } };
 const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, spend:{}, seen:null, gamePage:'gi', showUnofficial:true}, load());
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(L)); } catch (e) {} };
-const S = {game:'all', charTab:'soon', newsGame:null, newsLimit:6, D:null, err:null, fresh:new Set(), sync:''};
+const S = {game:'all', charTab:'soon', newsGame:null, newsLimit:6, D:null, err:null, fresh:new Set(), sync:'', crawlMsg:null, thWarn:null, tokMsg:null, focusTok:false};
 let NOW = new Date();
 
 // ---------- helpers ----------
@@ -325,7 +325,7 @@ function viewChars() {
   const running = items().filter(i => i.kind === 'banner' && i.s <= NOW && inG(i.game));
   let h = `<div class="top"><div><h1>Nhân vật</h1><div class="sub">Chạm ngôi sao để theo dõi và lên kế hoạch tích lượt</div></div></div>${chips()}<div class="seg" role="group"><button data-ctab="soon" aria-pressed="${S.charTab === 'soon'}">Sắp ra (${soon.length})</button><button data-ctab="live" aria-pressed="${S.charTab === 'live'}">Đang có banner (${running.length})</button></div>`;
   if (S.charTab === 'soon') {
-    h += `<div class="chbar"><button class="chip utog" data-unofficial aria-pressed="${showU}"><span class="utog-dot" aria-hidden="true"></span>${showU ? 'Hiện tin unofficial' : 'Ẩn tin unofficial'}${unoffCnt ? ` (${unoffCnt})` : ''}</button></div>`;
+    if (!showU && unoffCnt) h += `<div class="small ch-hint">Đang ẩn ${unoffCnt} tin unofficial · <a href="#settings">đổi trong Cài đặt</a></div>`;
     h += soon.length ? `<div class="chargrid">${soon.map(u => {
       const on = isStar(u), meta = upcomingMeta(u), sn = upcomingSrcName(u), su = upcomingSrcUrl(u), fs = P(u.firstSeen);
       const srcs = Array.isArray(u.sources) ? u.sources.filter(Boolean) : [];
@@ -333,7 +333,7 @@ function viewChars() {
       const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
       const srcHtml = sn ? (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">${esc(sn)} ↗</a>` : `<span>${esc(sn)}</span>`) : (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">Nguồn ↗</a>` : '');
       return `<article class="ch">${por(u.game, u.name, '100%', 150, u.img, u.face)}<button class="star" data-star="${esc(u.id)}" aria-pressed="${on}" aria-label="Theo dõi ${esc(u.name)}">${starSvg(on)}</button><div class="info"><div class="row" style="gap:5px;flex-wrap:wrap">${upcomingTags(u)}${newTag(u.id)}</div><button class="ch-nm nm" data-plan="${esc(u.id)}">${esc(u.name)}</button><div class="small"><span class="dot" style="background:${gm(u.game).c};display:inline-block;margin-right:5px"></span>${esc(gm(u.game).n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}<div class="small" style="color:var(--ink);font-weight:600">${u.d ? 'Từ ' + dd(u.d) : 'Chưa có ngày'}</div>${srcHtml || srcCntHtml || fs ? `<div class="small ch-src">${srcHtml}${srcCntHtml}${fs ? `<span>Thấy ${dd(fs)}</span>` : ''}</div>` : ''}</div></article>`;
-    }).join('')}</div>` : `<div class="empty">${unoffCnt && !showU ? 'Các nhân vật sắp ra hiện đều là tin unofficial (đang ẩn).' : 'Chưa có nhân vật sắp ra cho game này.'}</div>`;
+    }).join('')}</div>` : `<div class="empty">${unoffCnt && !showU ? 'Các nhân vật sắp ra hiện đều là tin unofficial (đang ẩn). <a href="#settings">Bật lại trong Cài đặt</a>.' : 'Chưa có nhân vật sắp ra cho game này.'}</div>`;
   } else h += running.length ? `<div class="bgrid">${running.map(bannerCard).join('')}</div>` : `<div class="empty">Không có banner nào đang chạy.</div>`;
   return h;
 }
@@ -354,7 +354,7 @@ function viewGames() {
   const bn = items().filter(i => i.game === k && i.kind === 'banner' && i.s <= NOW), codes = D().codes.filter(c => c.game === k && (!c.e || c.e > NOW));
   const hg = hl[k] || {}, ok = hg.status === 'ok' || hg.status === 'migrated';
   const games = Object.entries(G);
-  let h = `<div class="top"><h1>Game</h1><button class="btn ink" data-settings style="height:40px">Cài đặt</button></div><div class="gicons" role="group" aria-label="Chọn game" style="--n:${games.length}">${games.map(([kk,gg]) => { const ic = safeImg((D().games[kk] || {}).icon); return `<button class="gi" data-gp="${kk}" aria-pressed="${kk === k}" style="--gc:${gg.c}">${ic ? `<img src="${esc(ic)}" alt="" width="56" height="56">` : `<span class="gi-f" style="background:${gg.c}">${esc(gg.n.slice(0, 2))}</span>`}<span>${esc(gg.n)}</span></button>`; }).join('')}</div>`;
+  let h = `<div class="top"><h1>Game</h1></div><div class="gicons" role="group" aria-label="Chọn game" style="--n:${games.length}">${games.map(([kk,gg]) => { const ic = safeImg((D().games[kk] || {}).icon); return `<button class="gi" data-gp="${kk}" aria-pressed="${kk === k}" style="--gc:${gg.c}">${ic ? `<img src="${esc(ic)}" alt="" width="56" height="56">` : `<span class="gi-f" style="background:${gg.c}">${esc(gg.n.slice(0, 2))}</span>`}<span>${esc(gg.n)}</span></button>`; }).join('')}</div>`;
   const art = cur && safeImg(cur.img);
   h += `<section class="hero" style="background:${g.c}">${art ? `<img class="vart" src="${esc(art)}" alt="Art phiên bản ${esc(cur.title)}" loading="lazy">` : ''}<div class="row" style="justify-content:space-between;align-items:flex-start"><div><div style="font-size:13px;font-weight:600">${esc(g.n)} đang ở</div><div class="num" style="font-size:26px;line-height:1.1">${esc(cur ? cur.title : 'Chưa rõ phiên bản')}</div></div>${cur ? `<div style="text-align:right"><div class="num" style="font-size:34px;line-height:1">${left(cur.e)[0]}</div><div style="font-size:12px">${left(cur.e)[1]} còn lại</div></div>` : ''}</div>${cur ? `<div class="vbar" role="img" aria-label="Đã qua ${pct}% phiên bản"><span style="width:${pct}%"></span></div><div class="row" style="justify-content:space-between;font-size:13px"><span>${dd(cur.s)}</span><span>${dd(cur.e)}</span></div>` : ''}${next ? `<div style="font-size:14px">Tiếp theo: <b>${esc(next.title)}</b>, ${WD[vw(next.s)].toLowerCase()} ${dd(next.s)}${next.predicted ? ' (dự kiến)' : ''}</div>` : ''}</section>`;
   if (ls || eg.length) h += `<section class="card"><h2 style="margin-bottom:8px">Mốc quan trọng</h2><div class="kv">${ls ? `<span>${esc(ls.title)}${ls.predicted ? ' (dự kiến)' : ''}</span><b>${dd(ls.s)} ${hm(ls.s)}</b>` : ''}${eg.map(i => `<span>${esc(i.title)} kết thúc<br><span class="small">${esc(i.recur || '')}${i.reward ? ', ' + esc(i.reward) : ''}</span></span><b>${dd(i.e)}</b>`).join('')}</div></section>`;
@@ -382,11 +382,11 @@ function viewOffline() {
   const off = D().offline, p = D().prefs, prices = Array.isArray(off.prices) ? off.prices : [], can = !!token();
   const news = (Array.isArray(off.news) ? off.news : []).slice().sort((a,b) => (P(b.date) || 0) - (P(a.date) || 0)), sug = Array.isArray(off.suggestions) ? off.suggestions : [];
   const inWish = n => (p.wishlist || []).some(w => (w.name || '').toLowerCase() === String(n || '').toLowerCase());
-  let h = `<div class="top"><div><h1>Game offline</h1><div class="sub">Giá Steam Việt Nam, tin tức và gợi ý</div></div><button class="btn ink" data-settings style="height:40px">Cài đặt</button></div>`;
-  if (!can) h += `<div class="offline-note">Thêm GitHub token trong Cài đặt để sửa wishlist và game theo dõi ngay trên app.</div>`;
+  let h = `<div class="top"><div><h1>Game offline</h1><div class="sub">Giá Steam Việt Nam, tin tức và gợi ý</div></div></div>`;
+  if (!can) h += `<div class="offline-note">Thêm GitHub token trong <a href="#settings" data-goto-token>Cài đặt</a> để sửa wishlist và game theo dõi ngay trên app.</div>`;
   h += `<section><h2 style="margin-bottom:10px">Wishlist</h2><div class="list">${(p.wishlist || []).map((w, k) => { const pr = prices.find(x => (x.name || '').toLowerCase() === (w.name || '').toLowerCase()) || {}, th = w.threshold ?? 30, hit = pr.discount >= th;
     return `<article class="card wish${hit ? ' hit' : ''}">${safeImg(pr.img) ? `<img class="wimg" src="${esc(safeImg(pr.img))}" alt="" loading="lazy">` : ''}<div class="row" style="align-items:flex-start"><div class="grow"><div style="font-weight:600">${esc(w.name)}</div><div class="small">${pr.price ? esc(pr.price) + (pr.discount > 0 && pr.original ? ` <s>${esc(pr.original)}</s>` : '') : 'Chưa có giá, sẽ cập nhật lần chạy tới'}</div>${hit ? `<div class="small" style="color:var(--ok);font-weight:600">Đang giảm từ ${th}% trở lên</div>` : ''}</div>${pr.discount > 0 ? `<span class="big">-${esc(pr.discount)}%</span>` : ''}</div>
-    <div class="row" style="gap:8px;margin-top:8px;flex-wrap:wrap"><label class="small" for="th${k}">Báo khi giảm từ</label><select id="th${k}" data-th="${k}" ${can ? '' : 'disabled'}>${[10,20,30,40,50,60,70,80,90].map(v => `<option value="${v}" ${v === th ? 'selected' : ''}>${v}%</option>`).join('')}</select>${safeUrl(pr.url) ? `<a class="small" href="${esc(safeUrl(pr.url))}" target="_blank" rel="noopener" style="margin-left:auto">Mở Steam</a>` : ''}${can ? `<button class="btn soft" data-wrm="${k}" style="height:36px;font-size:13px${safeUrl(pr.url) ? '' : ';margin-left:auto'}">Bỏ</button>` : ''}</div></article>`; }).join('') || '<div class="empty">Wishlist đang trống.</div>'}
+    <div class="row" style="gap:8px;margin-top:8px;flex-wrap:wrap"><label class="small" for="th${k}">Báo khi giảm từ</label><select id="th${k}" data-th="${k}">${[10,20,30,40,50,60,70,80,90].map(v => `<option value="${v}" ${v === th ? 'selected' : ''}>${v}%</option>`).join('')}</select>${safeUrl(pr.url) ? `<a class="small" href="${esc(safeUrl(pr.url))}" target="_blank" rel="noopener" style="margin-left:auto">Mở Steam</a>` : ''}${can ? `<button class="btn soft" data-wrm="${k}" style="height:36px;font-size:13px${safeUrl(pr.url) ? '' : ';margin-left:auto'}">Bỏ</button>` : ''}${S.thWarn && S.thWarn.k === k ? `<div class="th-warn" role="status">${esc(S.thWarn.msg)} – <a href="#settings" data-goto-token>nhập ở cuối trang Cài đặt</a></div>` : ''}</div></article>`; }).join('') || '<div class="empty">Wishlist đang trống.</div>'}
   ${can ? `<form id="wadd" class="row" style="gap:8px"><label for="waddn" class="sr">Tên game trên Steam</label><input id="waddn" type="text" class="grow" placeholder="Thêm game Steam, ví dụ Hades II" autocomplete="off"><button class="btn ink" type="submit">Thêm</button></form><p class="small" style="margin:0">Giá của game mới thêm có sau lần cập nhật tiếp theo (05:17 sáng).</p>` : ''}</div></section>`;
   h += `<section><div class="sechead"><h2>Bảng tin</h2><span class="small">${esc((p.newsGames || []).join(', '))}</span></div>${can ? `<div class="chips" style="margin-bottom:10px">${(p.newsGames || []).map((n, k) => `<button class="chip" data-nrm="${k}" aria-label="Bỏ theo dõi ${esc(n)}">${esc(n)} ✕</button>`).join('')}<button class="chip" data-nadd>+ Thêm game</button></div>` : ''}${news.length ? `<div class="list">${news.map(n => { const t = TAGS[n.tag] || TAGS.news, d = P(n.date); return `<article class="card" style="display:flex;flex-direction:column;gap:5px"><div class="row" style="gap:8px"><span class="tag" style="background:${t[1]};color:${t[2]}">${t[0]}</span><span class="small">${esc(n.game || n.source || '')}${d ? ', ' + dd(d) : ''}</span></div><div style="font-weight:600;line-height:1.35">${esc(n.title)}</div>${n.summary ? `<div class="small clamp">${esc(n.summary)}</div>` : ''}${safeUrl(n.url) ? `<a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener" class="small" style="font-weight:600">Đọc bài gốc</a>` : ''}</article>`; }).join('')}</div>` : '<div class="empty">Chưa có tin nào.</div>'}</section>`;
   if (sug.length) h += `<section><div class="sechead"><h2>Gợi ý tuần này</h2><span class="small">Theo gu: ${esc(p.taste || '')}</span></div><div class="list">${sug.map((s, k) => `<article class="card wish">${safeImg(s.img) ? `<img class="wimg" src="${esc(safeImg(s.img))}" alt="" loading="lazy">` : ''}<div class="row" style="justify-content:space-between;align-items:flex-start"><span style="font-weight:600">${esc(s.name)}</span><span class="small" style="text-align:right;max-width:45%">${esc(s.price || '')}${s.discount > 0 ? ` (-${esc(s.discount)}%)` : ''}</span></div><div class="small">${esc(s.why)}</div><div class="row" style="gap:8px;margin-top:6px">${safeUrl(s.url) ? `<a class="small" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">Mở Steam</a>` : ''}${can ? `<button class="btn soft" data-wsug="${k}" style="height:36px;font-size:13px;margin-left:auto" ${inWish(s.name) ? 'disabled' : ''}>${inWish(s.name) ? 'Đã có trong wishlist' : 'Thêm vào wishlist'}</button>` : ''}</div></article>`).join('')}</div></section>`;
@@ -429,23 +429,47 @@ const crawlVal = k => {
   return [12, 24, 72, 168].includes(c?.everyHours) ? String(c.everyHours) : '24';
 };
 const lastCrawlOf = k => k === 'steam' ? P(D()?.steamHealth?.lastRun || D()?.offline?.updatedAt) : P(D()?.health?.[k]?.lastRun || D()?.health?.[k]?.lastOk);
-function openSettings() {
-  const t = token();
+function focusToken() {
+  const sec = document.getElementById('tok-sec'), inp = document.getElementById('tok');
+  if (sec) {
+    sec.scrollIntoView({behavior:'smooth', block:'center'});
+    sec.classList.remove('tok-hi');
+    void sec.offsetWidth;
+    sec.classList.add('tok-hi');
+    clearTimeout(focusToken._t);
+    focusToken._t = setTimeout(() => sec.classList.remove('tok-hi'), 2600);
+  }
+  if (inp) inp.focus({preventScroll:true});
+}
+function viewSettings() {
+  const t = token(), showU = L.showUnofficial !== false;
   const rows = CRAWL_LIST.map(([k, name, col]) => {
-    const val = crawlVal(k), last = lastCrawlOf(k);
-    return `<div class="crow"><div class="crow-info"><span class="crow-name"><span class="dot" style="background:${col}"></span>${esc(name)}</span>${last ? `<span class="small">Lần cào gần nhất: ${hm(last)} ${dd(last)}</span>` : '<span class="small">Chưa có lịch sử cào</span>'}</div><select data-crawl="${k}" aria-label="Lịch cập nhật ${esc(name)}"${t ? '' : ' disabled'}>${CRAWL_OPTS.map(([v, lab]) => `<option value="${v}"${val === v ? ' selected' : ''}>${lab}</option>`).join('')}</select></div>`;
+    const val = crawlVal(k), last = lastCrawlOf(k), cm = S.crawlMsg && S.crawlMsg.key === k ? S.crawlMsg : null;
+    return `<div class="crow"><div class="crow-info"><span class="crow-name"><span class="dot" style="background:${col}"></span>${esc(name)}</span>${last ? `<span class="small">Lần cào gần nhất: ${hm(last)} ${dd(last)}</span>` : '<span class="small">Chưa có lịch sử cào</span>'}</div><select data-crawl="${k}" aria-label="Lịch cập nhật ${esc(name)}">${CRAWL_OPTS.map(([v, lab]) => `<option value="${v}"${val === v ? ' selected' : ''}>${lab}</option>`).join('')}</select>${cm ? `<div class="crow-msg ${cm.warn ? 'warn' : cm.ok ? 'ok' : 'small'}" role="status">${esc(cm.text)}</div>` : ''}</div>`;
   }).join('');
-  openSheet(`<h2>Cài đặt</h2>
-  <div style="font-weight:700;font-size:16px">Lịch cập nhật từng game</div>
-  <p class="small" style="margin:0">Chọn tần suất cào dữ liệu cho từng game, hoặc tắt để giữ nguyên dữ liệu cũ.${t ? '' : ' Cần lưu GitHub token bên dưới để thay đổi.'}</p>
-  <div class="csched">${rows}</div>
-  <div class="small" id="crawlmsg" role="status"></div>
-  <div style="border-top:1px solid var(--line);margin:4px 0"></div>
-  <div style="font-weight:700;font-size:16px">GitHub token</div>
-  <p class="small" style="margin:0">Để sửa wishlist, lịch cập nhật, game theo dõi và nhân vật đang chờ ngay trên app, app cần một GitHub token chỉ có quyền với repo này. Token chỉ lưu trên máy này.</p>
-  <ol class="small" style="margin:0;padding-left:18px"><li>Mở GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li><li>Repository access: chỉ chọn <b>asteracynth/gacha-hub</b>. Permissions → Contents: <b>Read and write</b> (thêm <b>Actions: Read and write</b> nếu muốn dùng nút Nhập code ngay).</li><li>Dán token vào ô dưới.</li></ol>
-  <label class="f" for="tok">GitHub token<input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(t)}" style="height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px"></label>
-  <div class="row" style="gap:8px"><button class="btn ink" data-toksave>Lưu và kiểm tra</button>${t ? '<button class="btn soft" data-tokclear>Xoá token</button>' : ''}</div><div class="small" id="tokmsg">${t ? 'Đã có token trên máy này.' : 'Chưa có token.'}</div>`);
+  return `<div class="top"><div><h1>Cài đặt</h1><div class="sub">Hiển thị, lịch cập nhật và đồng bộ GitHub</div></div></div>
+  <div class="set-wrap">
+    <section class="card set-sec">
+      <h2>Hiển thị</h2>
+      <div class="set-row">
+        <div class="grow"><div style="font-weight:600">Hiện tin unofficial</div><div class="small">Hiện nhân vật sắp ra từ nguồn leak, datamine và wiki cộng đồng trong tab Nhân vật. Lưu trên máy này.</div></div>
+        <button type="button" class="sw" role="switch" aria-checked="${showU}" aria-label="Hiện tin unofficial" data-unofficial></button>
+      </div>
+    </section>
+    <section class="card set-sec">
+      <h2>Lịch cập nhật từng game</h2>
+      <p class="small" style="margin:0">Chọn tần suất cào dữ liệu cho từng game, hoặc tắt để giữ nguyên dữ liệu cũ.</p>
+      <div class="csched">${rows}</div>
+    </section>
+    <section class="card set-sec tok-sec" id="tok-sec">
+      <h2>GitHub token</h2>
+      <p class="small" style="margin:0">Để sửa wishlist, lịch cập nhật, ngưỡng giảm giá, game theo dõi và nhân vật đang chờ ngay trên app, app cần một GitHub token chỉ có quyền với repo này. Token chỉ lưu trên máy này.</p>
+      <ol class="small" style="margin:0;padding-left:18px"><li>Mở GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li><li>Repository access: chỉ chọn <b>asteracynth/gacha-hub</b>. Permissions → Contents: <b>Read and write</b> (thêm <b>Actions: Read and write</b> nếu muốn dùng nút Nhập code ngay).</li><li>Dán token vào ô dưới.</li></ol>
+      <label class="f" for="tok">GitHub token<input id="tok" class="tok-in" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(t)}"></label>
+      <div class="row" style="gap:8px"><button class="btn ink" data-toksave>Lưu và kiểm tra</button>${t ? '<button class="btn soft" data-tokclear>Xoá token</button>' : ''}</div>
+      <div class="small" id="tokmsg" role="status">${esc(S.tokMsg || (t ? 'Đã có token trên máy này.' : 'Chưa có token.'))}</div>
+    </section>
+  </div>`;
 }
 async function checkToken(t) {
   const r = await fetch(`https://api.github.com/repos/${GH.repo}`, {headers:{Authorization:`Bearer ${t}`, Accept:'application/vnd.github+json'}});
@@ -531,12 +555,13 @@ function status() {
 }
 function render() {
   NOW = new Date();
-  const v = ['today','calendar','chars','games','offline'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'today';
+  const v = ['today','calendar','chars','games','offline','settings'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'today';
   document.querySelectorAll('nav.tabs a').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   const app = document.getElementById('app');
   if (!S.D) { app.innerHTML = S.err ? `<div class="top"><h1>Gacha Radar</h1></div><div class="empty">${esc(S.err)} Kiểm tra kết nối mạng rồi thử lại.</div><button class="btn ink" data-reload>Thử lại</button>` : app.innerHTML; return; }
   const gw = document.getElementById('gw'), sx = gw ? gw.scrollLeft : null;
-  app.innerHTML = ({today:viewToday, calendar:viewCalendar, chars:viewChars, games:viewGames, offline:viewOffline})[v]() + status();
+  app.innerHTML = ({today:viewToday, calendar:viewCalendar, chars:viewChars, games:viewGames, offline:viewOffline, settings:viewSettings})[v]() + status();
+  if (v === 'settings' && S.focusTok) { S.focusTok = false; setTimeout(focusToken, 50); }
   const ng = document.getElementById('gw'), th = document.getElementById('th');
   if (ng) {
     const bars = [...ng.querySelectorAll('.gbar[data-x]')].filter(el => el.firstElementChild);
@@ -551,6 +576,11 @@ function render() {
   }
 }
 document.addEventListener('click', e => {
+  if (e.target.closest('[data-goto-token]')) {
+    S.focusTok = true;
+    if (location.hash === '#settings') { e.preventDefault(); focusToken(); }
+    return;
+  }
   const t = e.target.closest('button'); if (!t) return; const ds = t.dataset;
   if (ds.close !== undefined) { document.getElementById('dlg').close(); return; }
   if (ds.reload !== undefined) { S.err = null; loadData(); return; }
@@ -570,13 +600,13 @@ document.addEventListener('click', e => {
     else if (u && on) D().prefs.starred = (D().prefs.starred || []).filter(n => n !== u.name);
     if (document.getElementById('dlg').open) document.getElementById('dlg').close();
   }
-  else if (ds.settings !== undefined) { openSettings(); return; }
+  else if (ds.settings !== undefined) { location.hash = '#settings'; return; }
   else if (ds.redeemOpen !== undefined) { openRedeemSheet(); return; }
   else if (ds.float !== undefined) { openFloat(ds.float); return; }
   else if (ds.redeemRun !== undefined) { dispatchRedeem('pp,gi,zzz,hsr', '', true); return; }
   else if (ds.redeemOne !== undefined) { const g = document.getElementById('rdg').value, c = document.getElementById('rdc').value.trim().toUpperCase(); if (!c) { document.getElementById('rdmsg').textContent = 'Nhập mã code trước.'; return; } dispatchRedeem(g, c, false); return; }
-  else if (ds.toksave !== undefined) { const t = document.getElementById('tok').value.trim(), m = document.getElementById('tokmsg'); m.textContent = 'Đang kiểm tra…'; checkToken(t).then(() => { try { localStorage.setItem(TK, t); } catch (e) {} m.textContent = 'Token dùng được. Đã lưu trên máy này.'; document.querySelectorAll('[data-crawl]').forEach(el => { el.disabled = false; }); render(); }).catch(e => { m.textContent = 'Không dùng được: ' + e.message; }); return; }
-  else if (ds.tokclear !== undefined) { try { localStorage.removeItem(TK); } catch (e) {} document.getElementById('dlg').close(); }
+  else if (ds.toksave !== undefined) { const t = document.getElementById('tok').value.trim(), m = document.getElementById('tokmsg'); if (m) m.textContent = 'Đang kiểm tra…'; checkToken(t).then(() => { try { localStorage.setItem(TK, t); } catch (e) {} S.tokMsg = 'Token dùng được. Đã lưu trên máy này.'; S.crawlMsg = null; S.thWarn = null; render(); }).catch(e => { S.tokMsg = 'Không dùng được: ' + e.message; if (m) m.textContent = S.tokMsg; }); return; }
+  else if (ds.tokclear !== undefined) { try { localStorage.removeItem(TK); } catch (e) {} S.tokMsg = 'Đã xoá token.'; S.crawlMsg = null; S.thWarn = null; render(); return; }
   else if (ds.wrm !== undefined) { const w = (D().prefs.wishlist || [])[+ds.wrm]; if (w) changePrefs(p => { p.wishlist = (p.wishlist || []).filter(x => x.name !== w.name); }, `Đã bỏ ${w.name} khỏi wishlist`); return; }
   else if (ds.wsug !== undefined) { const g = (D().offline.suggestions || [])[+ds.wsug]; if (g) changePrefs(p => { if (!(p.wishlist || []).some(x => x.name.toLowerCase() === g.name.toLowerCase())) p.wishlist = [...(p.wishlist || []), {name:g.name, threshold:30}]; }, `Đã thêm ${g.name} vào wishlist`); return; }
   else if (ds.nrm !== undefined) { const n = (D().prefs.newsGames || [])[+ds.nrm]; if (n) changePrefs(p => { p.newsGames = (p.newsGames || []).filter(x => x !== n); }, `Đã bỏ theo dõi tin ${n}`); return; }
@@ -593,29 +623,43 @@ document.addEventListener('change', e => {
   const cr = e.target.dataset.crawl;
   if (cr) {
     const v = e.target.value, info = CRAWL_LIST.find(([k]) => k === cr), name = info ? info[1] : cr, lab = (CRAWL_OPTS.find(([x]) => x === v) || [])[1] || v;
-    const msg = document.getElementById('crawlmsg');
-    if (msg) msg.textContent = 'Đang lưu…';
+    if (!token()) {
+      e.target.value = crawlVal(cr);
+      S.crawlMsg = {key: cr, text: 'Cần GitHub token để lưu – nhập ở cuối trang Cài đặt', warn: true};
+      render();
+      focusToken();
+      return;
+    }
+    S.crawlMsg = {key: cr, text: 'Đang lưu…'};
     changePrefs(p => {
       p.crawl = Object.assign({}, p.crawl);
       const prevH = [12, 24, 72, 168].includes(p.crawl[cr]?.everyHours) ? p.crawl[cr].everyHours : 24;
       p.crawl[cr] = v === 'off' ? {enabled:false, everyHours:prevH} : {enabled:true, everyHours:+v};
     }, `Đã đổi lịch ${name}: ${lab}`).then(r => {
-      if (msg) msg.textContent = r.ok ? `Đã lưu lịch ${name}: ${lab}.` : r.error ? 'Chưa lưu được: ' + r.error : '';
+      S.crawlMsg = r.ok ? {key: cr, text: 'Đã lưu', ok: true} : {key: cr, text: r.error ? 'Chưa lưu được: ' + r.error : 'Chưa lưu được', warn: true};
+      render();
     });
     return;
   }
   const k = e.target.dataset.th; if (k === undefined) return;
   const w = (D().prefs.wishlist || [])[+k], v = +e.target.value;
+  if (!token()) {
+    e.target.value = String(w ? (w.threshold ?? 30) : 30);
+    S.thWarn = {k: +k, msg: 'Cần GitHub token để lưu'};
+    render();
+    return;
+  }
+  S.thWarn = null;
   if (w) changePrefs(p => { (p.wishlist || []).forEach(x => { if (x.name === w.name) x.threshold = v; }); }, `Báo ${w.name} khi giảm từ ${v}%`);
 });
 document.addEventListener('submit', e => { if (e.target.id !== 'wadd') return; e.preventDefault(); const v = document.getElementById('waddn').value.trim(); if (v) changePrefs(p => { if (!(p.wishlist || []).some(x => x.name.toLowerCase() === v.toLowerCase())) p.wishlist = [...(p.wishlist || []), {name:v, threshold:30}]; }, `Đã thêm ${v}, giá có sau lần cập nhật tiếp theo`); });
 document.addEventListener('input', e => { const id = e.target.dataset.pulls; if (!id) return; L.pulls[id] = Math.max(0, +e.target.value || 0); save(); const u = D().upcoming.find(x => x.id === id), r = document.getElementById('plb'); if (u && r) r.innerHTML = planBox(u); });
 document.getElementById('dlg').addEventListener('close', render);
-window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { S.crawlMsg = null; S.thWarn = null; if (location.hash !== '#settings') S.tokMsg = null; render(); if (!S.focusTok) window.scrollTo(0, 0); });
 window.addEventListener('online', loadData);
 window.addEventListener('offline', render);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && S.D) render(); });
-setInterval(() => { if (!document.getElementById('dlg').open) render(); }, 60000);
+setInterval(() => { const a = document.activeElement; if (!document.getElementById('dlg').open && !(a && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName))) render(); }, 60000);
 // daily reset countdown, every second, without redrawing the page
 setInterval(() => { const c = document.getElementById('rclock'); if (c) { NOW = new Date(); c.textContent = clock(nextReset() - NOW); } }, 1000);
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

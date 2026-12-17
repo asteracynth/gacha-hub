@@ -253,7 +253,7 @@ function majMin(ver) {
 }
 
 function adaptHsr(id, entry) {
-  const rawName = String(entry?.en || entry?.name || '').trim();
+  const rawName = String(entry?.en || entry?.EN || entry?.name || '').trim();
   const isProtag = /^\{?nickname\}?$/i.test(rawName) || /^player(?:boy|girl)/i.test(String(entry?.icon || ''));
   if (isProtag) return { name: null, releasedName: 'Trailblazer' };
 
@@ -278,7 +278,7 @@ function adaptHsr(id, entry) {
 }
 
 function adaptGi(id, entry) {
-  const rawName = String(entry?.en || entry?.name || '').trim();
+  const rawName = String(entry?.en || entry?.EN || entry?.name || '').trim();
   if (/^player(?:boy|girl)/i.test(String(entry?.icon || ''))) {
     return { name: null, releasedName: 'Traveler' };
   }
@@ -330,7 +330,7 @@ function adaptZzz(id, entry, wikiNames) {
 }
 
 function adaptWw(id, entry) {
-  const rawName = String(entry?.en || entry?.name || '').trim();
+  const rawName = String(entry?.en || entry?.EN || entry?.name || '').trim();
   if (/^rover\b/i.test(rawName)) return { name: null, releasedName: 'Rover' };
 
   const rankStr = String(entry?.rank ?? '').trim();
@@ -382,7 +382,6 @@ export function adaptNanokaGame(game, charData, newIds = [], {
   const version = latestMM && liveMM && latestMM !== liveMM ? latestMM : undefined;
 
   const entries = toEntries(charData);
-  const hasReleaseDates = entries.some(([, entry]) => parseNanokaReleaseMs(entry.release ?? entry.releaseDate ?? entry.release_time) != null);
   const wikiNameSet = new Set(
     (Array.isArray(wikiNames) ? wikiNames : [...(wikiNames || [])])
       .map(normUpcomingName)
@@ -404,9 +403,9 @@ export function adaptNanokaGame(game, charData, newIds = [], {
 
     const releaseMs = parseNanokaReleaseMs(entry.release ?? entry.releaseDate ?? entry.release_time);
     const isPastRelease = releaseMs != null && releaseMs < nowMs;
-    // For games whose nanoka character.json has no release dates (e.g. ZZZ, WW),
-    // treat every entry outside new.character as already released, except names in Wiki Upcoming.
-    const isInferredReleased = !hasReleaseDates && !newSet.has(id);
+    // Any entry outside new.character without a future release date (including games or older entries
+    // lacking a `release` timestamp) is treated as already released, except names in Wiki Upcoming.
+    const isInferredReleased = releaseMs == null && !newSet.has(id);
 
     if (isPastRelease || isInferredReleased) {
       if (parsed.releasedName) {

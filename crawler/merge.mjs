@@ -1,5 +1,5 @@
 import { isoVN } from './lib/util.mjs';
-import { isValidCharacterName, isVariantName } from './sources/upcoming.mjs';
+import { isValidCharacterName, isVariantName, buildReleasedMap, isReleasedCharacter } from './sources/upcoming.mjs';
 
 // Merge rules (plan §6):
 // - a game whose sources failed keeps its previous data untouched;
@@ -176,6 +176,10 @@ function combineUpcoming(prev, inc, nowIso) {
   else if (prev.date && !inc.date && !stronger && prev.when) when = prev.when;
   else when = pick('when');
 
+  const confirmedPlayable = (prev.confirmedPlayable === true || inc.confirmedPlayable === true)
+    ? true
+    : (prev.confirmedPlayable === false || inc.confirmedPlayable === false ? false : undefined);
+
   const usePrevImg = !!prev.imgSrc;
   const merged = {
     ...prev,
@@ -195,6 +199,7 @@ function combineUpcoming(prev, inc, nowIso) {
     date,
     when,
     note: pick('note'),
+    confirmedPlayable,
     img: prev.img || inc.img,
     imgSrc: usePrevImg ? prev.imgSrc : inc.imgSrc,
     face: prev.face || inc.face,
@@ -226,40 +231,8 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
   const nowMs = +nowDate;
   const nowIso = isoVN(nowDate);
 
-  const releasedByGame = new Map();
-  const addReleased = (game, rawName) => {
-    if (!game) return;
-    const k = normChar(rawName);
-    if (!k) return;
-    let set = releasedByGame.get(game);
-    if (!set) { set = new Set(); releasedByGame.set(game, set); }
-    set.add(k);
-  };
-  for (const i of (Array.isArray(items) ? items : [])) {
-    if (!i || i.kind !== 'banner' || i.src !== 'official' || i.predicted) continue;
-    if (i.bannerType && i.bannerType !== 'character') continue;
-    const st = Date.parse(i.start);
-    if (!Number.isFinite(st) || st > nowMs) continue;
-    for (const f of (i.featured || [])) addReleased(i.game, f);
-    for (const f of (i.fourStar || [])) addReleased(i.game, f);
-  }
-  if (released instanceof Map) {
-    for (const [g, names] of released.entries()) for (const n of (names || [])) addReleased(g, n);
-  } else if (released && typeof released === 'object') {
-    for (const [g, names] of Object.entries(released)) for (const n of (names || [])) addReleased(g, n);
-  }
-
-  const isReleased = u => {
-    const set = releasedByGame.get(u.game);
-    if (!set || !set.size) return false;
-    const exact = normChar(u.name);
-    if (exact && set.has(exact)) return true;
-    if (!/[•·]|\b(?:sp|alter|variant)\b/i.test(String(u.name || ''))) {
-      const base = normChar(String(u.name || '').replace(/\s*\([^)]*\)/g, ''));
-      if (base && set.has(base)) return true;
-    }
-    return false;
-  };
+  const releasedByGame = buildReleasedMap({ items, released, now: nowDate });
+  const isReleased = u => isReleasedCharacter(u.game, u.name, releasedByGame);
 
   const kept = [];
   const byKey = new Map();

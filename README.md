@@ -33,7 +33,10 @@ Giờ lưu dạng ISO có múi giờ, ví dụ `2026-12-16T11:00:00+07:00`. App 
 ## Nhân vật sắp ra
 
 - Thu thập nhân vật sắp ra cho các game đến hạn (`due`) từ 4 tầng nguồn, đều dùng User-Agent riêng `gacha-radar/1.0 (+https://github.com/asteracynth/gacha-hub)`, có timeout riêng, lỗi nguồn không làm hỏng lượt chạy và ghi tình trạng vào `health.leaks` trong `data/health.json`:
-  1. **Chính thức** (`crawler/sources/upcoming.mjs`): tách tên từ bài HoYoLAB/Kuro/thông báo đã cào và banner tương lai của mọi game (`status:'official'`, `src:'official'`).
+  1. **Chính thức** (`crawler/sources/upcoming.mjs` + `crawler/ai/official-chars.mjs`): nhận diện 2 lớp từ bài HoYoLAB/Kuro/thông báo đã cào (GI/HSR/ZZZ/WW/PP) và banner tương lai (`status:'official'`, `src:'official'`):
+     - Lớp quy tắc chung: đường nhanh `TITLE_PATTERNS` (`confirmedPlayable:true`) + mẫu tổng quát `<series> | <tên>` / `<series>: <tên>` giữ biến thể `•` và chuẩn hoá biến thể nhân vật chính (`Trailblazer: Finality` → `Trailblazer • Finality`), chỉ nhận khi kèm ≥ 1 tín hiệu chống rác (cụm ≥ 3 tên khác nhau cùng series trong 72h, khớp wiki/nanoka/banner, hoặc từ khoá/tag giới thiệu nhân vật trong text) với `confirmedPlayable:false` cho tới khi có Character Preview/banner.
+     - Lớp AI dự phòng (Haiku, tối đa 1 lượt/game/lần chạy, cache `offchar:<game>:<id>` trong `data/ai-cache.json`, `turns:1`, không công cụ, khối `UNTRUSTED`) cho bài official mới có dấu hiệu nhân vật chưa giải quyết ở lớp quy tắc.
+     - Cùng bộ nhận diện được dùng trong `crawler/sources/news.mjs` để gắn tag `character` cho các bài này.
   2. **Wiki Fandom** (`crawler/sources/upcoming.mjs`): MediaWiki `Category:Upcoming_*` cho GI, HSR, ZZZ, WW (đều đã kiểm chứng trên Actions; HSR lấy thêm icon qua `prop=imageinfo` kèm `Referer`), lọc trang không phải nhân vật và tên đã phát hành, giữ nguyên biến thể dạng `X • Y` (`status:'beta'`, `src:'wiki'`).
   3. **nanoka.cc** (`crawler/sources/leaks.mjs`): đọc `manifest.json` + `<game>/<latest>/character.json` (GI/HSR/ZZZ/WW) lấy các id mới trong `new.character`, dùng danh sách nhân vật có ngày phát hành `< hôm nay` để lọc "đã ra"; ZZZ tự khớp mờ tên mã nội bộ với tên wiki cùng game (không khớp thì bỏ); HSR dùng ảnh `avatarshopicon/<id>.webp` (`status:'beta'`, `src:'community'`).
   4. **Telegram preview** (`crawler/sources/leaks.mjs` + `crawler/ai/leaks.mjs`): đọc ~15 bài mới nhất từ kênh cấu hình trong `TELEGRAM_CHANNELS` (hiện có `t.me/s/StarRailLeaks` cho HSR; muốn thêm kênh cho game khác chỉ cần thêm phần tử vào mảng `TELEGRAM_CHANNELS`). Chỉ bài mới chưa lưu ở `state.telegramSeen` mới gửi Haiku trong **1 lần gọi/kênh** (cache theo id bài trong `data/ai-cache.json`); chỉ hiện mục `confidence:'high'` hoặc được ≥ 2 bài/nguồn nhắc tới (`status:'leak'`, `src:'community'`).
@@ -52,8 +55,9 @@ python3 -m http.server -d _site 8000   # mở http://localhost:8000
 
 ## Cài đặt trên app
 
-Tab Game hoặc Offline → **Cài đặt**:
-- **Lịch cập nhật từng game**: chọn tần suất cào riêng cho từng game và Steam (**Tắt**, **12 giờ**, **Hằng ngày**, **3 ngày**, **Hằng tuần**), lưu ở `crawl` trong `data/prefs.json` (mặc định bật, 24 giờ).
+Mục **Cài đặt** (`#settings`) nằm cố định trên thanh điều hướng (sidebar bên trái trên desktop, thanh tab dưới cùng trên điện thoại), chia thành 3 nhóm:
+- **Hiển thị**: công tắc **Hiện tin unofficial** cho tab Nhân vật (lưu `localStorage` trên từng máy; khi đang ẩn, tab Nhân vật hiện dòng nhắc kèm liên kết sang Cài đặt).
+- **Lịch cập nhật từng game**: chọn tần suất cào riêng cho từng game và Steam (**Tắt**, **12 giờ**, **Hằng ngày**, **3 ngày**, **Hằng tuần**), lưu ở `crawl` trong `data/prefs.json` (mặc định bật, 24 giờ). Các ô chọn luôn chọn được; nếu chưa có token, app báo rõ cần nhập GitHub token và cuộn xuống ô token.
   - Workflow `crawl.yml` kiểm tra hạn 2 lần/ngày (05:17 và 17:17 giờ VN) trước khi cài thư viện; game tắt hoặc chưa tới hạn được bỏ qua và giữ nguyên dữ liệu cũ, giúp tiết kiệm thời gian Actions và quota AI.
   - Khi cần chạy tay từ tab Actions (`workflow_dispatch`), có thể bật `force` (ép cào hết game đang bật) hoặc nhập `only` (vd `gi,hsr,steam`) để ép cào riêng vài game.
 - **GitHub token** (fine-grained, chỉ repo `gacha-hub`, Contents: Read and write; thêm Actions: Read and write nếu muốn dùng nút **Nhập code ngay**) để sửa wishlist, lịch cập nhật, ngưỡng giảm giá, game theo dõi tin, nhân vật đang chờ và kích hoạt nhập code ngay trên app. Thay đổi ghi vào `data/prefs.json`, mọi máy và crawler dùng chung. Token chỉ lưu trên máy.
