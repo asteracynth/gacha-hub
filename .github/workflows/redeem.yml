@@ -28,7 +28,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: redeem-${{ github.ref }}
+  group: data-write-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -63,10 +63,10 @@ jobs:
             echo "run=true" >> "$GITHUB_OUTPUT"
           elif [ "$EVENT" = "schedule" ]; then
             # code scan: standard library only, no install and no login unless a new code exists
-            python scripts/auto-redeem.py --check-new --sync-feed --games "$games"
-            echo "args=--sync-feed --games $games --no-daily" >> "$GITHUB_OUTPUT"
+            python scripts/auto-redeem.py --check-new --sync-codes --games "$games"
+            echo "args=--sync-codes --games $games --no-daily" >> "$GITHUB_OUTPUT"
           else
-            args="--sync-feed --games $games"
+            args="--sync-codes --games $games"
             [ -n "$INPUT_CODE" ] && args="$args --code $INPUT_CODE"
             [ "$INPUT_RUN_DAILY" = "false" ] && args="$args --no-daily"
             echo "args=$args" >> "$GITHUB_OUTPUT"
@@ -89,22 +89,88 @@ jobs:
         run: |
           git config user.name "gacha-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/redeemed.json data/feed.json
+          git add data/redeemed.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "Không có thay đổi"
             exit 0
           fi
-          git commit -m "Tự động nhập code $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M') [skip ci]"
+          cp data/redeemed.json /tmp/redeemed-ours.json
+          commit_msg="Tự động nhập code $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M') [skip ci]"
+          git commit -m "$commit_msg"
           for i in 1 2 3; do
-            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && {
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
               echo "changed=true" >> "$GITHUB_OUTPUT"
               exit 0
-            }
-            git rebase --abort 2>/dev/null || true
-            sleep 5
+            fi
+            if [ "$i" -eq 3 ]; then
+              break
+            fi
+            if ! git pull --rebase origin "${GITHUB_REF_NAME}"; then
+              conflicts="$(git diff --name-only --diff-filter=U || true)"
+              git rebase --abort 2>/dev/null || true
+              if [ -z "$conflicts" ]; then
+                echo "::warning::git pull --rebase thất bại, thử lại lần $i"
+                sleep 3
+                continue
+              fi
+              echo "Phát hiện xung đột (${conflicts}), lấy bản mới nhất và gộp lại data/redeemed.json..."
+              git fetch origin "${GITHUB_REF_NAME}"
+              git reset --hard "origin/${GITHUB_REF_NAME}"
+              python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          base_path = Path("data/redeemed.json")
+          ours_path = Path("/tmp/redeemed-ours.json")
+          base = json.loads(base_path.read_text(encoding="utf-8")) if base_path.exists() else {}
+          ours = json.loads(ours_path.read_text(encoding="utf-8"))
+
+          merged_codes = dict(base.get("codes") or {})
+          for k, v in (ours.get("codes") or {}).items():
+              prev = merged_codes.get(k)
+              if not prev or (v.get("at") or "") >= (prev.get("at") or ""):
+                  merged_codes[k] = v
+
+          merged_daily = dict(base.get("daily") or {})
+          for g, v in (ours.get("daily") or {}).items():
+              prev = merged_daily.get(g)
+              if not prev or (v.get("date") or "", v.get("at") or "") >= (prev.get("date") or "", prev.get("at") or ""):
+                  merged_daily[g] = v
+
+          base_disc = base.get("discoveredCodes") if isinstance(base.get("discoveredCodes"), list) else []
+          ours_disc = ours.get("discoveredCodes") if isinstance(ours.get("discoveredCodes"), list) else None
+          if ours_disc is not None:
+              ours_games = {c.get("game") for c in ours_disc if isinstance(c, dict) and c.get("game")}
+              merged_disc = [c for c in base_disc if isinstance(c, dict) and c.get("game") not in ours_games] + ours_disc
+          else:
+              merged_disc = base_disc
+
+          base_up = base.get("updatedAt") or ""
+          ours_up = ours.get("updatedAt") or ""
+          merged = {
+              "updatedAt": max(base_up, ours_up) or None,
+              "cookieStatus": ours.get("cookieStatus") if ours_up >= base_up else base.get("cookieStatus", ours.get("cookieStatus")),
+              "daily": merged_daily,
+              "codes": merged_codes,
+          }
+          if merged_disc:
+              merged["discoveredCodes"] = merged_disc
+
+          base_path.write_text(json.dumps(merged, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+          PY
+              node scripts/check-data.mjs
+              git add data/redeemed.json
+              if git diff --cached --quiet; then
+                echo "changed=false" >> "$GITHUB_OUTPUT"
+                echo "Không có thay đổi sau khi gộp"
+                exit 0
+              fi
+              git commit -m "$commit_msg"
+            fi
+            sleep 3
           done
-          echo "::error::Không ghi được dữ liệu lên nhánh"
+          echo "::error::Không ghi được dữ liệu lên nhánh ${GITHUB_REF_NAME} sau 3 lần thử"
           exit 1
 
   deploy:

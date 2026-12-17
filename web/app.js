@@ -63,6 +63,23 @@ const isUsed = c => L.used.includes(c.id) || DONE.includes(autoCode(c)?.status);
 const isDead = c => !L.used.includes(c.id) && DEAD.includes(autoCode(c)?.status);
 const vnDay = d => new Date(+d + 8 * 36e5).toISOString().slice(0, 10); // HoYoLAB counts days in UTC+8
 
+function mergeDisplayCodes(feedCodes, discoveredCodes) {
+  const map = new Map();
+  for (const raw of (feedCodes || [])) {
+    if (!raw || !raw.game || !raw.code) continue;
+    const code = String(raw.code).trim().toUpperCase();
+    map.set(raw.game + ':' + code, Object.assign({}, raw, {code, e:P(raw.expires), id:'code-' + raw.game + '-' + code}));
+  }
+  for (const raw of (discoveredCodes || [])) {
+    if (!raw || !raw.game || !raw.code) continue;
+    const code = String(raw.code).trim().toUpperCase();
+    const key = raw.game + ':' + code, prev = map.get(key);
+    if (prev) { if (!prev.reward && raw.reward) prev.reward = raw.reward; continue; }
+    map.set(key, Object.assign({}, raw, {code, e:P(raw.expires), id:'code-' + raw.game + '-' + code}));
+  }
+  return [...map.values()];
+}
+
 function normalize(feed, offline, prefs, health, income, daily, games, redeemed) {
   // Identity V: seasons and events only, no essence banners or character tracking
   const its = (feed.items || []).filter(i => !(NO_BANNER.includes(i.game) && i.kind === 'banner')).map(i => Object.assign({}, i, {s:P(i.start), e:P(i.end)})).filter(i => i.s && i.e && i.e > i.s);
@@ -71,9 +88,10 @@ function normalize(feed, offline, prefs, health, income, daily, games, redeemed)
   for (const i of its.filter(i => i.kind === 'endgame' && i.every > 0)) {
     for (let s = i.e, k = 0; +s < horizon && k < 12; k++) { const e = nextOf(s, i.every); its.push(Object.assign({}, i, {id:i.id + '~' + s.toISOString().slice(0, 10), s, e, start:s.toISOString(), end:e.toISOString(), cycle:true, summary:undefined})); s = e; }
   }
-  const codes = (feed.codes || []).map(c => Object.assign({}, c, {e:P(c.expires), id:'code-' + c.game + '-' + c.code}));
+  const feedCodes = feed.codes || [];
+  const codes = mergeDisplayCodes(feedCodes, redeemed && redeemed.discoveredCodes);
   const upcoming = (feed.upcoming || []).filter(u => !NO_BANNER.includes(u.game)).map(u => Object.assign({}, u, {d:P(u.date)}));
-  return {updatedAt:P(feed.updatedAt), items:its, codes, upcoming, floating:feed.floating || [], offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[], crawl:{}}, prefs), health:(health && health.games) || {}, steamHealth:(health && health.steam) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
+  return {updatedAt:P(feed.updatedAt), items:its, codes, feedCodes, upcoming, floating:feed.floating || [], offline:offline || {}, prefs:Object.assign({starred:[], wishlist:[], newsGames:[], crawl:{}}, prefs), health:(health && health.games) || {}, steamHealth:(health && health.steam) || {}, income:income || {games:{}}, daily:daily || {tasks:[]}, games:games || {}, redeemed:redeemed || {updatedAt:null, cookieStatus:'unconfigured', daily:{}, codes:{}}};
 }
 
 async function fetchJson(path) {
@@ -397,7 +415,7 @@ async function dispatchRedeem(games, code, runDaily) {
       if (run.status !== 'completed') { progress(2); continue; }
       if (run.conclusion !== 'success') { progress(2, 'Lần chạy báo lỗi. Mở tab Actions của repo để xem chi tiết.'); return; }
       const f = await (await ghApi(`contents/data/redeemed.json?ref=${GH.branch}`)).json();
-      try { S.D.redeemed = JSON.parse(decodeURIComponent(escape(atob(String(f.content || '').replace(/\s/g, ''))))); render(); } catch (e) {}
+      try { S.D.redeemed = JSON.parse(unb64(String(f.content || ''))); S.D.codes = mergeDisplayCodes(S.D.feedCodes, S.D.redeemed.discoveredCodes); render(); } catch (e) {}
       progress(3, 'Đã cập nhật kết quả.');
       return;
     }

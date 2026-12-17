@@ -15,7 +15,7 @@ App cá nhân (PWA) theo dõi phiên bản, banner, event, endgame, code và nh�
 | `data/offline.json` | giá Steam, bảng tin, gợi ý game |
 | `data/prefs.json` | `starred`, `wishlist`, `newsGames`: sửa thẳng file |
 | `data/health.json` | trạng thái nguồn dữ liệu của từng game |
-| `data/redeemed.json` | trạng thái auto-redeem code & điểm danh HoYoLAB (không chứa cookie/UID) |
+| `data/redeemed.json` | trạng thái auto-redeem code, code phát hiện từ `hoyo-codes` (`discoveredCodes`) & điểm danh HoYoLAB (không chứa cookie/UID) |
 | `data/rules/` | thu nhập để tính lượt quay, việc hằng ngày |
 | `scripts/check-data.mjs` | kiểm tra dữ liệu, chạy trước mỗi lần deploy |
 | `scripts/auto-redeem.py` | tự động nhập code & điểm danh HoYo (`pp`, `gi`, `zzz`, `hsr`) qua `redeem.yml`: quét code 2 lần/ngày (08:23 và 20:23 giờ VN), chỉ cài thư viện và đăng nhập khi có code mới; điểm danh 1 lần/ngày lúc 00:17 giờ VN; chạy tay từ nút **Nhập ngay** trên app |
@@ -50,6 +50,7 @@ Tab Game hoặc Offline → **Cài đặt**:
 ## Kiểm thử
 
 ```sh
+node --test tests/unit/
 node scripts/check-data.mjs
 mkdir -p _site && cp -r web/. _site/ && cp -r data _site/data && python3 -m http.server -d _site 8765 &
 BASE=http://localhost:8765 node tests/e2e.cjs   # cần Playwright

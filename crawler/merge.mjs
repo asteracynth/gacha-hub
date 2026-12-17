@@ -13,7 +13,7 @@ const ver = s => (String(s || '').match(/\b(\d+\.\d+)\b/) || [])[1];
 const overlap = (a, b) => new Date(a.start) < new Date(b.end) && new Date(b.start) < new Date(a.end);
 const CRAWLER_ID = /-(ann|post|v\d|wiki|s\d)/;
 
-function covers(n, o) {
+export function covers(n, o) {
   if (n.game !== o.game || n.kind !== o.kind) return false;
   if (n.kind === 'patch') { const vn = t => ver(t) || (String(t).match(/Mùa (\d+)/) || [])[1]; return !!vn(n.title) && vn(n.title) === vn(o.title); }
   if (!overlap(n, o)) return false;
@@ -51,7 +51,7 @@ export function mergeItems(oldItems, results, now = new Date()) {
   return out.filter(i => new Date(i.end) > cutoff);
 }
 
-function carry(n, o) {
+export function carry(n, o) {
   if (!n.reward && o.reward) { n.reward = o.reward; n.free = o.free ?? true; }
   if (!n.note && o.note && !CRAWLER_ID.test(o.id)) n.note = o.note;
   if (!n.featured?.length && o.featured?.length) n.featured = o.featured;

@@ -1,10 +1,45 @@
-name: Kiểm tra nhanh (tiếng Việt, token AI)
+name: Kiểm tra (unit test, dữ liệu, nguồn & token AI)
 
 on:
+  push:
+    paths:
+      - 'crawler/**'
+      - 'scripts/**'
+      - 'web/**'
+      - 'tests/**'
+      - 'data/**'
+      - '.github/workflows/check.yml'
+  pull_request:
+    paths:
+      - 'crawler/**'
+      - 'scripts/**'
+      - 'web/**'
+      - 'tests/**'
+      - 'data/**'
+      - '.github/workflows/check.yml'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
+  unit-test:
+    name: Unit test & kiểm tra dữ liệu
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Chạy unit test
+        run: node --test tests/unit/
+      - name: Kiểm tra dữ liệu
+        run: node scripts/check-data.mjs
+
   check:
+    name: Kiểm tra nguồn VI & token AI (thủ công)
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

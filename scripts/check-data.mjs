@@ -98,6 +98,21 @@ if (existsSync(redeemedUrl)) {
         if (!GAMES.includes(c.game) || !c.code) errors.push(`redeemed.codes[${k}]: thiếu game hoặc code`);
         date(`redeemed.codes[${k}].at`, c.at);
       }
+      if (redeemed.discoveredCodes !== undefined) {
+        if (!Array.isArray(redeemed.discoveredCodes)) {
+          errors.push('redeemed.discoveredCodes: phải là mảng');
+        } else {
+          for (const c of redeemed.discoveredCodes) {
+            if (!c || typeof c !== 'object' || !GAMES.includes(c.game) || !c.code) {
+              errors.push(`redeemed.discoveredCodes ${c?.code}: thiếu game hoặc code`);
+              continue;
+            }
+            if (c.expires != null) date(`redeemed.discoveredCodes ${c.code}.expires`, c.expires);
+            if (c.addedAt != null) date(`redeemed.discoveredCodes ${c.code}.addedAt`, c.addedAt);
+          }
+        }
+      }
+      for (const p of findInternalKeys(redeemed, 'redeemed')) errors.push(`${p}: khoá nội bộ bắt đầu bằng "_" không được xuất ra`);
     }
   }
 }

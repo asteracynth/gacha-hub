@@ -184,41 +184,57 @@ def collect_codes(
     return by_game, hoyo_fetched
 
 
-def sync_feed_codes(feed: dict[str, Any], hoyo_fetched: dict[str, list[dict[str, str]]]) -> bool:
-    existing_codes = feed.setdefault("codes", [])
-    known = {
-        (c.get("game"), str(c.get("code", "")).strip().upper()): c
-        for c in existing_codes
-        if c.get("game") and c.get("code")
-    }
-    added = False
+def sync_discovered_codes(
+    redeemed: dict[str, Any],
+    hoyo_fetched: dict[str, list[dict[str, str]]],
+) -> bool:
+    old_list = redeemed.get("discoveredCodes")
+    if not isinstance(old_list, list):
+        old_list = []
+
+    existing_by_key: dict[tuple[str, str], dict[str, Any]] = {}
+    for c in old_list:
+        if isinstance(c, dict) and c.get("game") and c.get("code"):
+            existing_by_key[(c["game"], str(c["code"]).strip().upper())] = c
+
+    # Only replace a game's entries when hoyo-codes returned at least one active code,
+    # so transient fetch failures keep previously discovered codes intact.
+    fetched_games = {g for g, entries in hoyo_fetched.items() if entries}
+    if not fetched_games:
+        return False
+
+    new_list: list[dict[str, Any]] = [
+        c
+        for c in old_list
+        if isinstance(c, dict) and c.get("game") not in fetched_games
+    ]
     added_at = iso_vn()
 
     for game, entries in hoyo_fetched.items():
+        if game not in fetched_games:
+            continue
         redeem_url = GAME_CONFIG[game]["redeem_url"]
         for entry in entries:
             key = (game, entry["code"])
-            if key in known:
-                if not known[key].get("reward") and entry["reward"]:
-                    known[key]["reward"] = entry["reward"]
-                    added = True
-                continue
-            new_row = {
-                "game": game,
-                "code": entry["code"],
-                "reward": entry["reward"],
-                "expires": None,
-                "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-                "found": None,
-                "src": "community",
-                "url": redeem_url,
-                "addedAt": added_at,
-            }
-            existing_codes.append(new_row)
-            known[key] = new_row
-            added = True
+            prev = existing_by_key.get(key)
+            new_list.append(
+                {
+                    "game": game,
+                    "code": entry["code"],
+                    "reward": entry["reward"] or (prev.get("reward", "") if prev else ""),
+                    "expires": None,
+                    "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+                    "found": None,
+                    "src": "community",
+                    "url": redeem_url,
+                    "addedAt": (prev.get("addedAt") if prev and prev.get("addedAt") else added_at),
+                }
+            )
 
-    return added
+    if new_list == old_list:
+        return False
+    redeemed["discoveredCodes"] = new_list
+    return True
 
 
 def parse_cookie_map(raw: str, games: list[str]) -> dict[str, str]:
@@ -577,7 +593,13 @@ def main() -> int:
     parser.add_argument("--no-daily", action="store_true", help="Skip daily check-in")
     parser.add_argument("--no-codes", action="store_true", help="Only the daily check-in, no code scan")
     parser.add_argument("--check-new", action="store_true", help="Only scan: write new=true/false to GITHUB_OUTPUT, no login")
-    parser.add_argument("--sync-feed", action="store_true", help="Merge active hoyo-codes into data/feed.json")
+    parser.add_argument(
+        "--sync-codes",
+        "--sync-feed",
+        dest="sync_codes",
+        action="store_true",
+        help="Store active hoyo-codes in data/redeemed.json (discoveredCodes) without writing data/feed.json",
+    )
     parser.add_argument("--dry-run", action="store_true", help="Fetch codes and show planned actions without redeeming")
     args = parser.parse_args()
 
@@ -616,11 +638,10 @@ def main() -> int:
         write_summary(lines)
         return 0
 
-    feed_changed = False
-    if args.sync_feed and hoyo_fetched:
-        feed_changed = sync_feed_codes(feed, hoyo_fetched)
-        if feed_changed:
-            save_json(FEED_PATH, feed)
+    if args.sync_codes and hoyo_fetched:
+        if sync_discovered_codes(redeemed, hoyo_fetched):
+            redeemed["updatedAt"] = iso_vn()
+            save_json(REDEEMED_PATH, redeemed)
 
     if args.check_new:
         # cheap scan (standard library only): is there a code nobody has tried yet?
