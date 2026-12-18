@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T21:21:00+07:00",
+ "updatedAt": "2026-12-18T17:06:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -1755,8 +1755,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-07T04:00:00+07:00",
-   "end": "2027-01-03T19:59:00+07:00",
+   "start": "2026-12-07T11:00:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -1779,7 +1779,7 @@
    "start": "2026-12-11T03:00:00+07:00",
    "end": "2026-12-25T02:59:00+07:00",
    "reward": "Tối đa 780 Polychrome",
-   "recur": "Đổi kỳ mỗi 2 tuần, 04:00 giờ server",
+   "recur": "Đổi kỳ khoảng mỗi 2 tuần, 04:00 giờ server (theo trang kỳ trên wiki)",
    "every": 14,
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense%2FCritical_Node%2F2026-12-11"
@@ -1787,8 +1787,8 @@
   {
    "id": "zzz-ann-1368",
    "game": "zzz",
-   "start": "2026-12-11T04:00:00+07:00",
-   "end": "2026-12-18T19:59:00+07:00",
+   "start": "2026-12-11T11:00:00+07:00",
+   "end": "2026-12-19T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/b07d2513019654.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/14 04:00 (giờ server) - 2026/12/19 03:59 (giờ server)\n\nĐiều Kiện Tham Gia\nInter-Knot ≥ cấp 21 và hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\", đồng thời mở khóa \"Tuần Tra Khu Vực\" sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện \"Thưởng Tiên Phong: Tuần Tra Khu Vực\", Người Kết Nối vào \"Tuần Tra Khu Vực\" khiêu chiến và thành công vượt ải bất kỳ sẽ nhận gấp đôi phần thưởng!\n• Trong thời gian sự kiện, mỗi ngày có thể buff cho 2 trận chiến, hiệu quả buff sẽ được tái lập vào 04:00 mỗi ngày (giờ server).",
@@ -1805,7 +1805,7 @@
   {
    "id": "zzz-ann-1364",
    "game": "zzz",
-   "start": "2026-12-14T04:00:00+07:00",
+   "start": "2026-12-14T11:00:00+07:00",
    "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/eb1f59e6631244.webp",
@@ -1826,13 +1826,12 @@
    "kind": "endgame",
    "title": "Tập Kích Nguy Cấp",
    "titleEn": "Deadly Assault",
-   "start": "2026-12-16T03:00:00+07:00",
-   "end": "2026-12-30T02:59:00+07:00",
+   "start": "2026-12-18T03:00:00+07:00",
+   "end": "2027-01-01T02:59:00+07:00",
    "reward": "Tối đa 300 Polychrome",
-   "recur": "Đổi kỳ mỗi 2 tuần, 04:00 giờ server",
+   "recur": "Đổi kỳ khoảng mỗi 2 tuần, 04:00 giờ server (theo trang kỳ trên wiki)",
    "every": 14,
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault%2F2026-12-16"
+   "src": "wiki"
   },
   {
    "end": "2027-01-12T02:59:00+07:00",
@@ -2115,94 +2114,6 @@
    "addedAt": "2026-12-11T15:32:32.714Z"
   },
   {
-   "game": "zzz",
-   "code": "SUNBRINGERCOMBAT34",
-   "reward": "Polychrome ×50",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-12-05",
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
-   "addedAt": "2026-12-07T00:02:03.524Z"
-  },
-  {
-   "game": "zzz",
-   "code": "RETURN2ZZZ",
-   "reward": "Polychrome ×60, Denny ×6,666",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-12-04",
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
-   "addedAt": "2026-12-06T15:08:14.521Z"
-  },
-  {
-   "game": "zzz",
-   "code": "INKSHIFT34",
-   "reward": "Polychrome ×20, Denny ×2,222",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-11-21",
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
-   "addedAt": "2026-12-06T15:08:14.521Z"
-  },
-  {
-   "game": "zzz",
-   "code": "LEVELUP34",
-   "reward": "Polychrome ×20, Denny ×2,222",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-11-21",
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
-   "addedAt": "2026-12-06T15:08:14.521Z"
-  },
-  {
-   "game": "zzz",
-   "code": "HOLLOWRUN34",
-   "reward": "Polychrome ×20, Denny ×2,222",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-11-21",
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
-   "addedAt": "2026-12-06T15:08:14.521Z"
-  },
-  {
-   "game": "zzz",
-   "code": "ZZZ34SUNBRINGER",
-   "reward": "Polychrome ×60, Denny ×6,666",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-11-20",
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
-   "addedAt": "2026-12-06T15:08:14.521Z"
-  },
-  {
-   "game": "zzz",
-   "code": "ZZZHSRCOLLAB",
-   "reward": "Polychrome ×50",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-11-20",
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
-   "addedAt": "2026-12-06T15:08:14.521Z"
-  },
-  {
-   "game": "zzz",
-   "code": "ZENLESSGIFT",
-   "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://zenless.hoyoverse.com/redemption",
-   "addedAt": "2026-12-07T20:57:56+07:00"
-  },
-  {
    "game": "gi",
    "code": "TSARITSASCALLTOARMS",
    "reward": "Primogem ×40, Mora ×20000, Hero's Wit ×3",
@@ -2465,6 +2376,94 @@
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
    "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "zzz",
+   "code": "SUNBRINGERCOMBAT34",
+   "reward": "Polychrome ×50",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-12-05",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-07T00:02:03.524Z"
+  },
+  {
+   "game": "zzz",
+   "code": "RETURN2ZZZ",
+   "reward": "Polychrome ×60, Denny ×6,666",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-12-04",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "INKSHIFT34",
+   "reward": "Polychrome ×20, Denny ×2,222",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-11-21",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "LEVELUP34",
+   "reward": "Polychrome ×20, Denny ×2,222",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-11-21",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "HOLLOWRUN34",
+   "reward": "Polychrome ×20, Denny ×2,222",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-11-21",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "ZZZ34SUNBRINGER",
+   "reward": "Polychrome ×60, Denny ×6,666",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-11-20",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "ZZZHSRCOLLAB",
+   "reward": "Polychrome ×50",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-11-20",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "ZENLESSGIFT",
+   "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-07T20:57:56+07:00"
   }
  ],
  "upcoming": [
@@ -2642,111 +2641,6 @@
     "Wuthering Waves Wiki"
    ],
    "url": "https://wutheringwaves.fandom.com/wiki/Simulsys"
-  },
-  {
-   "id": "zzz-up-kafka",
-   "game": "zzz",
-   "name": "Kafka",
-   "status": "official",
-   "src": "official",
-   "sourceName": "Thông báo banner chính thức",
-   "sources": [
-    "Thông báo banner chính thức",
-    "Zenless Zone Zero Wiki"
-   ],
-   "url": "https://www.hoyolab.com/article/47507255",
-   "date": "2027-01-01T11:00:00+07:00",
-   "when": "Banner sắp mở, từ 01/01",
-   "note": "Banner đã công bố trên thông báo chính thức.",
-   "confirmedPlayable": true,
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-17T20:45:00+07:00",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
-   "portraitV": 4,
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "imgFile": "File:Agent Kafka Portrait.png",
-   "img": "img/zzz/160ec987dc7139.webp",
-   "face": "img/zzz/d5ddce1513a05a.webp"
-  },
-  {
-   "game": "zzz",
-   "name": "Cecilia Lorei",
-   "note": "Công bố qua bài \"Agent Record | Cecilia\"",
-   "status": "official",
-   "when": "Bản 3.5 (dự kiến 13/01/2027)",
-   "id": "zzz-up-4",
-   "date": "2027-01-13T11:00:00+07:00",
-   "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest?cb=20261128053013",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei",
-   "img": "img/zzz/5ac9fcf451c31b.webp",
-   "portraitV": 4,
-   "imgFile": "File:Agent Cecilia Lorei Portrait.png",
-   "face": "img/zzz/17aad1f8cdc1a9.webp",
-   "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-17T20:45:00+07:00",
-   "sourceName": "HoYoLAB",
-   "sources": [
-    "Zenless Zone Zero Wiki",
-    "nanoka",
-    "HoYoLAB"
-   ],
-   "url": "https://www.hoyolab.com/article/47586020",
-   "rarity": "S-Rank",
-   "version": "3.5",
-   "via": "title",
-   "confirmedPlayable": true
-  },
-  {
-   "game": "zzz",
-   "name": "Hugie Hermond",
-   "note": "Công bố qua bài \"Agent Record | Hugie\"",
-   "status": "official",
-   "when": "Bản 3.5 (dự kiến 13/01/2027)",
-   "id": "zzz-up-5",
-   "date": "2027-01-13T11:00:00+07:00",
-   "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest?cb=20261128052449",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Hugie_Hermond",
-   "img": "img/zzz/6d5495e4b0c2c2.webp",
-   "portraitV": 4,
-   "imgFile": "File:Agent Hugie Hermond Portrait.png",
-   "face": "img/zzz/d5f053c8446de7.webp",
-   "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-17T20:45:00+07:00",
-   "sourceName": "HoYoLAB",
-   "sources": [
-    "Zenless Zone Zero Wiki",
-    "nanoka",
-    "HoYoLAB"
-   ],
-   "url": "https://www.hoyolab.com/article/47586428",
-   "rarity": "S-Rank",
-   "version": "3.5",
-   "via": "title",
-   "confirmedPlayable": true
-  },
-  {
-   "game": "zzz",
-   "name": "Nicole (bản SP)",
-   "note": "Leak cộng đồng, chưa xác nhận",
-   "status": "leak",
-   "when": "Bản 3.6",
-   "id": "zzz-up-6",
-   "date": null,
-   "src": "community",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7a/Agent_Nicole_Demara_Portrait.png/revision/latest/scale-to-width-down/900?cb=20240707011646",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara",
-   "img": "img/zzz/6e8c64e2f79c21.webp",
-   "portraitV": 4,
-   "imgFile": "File:Agent Nicole Demara Portrait.png",
-   "face": "img/zzz/eaa9f52095216f.webp",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-17T19:32:00+07:00"
   },
   {
    "id": "gi-up-dainsleif",
@@ -3081,6 +2975,119 @@
    "ids": [
     "hsr-up-xuanquan"
    ]
+  },
+  {
+   "id": "zzz-up-kafka",
+   "game": "zzz",
+   "name": "Kafka",
+   "status": "official",
+   "src": "official",
+   "sourceName": "Thông báo banner chính thức",
+   "sources": [
+    "Thông báo banner chính thức",
+    "Zenless Zone Zero Wiki"
+   ],
+   "url": "https://www.hoyolab.com/article/47507255",
+   "date": "2027-01-01T11:00:00+07:00",
+   "when": "Banner sắp mở, từ 01/01",
+   "note": "Banner đã công bố trên thông báo chính thức.",
+   "confirmedPlayable": true,
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-18T17:06:00+07:00",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
+   "portraitV": 4,
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "imgFile": "File:Agent Kafka Portrait.png",
+   "img": "img/zzz/160ec987dc7139.webp",
+   "face": "img/zzz/d5ddce1513a05a.webp"
+  },
+  {
+   "game": "zzz",
+   "name": "Cecilia Lorei",
+   "note": "Công bố qua bài \"Agent Record | Cecilia\"",
+   "status": "official",
+   "when": "Bản 3.5 (dự kiến 13/01/2027)",
+   "id": "zzz-up-4",
+   "date": "2027-01-13T11:00:00+07:00",
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest?cb=20261128053013",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei",
+   "img": "img/zzz/5ac9fcf451c31b.webp",
+   "portraitV": 4,
+   "imgFile": "File:Agent Cecilia Lorei Portrait.png",
+   "face": "img/zzz/17aad1f8cdc1a9.webp",
+   "firstSeen": "2026-11-28T09:00:00+07:00",
+   "updatedAt": "2026-12-18T17:06:00+07:00",
+   "sourceName": "HoYoLAB",
+   "sources": [
+    "Zenless Zone Zero Wiki",
+    "nanoka",
+    "HoYoLAB"
+   ],
+   "url": "https://www.hoyolab.com/article/47586020",
+   "rarity": "S-Rank",
+   "version": "3.5",
+   "via": "title",
+   "confirmedPlayable": true,
+   "ids": [
+    "zzz-up-cecilia",
+    "zzz-up-cecilia-lorei"
+   ]
+  },
+  {
+   "game": "zzz",
+   "name": "Hugie Hermond",
+   "note": "Công bố qua bài \"Agent Record | Hugie\"",
+   "status": "official",
+   "when": "Bản 3.5 (dự kiến 13/01/2027)",
+   "id": "zzz-up-5",
+   "date": "2027-01-13T11:00:00+07:00",
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest?cb=20261128052449",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Hugie_Hermond",
+   "img": "img/zzz/6d5495e4b0c2c2.webp",
+   "portraitV": 4,
+   "imgFile": "File:Agent Hugie Hermond Portrait.png",
+   "face": "img/zzz/d5f053c8446de7.webp",
+   "firstSeen": "2026-11-28T10:00:00+07:00",
+   "updatedAt": "2026-12-18T17:06:00+07:00",
+   "sourceName": "HoYoLAB",
+   "sources": [
+    "Zenless Zone Zero Wiki",
+    "nanoka",
+    "HoYoLAB"
+   ],
+   "url": "https://www.hoyolab.com/article/47586428",
+   "rarity": "S-Rank",
+   "version": "3.5",
+   "via": "title",
+   "confirmedPlayable": true,
+   "ids": [
+    "zzz-up-hugie",
+    "zzz-up-hugie-hermond"
+   ]
+  },
+  {
+   "game": "zzz",
+   "name": "Nicole (bản SP)",
+   "note": "Leak cộng đồng, chưa xác nhận",
+   "status": "leak",
+   "when": "Bản 3.6",
+   "id": "zzz-up-6",
+   "date": null,
+   "src": "community",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7a/Agent_Nicole_Demara_Portrait.png/revision/latest/scale-to-width-down/900?cb=20240707011646",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara",
+   "img": "img/zzz/6e8c64e2f79c21.webp",
+   "portraitV": 4,
+   "imgFile": "File:Agent Nicole Demara Portrait.png",
+   "face": "img/zzz/eaa9f52095216f.webp",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-17T19:32:00+07:00"
   }
  ],
  "floating": [

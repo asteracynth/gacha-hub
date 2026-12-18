@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:21:05.304Z",
+ "updatedAt": "2026-12-18T10:06:42.324Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
@@ -17,8 +17,8 @@
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-17T13:45:22.210Z",
-   "lastRun": "2026-12-17T13:45:22.210Z",
+   "lastOk": "2026-12-18T10:06:42.324Z",
+   "lastRun": "2026-12-18T10:06:42.324Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 22 thông báo, 16 mục lịch",
@@ -90,32 +90,32 @@
  },
  "ai": {
   "status": "ok",
-  "done": [],
-  "failed": [
-   "A Brief on the Version 4.8 Special Program: haiku-1 không đọc được banner nào | haiku-2 không đọc được banner nào | sonnet không đọc được banner nào"
+  "done": [
+   "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Special Program | Intel Report: 8 banner, thêm 4 (đã đọc trước đó)"
   ],
-  "summaries": "17 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
-  "newsSummaries": "14 tin có tóm tắt, mới 8, lỗi 0, chờ 32",
-  "lastRun": "2026-12-17T14:21:05.304Z"
+  "failed": [],
+  "summaries": "9 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
+  "newsSummaries": "0 tin có tóm tắt, mới 0, lỗi 1, chờ 0",
+  "lastRun": "2026-12-18T10:06:42.324Z"
  },
  "leaks": {
   "status": "ok",
-  "lastRun": "2026-12-17T14:21:05.304Z",
+  "lastRun": "2026-12-18T10:06:42.324Z",
   "note": "",
   "sources": {
    "wiki": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-17T14:21:05.304Z",
-    "count": 5,
+    "lastRun": "2026-12-18T10:06:42.324Z",
+    "count": 3,
     "note": ""
    },
    "nanoka": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-17T14:21:05.304Z",
-    "count": 4,
-    "note": "4 beta (2/2 game)"
+    "lastRun": "2026-12-18T10:06:42.324Z",
+    "count": 2,
+    "note": "2 beta (1/1 game)"
    },
    "telegram": {
     "enabled": true,

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T21:21:00+07:00",
+ "updatedAt": "2026-12-18T17:06:00+07:00",
  "items": [
   {
    "id": "hsr-post-47838673",
@@ -314,18 +314,6 @@
    "date": "2026-12-14T11:10:00+07:00"
   },
   {
-   "id": "zzz-post-47788146",
-   "game": "zzz",
-   "tag": "event",
-   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
-   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
-   "url": "https://www.hoyolab.com/article/47788146",
-   "img": "img/zzz/50736b7e9148cf.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
    "id": "gi-post-47788145",
    "game": "gi",
    "tag": "update",
@@ -358,6 +346,18 @@
    "url": "https://www.hoyolab.com/article/47788140",
    "img": "img/gi/e7a61d6f5b8bd3.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/34b3cc38fb5e49aabe9579894d016c01_9078553579068852500.jpeg",
+   "source": "HoYoLAB",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47788146",
+   "game": "zzz",
+   "tag": "event",
+   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
+   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
+   "url": "https://www.hoyolab.com/article/47788146",
+   "img": "img/zzz/50736b7e9148cf.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
    "source": "HoYoLAB",
    "date": "2026-12-14T11:00:00+07:00"
   },
