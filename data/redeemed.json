@@ -1,30 +1,30 @@
 {
- "updatedAt": "2026-12-18T04:19:55+07:00",
+ "updatedAt": "2026-12-19T04:13:54+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "status": "claimed",
-   "reward": "Xu ×50",
-   "at": "2026-12-18T04:19:51+07:00"
+   "reward": "Súp Nhum Biển Tôm Hùm ×1",
+   "at": "2026-12-19T04:13:50+07:00"
   },
   "gi": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "status": "claimed",
-   "reward": "Củ Cải Viên Chiên ×3",
-   "at": "2026-12-18T04:19:52+07:00"
+   "reward": "EXP Nhà Mạo Hiểm ×2",
+   "at": "2026-12-19T04:13:52+07:00"
   },
   "zzz": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "status": "claimed",
-   "reward": "Ghi Chép Điều Tra Viên Chính Thức ×2",
-   "at": "2026-12-18T04:19:53+07:00"
+   "reward": "Nguồn W-Engine Biến Tần ×3",
+   "at": "2026-12-19T04:13:53+07:00"
   },
   "hsr": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "status": "claimed",
-   "reward": "Mảnh Vàng Đánh Mất ×2",
-   "at": "2026-12-18T04:19:55+07:00"
+   "reward": "Aether Cô Đặc ×2",
+   "at": "2026-12-19T04:13:54+07:00"
   }
  },
  "codes": {
