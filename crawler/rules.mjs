@@ -52,20 +52,80 @@ const ZZZ_MODES = [
   { key: 'shiyu', prefix: 'Shiyu Defense/Critical Node/', title: 'Bảo Vệ Trụ Shiyu', titleEn: 'Shiyu Defense', reward: 'Tối đa 780 Polychrome', notice: /Shiyu Defense will be updated on (\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/i },
   { key: 'assault', prefix: 'Deadly Assault/', title: 'Tập Kích Nguy Cấp', titleEn: 'Deadly Assault', reward: 'Tối đa 300 Polychrome', notice: /Deadly Assault will be updated on (\d{4}\/\d{1,2}\/\d{1,2} \d{1,2}:\d{2})/i }
 ];
-export async function zzzEndgame(noticeText = '', now = new Date()) {
+// time_start / time_end from a cycle page's infobox. A cycle is NOT always 14 days (Deadly Assault 3.4 ran
+// 2026-12-02 -> 2026-12-18, 16 days; the 3.2 one lasted 12), so the page's own end is the source of truth.
+export function parseZzzCyclePage(wikitext) {
+  const text = String(wikitext ?? '');
+  const field = (k) => {
+    const t = (text.match(new RegExp('\\b' + k + '\\s*=\\s*(\\d{4}[-/]\\d{1,2}[-/]\\d{1,2}[ T]\\d{1,2}:\\d{2}(?::\\d{2})?)')) || [])[1];
+    const off = (text.match(new RegExp('\\b' + k + '_offset\\s*=\\s*UTC([+-]\\d+)')) || [])[1];
+    return t ? parseServer(t, off ? +off : 8) : null;
+  };
+  const s = field('time_start'), e = field('time_end');
+  return s && e && s < e ? { s, e } : null;
+}
+
+// cycle starts closer than 7 days are the same cycle (page title 04:00 vs notice/page 11:00 after maintenance): keep the earliest
+export function dedupeStarts(starts) {
   const out = [];
+  for (const d of [...starts].filter(Boolean).sort((a, b) => a - b)) if (!out.length || d - out[out.length - 1] >= 7 * 864e5) out.push(d);
+  return out;
+}
+
+const ceilMin = (d) => new Date(Math.ceil(+d / 6e4) * 6e4);
+// Pure: the cycle to show at `now`. starts = known cycle starts (page titles + version notice);
+// pages = infobox intervals {s, e} of the pages fetched for the current and the next start.
+// A page that has not started yet (patch-day maintenance gap) is shown as the upcoming cycle.
+export function zzzCycle(starts, pages, now = new Date()) {
+  starts = dedupeStarts(starts);
+  pages = (Array.isArray(pages) ? pages : [pages]).filter(Boolean);
+  const i = starts.map(d => d <= now).lastIndexOf(true);
+  if (i < 0) return null;
+  const pageOf = (d) => pages.find(p => Math.abs(p.s - d) < 2 * 864e5);
+  const fin = (s, e, anchor) => ({ start: ceilMin(s), end: new Date(+ceilMin(e) - 60e3), anchor });
+  const cur = starts[i], next = starts[i + 1];
+  const pc = pageOf(cur);
+  if (pc && pc.e > now) return fin(pc.s, pc.e, cur);
+  if (!pc && next && next > now) return fin(cur, next, cur); // no page: runs until the next known start
+  if (next) { // the current cycle is over and the next one is already on the wiki / in the notice
+    const pn = pageOf(next);
+    if (pn) return fin(pn.s, pn.e, next);
+    let s = next, e = new Date(+next + 14 * 864e5);
+    while (e <= now) { s = e; e = new Date(+s + 14 * 864e5); }
+    return fin(s, e, s === next ? next : null);
+  }
+  // the wiki is behind (no page for the next cycle yet): roll forward in two-week steps from the real end
+  let s = pc ? pc.s : cur, e = pc ? pc.e : new Date(+cur + 14 * 864e5), anchor = cur;
+  while (e <= now) { s = ceilMin(e); e = new Date(+s + 14 * 864e5); anchor = null; }
+  return fin(s, e, anchor);
+}
+
+const serverDay = (d) => new Date(+d + 8 * 36e5).toISOString().slice(0, 10); // title date = UTC+8 date
+
+export async function zzzEndgame(noticeText = '', now = new Date()) {
+  const out = [], WK = 'https://zenless-zone-zero.fandom.com/api.php';
   for (const m of ZZZ_MODES) {
-    const r = await http(`https://zenless-zone-zero.fandom.com/api.php?action=query&list=allpages&apprefix=${encodeURIComponent(m.prefix)}&aplimit=500&format=json`);
-    const starts = (r.query?.allpages || []).map(p => (p.title.slice(m.prefix.length).match(/^(\d{4})-(\d{2})-(\d{2})$/) || [])).filter(x => x[1]).map(x => fromServer(x[1], x[2], x[3], 4, 0));
-    const n = noticeText.match(m.notice);
-    if (n) starts.push(parseServer(n[1]));
-    starts.sort((a, b) => a - b);
-    let cur = starts.filter(d => d <= now).pop();
-    if (!cur) continue;
-    // cycles last two weeks; roll forward from the latest known start if the wiki is behind
-    while (+cur + 14 * 864e5 <= now) cur = new Date(+cur + 14 * 864e5);
-    const next = starts.find(d => d > cur && d - cur < 20 * 864e5) || new Date(+cur + 14 * 864e5);
-    out.push({ id: `zzz-endgame-${m.key}`, game: 'zzz', kind: 'endgame', title: m.title, titleEn: m.titleEn, start: isoVN(cur), end: isoVN(new Date(+next - 60e3)), reward: m.reward, recur: 'Đổi kỳ mỗi 2 tuần, 04:00 giờ server', every: 14, src: 'wiki', url: `https://zenless-zone-zero.fandom.com/wiki/${encodeURIComponent((m.prefix + isoVN(cur).slice(0, 10)).replace(/ /g, '_'))}` });
+    try {
+      const r = await http(`${WK}?action=query&list=allpages&apprefix=${encodeURIComponent(m.prefix)}&aplimit=500&format=json`);
+      let starts = (r.query?.allpages || []).map(p => (p.title.slice(m.prefix.length).match(/^(\d{4})-(\d{2})-(\d{2})$/) || [])).filter(x => x[1]).map(x => fromServer(x[1], x[2], x[3], 4, 0));
+      const n = noticeText.match(m.notice);
+      if (n) starts.push(parseServer(n[1]));
+      starts = dedupeStarts(starts);
+      const i = starts.map(d => d <= now).lastIndexOf(true);
+      if (i < 0) continue;
+      const pages = [];
+      for (const d of [starts[i], starts[i + 1]].filter(Boolean)) {
+        try {
+          const t = (await http(`${WK}?action=parse&page=${encodeURIComponent(m.prefix + serverDay(d))}&prop=wikitext&format=json`)).parse?.wikitext?.['*'];
+          const p = parseZzzCyclePage(t); if (p) pages.push(p);
+        } catch (e) { log(`[zzz endgame] ${m.titleEn}: không đọc được trang kỳ ${serverDay(d)}`, e.message); }
+      }
+      const c = zzzCycle(starts, pages, now);
+      if (!c) continue;
+      const item = { id: `zzz-endgame-${m.key}`, game: 'zzz', kind: 'endgame', title: m.title, titleEn: m.titleEn, start: isoVN(c.start), end: isoVN(c.end), reward: m.reward, recur: 'Đổi kỳ khoảng mỗi 2 tuần, 04:00 giờ server (theo trang kỳ trên wiki)', every: Math.round((c.end - c.start) / 864e5), src: 'wiki' };
+      if (c.anchor) item.url = `https://zenless-zone-zero.fandom.com/wiki/${encodeURIComponent((m.prefix + serverDay(c.anchor)).replace(/ /g, '_'))}`;
+      out.push(item);
+    } catch (e) { log(`LỖI  endgame ZZZ ${m.titleEn}`, e.message); }
   }
   return out;
 }
