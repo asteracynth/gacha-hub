@@ -1,6 +1,39 @@
 {
  "news": [
   {
+   "id": "steam-1852363463737166",
+   "game": "Graveyard Keeper 2",
+   "title": "Update 1.014 is live",
+   "summary": "Greetings, Keepers! Update 1.014 for Graveyard Keeper 2 is now live. There are some exciting additions in this update, so let's take a closer look at what's included. Zombie List 📋Managing your Zombies has never been easier; you can now se",
+   "date": "2026-12-18",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737166",
+   "source": "Steam",
+   "tag": "update",
+   "big": true
+  },
+  {
+   "id": "steam-1852363463737272",
+   "game": "inZOI",
+   "title": "Constantly Improving",
+   "summary": "Happy Friday!Thank you for playing inZOI and continuing to share your feedback and reports with us this week. We've been reviewing your comments across various communities to better understand your reactions to the new content and identify ",
+   "date": "2026-12-18",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737272",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
+   "id": "steam-1852363463731755",
+   "game": "inZOI",
+   "title": "inZOI Joins the Steam Winter Sale!",
+   "summary": "Hello, Creators! The Steam Winter Sale is here! For a limited time, you can get inZOI at 20% off. Create your own Zois, design your dream home, build meaningful relationships, and bring the life you've always imagined to life. Explore even ",
+   "date": "2026-12-17",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731755",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
    "id": "steam-1852363463727223",
    "game": "inZOI",
    "title": "[v0.12.3] Hotfix Details",
@@ -20,28 +53,6 @@
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723214",
    "source": "Steam",
    "tag": "news",
-   "big": false
-  },
-  {
-   "id": "steam-1851729137119677",
-   "game": "inZOI",
-   "title": "Checking In (Updated)",
-   "summary": "Hello, everyone. Kjun here.Thank you for sharing so much feedback with us again this week.ModKit, DevKit, and City CreationAlongside the excitement about creating your own cities, we've heard many concerns about the nearly 300 GB installati",
-   "date": "2026-12-11",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119677",
-   "source": "Steam",
-   "tag": "update",
-   "big": false
-  },
-  {
-   "id": "steam-1851095567590503",
-   "game": "inZOI",
-   "title": "[v0.12.2] Hotfix Details (Additional Notice on December 9)",
-   "summary": "Hello, Creators.We would like to inform you that the following hotfix has been applied to inZOI. Please refer to the details below for more information. ◆ Hotfix Details◽️ Patch Date: December 8, 2026 ◽️ Game Version: Windows PC Steam: 2026",
-   "date": "2026-12-08",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590503",
-   "source": "Steam",
-   "tag": "update",
    "big": false
   },
   {
@@ -107,17 +118,6 @@
    "source": "Steam",
    "tag": "update",
    "big": true
-  },
-  {
-   "id": "steam-1847920302238123",
-   "game": "Graveyard Keeper 2",
-   "title": "Update 1.011 is live",
-   "summary": "This is not a drill, Keepers. WAKE UP! Update 1.011 is here, and we have some exciting changes to share...starting with one of our highest-requested additions. Ready? Moveable Work Stations ⚒️Your eyes do not decieve you. You asked, and we ",
-   "date": "2026-10-30",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302238123",
-   "source": "Steam",
-   "tag": "update",
-   "big": true
   }
  ],
  "prices": [
@@ -125,9 +125,9 @@
    "name": "inZOI",
    "appid": 2456740,
    "currency": "VND",
-   "price": "790.000₫",
-   "original": "",
-   "discount": 0,
+   "price": "632.000₫",
+   "original": "790.000₫",
+   "discount": 20,
    "url": "https://store.steampowered.com/app/2456740",
    "img": "img/steam/1e5f43b59e3e36.webp",
    "game": "steam",
@@ -180,5 +180,5 @@
    "img": "img/steam/0acd9483009c70.webp"
   }
  ],
- "updatedAt": "2026-12-17T19:32:00+07:00"
+ "updatedAt": "2026-12-18T23:14:00+07:00"
 }

@@ -41,6 +41,7 @@
    "41878073",
    "41877654",
    "41874586",
+   "47857299",
    "47811352",
    "47808675",
    "47808674",
@@ -80,7 +81,6 @@
    "45941011",
    "45941004",
    "45858067",
-   "45677715",
    "47832778",
    "47821413",
    "47811503",
@@ -472,8 +472,8 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-18T10:06:42.324Z",
- "articles": 140,
+ "lastRun": "2026-12-18T16:14:12.640Z",
+ "articles": 532,
  "portraits": {
   "hsr:lc:Upon the First Echo of 'Aha'": {
    "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest/scale-to-width-down/480?cb=20261111034006",
@@ -659,14 +659,14 @@
  "portraitsV": 4,
  "suggestAt": "2026-12-14T09:59:54.544Z",
  "lastGameRun": {
-  "gi": "2026-12-17T14:21:05.304Z",
+  "gi": "2026-12-18T16:14:12.640Z",
   "zzz": "2026-12-18T10:06:42.324Z",
-  "hsr": "2026-12-17T14:21:05.304Z",
-  "pp": "2026-12-17T12:32:15.686Z",
-  "ww": "2026-12-17T12:32:15.686Z",
-  "tft": "2026-12-17T12:32:15.686Z",
-  "idv": "2026-12-17T12:32:15.686Z",
-  "steam": "2026-12-17T12:32:15.686Z"
+  "hsr": "2026-12-18T16:14:12.640Z",
+  "pp": "2026-12-18T16:14:12.640Z",
+  "ww": "2026-12-18T16:14:12.640Z",
+  "tft": "2026-12-18T16:14:12.640Z",
+  "idv": "2026-12-18T16:14:12.640Z",
+  "steam": "2026-12-18T16:14:12.640Z"
  },
  "telegramSeen": {
   "StarRailLeaks": [
@@ -683,7 +683,8 @@
    "14766",
    "14767",
    "14768",
-   "14769"
+   "14769",
+   "14770"
   ]
  },
  "aliasLookup": {
@@ -724,6 +725,16 @@
   },
   "zzz:hugiehermond": {
    "at": "2026-12-18T10:06:42.324Z",
+   "alias": null,
+   "npcBefore": false
+  },
+  "ww:anna": {
+   "at": "2026-12-18T16:14:12.640Z",
+   "alias": null,
+   "npcBefore": false
+  },
+  "ww:lucielle": {
+   "at": "2026-12-18T16:14:12.640Z",
    "alias": null,
    "npcBefore": false
   }

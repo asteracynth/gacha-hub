@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-18T17:06:00+07:00",
+ "updatedAt": "2026-12-18T23:14:00+07:00",
  "items": [
+  {
+   "id": "tft-riot-en-us-news-esports-5-questions-with-the-convergence-fest-win",
+   "game": "tft",
+   "tag": "news",
+   "title": "5 Questions with the Convergence Fest Winners!",
+   "summary": "Phỏng vấn ngắn với hai người chiến thắng Convergence Fest, ASC A Turtle (Riftbound) và ZETA summertimer (Teamfight Tactics), chia sẻ suy nghĩ sau chiến thắng.",
+   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/esports/5-questions-with-the-convergence-fest-winners",
+   "img": "img/tft/10d9c88bf7cc0e.webp",
+   "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/79c0eb347500c3dd8cc7ce7cf606f76c03054a06-1920x1080.jpg?accountingTag=TFT",
+   "source": "Riot Games",
+   "date": "2026-12-18T01:00:00+07:00"
+  },
+  {
+   "id": "tft-riot-en-us-news-esports-tft-pro-circuit-prismatic-tour-everything",
+   "game": "tft",
+   "tag": "news",
+   "title": "TFT Pro Circuit - Prismatic Tour: Everything You Need to Know",
+   "summary": "Tổng hợp thông tin về TFT Pro Circuit - Prismatic Tour, gồm ngày diễn ra, thể thức, tổng giải thưởng và các chi tiết khác.",
+   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/esports/tft-pro-circuit-prismatic-tour-everything-you-need-to-know",
+   "img": "img/tft/d60ea3c03dfd92.webp",
+   "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7591890c86af3b514e951f44505a05b64514f236-1920x1080.jpg?accountingTag=TFT",
+   "source": "Riot Games",
+   "date": "2026-12-17T23:00:00+07:00"
+  },
   {
    "id": "hsr-post-47838673",
    "game": "hsr",
@@ -36,6 +60,18 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/55edcb784fa69e6a6f8b6dd9aab3fbbb_8917669221500950223.jpeg",
    "source": "HoYoLAB",
    "date": "2026-12-17T02:00:00+07:00"
+  },
+  {
+   "id": "ww-kuro-5964",
+   "game": "ww",
+   "tag": "character",
+   "title": "Profile Reveal | Crimson Ravine—Anna",
+   "summary": "Hé lộ hồ sơ nhân vật Anna, \"Nữ chủ nhân của Eden Cũ\", một bóng hình xám đi lại giữa đen và trắng.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5964",
+   "img": "img/ww/db1fc1100b0e70.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797436800000/4alpve2s5c08ltkg8t-1797477242875.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-16T20:43:00+07:00"
   },
   {
    "id": "pp-post-47822801",
@@ -122,6 +158,18 @@
    "date": "2026-12-16T11:00:00+07:00"
   },
   {
+   "id": "gi-ann-22076",
+   "game": "gi",
+   "tag": "event",
+   "title": "Sự Kiện Web \"Băng Giá Sắp Tan\" Đã Mở, Tham Gia Chắc Chắn Nhận Nguyên Thạch Và Các Phần Thưởng Khác!",
+   "summary": "Thông báo mở sự kiện web \"Băng Giá Sắp Tan\" với cơ chế nhận Phiếu Tiếp Tế qua ba nhóm nhiệm vụ để đổi quà rút thưởng, tối đa 10, 25 và 14 phiếu cho từng nhóm. Người chơi mới hoặc quay lại nhận thêm tối đa 20 Nguyên Thạch, và sự kiện diễn ra từ 16/12 đến 29/12/2026.",
+   "url": "https://act.hoyoverse.com/ys/event/e20261216invite-1ng2vj/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261216snezhnaya&authkey_ver=1",
+   "img": "img/gi/6610be0daa3397.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/4e9ffa77457668487bedf6ed01362510_1354855672372873494_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-16T11:00:00+07:00"
+  },
+  {
    "id": "hsr-post-47809826",
    "game": "hsr",
    "tag": "character",
@@ -150,7 +198,7 @@
    "game": "ww",
    "tag": "character",
    "title": "Post-Lament Anthropocene: Stars Intertwined | Anna",
-   "summary": "\"Flowers bloom and fall, but desire springs eternal. Will you take my hand and dance with me?\"—Anna",
+   "summary": "Trailer/hình ảnh nhân vật Anna trong bối cảnh \"Post-Lament Anthropocene: Stars Intertwined\", kèm lời thoại về khát vọng và lời mời khiêu vũ.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5947",
    "img": "img/ww/2b39a25c14fe92.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/hs2sg3ip036td9il74-1797386055256.jpg",
@@ -162,7 +210,7 @@
    "game": "ww",
    "tag": "news",
    "title": "New Region Preview II | New Federation: Sierra Buffalo, Coming Soon!",
-   "summary": "Discover the monsters and gameplay of the new region!",
+   "summary": "Giới thiệu xem trước khu vực mới, Liên bang Sierra Buffalo sắp ra mắt, với quái vật và lối chơi mới.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5945",
    "img": "img/ww/9cd96ed67a5321.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/ijz33yf08z8vh16sjn-1797394287331.jpg",
@@ -186,24 +234,12 @@
    "game": "tft",
    "tag": "update",
    "title": "Teamfight Tactics patch 19.2",
-   "summary": "It’s our first main balance patch of the set and we’re looking to ensure the meta allows for as many bands, artists, and sounds to dance, bop, and top four to!",
+   "summary": "Teamfight Tactics patch 19.2 là bản cân bằng chính đầu tiên của set, nhằm để meta cho phép nhiều đội hình và lựa chọn khác nhau cùng phát triển.",
    "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2",
    "img": "img/tft/76da4e065b8188.webp",
    "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9abc1ff08c69a5de6dd789db0d5cda2a42ffe1c4-1920x1083.jpg?accountingTag=TFT",
    "source": "Riot Games",
    "date": "2026-12-16T02:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22076",
-   "game": "gi",
-   "tag": "event",
-   "title": "Sự Kiện Web \"Băng Giá Sắp Tan\" Đã Mở, Tham Gia Chắc Chắn Nhận Nguyên Thạch Và Các Phần Thưởng Khác!",
-   "summary": "Thông báo mở sự kiện web \"Băng Giá Sắp Tan\" với cơ chế nhận Phiếu Tiếp Tế qua ba nhóm nhiệm vụ để đổi quà rút thưởng, tối đa 10, 25 và 14 phiếu cho từng nhóm. Người chơi mới hoặc quay lại nhận thêm tối đa 20 Nguyên Thạch, và sự kiện diễn ra từ 16/12 đến 29/12/2026.",
-   "url": "https://act.hoyoverse.com/ys/event/e20261216invite-1ng2vj/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261216snezhnaya&authkey_ver=1",
-   "img": "img/gi/6610be0daa3397.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/4e9ffa77457668487bedf6ed01362510_1354855672372873494_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-15T22:00:00+07:00"
   },
   {
    "id": "gi-post-47800507",
@@ -234,7 +270,7 @@
    "game": "gi",
    "tag": "news",
    "title": "\"Kho Báu Kỳ Vực - Thế Trận Khéo Léo\" Cập Nhật Ngoại Hình Người Mẫu",
-   "summary": "During the event, Travelers can obtain desired Manekin Cosmetics via the \"A Game of Formation and Finesse\" Event Ode, A Contest of Wits, or the Miliastra Shop!",
+   "summary": "Sự kiện \"Kho Báu Kỳ Vực - Thế Trận Khéo Léo\" cập nhật ngoại hình Manekin, nhận qua Event Ode, Thi đấu trí tuệ hoặc Cửa hàng Miliastra; chơi các stage Miliastra Wonderland đã trang bị Bộ đồ hoặc Áo choàng thử đồ sẽ nhận 60 Primogems.",
    "url": "https://www.hoyolab.com/article/47800063",
    "img": "img/gi/edbf4f1423c06a.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0c4d7ba8d785035046bdb9e191a47b39_4583049745286638184.jpg",
@@ -314,6 +350,18 @@
    "date": "2026-12-14T11:10:00+07:00"
   },
   {
+   "id": "zzz-post-47788146",
+   "game": "zzz",
+   "tag": "event",
+   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
+   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
+   "url": "https://www.hoyolab.com/article/47788146",
+   "img": "img/zzz/50736b7e9148cf.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
    "id": "gi-post-47788145",
    "game": "gi",
    "tag": "update",
@@ -350,15 +398,75 @@
    "date": "2026-12-14T11:00:00+07:00"
   },
   {
-   "id": "zzz-post-47788146",
-   "game": "zzz",
+   "id": "gi-ann-22037",
+   "game": "gi",
    "tag": "event",
-   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
-   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
-   "url": "https://www.hoyolab.com/article/47788146",
-   "img": "img/zzz/50736b7e9148cf.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
-   "source": "HoYoLAB",
+   "title": "Cầu Nguyện \"Bình Minh Sau Đêm Dài\": UP Xác Suất Vương Miện Băng Tái Sinh - Anastasya (Băng)!",
+   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/531c733f3ff3cb.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-22038",
+   "game": "gi",
+   "tag": "event",
+   "title": "Cầu Nguyện \"Lễ Nghi Dâng Sao\": UP Xác Suất Hầu Cận Băng Cung - Danica (Lôi)!",
+   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/8e75e6fd5a312b.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8e614600df055290f8356bfc39ecd61a_4872811624330493793_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-22043",
+   "game": "gi",
+   "tag": "event",
+   "title": "Cầu Nguyện \"Thân Hình Thần Đúc\": UP Xác Suất Cung - Ngày Bạc, Trọng Kiếm - Thủy Triều Mùa Xuân!",
+   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận nhiều vũ khí và nhân vật trong sự kiện cầu nguyện \"Thân Hình Thần Đúc\" để tăng khả năng chiến đấu của đội!",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/8a3bca7851150e.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/076de6bb31bf170b6cc119466f623a89_242021472982806498_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-22039",
+   "game": "gi",
+   "tag": "news",
+   "title": "Thế Giới Mà Cô Ấy Yêu Thương: Hoàn thành Nhiệm Vụ Ma Thần trong thời gian quy định để nhận thêm Nguyên Thạch, nguyên liệu đột phá nhân vật và các phần thưởng khác",
+   "summary": "Sau khi cập nhật phiên bản, Nhiệm Vụ Ma Thần: Chương 7 - Màn 7 và Màn 8 sẽ mở vĩnh viễn sau khi đạt điều kiện tương ứng.",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/8b7569e977ab53.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/cf550fba8c07670eacebbd1ebc7564c0_4309707257776844342_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-22040",
+   "game": "gi",
+   "tag": "news",
+   "title": "Giới Thiệu Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\"",
+   "summary": "Khi Nhà Lữ Hành đạt hạng mạo hiểm và đáp ứng các điều kiện cần trước tương ứng, sẽ tự động nhận Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\".",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/63037a70d986fb.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/51064be73d6781d9df9fb47f49a16609_9040920431975001183_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-20661",
+   "game": "gi",
+   "tag": "news",
+   "title": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Trận Chiến Khéo Léo",
+   "summary": "〓Thưởng Sự Kiện〓 〓Thời Gian Sự Kiện〓 Mở xuyên suốt trong thời gian phiên bản 7.3 〓Điều Kiện Tham Gia〓 Hạng mạo hiểm ≥32 Và hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\" Hoàn…",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/73e6a32dafff6e.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/ef1122dd2ecbb781ac43a4b0965ef182_7095363590189262107.jpg",
+   "source": "Thông báo game",
    "date": "2026-12-14T11:00:00+07:00"
   },
   {
@@ -372,78 +480,6 @@
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/35xnmsljvaer4k5p6d-1797216070455.jpg",
    "source": "Kuro Games",
    "date": "2026-12-14T09:46:00+07:00"
-  },
-  {
-   "id": "gi-ann-22037",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Bình Minh Sau Đêm Dài\": UP Xác Suất Vương Miện Băng Tái Sinh - Anastasya (Băng)!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/531c733f3ff3cb.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-13T22:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22038",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Lễ Nghi Dâng Sao\": UP Xác Suất Hầu Cận Băng Cung - Danica (Lôi)!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/8e75e6fd5a312b.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8e614600df055290f8356bfc39ecd61a_4872811624330493793_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-13T22:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22043",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Thân Hình Thần Đúc\": UP Xác Suất Cung - Ngày Bạc, Trọng Kiếm - Thủy Triều Mùa Xuân!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận nhiều vũ khí và nhân vật trong sự kiện cầu nguyện \"Thân Hình Thần Đúc\" để tăng khả năng chiến đấu của đội!",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/8a3bca7851150e.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/076de6bb31bf170b6cc119466f623a89_242021472982806498_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-13T22:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22039",
-   "game": "gi",
-   "tag": "news",
-   "title": "Thế Giới Mà Cô Ấy Yêu Thương: Hoàn thành Nhiệm Vụ Ma Thần trong thời gian quy định để nhận thêm Nguyên Thạch, nguyên liệu đột phá nhân vật và các phần thưởng khác",
-   "summary": "Sau khi cập nhật phiên bản, Nhiệm Vụ Ma Thần: Chương 7 - Màn 7 và Màn 8 sẽ mở vĩnh viễn sau khi đạt điều kiện tương ứng.",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/8b7569e977ab53.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/cf550fba8c07670eacebbd1ebc7564c0_4309707257776844342_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-13T22:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22040",
-   "game": "gi",
-   "tag": "news",
-   "title": "Giới Thiệu Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\"",
-   "summary": "Khi Nhà Lữ Hành đạt hạng mạo hiểm và đáp ứng các điều kiện cần trước tương ứng, sẽ tự động nhận Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\".",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/63037a70d986fb.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/51064be73d6781d9df9fb47f49a16609_9040920431975001183_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-13T22:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-20661",
-   "game": "gi",
-   "tag": "news",
-   "title": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Trận Chiến Khéo Léo",
-   "summary": "〓Thưởng Sự Kiện〓 〓Thời Gian Sự Kiện〓 Mở xuyên suốt trong thời gian phiên bản 7.3 〓Điều Kiện Tham Gia〓 Hạng mạo hiểm ≥32 Và hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\" Hoàn…",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/73e6a32dafff6e.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/ef1122dd2ecbb781ac43a4b0965ef182_7095363590189262107.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-13T22:00:00+07:00"
   },
   {
    "id": "hsr-post-47767188",
@@ -488,8 +524,8 @@
    "title": "New Resonance Mode Revealed | Tune Concord",
    "summary": "Following the Version 4.0 update, a new Resonance Mode will become available for some Resonators: Tune Concord. Get a sneak peek now!",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5900",
-   "img": "img/ww/63999a30a75d7e.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/e4zrewpf6bdffy1bx6-1796998285178.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-11T20:44:00+07:00"
   },
@@ -674,18 +710,6 @@
    "date": "2026-12-11T18:50:00+07:00"
   },
   {
-   "id": "pp-post-47757005",
-   "game": "pp",
-   "tag": "update",
-   "title": "Xem livestream, giành phần thưởng! Tham gia sự kiện Twitch Drops, mở khóa phần thưởng độc quyền cho người xem!",
-   "summary": "▼ How to Participate Link your Twitch account to your Petit Planet account on the event page.",
-   "url": "https://www.hoyolab.com/article/47757005",
-   "img": "img/pp/4b3fa473658056.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/7f73bebdf57338020b5b3f8983bd3a1b_6830385719263527531.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T17:00:00+07:00"
-  },
-  {
    "id": "gi-post-47757008",
    "game": "gi",
    "tag": "news",
@@ -696,30 +720,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/f42890b3804b4e3bb3f0dd9eb4e4d0c8_5171992723372868809.jpeg",
    "source": "HoYoLAB",
    "date": "2026-12-11T17:00:00+07:00"
-  },
-  {
-   "id": "gi-post-47756018",
-   "game": "gi",
-   "tag": "news",
-   "title": "\"Team Cryo Archon\" In-Game Photo Taking Event 📸",
-   "summary": "Dear Travelers, The #TeamCryoArchon Offline Event is just around the corner! ❄️ Are you ready to meet up? 🥳 Let's warm up with an online in-game photo taking event before we see you there!",
-   "url": "https://www.hoyolab.com/article/47756018",
-   "img": "img/gi/11fa99eefbc8e8.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/fa9bfe19f837f9eac8125b1500152100_259664577415621237.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T15:00:00+07:00"
-  },
-  {
-   "id": "gi-post-47754103",
-   "game": "gi",
-   "tag": "news",
-   "title": "Điều Khiến Hầu Gái Trưởng Danica Mất Đi Vẻ Ung Dung, Lại Là...?",
-   "summary": "For Danica, Head Maid of the Zapolyarny Palace, perfection has always been the standard. No matter who's on the guest list or what complications arise, she sees to everything with impeccable grace…",
-   "url": "https://www.hoyolab.com/article/47754103",
-   "img": "img/gi/f786542ab7c194.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/31e71b88aca86f4f0f8c374035ba793a_3871922012626853704.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T11:10:00+07:00"
   }
  ]
 }
