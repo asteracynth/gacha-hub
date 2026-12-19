@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-19T09:24:00+07:00",
+ "updatedAt": "2026-12-19T22:28:00+07:00",
  "items": [
+  {
+   "id": "zzz-post-47871431",
+   "game": "zzz",
+   "tag": "news",
+   "title": "🎁Zenless Zone Zero × Honkai: Star Rail - Khung Hình Thú Vị",
+   "summary": "Sự kiện Zenless Zone Zero × Honkai: Star Rail \"Khung Hình Thú Vị\" kéo dài từ 19–26/12, người chơi chia sẻ ảnh GIF trong phần bình luận để nhận quà. Giải thưởng gồm 60 suất bộ sưu tập crossover (móc acrylic, charm nhân vật).",
+   "url": "https://www.hoyolab.com/article/47871431",
+   "img": "img/zzz/2ed4f5094152bd.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/fff86f84e278c3a786debbdd96a1c68b_8209862052389518894.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-19T17:00:00+07:00"
+  },
+  {
+   "id": "hsr-post-47867689",
+   "game": "hsr",
+   "tag": "news",
+   "title": "Tích Lũy Vẻ Đẹp Planarcadia (99/100)",
+   "summary": "Bài đăng hằng ngày \"Tích Lũy Vẻ Đẹp Planarcadia\" (ngày 99/100), mời người chơi cùng khám phá và cảm nhận vẻ đẹp của Planarcadia.",
+   "url": "https://www.hoyolab.com/article/47867689",
+   "img": "img/hsr/d30d529b7ff072.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/6876b7cc4486e2d668878598895dde39_3238231792584284868.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-19T11:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47867688",
+   "game": "zzz",
+   "tag": "media",
+   "title": "EP Astra Yao - Tim Đập 100.000 Lần | Zenless Zone Zero",
+   "summary": "Video âm nhạc EP \"Astra Yao - Tim Đập 100.000 Lần\" của Zenless Zone Zero, với phần lời nói về tình yêu và sự xa cách.",
+   "url": "https://www.hoyolab.com/article/47867688",
+   "img": "img/zzz/fe5c01520dd1d4.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/19/c0c70ad6f248fa1741d2837acbdbc66a_1358872778765609982.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-19T11:00:00+07:00"
+  },
+  {
+   "id": "hsr-post-47867192",
+   "game": "hsr",
+   "tag": "update",
+   "title": "Xem Nhanh Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\"",
+   "summary": "Bài xem nhanh phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" của Honkai: Star Rail, giới thiệu các sự kiện mới sắp diễn ra.",
+   "url": "https://www.hoyolab.com/article/47867192",
+   "img": "img/hsr/542369474b39a6.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/9c7db384a1d31b7542750423826e9457_6151273480171487397.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-19T10:00:00+07:00"
+  },
+  {
+   "id": "ww-kuro-6015",
+   "game": "ww",
+   "tag": "update",
+   "title": "Wuthering Waves Update Content | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Planned for Release on December 22nd (UTC+8)",
+   "summary": "",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6015",
+   "img": "img/ww/c3728ad0b67caf.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797523200000/ik6xpl09wz4qrz5acd-1797603637763.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-18T20:26:00+07:00"
+  },
   {
    "id": "tft-riot-en-us-news-esports-5-questions-with-the-convergence-fest-win",
    "game": "tft",
@@ -162,7 +222,7 @@
    "game": "pp",
    "tag": "news",
    "title": "Thông Báo Xử Lý Vi Phạm",
-   "summary": "Dear Planet Tenders, To maintain a fair and healthy gaming environment and protect the account security and gameplay experience of all Planet Tenders, we have been continuously monitoring and taking…",
+   "summary": "Thông báo xử lý vi phạm từ 4/12 đến 15/12/2026: 460 tài khoản bị phạt vì gian lận, dùng script, khai thác trái phép và đăng nội dung cấm. Bài cũng nhắc người chơi bảo mật tài khoản, không dùng công cụ hỗ trợ và cảnh giác với giao dịch, nạp tiền không chính thức.",
    "url": "https://www.hoyolab.com/article/47822801",
    "img": "img/pp/f45a7368f4d07a.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/720b10d5642409f90289347c4641daa7_2181590803588065029.png",
@@ -180,6 +240,42 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-16T17:00:00+07:00"
+  },
+  {
+   "id": "ww-kuro-5958",
+   "game": "ww",
+   "tag": "character",
+   "title": "Resonator Review | Fury-Type Arsenal—Rebecca",
+   "summary": "Bài đánh giá Resonator Rebecca thuộc nhóm Fury-Type (Arsenal), sử dụng súng shotgun và có lối chiến đấu như một quả cầu lửa.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5958",
+   "img": "img/ww/8426ef701d5697.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/yqk8vyfl64wpgixl2f-1797408556366.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-16T15:11:00+07:00"
+  },
+  {
+   "id": "ww-kuro-5957",
+   "game": "ww",
+   "tag": "character",
+   "title": "Resonator Review | Xeno-Domain Hacking—Lucy",
+   "summary": "Bài đánh giá Resonator Lucy thuộc nhóm Xeno-Domain Hacking, một Edgerunner đến từ Night City và là Netrunner của nhóm, mang nợ nần và giữ khoảng cách với mọi người.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5957",
+   "img": "img/ww/3089828908287b.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/vxb9jtezmzpms1x8xz-1797406925638.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-16T14:51:00+07:00"
+  },
+  {
+   "id": "ww-kuro-5956",
+   "game": "ww",
+   "tag": "news",
+   "title": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!",
+   "summary": "Thông báo chu kỳ thử thách mới \"Nightmare's End\" cho chế độ \"Endstate Matrix\" sau bản cập nhật 4.0, kèm theo thay đổi quy tắc và phần thưởng.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5956",
+   "img": "img/ww/a54b984ca15012.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/ax3ab2w5b1e63q825g-1797406306402.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-16T14:33:00+07:00"
   },
   {
    "id": "pp-post-47812011",
@@ -296,8 +392,8 @@
    "title": "New Region Preview II | New Federation: Sierra Buffalo, Coming Soon!",
    "summary": "Giới thiệu xem trước khu vực mới, Liên bang Sierra Buffalo sắp ra mắt, với quái vật và lối chơi mới.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5945",
-   "img": "img/ww/9cd96ed67a5321.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/ijz33yf08z8vh16sjn-1797394287331.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-16T08:50:00+07:00"
   },
@@ -368,8 +464,8 @@
    "title": "New Region Preview I | New Federation: Sierra Buffalo, Coming Soon!",
    "summary": "Discover the environments and events of the new region!",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5937",
-   "img": "img/ww/69a0bdb817a3ad.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797264000000/jkv1jt1xpu1a8k7ek6-1797308318003.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-15T11:27:00+07:00"
   },
@@ -434,18 +530,6 @@
    "date": "2026-12-14T11:10:00+07:00"
   },
   {
-   "id": "zzz-post-47788146",
-   "game": "zzz",
-   "tag": "event",
-   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
-   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
-   "url": "https://www.hoyolab.com/article/47788146",
-   "img": "img/zzz/50736b7e9148cf.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
    "id": "gi-post-47788145",
    "game": "gi",
    "tag": "update",
@@ -454,6 +538,18 @@
    "url": "https://www.hoyolab.com/article/47788145",
    "img": "img/gi/893b8677da8f39.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/2132d9d05d44391d1059d8a4ec7d7346_8345817293167637070.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-14T11:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47788146",
+   "game": "zzz",
+   "tag": "event",
+   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
+   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
+   "url": "https://www.hoyolab.com/article/47788146",
+   "img": "img/zzz/50736b7e9148cf.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
    "source": "HoYoLAB",
    "date": "2026-12-14T11:00:00+07:00"
   },
@@ -560,8 +656,8 @@
    "title": "New Vehicle Revealed | Strider Mechsuit",
    "summary": "You'll unlock the all-new Strider Mechsuit on your adventures in the New Federation. Here's what it can do!",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5903",
-   "img": "img/ww/6f1b14b664da56.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/35xnmsljvaer4k5p6d-1797216070455.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-14T09:46:00+07:00"
   },
@@ -624,102 +720,6 @@
    "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-11T20:41:00+07:00"
-  },
-  {
-   "id": "hsr-post-47759133",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Phim Âm Bản Vô Danh | Firefly",
-   "summary": "The girl who flies to the flames will once again ignite the long night. Welcome to Terra Innominata.",
-   "url": "https://www.hoyolab.com/article/47759133",
-   "img": "img/hsr/e64954f7cd3969.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ed69b04e9bfd060231821253ee74ca99_6968609402833442418.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T20:05:00+07:00"
-  },
-  {
-   "id": "hsr-post-47759078",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Phim Âm Bản Vô Danh | Kafka",
-   "summary": "An anonymous old friend shall pluck the fruit of a wish. Welcome to Terra Innominata.",
-   "url": "https://www.hoyolab.com/article/47759078",
-   "img": "img/hsr/6416793384ba3e.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/d34b542210cae93fdd70196a71665ace_7008240095301975121.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T20:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47759010",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Phim Âm Bản Vô Danh | Xuan Quan",
-   "summary": "The Vidyadhara General shall stir the Myriads that encompass all things. Welcome to Terra Innominata.",
-   "url": "https://www.hoyolab.com/article/47759010",
-   "img": "img/hsr/371b57e8690052.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T19:55:00+07:00"
-  },
-  {
-   "id": "hsr-post-47758947",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Phim Âm Bản Vô Danh | Obsidian",
-   "summary": "A haughty sanguivore shall sip upon the greed of all living beings. Welcome to Terra Innominata.",
-   "url": "https://www.hoyolab.com/article/47758947",
-   "img": "img/hsr/8a0a15294fc31f.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T19:50:00+07:00"
-  },
-  {
-   "id": "hsr-post-47758881",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Phim Âm Bản Vô Danh | Berta III",
-   "summary": "A genius-in-waiting shall offer a generous treat of sweets. Welcome to Terra Innominata.",
-   "url": "https://www.hoyolab.com/article/47758881",
-   "img": "img/hsr/589b9124b0537d.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T19:45:00+07:00"
-  },
-  {
-   "id": "hsr-post-47758810",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Phim Âm Bản Vô Danh | Hearthlorn",
-   "summary": "A hearth-lorn captain will return to the place he drowned. Welcome to Terra Innominata.",
-   "url": "https://www.hoyolab.com/article/47758810",
-   "img": "img/hsr/105321f649977b.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/52b3cae105e71db26d5bbe0f79e6d91c_112406720249665432.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T19:40:00+07:00"
-  },
-  {
-   "id": "hsr-post-47758731",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Phim Âm Bản Vô Danh | Terminus",
-   "summary": "Welcome to my darkroom, where destiny is developed.",
-   "url": "https://www.hoyolab.com/article/47758731",
-   "img": "img/hsr/e1ce8f9eb33188.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T19:35:00+07:00"
-  },
-  {
-   "id": "hsr-post-47758570",
-   "game": "hsr",
-   "tag": "update",
-   "title": "Trang Triển Lãm Chủ Đề Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" Đã Ra Mắt",
-   "summary": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Welcome, Trailblazers!",
-   "url": "https://www.hoyolab.com/article/47758570",
-   "img": "img/hsr/0153ce4fb5e2a7.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/08/08dc30ee2a8cb51ab07f2367d1b8a98a_1732825427452830128.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-11T19:25:00+07:00"
   }
  ]
 }

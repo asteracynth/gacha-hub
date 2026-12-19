@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:24:00+07:00",
+ "updatedAt": "2026-12-19T22:28:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -432,6 +432,22 @@
    "src": "wiki"
   },
   {
+   "id": "hsr-ann-1491",
+   "game": "hsr",
+   "start": "2026-11-11T10:00:00+07:00",
+   "end": "2027-02-01T02:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/57c57ad32f52c7.webp",
+   "notice": "Nhà Khai Phá thân mến:\nTrong thời gian sự kiện, Nhà Khai Phá có thể tăng cấp Vinh Dự Vô Danh trong \"Vinh Dự Vô Danh\" để nhận Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh và phần thưởng khác.\nSau khi mở khóa \"Vinh Quang Khách Vô Danh\", nhận ngay Ngọc Ánh Sao*680, tăng cấp Vinh Dự Vô Danh có thể nhận thêm Vụn Ký Ức Nón Ánh Sáng*1, Vé Tinh Cầu Đặc Biệt*4, Nón Ánh Sáng 4 Sao Tự Chọn, Xúc Xắc Biến Số*1, Bụi Nhựa Tự Tạo*2, Xác Di Vật, Nguyên Liệu Vận Mệnh Thông Dụng \"Giọt Lệ Trong Mơ\" và phần thưởng khác!\nNếu Nhà Khai Phá mở khóa Huân Chương Khách Vô Danh, ngoài những phần thưởng bên trên sẽ lập tức tăng 10 cấp Vinh Dự Vô Danh, còn nhận được avatar Ellen - Chơi Game, avatar Astra Yao - Chơi Game, Vụn Ký Ức Nón Ánh Sáng*1, Ngọc Ánh Sao*200, Nhiên Liệu!\n\nThời Gian Mở\nSau khi cập nhật phiên bản 4.8 - 2027/02/01 03:59:00\n\nĐiều Kiện Tham Gia\nCấp Khai Phá ≥12, và hoàn thành nhiệm vụ khai phá \"Jarilo-VI\" - \"Cô Ấy Chờ Lưỡi Kiếm Đã Quá Lâu Rồi\"\n\nHướng Dẫn \"Vinh Dự Vô Danh\"\nSau khi mở Vinh Dự Vô Danh, sẽ tự động mở khóa Quà Tặng Khách Vô Danh. Nhà Khai Phá hoàn thành nhiệm vụ tuần, nhiệm vụ kỳ này sẽ nhận EXP, tăng cấp Vinh Dự Vô Danh. Giới hạn cấp Vinh Dự Vô Danh là Cấp 70, khi đạt cấp nhất định sẽ nhận Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh và phần thưởng khác.\n\nNhiệm Vụ Tuần sẽ làm mới vào 04:00 thứ Hai mỗi tuần (thời gian server).\n\nNhà Khai Phá đã mở khóa Vinh Quang Khách Vô Danh, nếu cần có thể mua Huân Chương Vinh Dự để tăng cấp đến Huân Chương Khách Vô Danh.\n\nLưu Ý\nTrong thời gian sự kiện kỳ này, sau khi đạt cấp tối đa sẽ không thể nhận được EXP thông qua nhiệm vụ nữa.\n\nNếu trong trường hợp đặc biệt dẫn đến mua Vinh Quang Khách Vô Danh hoặc Huân Chương Khách Vô Danh bị trùng, EXP Khách Vô Danh sẽ không thể cộng dồn, và sẽ trực tiếp hoàn trả Mộng Ước Viễn Cổ*750 hoặc Mộng Ước Viễn Cổ*1410 tương ứng với giá đã mua.\n\nNếu trong trường hợp đặc biệt dẫn đến mua Huân Chương Vinh Dự bị trùng, sẽ trực tiếp hoàn trả Mộng Ước Viễn Cổ*860.\n\n2027/02/01 02:59:00 sẽ đóng mua Vinh Quang Khách Vô Danh, Huân Chương Khách Vô Danh, Huân Chương Vinh Dự thuộc sự kiện lần này, sau khi đóng mua Nhà Khai Phá vẫn có thể hoàn thành nhiệm vụ Vinh Dự Vô Danh và nhận thưởng, Nhà Khai Phá vui lòng chú ý thời gian có thể mua và thời gian sự kiện.\n\nTrong trung tâm nạp trên web, thời gian mua đạo cụ Vinh Quang Khách Vô Danh, Huân Chương Khách Vô Danh, Huân Chương Vinh Dự sẽ kết thúc vào 2027/01/31 03:59:00, Nhà Khai Phá sử dụng trung tâm nạp trên web hãy chú ý thời gian mua nhé.",
+   "approxStart": true,
+   "kind": "event",
+   "title": "Vinh Dự Vô Danh",
+   "fullTitle": "Cập Nhật \"Vinh Dự Vô Danh\" Phiên Bản 4.8",
+   "titleEn": "Version 4.8 \"Nameless Honor\" Update",
+   "free": false,
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/cf17016cbf01ffe89febad9d717af831_6340899484750403841_transformed.png"
+  },
+  {
    "id": "hsr-ann-1451",
    "game": "hsr",
    "start": "2026-11-11T10:00:00+07:00",
@@ -762,10 +778,20 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/7b5bf6f76c813acb82434e72a5777fba_6532407955847603934_transformed.png"
   },
   {
+   "id": "hsr-live-4.8",
+   "game": "hsr",
+   "kind": "livestream",
+   "title": "Livestream 4.8",
+   "start": "2026-12-11T18:30:00+07:00",
+   "end": "2026-12-11T20:30:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47713469"
+  },
+  {
    "id": "hsr-ann-1446",
    "game": "hsr",
-   "start": "2026-12-11T12:20:00+07:00",
-   "end": "2026-12-29T20:00:00+07:00",
+   "start": "2026-12-11T19:20:00+07:00",
+   "end": "2026-12-30T03:00:00+07:00",
    "src": "official",
    "img": "img/hsr/5e31bfd9e07292.webp",
    "url": "https://act.hoyoverse.com/puzzle/hkrpg/e20261204version_958882571e/index.html?game_biz=hkrpg_global&mode=fullscreen&win_mode=fullscreen&sign_type=2&auth_appid=rpg_version_page_480&authkey_ver=1&activity_id=X0DIHLL8ra",
@@ -777,16 +803,6 @@
    "free": false,
    "summary": "Trang Triển Lãm Chủ Đề phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" đã ra mắt, xoay quanh ảo ảnh tuyệt diệt quay trở lại và một lữ khách từ vũ trụ khác. Người chơi truy cập trang triển lãm chủ đề và chia sẻ trang để nhận 20.000 Điểm Tín Dụng. Phần thưởng này áp dụng cho lần chia sẻ trang đầu tiên.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/330b5030c8da2d1d3aa36c67bfdf1d40_9218409513074474512.png"
-  },
-  {
-   "id": "hsr-live-4.8",
-   "game": "hsr",
-   "kind": "livestream",
-   "title": "Livestream 4.8",
-   "start": "2026-12-11T18:30:00+07:00",
-   "end": "2026-12-11T20:30:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47713469"
   },
   {
    "id": "hsr-endgame-moc",
@@ -1424,20 +1440,6 @@
    "rewardBy": "haiku"
   },
   {
-   "end": "2026-12-17T02:59:00+07:00",
-   "game": "ww",
-   "id": "ww-3.8-ev-lollo",
-   "kind": "event",
-   "note": "Giờ UTC+8 đổi sang VN",
-   "reward": "Astrite ×400, Lustrous Tide ×5, Premium Tuner, Premium Enclosure Tank - Land of Xuanfang, Forgery Premium Supply - Lahai-Roi",
-   "start": "2026-12-03T09:00:00+07:00",
-   "title": "Lollo Campaign: Groundwork",
-   "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
-   "free": true,
-   "src": "official",
-   "rewardBy": "haiku"
-  },
-  {
    "id": "ww-ann-5830-voices-on-azure-feathers",
    "game": "ww",
    "kind": "banner",
@@ -1565,6 +1567,20 @@
    "img": "img/ww/4fc190b01dd65f.webp",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/a5i69996210ktnnqlx-1795663179259.jpg",
    "portrait": "img/ww/edb7b4d9dc0805.webp"
+  },
+  {
+   "id": "ww-cal-3.8-lollocampaigngroundwork",
+   "game": "ww",
+   "kind": "event",
+   "title": "Lollo Campaign: Groundwork",
+   "titleEn": "Lollo Campaign: Groundwork",
+   "start": "2026-12-03T09:00:00+07:00",
+   "end": "2026-12-17T02:59:00+07:00",
+   "src": "official",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5813",
+   "rewardBy": "haiku",
+   "reward": "Astrite ×400, Lustrous Tide ×5, Premium Tuner, Premium Enclosure Tank - Land of Xuanfang, Forgery Premium Supply - Lahai-Roi",
+   "free": true
   },
   {
    "end": "2026-12-21T02:59:00+07:00",
@@ -1832,8 +1848,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-07T11:00:00+07:00",
-   "end": "2027-01-04T02:59:00+07:00",
+   "start": "2026-12-07T04:00:00+07:00",
+   "end": "2027-01-03T19:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -1862,27 +1878,9 @@
    "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense%2FCritical_Node%2F2026-12-11"
   },
   {
-   "id": "zzz-ann-1368",
-   "game": "zzz",
-   "start": "2026-12-11T11:00:00+07:00",
-   "end": "2026-12-19T02:59:00+07:00",
-   "src": "official",
-   "img": "img/zzz/b07d2513019654.webp",
-   "notice": "Thời Gian Sự Kiện\n2026/12/14 04:00 (giờ server) - 2026/12/19 03:59 (giờ server)\n\nĐiều Kiện Tham Gia\nInter-Knot ≥ cấp 21 và hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\", đồng thời mở khóa \"Tuần Tra Khu Vực\" sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện \"Thưởng Tiên Phong: Tuần Tra Khu Vực\", Người Kết Nối vào \"Tuần Tra Khu Vực\" khiêu chiến và thành công vượt ải bất kỳ sẽ nhận gấp đôi phần thưởng!\n• Trong thời gian sự kiện, mỗi ngày có thể buff cho 2 trận chiến, hiệu quả buff sẽ được tái lập vào 04:00 mỗi ngày (giờ server).",
-   "approxStart": true,
-   "kind": "event",
-   "title": "Thưởng Tiên Phong: Tuần Tra Khu Vực",
-   "fullTitle": "Giới Thiệu Sự Kiện \"Thưởng Tiên Phong: Tuần Tra Khu Vực\"",
-   "titleEn": "Advanced Bounty: Area Patrol",
-   "free": false,
-   "reward": "Nhân đôi thưởng Area Patrol",
-   "summary": "Sự kiện \"Tuần Tra Khu Vực\" yêu cầu Inter-Knot cấp 21 trở lên và đã hoàn thành nhiệm vụ Nâng Cấp Danh Vọng \"Con Đường Kết Nối I\" để mở khóa chế độ. Người Kết Nối vào \"Tuần Tra Khu Vực\" và vượt thành công bất kỳ ải nào sẽ nhận gấp đôi phần thưởng. Mỗi ngày có thể buff cho 2 trận chiến, và lượt buff được làm mới mỗi ngày.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/728097b0657f5d83bd9f9c890126f84a_1856435745019787076_transformed.png"
-  },
-  {
    "id": "zzz-ann-1364",
    "game": "zzz",
-   "start": "2026-12-14T11:00:00+07:00",
+   "start": "2026-12-14T04:00:00+07:00",
    "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/eb1f59e6631244.webp",
@@ -1908,7 +1906,8 @@
    "reward": "Tối đa 300 Polychrome",
    "recur": "Đổi kỳ khoảng mỗi 2 tuần, 04:00 giờ server (theo trang kỳ trên wiki)",
    "every": 14,
-   "src": "wiki"
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault%2F2026-12-18"
   },
   {
    "end": "2027-01-12T02:59:00+07:00",
@@ -2280,6 +2279,17 @@
   },
   {
    "game": "gi",
+   "code": "ULBBS93Q1I7R",
+   "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-12-18",
+   "src": "wiki",
+   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "addedAt": "2026-12-17T04:51:07+07:00"
+  },
+  {
+   "game": "gi",
    "code": "TSARITSASCALLTOARMS",
    "reward": "Primogem ×40, Mora ×20000, Hero's Wit ×3",
    "expires": null,
@@ -2292,7 +2302,7 @@
   {
    "game": "gi",
    "code": "AMONGSNEZHNAYA",
-   "reward": "Mora ×20000, Hero's Wit ×3, Rimecurrant Ice Cream, Mint Jelly",
+   "reward": "Mora ×20000, Hero's Wit ×3, Rimecurrant Ice Cream ×1, Mint Jelly ×1",
    "expires": null,
    "expiresNote": "Chưa rõ hạn",
    "found": "2026-12-16",
@@ -2433,17 +2443,6 @@
    "addedAt": "2026-12-06T15:05:39.750Z"
   },
   {
-   "game": "gi",
-   "code": "ULBBS93Q1I7R",
-   "reward": "",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://genshin.hoyoverse.com/en/gift",
-   "addedAt": "2026-12-17T04:51:07+07:00"
-  },
-  {
    "game": "hsr",
    "code": "5S6ZHRWTDNJB",
    "reward": "60 stellar jade",
@@ -2523,119 +2522,6 @@
  ],
  "upcoming": [
   {
-   "id": "zzz-up-kafka",
-   "game": "zzz",
-   "name": "Kafka",
-   "status": "official",
-   "src": "official",
-   "sourceName": "Thông báo banner chính thức",
-   "sources": [
-    "Thông báo banner chính thức",
-    "Zenless Zone Zero Wiki"
-   ],
-   "url": "https://www.hoyolab.com/article/47507255",
-   "date": "2027-01-01T11:00:00+07:00",
-   "when": "Banner sắp mở, từ 01/01",
-   "note": "Banner đã công bố trên thông báo chính thức.",
-   "confirmedPlayable": true,
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T17:06:00+07:00",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
-   "portraitV": 4,
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "imgFile": "File:Agent Kafka Portrait.png",
-   "img": "img/zzz/160ec987dc7139.webp",
-   "face": "img/zzz/d5ddce1513a05a.webp"
-  },
-  {
-   "game": "zzz",
-   "name": "Cecilia Lorei",
-   "note": "Công bố qua bài \"Agent Record | Cecilia\"",
-   "status": "official",
-   "when": "Bản 3.5 (dự kiến 13/01/2027)",
-   "id": "zzz-up-4",
-   "date": "2027-01-13T11:00:00+07:00",
-   "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest?cb=20261128053013",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei",
-   "img": "img/zzz/5ac9fcf451c31b.webp",
-   "portraitV": 4,
-   "imgFile": "File:Agent Cecilia Lorei Portrait.png",
-   "face": "img/zzz/17aad1f8cdc1a9.webp",
-   "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-18T17:06:00+07:00",
-   "sourceName": "HoYoLAB",
-   "sources": [
-    "Zenless Zone Zero Wiki",
-    "nanoka",
-    "HoYoLAB"
-   ],
-   "url": "https://www.hoyolab.com/article/47586020",
-   "rarity": "S-Rank",
-   "version": "3.5",
-   "via": "title",
-   "confirmedPlayable": true,
-   "ids": [
-    "zzz-up-cecilia",
-    "zzz-up-cecilia-lorei"
-   ]
-  },
-  {
-   "game": "zzz",
-   "name": "Hugie Hermond",
-   "note": "Công bố qua bài \"Agent Record | Hugie\"",
-   "status": "official",
-   "when": "Bản 3.5 (dự kiến 13/01/2027)",
-   "id": "zzz-up-5",
-   "date": "2027-01-13T11:00:00+07:00",
-   "src": "official",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest?cb=20261128052449",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Hugie_Hermond",
-   "img": "img/zzz/6d5495e4b0c2c2.webp",
-   "portraitV": 4,
-   "imgFile": "File:Agent Hugie Hermond Portrait.png",
-   "face": "img/zzz/d5f053c8446de7.webp",
-   "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-18T17:06:00+07:00",
-   "sourceName": "HoYoLAB",
-   "sources": [
-    "Zenless Zone Zero Wiki",
-    "nanoka",
-    "HoYoLAB"
-   ],
-   "url": "https://www.hoyolab.com/article/47586428",
-   "rarity": "S-Rank",
-   "version": "3.5",
-   "via": "title",
-   "confirmedPlayable": true,
-   "ids": [
-    "zzz-up-hugie",
-    "zzz-up-hugie-hermond"
-   ]
-  },
-  {
-   "game": "zzz",
-   "name": "Nicole (bản SP)",
-   "note": "Leak cộng đồng, chưa xác nhận",
-   "status": "leak",
-   "when": "Bản 3.6",
-   "id": "zzz-up-6",
-   "date": null,
-   "src": "community",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7a/Agent_Nicole_Demara_Portrait.png/revision/latest/scale-to-width-down/900?cb=20240707011646",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara",
-   "img": "img/zzz/6e8c64e2f79c21.webp",
-   "portraitV": 4,
-   "imgFile": "File:Agent Nicole Demara Portrait.png",
-   "face": "img/zzz/eaa9f52095216f.webp",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-17T19:32:00+07:00"
-  },
-  {
    "id": "gi-up-dainsleif",
    "game": "gi",
    "name": "Dainsleif",
@@ -2649,7 +2535,7 @@
    "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
    "when": "Sắp ra mắt",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
    "referer": "https://genshin-impact.fandom.com/",
@@ -2671,7 +2557,7 @@
    "when": "Beta (datamine)",
    "note": "Theo dữ liệu beta (datamine nanoka.cc), chưa công bố chính thức.",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "rarity": "5★",
    "element": "Hydro",
    "weapon": "Polearm",
@@ -2701,7 +2587,7 @@
    "when": "Beta (datamine)",
    "note": "Theo dữ liệu beta (datamine nanoka.cc), chưa công bố chính thức.",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "rarity": "4★",
    "element": "Cryo",
    "weapon": "Catalyst",
@@ -2730,7 +2616,7 @@
    "note": "Công bố qua bài \"Giới Thiệu Nhân Vật | Astra Yao\"",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-17T10:00:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/26/Character_Astra_Yao_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261211162126",
    "imgFile": "File:Character Astra Yao Splash Art.png",
    "wiki": "https://honkai-star-rail.fandom.com/wiki/Astra_Yao",
@@ -2758,7 +2644,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Berta III\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:45:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/ad/Innominate_Negative_Berta_III.png/revision/latest/scale-to-width-down/900?cb=20261211133907",
    "imgFile": "File:Innominate Negative Berta III.png",
@@ -2786,7 +2672,7 @@
    "note": "Công bố qua bài \"Giới Thiệu Nhân Vật | Ellen\"",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-16T10:00:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/8a/Character_Ellen_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261211162142",
    "imgFile": "File:Character Ellen Splash Art.png",
    "wiki": "https://honkai-star-rail.fandom.com/wiki/Ellen",
@@ -2816,7 +2702,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T11:00:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Character_Firefly_%E2%80%A2_Afterflare_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191306",
    "imgFile": "File:Character Firefly • Afterflare Splash Art.png",
@@ -2850,7 +2736,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:40:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Character_Hearthlorn_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191223",
    "imgFile": "File:Character Hearthlorn Splash Art.png",
@@ -2876,7 +2762,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Obsidian\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:50:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5c/Innominate_Negative_Obsidian.png/revision/latest/scale-to-width-down/900?cb=20261211133657",
    "imgFile": "File:Innominate Negative Obsidian.png",
@@ -2902,7 +2788,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Terminus\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:35:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/07/Aeon_Terminus.png/revision/latest/scale-to-width-down/900?cb=20261211132650",
    "imgFile": "File:Aeon Terminus.png",
@@ -2928,7 +2814,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T13:00:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/NPC_The_Other_Trailblazer_%28F%29.png/revision/latest?cb=20261122181140",
    "imgFile": "File:NPC The Other Trailblazer (F).png",
@@ -2955,7 +2841,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Xuan Quan\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:55:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/f4/Innominate_Negative_Xuan_Quan.png/revision/latest/scale-to-width-down/900?cb=20261211133554",
    "imgFile": "File:Innominate Negative Xuan Quan.png",
@@ -2986,7 +2872,7 @@
    "imgFile": "File:Anna Card.jpg",
    "face": "img/ww/6ef35090c20914.webp",
    "firstSeen": "2026-12-16T08:57:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "sourceName": "Kuro Games",
    "sources": [
     "Kuro Games",
@@ -3021,7 +2907,7 @@
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki",
@@ -3052,7 +2938,7 @@
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3078,7 +2964,7 @@
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3087,6 +2973,31 @@
    "ids": [
     "ww-up-cairn"
    ]
+  },
+  {
+   "id": "ww-up-fury-type-arsenal-rebecca",
+   "game": "ww",
+   "name": "Fury-Type Arsenal—Rebecca",
+   "status": "official",
+   "src": "official",
+   "via": "title",
+   "sourceName": "Kuro Games",
+   "sources": [
+    "Kuro Games"
+   ],
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5958",
+   "when": "Đã công bố chính thức",
+   "note": "Công bố qua bài \"Resonator Review | Fury-Type Arsenal—Rebecca\"",
+   "confirmedPlayable": true,
+   "firstSeen": "2026-12-16T15:11:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c5/Rebecca_Card.jpg/revision/latest/scale-to-width-down/506?cb=20260602120436",
+   "imgFile": null,
+   "portraitV": 4,
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/Rebecca",
+   "img": "img/ww/6c69d85e237ab5.webp",
+   "face": "img/ww/b073d4bb879061.webp"
   },
   {
    "game": "ww",
@@ -3104,7 +3015,7 @@
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3130,7 +3041,7 @@
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3156,7 +3067,7 @@
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-18T23:14:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3165,6 +3076,144 @@
    "ids": [
     "ww-up-simulsys"
    ]
+  },
+  {
+   "id": "ww-up-xeno-domain-hacking-lucy",
+   "game": "ww",
+   "name": "Xeno-Domain Hacking—Lucy",
+   "status": "official",
+   "src": "official",
+   "via": "title",
+   "sourceName": "Kuro Games",
+   "sources": [
+    "Kuro Games"
+   ],
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5957",
+   "when": "Đã công bố chính thức",
+   "note": "Công bố qua bài \"Resonator Review | Xeno-Domain Hacking—Lucy\"",
+   "confirmedPlayable": true,
+   "firstSeen": "2026-12-16T14:51:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
+   "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/3/32/Lucy_Card.jpg/revision/latest/scale-to-width-down/506?cb=20260603133404",
+   "imgFile": null,
+   "portraitV": 4,
+   "referer": "https://wutheringwaves.fandom.com/",
+   "wiki": "https://wutheringwaves.fandom.com/wiki/Lucy",
+   "img": "img/ww/b4f1ce96cf9e87.webp",
+   "face": "img/ww/6825041fcb87af.webp"
+  },
+  {
+   "id": "zzz-up-kafka",
+   "game": "zzz",
+   "name": "Kafka",
+   "status": "official",
+   "src": "official",
+   "sourceName": "Thông báo banner chính thức",
+   "sources": [
+    "Thông báo banner chính thức",
+    "Zenless Zone Zero Wiki"
+   ],
+   "url": "https://www.hoyolab.com/article/47507255",
+   "date": "2027-01-01T11:00:00+07:00",
+   "when": "Banner sắp mở, từ 01/01",
+   "note": "Banner đã công bố trên thông báo chính thức.",
+   "confirmedPlayable": true,
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
+   "portraitV": 4,
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "imgFile": "File:Agent Kafka Portrait.png",
+   "img": "img/zzz/160ec987dc7139.webp",
+   "face": "img/zzz/d5ddce1513a05a.webp"
+  },
+  {
+   "game": "zzz",
+   "name": "Cecilia Lorei",
+   "note": "Công bố qua bài \"Agent Record | Cecilia\"",
+   "status": "official",
+   "when": "Bản 3.5 (dự kiến 13/01/2027)",
+   "id": "zzz-up-4",
+   "date": "2027-01-13T11:00:00+07:00",
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest?cb=20261128053013",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei",
+   "img": "img/zzz/5ac9fcf451c31b.webp",
+   "portraitV": 4,
+   "imgFile": "File:Agent Cecilia Lorei Portrait.png",
+   "face": "img/zzz/17aad1f8cdc1a9.webp",
+   "firstSeen": "2026-11-28T09:00:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
+   "sourceName": "HoYoLAB",
+   "sources": [
+    "Zenless Zone Zero Wiki",
+    "nanoka",
+    "HoYoLAB"
+   ],
+   "url": "https://www.hoyolab.com/article/47586020",
+   "rarity": "S-Rank",
+   "version": "3.5",
+   "via": "title",
+   "confirmedPlayable": true,
+   "ids": [
+    "zzz-up-cecilia",
+    "zzz-up-cecilia-lorei"
+   ]
+  },
+  {
+   "game": "zzz",
+   "name": "Hugie Hermond",
+   "note": "Công bố qua bài \"Agent Record | Hugie\"",
+   "status": "official",
+   "when": "Bản 3.5 (dự kiến 13/01/2027)",
+   "id": "zzz-up-5",
+   "date": "2027-01-13T11:00:00+07:00",
+   "src": "official",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest?cb=20261128052449",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Hugie_Hermond",
+   "img": "img/zzz/6d5495e4b0c2c2.webp",
+   "portraitV": 4,
+   "imgFile": "File:Agent Hugie Hermond Portrait.png",
+   "face": "img/zzz/d5f053c8446de7.webp",
+   "firstSeen": "2026-11-28T10:00:00+07:00",
+   "updatedAt": "2026-12-19T22:28:00+07:00",
+   "sourceName": "HoYoLAB",
+   "sources": [
+    "Zenless Zone Zero Wiki",
+    "nanoka",
+    "HoYoLAB"
+   ],
+   "url": "https://www.hoyolab.com/article/47586428",
+   "rarity": "S-Rank",
+   "version": "3.5",
+   "via": "title",
+   "confirmedPlayable": true,
+   "ids": [
+    "zzz-up-hugie",
+    "zzz-up-hugie-hermond"
+   ]
+  },
+  {
+   "game": "zzz",
+   "name": "Nicole (bản SP)",
+   "note": "Leak cộng đồng, chưa xác nhận",
+   "status": "leak",
+   "when": "Bản 3.6",
+   "id": "zzz-up-6",
+   "date": null,
+   "src": "community",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7a/Agent_Nicole_Demara_Portrait.png/revision/latest/scale-to-width-down/900?cb=20240707011646",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara",
+   "img": "img/zzz/6e8c64e2f79c21.webp",
+   "portraitV": 4,
+   "imgFile": "File:Agent Nicole Demara Portrait.png",
+   "face": "img/zzz/eaa9f52095216f.webp",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-17T19:32:00+07:00"
   }
  ],
  "floating": [
