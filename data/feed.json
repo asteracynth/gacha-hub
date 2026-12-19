@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:14:00+07:00",
+ "updatedAt": "2026-12-19T09:24:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -830,6 +830,16 @@
    "img": "img/idv/6a8678bd21c001.webp"
   },
   {
+   "id": "idv-off-share-poster-20261126",
+   "game": "idv",
+   "kind": "event",
+   "title": "Share Poster",
+   "start": "2026-11-26T10:00:00+07:00",
+   "end": "2026-12-26T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261126/35288_1320959.html"
+  },
+  {
    "end": "2026-12-26T22:59:00+07:00",
    "game": "idv",
    "id": "idv-snow-child",
@@ -841,6 +851,83 @@
    "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
    "free": true,
    "src": "official"
+  },
+  {
+   "id": "idv-off-magical-christmas-adventure-20261217",
+   "game": "idv",
+   "kind": "event",
+   "title": "Magical Christmas Adventure",
+   "start": "2026-12-17T10:00:00+07:00",
+   "end": "2027-01-06T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
+   "summary": "Sự kiện Magical Christmas Adventure yêu cầu hoàn thành điểm danh hằng ngày và các chương truyện, đồng thời thu thập Wish Fruit. Phần thưởng gồm lựa chọn một trong hai Trang phục Giáng sinh hạng B, Ảnh chân dung sự kiện, Khung ảnh chân dung sự kiện, Graffiti sự kiện và nhiều phần thưởng khác."
+  },
+  {
+   "id": "idv-off-yuletide-nocturne-public-map-20261217",
+   "game": "idv",
+   "kind": "event",
+   "title": "“Yuletide Nocturne” Public Map",
+   "start": "2026-12-17T10:00:00+07:00",
+   "end": "2027-01-28T07:00:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
+   "summary": "Bản đồ công cộng \"Yuletide Nocturne\" đã mở. Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng, gồm nội thất hạng A Singing Cactus, nội thất hạng B Reindeer Balloon, graffiti Wish Magic, Điểm thân mật, Mảnh ghép và các phần thưởng khác."
+  },
+  {
+   "id": "idv-off-yuletide-gift-hunt-20261217",
+   "game": "idv",
+   "kind": "event",
+   "title": "“Yuletide Gift Hunt”",
+   "start": "2026-12-17T10:00:00+07:00",
+   "end": "2027-01-06T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
+   "summary": "Sự kiện \"Yuletide Gift Hunt\" mang không khí lễ hội đến nhật ký với tuyết rơi và các cảnh Giáng sinh, kèm chương truyện mới. Các tinh linh của Rừng Phép Thuật ban phước và đưa phép ước vào câu chuyện. Bài viết không nêu cách tham gia hay phần thưởng cụ thể."
+  },
+  {
+   "id": "idv-off-2026-ijl-fall-tournament-finals-20261217",
+   "game": "idv",
+   "kind": "event",
+   "title": "2026 IJL Fall Tournament Finals",
+   "start": "2026-12-17T10:00:00+07:00",
+   "end": "2027-01-13T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
+   "summary": "Vòng chung kết Giải đấu IJL Mùa thu 2026 cho phép dùng miễn phí có thời hạn một số nhân vật, dựa trên việc họ xuất hiện trong các trận đấu vòng thường của giải. Danh sách đầy đủ nhân vật được xem trên trang sự kiện trong game."
+  },
+  {
+   "id": "idv-off-character-day-emma-woods-20261220",
+   "game": "idv",
+   "kind": "event",
+   "title": "Character Day (Emma Woods)",
+   "start": "2026-12-20T23:00:00+07:00",
+   "end": "2026-12-21T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
+   "summary": "Sự kiện Character Day dành cho Emma Woods (Gardener). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; ai đã nhận phần thưởng năm trước có thể nhận phần thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng cũ có thể đổi tại Cửa hàng sự kiện."
+  },
+  {
+   "id": "idv-off-character-day-leo-20261220",
+   "game": "idv",
+   "kind": "event",
+   "title": "Character Day (Leo)",
+   "start": "2026-12-20T23:00:00+07:00",
+   "end": "2026-12-21T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
+   "summary": "Sự kiện Character Day dành cho Leo (Hell Ember). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; ai đã nhận phần thưởng năm trước có thể nhận phần thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng cũ có thể đổi tại Cửa hàng sự kiện."
+  },
+  {
+   "id": "idv-off-character-day-melly-plinius-20261221",
+   "game": "idv",
+   "kind": "event",
+   "title": "Character Day (Melly Plinius)",
+   "start": "2026-12-21T23:00:00+07:00",
+   "end": "2026-12-22T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
+   "summary": "Sự kiện Character Day dành cho Melly Plinius (Entomologist, \"Queen Bee\"). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; ai đã nhận phần thưởng năm trước có thể nhận phần thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng cũ có thể đổi tại Cửa hàng sự kiện."
   },
   {
    "id": "pp-post-47653349",

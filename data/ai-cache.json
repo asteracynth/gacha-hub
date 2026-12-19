@@ -1197,5 +1197,40 @@
  "tg:StarRailLeaks:14770": {
   "at": "2026-12-18T16:14:12.640Z",
   "entries": []
+ },
+ "sum:idv-off-magical-christmas-adventure-20261217:100f1e2f95": "Sự kiện Magical Christmas Adventure yêu cầu hoàn thành điểm danh hằng ngày và các chương truyện, đồng thời thu thập Wish Fruit. Phần thưởng gồm lựa chọn một trong hai Trang phục Giáng sinh hạng B, Ảnh chân dung sự kiện, Khung ảnh chân dung sự kiện, Graffiti sự kiện và nhiều phần thưởng khác.",
+ "sum:idv-off-yuletide-nocturne-public-map-20261217:4f8cf8590d": "Bản đồ công cộng \"Yuletide Nocturne\" đã mở. Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng, gồm nội thất hạng A Singing Cactus, nội thất hạng B Reindeer Balloon, graffiti Wish Magic, Điểm thân mật, Mảnh ghép và các phần thưởng khác.",
+ "sum:idv-off-yuletide-gift-hunt-20261217:02a3b72783": "Sự kiện \"Yuletide Gift Hunt\" mang không khí lễ hội đến nhật ký với tuyết rơi và các cảnh Giáng sinh, kèm chương truyện mới. Các tinh linh của Rừng Phép Thuật ban phước và đưa phép ước vào câu chuyện. Bài viết không nêu cách tham gia hay phần thưởng cụ thể.",
+ "sum:idv-off-character-day-emma-woods-20261220:8755bb55bc": "Sự kiện Character Day dành cho Emma Woods (Gardener). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; ai đã nhận phần thưởng năm trước có thể nhận phần thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng cũ có thể đổi tại Cửa hàng sự kiện.",
+ "sum:idv-off-character-day-leo-20261220:16b7ea5dc3": "Sự kiện Character Day dành cho Leo (Hell Ember). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; ai đã nhận phần thưởng năm trước có thể nhận phần thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng cũ có thể đổi tại Cửa hàng sự kiện.",
+ "sum:idv-off-character-day-melly-plinius-20261221:8ed3a58700": "Sự kiện Character Day dành cho Melly Plinius (Entomologist, \"Queen Bee\"). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; ai đã nhận phần thưởng năm trước có thể nhận phần thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng cũ có thể đổi tại Cửa hàng sự kiện.",
+ "sum:idv-off-2026-ijl-fall-tournament-finals-20261217:b248236820": "Vòng chung kết Giải đấu IJL Mùa thu 2026 cho phép dùng miễn phí có thời hạn một số nhân vật, dựa trên việc họ xuất hiện trong các trận đấu vòng thường của giải. Danh sách đầy đủ nhân vật được xem trên trang sự kiện trong game.",
+ "news:idv-off-magical-christmas-adventure-20261217": {
+  "text": "Sự kiện Magical Christmas Adventure (17/12/2026 – 6/1/2027) thưởng khi hoàn thành điểm danh hằng ngày, các chương truyện và thu thập Wish Fruit. Phần thưởng gồm một trong hai Trang phục Giáng sinh hạng B, Ảnh chân dung, Khung ảnh và Graffiti sự kiện.",
+  "at": "2026-12-19T02:24:12.381Z"
+ },
+ "news:idv-off-yuletide-nocturne-public-map-20261217": {
+  "text": "Bản đồ công cộng \"Yuletide Nocturne\" đã mở (17/12/2026 – 28/1/2027). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng như nội thất Singing Cactus (hạng A), Reindeer Balloon (hạng B), Graffiti Wish Magic, điểm thân mật và mảnh ghép.",
+  "at": "2026-12-19T02:24:12.381Z"
+ },
+ "news:idv-off-yuletide-gift-hunt-20261217": {
+  "text": "Sự kiện \"Yuletide Gift Hunt\" (17/12/2026 – 6/1/2027) mở ra chương truyện mới với cảnh tuyết rơi, phép ước nguyện từ các tinh linh Rừng Phép Thuật và những cảnh lễ hội trong nhật ký.",
+  "at": "2026-12-19T02:24:12.381Z"
+ },
+ "news:idv-off-character-day-emma-woods-20261220": {
+  "text": "Ngày kỷ niệm nhân vật Emma Woods (Gardener) diễn ra vào 21/12. Hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; phần thưởng năm trước có thể đổi tại Cửa hàng sự kiện.",
+  "at": "2026-12-19T02:24:12.381Z"
+ },
+ "news:idv-off-character-day-leo-20261220": {
+  "text": "Ngày kỷ niệm nhân vật Leo (Hell Ember) diễn ra vào 21/12. Hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; phần thưởng năm trước có thể đổi tại Cửa hàng sự kiện.",
+  "at": "2026-12-19T02:24:12.381Z"
+ },
+ "news:idv-off-character-day-melly-plinius-20261221": {
+  "text": "Ngày kỷ niệm nhân vật Melly Plinius (Entomologist, \"Queen Bee\") diễn ra vào 22/12. Hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; phần thưởng năm trước có thể đổi tại Cửa hàng sự kiện.",
+  "at": "2026-12-19T02:24:12.381Z"
+ },
+ "news:idv-off-2026-ijl-fall-tournament-finals-20261217": {
+  "text": "Vòng chung kết IJL Fall Tournament 2026 (17/12/2026 – 13/1/2027) cho phép dùng miễn phí có thời hạn một số nhân vật, dựa trên các nhân vật đã xuất hiện ở vòng đấu thường. Danh sách đầy đủ có trong trang sự kiện trong game.",
+  "at": "2026-12-19T02:24:12.381Z"
  }
 }
