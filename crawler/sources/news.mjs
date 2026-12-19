@@ -213,7 +213,7 @@ export function pickNews(articles, {
     out.push({
       id,
       game: a.game,
-      tag: cls.tag,
+      tag: NEWS_TAGS.includes(a.tag) ? a.tag : cls.tag,
       title: displayTitle,
       summary,
       url: a.url.trim(),

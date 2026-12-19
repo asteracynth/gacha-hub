@@ -1,6 +1,7 @@
-// Identity V: the official news site has no readable list, so seasons and events come from the
-// Identity V wiki (community tier). Only seasons and events are tracked.
+// Identity V: seasons come from the Identity V wiki (community tier); events come from the official English news
+// posts (idv-official.mjs; the wiki lags weeks behind) plus the wiki's "<year> Events" category. Only seasons and events are tracked.
 import { http, fromServer, isoVN } from '../lib/util.mjs';
+import { crawlIdvOfficial } from './idv-official.mjs';
 
 const API = 'https://id5.fandom.com/api.php';
 const MONTHS = { january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12 };
@@ -21,8 +22,8 @@ async function contents(titles) {
   return Object.values(r.query?.pages || {}).map(p => ({ title: p.title, text: p.revisions?.[0]?.slots?.main?.['*'] || '' }));
 }
 
-export async function crawlIdv() {
-  const now = new Date(), items = [];
+async function crawlWiki(now) {
+  const items = [];
   // current season: the highest "Season N" page
   const ap = await http(`${API}?action=query&list=allpages&apprefix=Season%20&aplimit=500&format=json`);
   const nums = (ap.query?.allpages || []).map(p => +(p.title.match(/^Season (\d+)$/) || [])[1]).filter(Boolean).sort((a, b) => b - a);
@@ -52,6 +53,31 @@ export async function crawlIdv() {
       }
     }
   }
-  if (!items.length) throw new Error('không đọc được mùa hay event nào');
-  return { items, note: `${items.filter(i => i.kind === 'patch').length} mùa, ${items.filter(i => i.kind === 'event').length} event` };
+  return items;
+}
+
+const STOP = new Set(['event', 'events', 'part', 'crossover', 'festival', 'the', 'and', 'with', 'identity']);
+const words = t => new Set(String(t || '').toLowerCase().match(/[a-z]{4,}/g)?.filter(w => !STOP.has(w)) || []);
+// same event on the wiki and on the official site: same title, or dates within a day and a shared keyword
+export function sameEvent(a, b) {
+  if (normTitle(a.title) === normTitle(b.title)) return true;
+  const near = (x, y) => Math.abs(+new Date(x) - +new Date(y)) <= 864e5;
+  if (!near(a.start, b.start) || !near(a.end, b.end)) return false;
+  const wb = words(b.title);
+  return [...words(a.title)].some(w => wb.has(w));
+}
+const normTitle = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+export async function crawlIdv({ now = new Date() } = {}) {
+  const errs = [];
+  const wiki = await crawlWiki(now).catch(e => { errs.push(`wiki: ${e.message}`); return []; });
+  const off = await crawlIdvOfficial({ now }).catch(e => { errs.push(`trang chính thức: ${e.message}`); return { items: [], articles: [], posts: 0 }; });
+  const items = [...wiki.filter(i => i.kind !== 'event' || !off.items.some(o => sameEvent(i, o))), ...off.items];
+  if (!items.length) throw new Error(`không đọc được mùa hay event nào (${errs.join('; ') || 'nguồn trả rỗng'})`);
+  const events = items.filter(i => i.kind === 'event').length;
+  return {
+    items, articles: off.articles,
+    // Identity V always has an event running; an empty list means the source or its parser broke, not "no events"
+    warn: !events ? 'không thấy event nào đang/sắp diễn ra (nguồn có thể đã đổi cấu trúc)' : errs.join('; '),
+    note: `${items.filter(i => i.kind === 'patch').length} mùa, ${events} event (${off.items.length} từ trang chính thức, ${off.posts} bài), ${off.articles.length} bài tin${errs.length ? `; lỗi: ${errs.join('; ')}` : ''}`
+  };
 }

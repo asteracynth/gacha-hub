@@ -16,6 +16,7 @@ import { dueGames } from './lib/schedule.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
 import { crawlIdv } from './sources/idv.mjs';
+import { sourceWarning, gameHealth } from './lib/health.mjs';
 import { endgameItems, livestreamItems, zzzEndgame, hsrEndgame } from './rules.mjs';
 import { aiAvailable, askJson, pruneAiCache } from './ai/claude.mjs';
 import { extractPictures, keyOf, getCachedExtraction } from './ai/extract.mjs';
@@ -64,13 +65,13 @@ for (const u of (feed.upcoming || [])) {
 }
 
 const SOURCES = {
-  gi: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  zzz: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  hsr: [['Thông báo trong game', g => crawlAnn(g)], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['HoYo Codes', g => crawlHoyoCodes(g)], ['gameta.gg', g => crawlGameta(g)]],
-  ww: [['Kuro Games', () => crawlKuro()]],
-  tft: [['Riot Games', () => crawlRiot()]],
-  idv: [['Wiki Identity V', () => crawlIdv()]]
+  gi: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  zzz: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  hsr: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['HoYo Codes', g => crawlHoyoCodes(g)], ['gameta.gg', g => crawlGameta(g), { expectsItems: true }]],
+  ww: [['Kuro Games', () => crawlKuro(), { expectsItems: true }]],
+  tft: [['Riot Games', () => crawlRiot(), { expectsItems: true }]],
+  idv: [['Identity V (chính thức + wiki)', () => crawlIdv(), { expectsItems: true }]]
 };
 
 const force = /^(1|true|yes)$/i.test(String(process.env.CRAWL_FORCE || '').trim());
@@ -88,12 +89,14 @@ const crawledOk = new Set();
 const viTitles = {}, floatRes = {}, itemRes = {}, codeRes = {}, articles = [], covers = {}, calendars = {}, livestreams = {}, summaries = {}, eventPages = [];
 for (const [game, list] of Object.entries(SOURCES)) {
   if (!due.has(game)) continue;
-  const ok = [], bad = [], notes = [];
+  const ok = [], bad = [], warned = [], notes = [];
   let items = [], codeMap = null;
-  for (const [name, fn] of list) {
+  for (const [name, fn, opts] of list) {
     try {
       const r = await fn(game);
       ok.push(name);
+      const warnMsg = sourceWarning(r, opts);
+      if (warnMsg) { warned.push({ name, msg: warnMsg }); log('CẢNH BÁO', game, name, warnMsg); }
       if (r.items) items.push(...r.items);
       if (r.floating) floatRes[game] = r.floating;
       if (r.viTitles) viTitles[game] = r.viTitles;
@@ -131,10 +134,10 @@ for (const [game, list] of Object.entries(SOURCES)) {
   const prev = health.games[game] || {};
   health.games[game] = {
     source: list.map(([n]) => n).join(' + '),
-    status: !ok.length ? 'error' : bad.length ? 'warn' : 'ok',
+    status: gameHealth({ ok, bad, warned }).status,
     lastOk: ok.length ? now.toISOString() : prev.lastOk || null,
     lastRun: now.toISOString(),
-    note: bad.length ? `Không lấy được: ${bad.join(', ')}. Giữ dữ liệu cũ cho phần này.` : '',
+    note: gameHealth({ ok, bad, warned }).note,
     detail: notes
   };
 }

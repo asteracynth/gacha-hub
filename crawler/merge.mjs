@@ -12,7 +12,7 @@ import { isValidCharacterName, isVariantName, buildReleasedMap, isReleasedCharac
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
 const ver = s => (String(s || '').match(/\b(\d+\.\d+)\b/) || [])[1];
 const overlap = (a, b) => new Date(a.start) < new Date(b.end) && new Date(b.start) < new Date(a.end);
-const CRAWLER_ID = /-(ann|post|v\d|wiki|s\d)/;
+const CRAWLER_ID = /-(ann|post|v\d|wiki|off|s\d)/;
 
 export function covers(n, o) {
   if (n.game !== o.game || n.kind !== o.kind) return false;
