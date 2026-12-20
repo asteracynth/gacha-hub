@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-20T07:55:00+07:00",
+ "updatedAt": "2026-12-20T22:41:00+07:00",
  "items": [
+  {
+   "id": "hsr-post-47881217",
+   "game": "hsr",
+   "tag": "media",
+   "title": "Trailer Hợp Tác Honkai: Star Rail × Zenless Zone Zero - \"Vua Drama\"",
+   "summary": "Trailer hợp tác Honkai: Star Rail × Zenless Zone Zero có tên \"Vua Drama\", giới thiệu dàn nhân vật lồng tiếng Anh gồm Ellen, Astra Yao, Aeon ★ Aha, Yao Guang và Pom-Pom. Bài trích một đoạn thoại nói về yếu tố cần có của một bộ phim kinh điển.",
+   "url": "https://www.hoyolab.com/article/47881217",
+   "img": "img/hsr/af49908f331bda.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-20T11:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47881218",
+   "game": "gi",
+   "tag": "news",
+   "title": "\"This love... all along, it was mine.\" | The Tsaritsa's Recollection",
+   "summary": "Bài viết về câu chuyện The Tsaritsa's Recollection với trích dẫn \"Tình yêu này... suốt bấy lâu nay, là của ta.\" Nội dung suy ngẫm rằng nói về tình yêu thì dễ, nhưng thực hành tình yêu luôn khó hơn nhiều so với tưởng tượng.",
+   "url": "https://www.hoyolab.com/article/47881218",
+   "img": "img/gi/a7815c55af3402.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
+   "source": "HoYoLAB",
+   "date": "2026-12-20T11:00:00+07:00"
+  },
   {
    "id": "zzz-post-47871431",
    "game": "zzz",
@@ -48,6 +72,18 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/9c7db384a1d31b7542750423826e9457_6151273480171487397.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-19T10:00:00+07:00"
+  },
+  {
+   "id": "ww-kuro-6025",
+   "game": "ww",
+   "tag": "character",
+   "title": "Resonator Review | Guiding Starlance—Aemeath",
+   "summary": "Bài đánh giá Resonator Aemeath (Guiding Starlance): từng là Exostrider Synchronist của Rabelle College, nay là một bóng ma kỹ thuật số hát khẽ giữa các vì sao.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6025",
+   "img": "img/ww/c5863360ac15e3.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/no09ricbwiynktlrxl-1797646195492.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-18T23:14:00+07:00"
   },
   {
    "id": "ww-kuro-6015",
@@ -380,8 +416,8 @@
    "title": "Post-Lament Anthropocene: Stars Intertwined | Anna",
    "summary": "Trailer/hình ảnh nhân vật Anna trong bối cảnh \"Post-Lament Anthropocene: Stars Intertwined\", kèm lời thoại về khát vọng và lời mời khiêu vũ.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5947",
-   "img": "img/ww/2b39a25c14fe92.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/hs2sg3ip036td9il74-1797386055256.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-16T08:57:00+07:00"
   },
@@ -462,7 +498,7 @@
    "game": "ww",
    "tag": "news",
    "title": "New Region Preview I | New Federation: Sierra Buffalo, Coming Soon!",
-   "summary": "Discover the environments and events of the new region!",
+   "summary": "Bài xem trước khu vực mới I, giới thiệu Federation mới Sierra Buffalo sắp ra mắt, cùng môi trường và sự kiện của khu vực này.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5937",
    "img": "",
    "imgSrc": "",
@@ -474,7 +510,7 @@
    "game": "hsr",
    "tag": "news",
    "title": "\"Tìm thấy tôi, và... phía sau tôi\"",
-   "summary": "Let the Finality lend you THEIR vision for half a minute...",
+   "summary": "Bài đăng có tiêu đề \"Tìm thấy tôi, và... phía sau tôi\", nêu rằng Finality cho người chơi mượn tầm nhìn của họ trong nửa phút.",
    "url": "https://www.hoyolab.com/article/47798917",
    "img": "img/hsr/944cbf7c0e5f42.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/48112f0fb5052fa872be3a4009a65b4a_8198701902802732419.jpg",
@@ -486,7 +522,7 @@
    "game": "gi",
    "tag": "media",
    "title": "[Genshin Impact] Giới Thiệu Nhân Vật - Danica: Lưỡi Neo Xoay Chuyển",
-   "summary": "Anything can stand in your way. Your enemies, your surroundings, even... your allies. Raise your blade and sweep them all aside.",
+   "summary": "Giới thiệu nhân vật Danica trong Genshin Impact với lưỡi neo xoay chuyển. Nội dung nhấn mạnh khả năng gạt bỏ mọi trở ngại, kể cả đồng minh, bằng lưỡi kiếm.",
    "url": "https://www.hoyolab.com/article/47798916",
    "img": "img/gi/1b1e7cd2fdafd2.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/6ae9220874324a644830c2a5ba525b8e_708042320126108640.jpeg",
@@ -498,7 +534,7 @@
    "game": "pp",
    "tag": "media",
    "title": "PV Cách Chơi Petit Planet | Lễ Hội Quà Tinh Tú",
-   "summary": "As bells ring in Starry Surprise Day, Snowflakes bring blessings to the whole world. Tonight, the stars and gifts are with us all!",
+   "summary": "PV cách chơi Petit Planet cho sự kiện giới hạn Lễ Hội Quà Tinh Tú (Starry Surprise Day), bắt đầu lúc 06:00 ngày 16/12 theo giờ server.",
    "url": "https://www.hoyolab.com/article/47798202",
    "img": "img/pp/33355f52d450bc.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/a2aa9db3721c99b81e3025f455e3ce07_2014886148369283910.jpg",
@@ -510,7 +546,7 @@
    "game": "ww",
    "tag": "news",
    "title": "Regarding Minimum Operating System Versions Supported for Wuthering Waves on iOS and Mac",
-   "summary": "Dear Rovers, In accordance with the latest policies regarding iOS and Mac, starting from Version 4.0, the minimum operating system versions supported for Wuthering Waves on these platforms will be…",
+   "summary": "Thông báo về phiên bản hệ điều hành tối thiểu được hỗ trợ cho Wuthering Waves trên iOS và Mac, áp dụng từ phiên bản 4.0 theo chính sách mới của hai nền tảng này. Nội dung bài bị cắt ở phần cuối.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5919",
    "img": "",
    "imgSrc": "",
@@ -684,42 +720,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/db42ef81da9b9f0ab014d09ec568083a_3820736633719163803.png",
    "source": "HoYoLAB",
    "date": "2026-12-12T12:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47766117",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare",
-   "summary": "\"It's been a while. Now that I've claimed the Glamoth legacy from Terra Innominata, I can finally meet you in the sunlight. Just an ordinary girl, getting to know you all over again.",
-   "url": "https://www.hoyolab.com/article/47766117",
-   "img": "img/hsr/97df860da3378b.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/6e49715d6ea0f41315c780f69769ba9e_954581772710544774.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-12T11:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5900",
-   "game": "ww",
-   "tag": "news",
-   "title": "New Resonance Mode Revealed | Tune Concord",
-   "summary": "Following the Version 4.0 update, a new Resonance Mode will become available for some Resonators: Tune Concord. Get a sneak peek now!",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5900",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-11T20:44:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5899",
-   "game": "ww",
-   "tag": "news",
-   "title": "Post-Lament Anthropocene: Enemies — Collection of Small & Medium Size Echoes in the New Federation: Sierra Buffalo",
-   "summary": "",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5899",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-11T20:41:00+07:00"
   }
  ]
 }

@@ -1284,5 +1284,66 @@
  "tg:StarRailLeaks:14777": {
   "at": "2026-12-19T15:28:22.465Z",
   "entries": []
+ },
+ "news:hsr-post-47881217": {
+  "text": "Trailer hợp tác Honkai: Star Rail × Zenless Zone Zero có tên \"Vua Drama\", giới thiệu dàn nhân vật lồng tiếng Anh gồm Ellen, Astra Yao, Aeon ★ Aha, Yao Guang và Pom-Pom. Bài trích một đoạn thoại nói về yếu tố cần có của một bộ phim kinh điển.",
+  "at": "2026-12-20T15:41:15.610Z"
+ },
+ "news:gi-post-47881218": {
+  "text": "Bài viết về câu chuyện The Tsaritsa's Recollection với trích dẫn \"Tình yêu này... suốt bấy lâu nay, là của ta.\" Nội dung suy ngẫm rằng nói về tình yêu thì dễ, nhưng thực hành tình yêu luôn khó hơn nhiều so với tưởng tượng.",
+  "at": "2026-12-20T15:41:15.610Z"
+ },
+ "news:ww-kuro-6025": {
+  "text": "Bài đánh giá Resonator Aemeath (Guiding Starlance): từng là Exostrider Synchronist của Rabelle College, nay là một bóng ma kỹ thuật số hát khẽ giữa các vì sao.",
+  "at": "2026-12-20T15:41:15.610Z"
+ },
+ "news:ww-kuro-5937": {
+  "text": "Bài xem trước khu vực mới I, giới thiệu Federation mới Sierra Buffalo sắp ra mắt, cùng môi trường và sự kiện của khu vực này.",
+  "at": "2026-12-20T15:41:15.610Z"
+ },
+ "news:hsr-post-47798917": {
+  "text": "Bài đăng có tiêu đề \"Tìm thấy tôi, và... phía sau tôi\", nêu rằng Finality cho người chơi mượn tầm nhìn của họ trong nửa phút.",
+  "at": "2026-12-20T15:41:15.610Z"
+ },
+ "news:gi-post-47798916": {
+  "text": "Giới thiệu nhân vật Danica trong Genshin Impact với lưỡi neo xoay chuyển. Nội dung nhấn mạnh khả năng gạt bỏ mọi trở ngại, kể cả đồng minh, bằng lưỡi kiếm.",
+  "at": "2026-12-20T15:41:15.610Z"
+ },
+ "news:pp-post-47798202": {
+  "text": "PV cách chơi Petit Planet cho sự kiện giới hạn Lễ Hội Quà Tinh Tú (Starry Surprise Day), bắt đầu lúc 06:00 ngày 16/12 theo giờ server.",
+  "at": "2026-12-20T15:41:15.610Z"
+ },
+ "news:ww-kuro-5919": {
+  "text": "Thông báo về phiên bản hệ điều hành tối thiểu được hỗ trợ cho Wuthering Waves trên iOS và Mac, áp dụng từ phiên bản 4.0 theo chính sách mới của hai nền tảng này. Nội dung bài bị cắt ở phần cuối.",
+  "at": "2026-12-20T15:41:15.610Z"
+ },
+ "tg:StarRailLeaks:14778": {
+  "at": "2026-12-20T15:41:15.610Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14779": {
+  "at": "2026-12-20T15:41:15.610Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14780": {
+  "at": "2026-12-20T15:41:15.610Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14781": {
+  "at": "2026-12-20T15:41:15.610Z",
+  "entries": [
+   {
+    "name": "Mikhail",
+    "confidence": "low",
+    "postId": "14781",
+    "version": "4.8"
+   },
+   {
+    "name": "Opal",
+    "confidence": "low",
+    "postId": "14781",
+    "version": "4.8"
+   }
+  ]
  }
 }
