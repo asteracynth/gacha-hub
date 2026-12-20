@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:28:22.465Z",
+ "updatedAt": "2026-12-20T00:55:42.425Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
@@ -52,8 +52,8 @@
   "idv": {
    "source": "Identity V (chính thức + wiki)",
    "status": "ok",
-   "lastOk": "2026-12-19T02:24:12.381Z",
-   "lastRun": "2026-12-19T02:24:12.381Z",
+   "lastOk": "2026-12-20T00:55:42.425Z",
+   "lastRun": "2026-12-20T00:55:42.425Z",
    "note": "",
    "detail": [
     "Identity V (chính thức + wiki): 2 mùa, 8 event (8 từ trang chính thức, 4 bài), 8 bài tin"
@@ -90,21 +90,15 @@
  },
  "ai": {
   "status": "ok",
-  "done": [
-   "✨ The Petit Planet Season of Snowfall event calendar is here!: 21 event, thêm 8, điền quà 0 (đã đọc trước đó)",
-   "Upcoming Events in Wuthering Waves Version 3.8: 4 event, thêm 1, điền quà 0 (đã đọc trước đó)",
-   "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Special Program | Intel Report: 8 banner, thêm 4 (đã đọc trước đó)"
-  ],
-  "failed": [
-   "A Brief on the Version 4.8 Special Program: haiku-1 không đọc được banner nào | haiku-2 không đọc được banner nào | sonnet không đọc được banner nào"
-  ],
-  "summaries": "32 event có tóm tắt, mới 0 (Sonnet 0), lỗi 2, chờ 0",
-  "newsSummaries": "30 tin có tóm tắt, mới 8, lỗi 0, chờ 21",
-  "lastRun": "2026-12-19T15:28:22.465Z"
+  "done": [],
+  "failed": [],
+  "summaries": "7 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
+  "newsSummaries": "7 tin có tóm tắt, mới 0, lỗi 0, chờ 0",
+  "lastRun": "2026-12-20T00:55:42.425Z"
  },
  "leaks": {
   "status": "ok",
-  "lastRun": "2026-12-19T15:28:22.465Z",
+  "lastRun": "2026-12-20T00:55:42.425Z",
   "note": "",
   "sources": {
    "wiki": {
