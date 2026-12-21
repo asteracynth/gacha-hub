@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "steam-1852363463746944",
+   "game": "inZOI",
+   "title": "Script Mod Starter Sprint – Winners Announcement Postponed",
+   "summary": "Hello, Creators.Given the volume of submissions and supporting materials, our review process is taking longer than anticipated.As a result, the announcement of the winners, originally scheduled for December 21, is now expected to take place",
+   "date": "2026-12-21",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746944",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
    "id": "steam-1852363463737166",
    "game": "Graveyard Keeper 2",
    "title": "Update 1.014 is live",
@@ -42,17 +53,6 @@
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727223",
    "source": "Steam",
    "tag": "update",
-   "big": false
-  },
-  {
-   "id": "steam-1852363463723214",
-   "game": "inZOI",
-   "title": "Canvas Maintenance Notice",
-   "summary": "Hello, Creators.Canvas will be temporarily undergoing maintenance during the following period.Please check the information below for more details.◆ Details◽️ Maintenance Period: December 17, 2026 (Thu), 01:00 - 02:00 (UTC)※ The maintenance ",
-   "date": "2026-12-16",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723214",
-   "source": "Steam",
-   "tag": "news",
    "big": false
   },
   {
@@ -136,49 +136,49 @@
  ],
  "suggestions": [
   {
-   "name": "Coral Island",
-   "appid": 1158160,
-   "why": "Nông trại pixel art rực rỡ kết hợp với nhịp sống chậm rãi trên một hòn đảo nhiệt đới đầy bí ẩn.",
-   "price": "385.000₫",
-   "discount": 0,
-   "url": "https://store.steampowered.com/app/1158160",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/b689ac556b173bd042921a339f50d45d031ac6f7/header_alt_assets_7.jpg?t=1796663532",
+   "name": "Graveyard Keeper",
+   "appid": 599140,
+   "why": "Quản lý nghĩa trang u ám với pixel art chi tiết, nhịp làm việc chậm và không khí lạnh lẽo.",
+   "price": "65.000₫",
+   "discount": 75,
+   "url": "https://store.steampowered.com/app/599140",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/07a4abf278d3029bec1bf7dcff9b2852bdde5250/header.jpg?t=1796125337",
    "game": "steam",
-   "img": "img/steam/da556dc01b6693.webp"
+   "img": "img/steam/ecff66ea266f77.webp"
   },
   {
-   "name": "Kynseed",
-   "appid": 758870,
-   "why": "Trò chơi nông trại 2D với khung cảnh hoang vắng, yên tĩnh và tông màu trầm lắng.",
-   "price": "321.000₫",
-   "discount": 0,
-   "url": "https://store.steampowered.com/app/758870",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/header.jpg?t=1784301962",
+   "name": "Cozy Grove",
+   "appid": 1458100,
+   "why": "Xây dựng trại linh hồn bên rừng yên tĩnh, pixel art mềm mại với chút bí ẩn về cái chết và ký ức.",
+   "price": "71.500₫",
+   "discount": 65,
+   "url": "https://store.steampowered.com/app/1458100",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458100/header.jpg?t=1784219383",
    "game": "steam",
-   "img": "img/steam/1fc063e9231586.webp"
+   "img": "img/steam/194d172ae6ac33.webp"
   },
   {
-   "name": "Potion Permit",
-   "appid": 1337760,
-   "why": "Pixel art chi tiết, nhịp độ thư giãn và các yếu tố phép thuật pha chế trong một thị trấn nhỏ.",
-   "price": "275.000₫",
-   "discount": 0,
-   "url": "https://store.steampowered.com/app/1337760",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337760/header.jpg?t=1792077050",
+   "name": "Sun Haven",
+   "appid": 1432860,
+   "why": "Nông trại pixel art nhiều lớp với canh tác, chăn nuôi và khám phá thế giới huyền bí.",
+   "price": "83.500₫",
+   "discount": 74,
+   "url": "https://store.steampowered.com/app/1432860",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/header.jpg?t=1741982676",
    "game": "steam",
-   "img": "img/steam/553611fad1329c.webp"
+   "img": "img/steam/6e6b084aa953ee.webp"
   },
   {
-   "name": "Eastward",
-   "appid": 977880,
-   "why": "Pixel art giàu chi tiết, không khí huyền bí và cảm giác cô tịch trong thế giới hậu tận thế.",
-   "price": "321.000₫",
-   "discount": 0,
-   "url": "https://store.steampowered.com/app/977880",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/977880/header.jpg?t=1782290198",
+   "name": "Cult of the Lamb",
+   "appid": 1313140,
+   "why": "Vận hành giáo phái và trang trại dưới tông màu tối, kết hợp nhịp quản lý nhẹ với không khí kỳ dị.",
+   "price": "160.000₫",
+   "discount": 60,
+   "url": "https://store.steampowered.com/app/1313140",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg?t=1786554901",
    "game": "steam",
-   "img": "img/steam/0acd9483009c70.webp"
+   "img": "img/steam/1d53dc6cb62213.webp"
   }
  ],
- "updatedAt": "2026-12-20T22:41:00+07:00"
+ "updatedAt": "2026-12-22T02:48:00+07:00"
 }

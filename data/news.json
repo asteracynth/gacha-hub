@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-21T08:14:00+07:00",
+ "updatedAt": "2026-12-22T02:48:00+07:00",
  "items": [
+  {
+   "id": "ww-kuro-6043",
+   "game": "ww",
+   "tag": "event",
+   "title": "Event Preview | [Square Up: Game of Fate] Leisure Event, Coming Soon!",
+   "summary": "Sự kiện giải trí “Square Up: Game of Fate” sắp ra mắt cùng bản cập nhật 4.0, với phần thưởng gồm 1200 Astrite, trang phục “First Light”, Phantom “Wreck Shark”, danh hiệu “Fate in Your Grasp” và nhiều vật phẩm khác.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6043",
+   "img": "img/ww/8ac4d7b958d78a.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797782400000/oewp8f4ngatcq25uby-1797836909059.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-21T14:14:00+07:00"
+  },
+  {
+   "id": "zzz-post-47893246",
+   "game": "zzz",
+   "tag": "event",
+   "title": "Giới Thiệu Sự Kiện \"Đại Chiến Sóng Âm Cực Đại\"",
+   "summary": "Event Duration 2026/12/23 10:00 (server time) – 2027/01/12 03:59 (server time) Requirements Reach Inter-Knot Lv.",
+   "url": "https://www.hoyolab.com/article/47893246",
+   "img": "img/zzz/5bcb131bed0ea9.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/79ccbf84572e9e6c1037f9b959fd9798_2970679355366206132.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-21T11:30:00+07:00"
+  },
+  {
+   "id": "zzz-post-47893134",
+   "game": "zzz",
+   "tag": "event",
+   "title": "Giới Thiệu Sự Kiện \"Hẹn Ước Trên Đường Sao\"",
+   "summary": "Sự kiện “Hẹn Ước Trên Đường Sao” diễn ra từ 23/12/2026 đến 12/01/2027, yêu cầu đạt Inter-Knot Lv. 5 và mở khóa tính năng sự kiện trong Prologue “The Hare and the Proxy”. Người chơi đăng nhập đủ 7 ngày để nhận 240 Polychrome, phụ kiện Proxy “Pom-Pom Plush” và các phần thưởng khác.",
+   "url": "https://www.hoyolab.com/article/47893134",
+   "img": "img/zzz/42be94e828bb2a.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/e1bd799dc7e8bbc46aa55726b4d96ad4_7488996961225623770.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-21T11:15:00+07:00"
+  },
+  {
+   "id": "gi-post-47893012",
+   "game": "gi",
+   "tag": "news",
+   "title": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
+   "summary": "〓Event Rewards〓 〓Event Duration〓 Event Duration: 2026/12/23 10:00 - 2027/01/26 03:59 Disturbance Outbreak: 2026/12/23 10:00 - 2027/01/02 03:59 〓Eligibility〓 Adventure Rank 20 or above And complete…",
+   "url": "https://www.hoyolab.com/article/47893012",
+   "img": "img/gi/b587cc5e05a928.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/6f9df0129c86401d4d357fd2cc162ef0_7662180304618275614.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-21T11:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47893013",
+   "game": "zzz",
+   "tag": "event",
+   "title": "Giới Thiệu Sự Kiện \"Um Ne\" Trên Trời Rơi Xuống",
+   "summary": "Sự kiện “'En-Nah' Into Your Lap” diễn ra cùng thời gian và điều kiện như sự kiện “Hẹn Ước Trên Đường Sao”, cho phép đăng nhập đủ 7 ngày để nhận 10 Boopon.",
+   "url": "https://www.hoyolab.com/article/47893013",
+   "img": "img/zzz/406534478c059a.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/bf36f0daebad43613548d33ba78cec21_1888708424054827242.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-21T11:00:00+07:00"
+  },
+  {
+   "id": "hsr-post-47892678",
+   "game": "hsr",
+   "tag": "news",
+   "title": "Hướng Dẫn Nhiệm Vụ \"Lữ Khách Đến Từ Cuộn Phim\"",
+   "summary": "Nhiệm vụ “Lữ Khách Đến Từ Cuộn Phim” được mở vĩnh viễn sau bản cập nhật 4.8 ngày 23/12/2026, yêu cầu Trailblaze Level từ 21 trở lên. Phiên bản 4.8 cho phép trải nghiệm trước qua chức năng Finality's Vision, và nên hoàn thành nhiệm vụ “Planarcadia” trước.",
+   "url": "https://www.hoyolab.com/article/47892678",
+   "img": "img/hsr/977071503056a0.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/080b1a19c88bdf2f1b8bbd60556d6232_4313006357616069422.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-21T10:00:00+07:00"
+  },
   {
    "id": "hsr-post-47881217",
    "game": "hsr",
@@ -60,6 +132,30 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/19/c0c70ad6f248fa1741d2837acbdbc66a_1358872778765609982.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-19T11:00:00+07:00"
+  },
+  {
+   "id": "ww-kuro-6027",
+   "game": "ww",
+   "tag": "event",
+   "title": "[Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ]",
+   "summary": "Banner triệu hồi Resonator “Night Drowned in Crimson” (bản 4.0, kết thúc 14/01/2027) tăng tỉ lệ rơi Anna (5 sao) cùng Chixia, Mortefi và Lumi (4 sao), kèm banner vũ khí “Nightmare's Desire” tăng tỉ lệ vũ khí 5 sao và các vũ khí 4 sao. Điều kiện tham gia là đạt Union Level 5 hoặc hoàn thành các mốc tương ứng trong game.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6027",
+   "img": "img/ww/b22a3f66143747.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/i39eflvq869gt2o9zw-1797650360955.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-19T10:30:00+07:00"
+  },
+  {
+   "id": "ww-kuro-6026",
+   "game": "ww",
+   "tag": "character",
+   "title": "Resonator Review | Astral Mapping—Mornye",
+   "summary": "Mục đánh giá Resonator Mornye, kỹ sư của Spacetrek Collective Research Institute và giáo sư khoa Exostrider Engineering tại Học viện Startorch. Đôi chân giả của nhân vật đưa từng bước tiến gần hơn tới những vì sao trong mơ.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6026",
+   "img": "img/ww/9ca56cee0f63fd.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/3gq77lqbjm2t9r0f21-1797650037632.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-19T10:15:00+07:00"
   },
   {
    "id": "hsr-post-47867192",
@@ -296,8 +392,8 @@
    "title": "Resonator Review | Xeno-Domain Hacking—Lucy",
    "summary": "Bài đánh giá Resonator Lucy thuộc nhóm Xeno-Domain Hacking, một Edgerunner đến từ Night City và là Netrunner của nhóm, mang nợ nần và giữ khoảng cách với mọi người.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5957",
-   "img": "img/ww/3089828908287b.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/vxb9jtezmzpms1x8xz-1797406925638.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-16T14:51:00+07:00"
   },
@@ -308,8 +404,8 @@
    "title": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!",
    "summary": "Thông báo chu kỳ thử thách mới \"Nightmare's End\" cho chế độ \"Endstate Matrix\" sau bản cập nhật 4.0, kèm theo thay đổi quy tắc và phần thưởng.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5956",
-   "img": "img/ww/a54b984ca15012.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/ax3ab2w5b1e63q825g-1797406306402.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-16T14:33:00+07:00"
   },
@@ -624,102 +720,6 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg",
    "source": "Thông báo game",
    "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22038",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Lễ Nghi Dâng Sao\": UP Xác Suất Hầu Cận Băng Cung - Danica (Lôi)!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/8e75e6fd5a312b.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8e614600df055290f8356bfc39ecd61a_4872811624330493793_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22043",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Thân Hình Thần Đúc\": UP Xác Suất Cung - Ngày Bạc, Trọng Kiếm - Thủy Triều Mùa Xuân!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận nhiều vũ khí và nhân vật trong sự kiện cầu nguyện \"Thân Hình Thần Đúc\" để tăng khả năng chiến đấu của đội!",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/8a3bca7851150e.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/076de6bb31bf170b6cc119466f623a89_242021472982806498_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22039",
-   "game": "gi",
-   "tag": "news",
-   "title": "Thế Giới Mà Cô Ấy Yêu Thương: Hoàn thành Nhiệm Vụ Ma Thần trong thời gian quy định để nhận thêm Nguyên Thạch, nguyên liệu đột phá nhân vật và các phần thưởng khác",
-   "summary": "Sau khi cập nhật phiên bản, Nhiệm Vụ Ma Thần: Chương 7 - Màn 7 và Màn 8 sẽ mở vĩnh viễn sau khi đạt điều kiện tương ứng.",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/8b7569e977ab53.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/cf550fba8c07670eacebbd1ebc7564c0_4309707257776844342_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22040",
-   "game": "gi",
-   "tag": "news",
-   "title": "Giới Thiệu Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\"",
-   "summary": "Khi Nhà Lữ Hành đạt hạng mạo hiểm và đáp ứng các điều kiện cần trước tương ứng, sẽ tự động nhận Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\".",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/63037a70d986fb.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/51064be73d6781d9df9fb47f49a16609_9040920431975001183_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-20661",
-   "game": "gi",
-   "tag": "news",
-   "title": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Trận Chiến Khéo Léo",
-   "summary": "〓Thưởng Sự Kiện〓 〓Thời Gian Sự Kiện〓 Mở xuyên suốt trong thời gian phiên bản 7.3 〓Điều Kiện Tham Gia〓 Hạng mạo hiểm ≥32 Và hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\" Hoàn…",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/73e6a32dafff6e.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/ef1122dd2ecbb781ac43a4b0965ef182_7095363590189262107.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5903",
-   "game": "ww",
-   "tag": "news",
-   "title": "New Vehicle Revealed | Strider Mechsuit",
-   "summary": "You'll unlock the all-new Strider Mechsuit on your adventures in the New Federation. Here's what it can do!",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5903",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-14T09:46:00+07:00"
-  },
-  {
-   "id": "hsr-post-47767188",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt",
-   "summary": "\"We chose our own destiny, not the other way around.\" A fateless one, a nameless land. A choice divides the path into light and shadow. Go against the river of time!",
-   "url": "https://www.hoyolab.com/article/47767188",
-   "img": "img/hsr/fbd4a24da054e7.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/af2c94c666a8bd9b64330cb5e6184092_753698064202350325.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-12T13:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47766653",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn",
-   "summary": "\"I've got quite a few titles to my name: 'Captain,' 'Watchmaker,' 'Governor of Trailhead Harbor'...",
-   "url": "https://www.hoyolab.com/article/47766653",
-   "img": "img/hsr/dd159927a98bc5.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/db42ef81da9b9f0ab014d09ec568083a_3820736633719163803.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-12T12:00:00+07:00"
   }
  ]
 }

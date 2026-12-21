@@ -1345,5 +1345,83 @@
     "version": "4.8"
    }
   ]
+ },
+ "sum:gi-ann-21168:9f10834fb1": "Ảo Cảnh Hiểm Ác là thử thách chiến đấu với 6 độ khó, từ Thường đến Tuyệt Cảnh. Người chơi cần liên tiếp hoàn thành 3 trận có giới hạn thời gian, yêu cầu hạng mạo hiểm ≥20 và đã hoàn thành nhiệm vụ Ma Thần Mở Đầu - Màn 3. Trong giai đoạn Bùng Nổ Nhiễu Loạn (hạng mạo hiểm ≥45), hoàn thành độ khó Khó trở lên có thể tiêu Nhựa nhận Bí Cảnh Chúc Phúc tự chọn và tích lũy Uy Danh Kịch Chiến để nhận thêm Thánh Di Vật và Bụi Khai Sáng.",
+ "sum:hsr-ann-1491:cef42c95fb": "Vinh Dự Vô Danh là sự kiện tăng cấp Vinh Dự Vô Danh bằng EXP nhận từ nhiệm vụ tuần, yêu cầu Cấp Khai Phá ≥12 và hoàn thành nhiệm vụ khai phá Jarilo-VI. Phần thưởng chính gồm Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh, Ngọc Ánh Sao, Nón Ánh Sáng 4 Sao tự chọn và nguyên liệu Vận Mệnh. Mở khóa Vinh Quang hoặc Huân Chương Khách Vô Danh (mua bằng Huân Chương Vinh Dự) còn nhận thêm Ngọc Ánh Sao, avatar và các vật phẩm khác.",
+ "sum:pp-gm-le-hoi-xuan-sum-vay-am-ap:0efbbdee5f": "Lễ Hội Xuân - Sum Vầy Ấm Áp là sự kiện Petit Planet gồm 4 giai đoạn: Chuẩn Bị, Sum Họp Đêm Giao Thừa, Phong Tục Tân Xuân và Lễ Hội Hoa Đăng. Người chơi thu thập Tú Cầu Nhỏ để đổi quà lễ hội với Olivia và Oliver, học công thức món ăn, gặp Mobai để nhận lời chúc, tham gia Phong Tục Tân Xuân và giải đố đèn, diễu hành hoa đăng. Phần thưởng gồm quà lễ hội và quà nhận được trong từng giai đoạn.",
+ "sum:zzz-ann-1365:5223b8b9ee": "Đại Chiến Sóng Âm Cực Đại là minigame chơi theo nhịp nhạc tại Fantasy Resort, nơi người chơi trò chuyện với Bangboo, điều khiển thiết bị âm thanh và bắt đầu Thời Khắc Âm Nhạc. Có 5 bài hát được mở khóa lần lượt, mỗi bài có chế độ Dễ và Khó, yêu cầu hoàn thành màn trình diễn theo nhịp. Điều kiện là Cấp Inter-Knot ≥20 và đã hoàn thành chính tuyến Chương 1 - Giữa Giờ; phần thưởng gồm Film Màu, Boopon và nguyên liệu bồi dưỡng.",
+ "sum:zzz-ann-1362:a49ce32a4d": "Hẹn Ước Trên Đường Sao là sự kiện đăng nhập, người chơi tích lũy đăng nhập đủ 7 ngày để nhận thưởng. Điều kiện là Cấp Inter-Knot ≥5 và đã hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối, đồng thời mở khóa tính năng Sự Kiện. Phần thưởng chính gồm Film Màu ×240, phụ kiện Người Kết Nối \"Pom-Pom Bò Bò\" và nhiều phần thưởng khác.",
+ "sum:zzz-ann-1369:d1f69d9b96": "Um Ne là sự kiện đăng nhập, người chơi tích lũy đăng nhập đủ 7 ngày để nhận thưởng. Điều kiện tham gia là Cấp Inter-Knot ≥5 và đã hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối, đồng thời mở khóa tính năng Sự Kiện. Phần thưởng chính là Boopon ×10.",
+ "news:ww-kuro-6043": {
+  "text": "Sự kiện giải trí “Square Up: Game of Fate” sắp ra mắt cùng bản cập nhật 4.0, với phần thưởng gồm 1200 Astrite, trang phục “First Light”, Phantom “Wreck Shark”, danh hiệu “Fate in Your Grasp” và nhiều vật phẩm khác.",
+  "at": "2026-12-21T19:48:57.014Z"
+ },
+ "news:zzz-post-47893134": {
+  "text": "Sự kiện “Hẹn Ước Trên Đường Sao” diễn ra từ 23/12/2026 đến 12/01/2027, yêu cầu đạt Inter-Knot Lv. 5 và mở khóa tính năng sự kiện trong Prologue “The Hare and the Proxy”. Người chơi đăng nhập đủ 7 ngày để nhận 240 Polychrome, phụ kiện Proxy “Pom-Pom Plush” và các phần thưởng khác.",
+  "at": "2026-12-21T19:48:57.014Z"
+ },
+ "news:zzz-post-47893013": {
+  "text": "Sự kiện “'En-Nah' Into Your Lap” diễn ra cùng thời gian và điều kiện như sự kiện “Hẹn Ước Trên Đường Sao”, cho phép đăng nhập đủ 7 ngày để nhận 10 Boopon.",
+  "at": "2026-12-21T19:48:57.014Z"
+ },
+ "news:hsr-post-47892678": {
+  "text": "Nhiệm vụ “Lữ Khách Đến Từ Cuộn Phim” được mở vĩnh viễn sau bản cập nhật 4.8 ngày 23/12/2026, yêu cầu Trailblaze Level từ 21 trở lên. Phiên bản 4.8 cho phép trải nghiệm trước qua chức năng Finality's Vision, và nên hoàn thành nhiệm vụ “Planarcadia” trước.",
+  "at": "2026-12-21T19:48:57.014Z"
+ },
+ "news:ww-kuro-6027": {
+  "text": "Banner triệu hồi Resonator “Night Drowned in Crimson” (bản 4.0, kết thúc 14/01/2027) tăng tỉ lệ rơi Anna (5 sao) cùng Chixia, Mortefi và Lumi (4 sao), kèm banner vũ khí “Nightmare's Desire” tăng tỉ lệ vũ khí 5 sao và các vũ khí 4 sao. Điều kiện tham gia là đạt Union Level 5 hoặc hoàn thành các mốc tương ứng trong game.",
+  "at": "2026-12-21T19:48:57.014Z"
+ },
+ "news:ww-kuro-6026": {
+  "text": "Mục đánh giá Resonator Mornye, kỹ sư của Spacetrek Collective Research Institute và giáo sư khoa Exostrider Engineering tại Học viện Startorch. Đôi chân giả của nhân vật đưa từng bước tiến gần hơn tới những vì sao trong mơ.",
+  "at": "2026-12-21T19:48:57.014Z"
+ },
+ "tg:StarRailLeaks:14831": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14833": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14834": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": [
+   {
+    "name": "Watchmaker",
+    "confidence": "low",
+    "postId": "14834"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14835": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14836": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14837": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14839": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14840": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": [
+   {
+    "name": "Opal",
+    "confidence": "low",
+    "postId": "14840"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14841": {
+  "at": "2026-12-21T19:48:57.014Z",
+  "entries": []
  }
 }
