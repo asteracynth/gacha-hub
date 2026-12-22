@@ -1423,5 +1423,41 @@
  "tg:StarRailLeaks:14841": {
   "at": "2026-12-21T19:48:57.014Z",
   "entries": []
+ },
+ "news:gi-post-47905815": {
+  "text": "Bài viết kể về Qingping, kỳ thủ cờ vây từng đạt hạng nhất khi còn rất trẻ nhưng sau một chuỗi thất bại đã đánh mất phong độ. Cô nay chú tâm vào \"Vong Ưu Thư\" và các ván đấu của cô được Hầu Chương và Giới Hồ bình luận.",
+  "at": "2026-12-22T17:33:28.004Z"
+ },
+ "news:hsr-post-47904098": {
+  "text": "Thông báo nêu lịch quay thưởng phiên bản 4.8 (đợt 1), từ 23/12/2026 đến 01/02/2027 (UTC+8), với tỷ lệ rơi tăng cho nhân vật hợp tác từ Zenless Zone Zero là Ellen và Astra Yao, cùng các nhân vật và Nón Ánh Sáng 4 sao khác. Robin • Summeretto và \"Rise and Sing\" cũng quay lại với thời hạn riêng.",
+  "at": "2026-12-22T17:33:28.004Z"
+ },
+ "news:gi-post-47903316": {
+  "text": "Câu chuyện về Bình Mộng (Pingmo), một Streetward Rambler, người được trẻ em trong khu phố quý mến và thường dùng câu \"Madame Ping said so herself!\" để kết thúc tranh cãi. Bà từ chối nhận Mora từ phụ huynh, họ thường đáp lại bằng trà hoặc bánh.",
+  "at": "2026-12-22T17:33:28.004Z"
+ },
+ "news:hsr-post-47903289": {
+  "text": "Kỳ nghỉ thư giãn tại Planarcadia bị gián đoạn khi Bụi Linh (Wispae) tràn qua, kéo theo những lữ khách từ nơi khác cùng các đồng đội \"Um Ne\" rơi vào sân khấu mất kiểm soát. Đây là phần nội dung hợp tác dạng tập thể sắp được triển khai.",
+  "at": "2026-12-22T17:33:28.004Z"
+ },
+ "news:zzz-post-47893246": {
+  "text": "Sự kiện \"Đại Chiến Sóng Âm Cực Đại\" diễn ra từ 23/12/2026 đến 12/01/2027 (giờ máy chủ), yêu cầu Inter-Knot Lv. 20 và hoàn thành Chương 1 - Interlude của Main Story. Mỗi ngày mở thêm một bài hát trong tổng số 5 bài, mỗi bài có độ khó Dễ và Khó, và phần thưởng gồm Polychrome, Boopon và vật liệu nâng cấp.",
+  "at": "2026-12-22T17:33:28.004Z"
+ },
+ "news:gi-post-47893012": {
+  "text": "Sự kiện \"Ảo Cảnh Hiểm Ác\" mang tên \"Khiêu Chiến Địa Mạch Nhiễu Loạn\" mở từ 23/12/2026 đến 26/01/2027, trong đó phần Disturbance Outbreak kết thúc sớm hơn vào 02/01/2027. Điều kiện tham gia là Cấp Phiêu Lưu 20 trở lên và đã hoàn thành phần Prologue Act III \"Song of the Dragon and Freedom\" của Archon Quest.",
+  "at": "2026-12-22T17:33:28.004Z"
+ },
+ "offchar:gi:gi-post-47905815": {
+  "at": "2026-12-22T17:33:28.004Z",
+  "names": [
+   "Qingping"
+  ],
+  "playable": null
+ },
+ "offchar:gi:gi-post-47903316": {
+  "at": "2026-12-22T17:33:28.004Z",
+  "names": [],
+  "playable": null
  }
 }

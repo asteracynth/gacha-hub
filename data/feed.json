@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:19:00+07:00",
+ "updatedAt": "2026-12-23T00:33:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -482,52 +482,20 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/19/1c03a9b741234eb97fd83e528d5a5c75_2686276315295696107_transformed.png"
   },
   {
-   "id": "hsr-ann-1406-aeon-aha",
+   "id": "hsr-ann-1441",
    "game": "hsr",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Đùa Bỡn Những Vì Sao",
-   "titleEn": "A Comedy of Stars",
-   "featured": [
-    "Aeon ★ Aha"
-   ],
-   "fourStar": [
-    "Asta",
-    "Lynx",
-    "Yukong"
-   ],
    "start": "2026-11-11T10:00:00+07:00",
-   "end": "2026-12-22T14:00:00+07:00",
+   "end": "2027-02-01T02:59:00+07:00",
    "src": "official",
-   "img": "img/hsr/4a0b3bcdbf5410.webp",
-   "warpVer": "4.7",
-   "warpPhase": "II",
-   "pair": "hsr-ann-1406-p0",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
-   "portrait": "img/hsr/2014590bf63f23.webp"
-  },
-  {
-   "id": "hsr-ann-1406-upon-the-first-echo-of-aha",
-   "game": "hsr",
-   "kind": "banner",
-   "bannerType": "lightcone",
-   "title": "Định Hình Năm Tháng - Khi Tiếng 'Aha' Đầu Tiên Vang Lên",
-   "titleEn": "Brilliant Fixation: Upon the First Echo of 'Aha'",
-   "featured": [],
-   "weapon": "Upon the First Echo of 'Aha'",
-   "fourStar": [
-    "Trend of the Universal Market",
-    "Geniuses' Repose",
-    "Shadowed by Night"
-   ],
-   "start": "2026-11-11T10:00:00+07:00",
-   "end": "2026-12-22T14:00:00+07:00",
-   "src": "official",
-   "img": "img/hsr/4a0b3bcdbf5410.webp",
-   "warpVer": "4.7",
-   "warpPhase": "II",
-   "pair": "hsr-ann-1406-p0",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
+   "img": "img/hsr/15aa82cc3dd257.webp",
+   "notice": "Giới Thiệu Khai Phá Tiếp Diễn \"Ký Sự Du Mộng Planarcadia\"\nMột kỳ nghỉ vốn dĩ nhàn nhã, lại chạm trán một cuộc khủng hoảng không ngờ tới: Bụi Linh càn quét thiên đường vui vẻ, các lữ khách phương xa và đồng đội \"Um Ne\" của họ đi lạc vào sân khấu mất kiểm soát, một bản hòa tấu giữa các thế giới cũng sắp sửa vang lên...\n※Sự kiện Hợp Tác lần này \"Giao Hưởng Thiên Đường 'Um Ne'!\" sẽ triển khai đồng bộ theo tiến độ cốt truyện.\n\n■ Điều kiện tham gia\nCấp Khai Phá ≥3\n※Trong quá trình trải nghiệm, Nhà Khai Phá có thể sẽ tiếp cận trước với một số khung cảnh và nội dung, sau khi hoàn thành Nhiệm Vụ Khai Phá \"Planarcadia - Lữ Khách Đến Từ Cuộn Phim\" sẽ có trải nghiệm tốt hơn.\n\n■ Thưởng Nhiệm Vụ\n\nChi Tiết Sự Kiện \"Giao Hưởng Thiên Đường 'Um Ne'!\"\nNhận ủy thác của Astra Yao, chỉ huy các Bangboo chống lại Bụi Linh mất kiểm soát và tìm lại những người bạn đi lạc! Hoàn thành Treo Thưởng Mối Nguy còn có thể nhận phần thưởng Thời Trang Khai Phá - Phụ Kiện Đầu \"Cá Mập Sát Khí\" và các phần thưởng khác!\n\n■ Thời gian sự kiện hạn giờ\nSau khi cập nhật phiên bản 4.8 - 2027/02/01 03:59:00\n※Sau khi kết thúc Sự Kiện Hạn Giờ, \"Giao Hưởng Thiên Đường 'Um Ne'!\" sẽ được ghi vào \"Ghi Chép Thường Ngày\", Nhà Khai Phá có thể đến và tiếp tục trải nghiệm Khai Phá Tiếp Diễn và cách chơi vĩnh viễn.\n\n■ Điều kiện tham gia\nSự kiện Hợp Tác lần này \"Giao Hưởng Thiên Đường 'Um Ne'!\" sẽ được triển khai đồng bộ theo tiến độ của Khai Phá Tiếp Diễn \"Ký Sự Du Mộng Planarcadia\".\n\n■Thưởng Sự Kiện\nThưởng Hạn Giờ\n\nThưởng Vĩnh Viễn\n\n■Hướng Dẫn Sự Kiện\nTrong \"Giao Hưởng Thiên Đường 'Um Ne'!\", Nhà Khai Phá sẽ nhận ủy thác của Astra Yao, chỉ huy các Bangboo chống lại Bụi Linh mất kiểm soát, và tìm lại những người bạn đi lạc.\n\nHoàn thành Treo Thưởng Mối Nguy trong \"Giao Hưởng Thiên Đường 'Um Ne'!\", có thể nhận Thời Trang Khai Phá - Phụ kiện đầu \"Cá Mập Sát Khí\" và các phần thưởng vĩnh viễn khác.\n\n■ Lưu Ý\nSau khi kết thúc Sự Kiện Hạn Giờ \"Giao Hưởng Thiên Đường 'Um Ne'!\", Nhà Khai Phá sẽ không thể nhận Thưởng Hạn Giờ trong thời gian sự kiện nữa, nhưng vẫn có thể đến Viện Dị Dung trải nghiệm sự kiện và nhận thưởng vĩnh viễn.\n\nChi Tiết Sự Kiện \"Giai Điệu Giao Thoa\"\nKhi Đường Ray Tinh Cầu giao nhau, tiếng hát từ New Eridu vượt qua biển sao, những nốt nhạc kỳ ngộ cũng theo đó nhảy múa, cùng bạn viết nên chương nhạc Khai Phá độc nhất vô nhị.\n\n■Thời Gian Sự Kiện\nSau khi cập nhật Phiên Bản 4.8 - trước khi kết thúc Phiên Bản 5.0\n\n■ Điều kiện tham gia\nCấp Khai Phá ≥3\n\n■Hướng Dẫn Sự Kiện\nTrong thời gian sự kiện, Nhà Khai Phá đăng nhập game miễn phí nhận ngay nhân vật 5 sao giới hạn hợp tác \"Astra Yao (Hòa Hợp - Lượng Tử)\"*1 và tiếp tế nguyên liệu bồi dưỡng nâng thẳng đến cấp 60.",
+   "approxStart": true,
+   "kind": "event",
+   "title": "Ký Sự Du Mộng Planarcadia",
+   "fullTitle": "Chi Tiết Sự Kiện \"Ký Sự Du Mộng Planarcadia\"",
+   "titleEn": "Planarcadia Reverie",
+   "free": false,
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/cd91ef52b1a1393e1008d7fd3eeeca21_7490802478827723855_transformed.png"
   },
   {
    "id": "hsr-ann-1402",
@@ -619,150 +587,6 @@
    "src": "wiki"
   },
   {
-   "id": "hsr-ann-1406-acheron",
-   "game": "hsr",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Gặp Gỡ Khó Phai - Acheron",
-   "titleEn": "Indelible Coterie: Acheron",
-   "featured": [
-    "Acheron"
-   ],
-   "fourStar": [
-    "Asta",
-    "Lynx",
-    "Yukong"
-   ],
-   "start": "2026-12-02T11:00:00+07:00",
-   "end": "2026-12-22T14:00:00+07:00",
-   "src": "official",
-   "img": "img/hsr/4a0b3bcdbf5410.webp",
-   "warpVer": "4.7",
-   "warpPhase": "II",
-   "pair": "hsr-ann-1406-p2",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
-   "portrait": "img/hsr/72f74f3ad80064.webp"
-  },
-  {
-   "id": "hsr-ann-1406-along-the-passing-shore",
-   "game": "hsr",
-   "kind": "banner",
-   "bannerType": "lightcone",
-   "title": "Chân Ý Hội Tụ - Bước Theo Bến Bờ Thời Gian",
-   "titleEn": "Coalesced Truths: Along the Passing Shore",
-   "featured": [],
-   "weapon": "Along the Passing Shore",
-   "fourStar": [
-    "Trend of the Universal Market",
-    "Geniuses' Repose",
-    "Shadowed by Night"
-   ],
-   "start": "2026-12-02T11:00:00+07:00",
-   "end": "2026-12-22T14:00:00+07:00",
-   "src": "official",
-   "img": "img/hsr/4a0b3bcdbf5410.webp",
-   "warpVer": "4.7",
-   "warpPhase": "II",
-   "pair": "hsr-ann-1406-p2",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
-  },
-  {
-   "id": "hsr-ann-1406-dan-heng-imbibitor-lunae",
-   "game": "hsr",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Gặp Gỡ Khó Phai - Dan Heng - Ẩm Nguyệt",
-   "titleEn": "Indelible Coterie: Dan Heng • Imbibitor Lunae",
-   "featured": [
-    "Dan Heng • Imbibitor Lunae"
-   ],
-   "fourStar": [
-    "Asta",
-    "Lynx",
-    "Yukong"
-   ],
-   "start": "2026-12-02T11:00:00+07:00",
-   "end": "2026-12-22T14:00:00+07:00",
-   "src": "official",
-   "img": "img/hsr/4a0b3bcdbf5410.webp",
-   "warpVer": "4.7",
-   "warpPhase": "II",
-   "pair": "hsr-ann-1406-p4",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
-   "portrait": "img/hsr/e70339eb88291e.webp"
-  },
-  {
-   "id": "hsr-ann-1406-brighter-than-the-sun",
-   "game": "hsr",
-   "kind": "banner",
-   "bannerType": "lightcone",
-   "title": "Chân Ý Hội Tụ - Rực Rỡ Hơn Mặt Trời",
-   "titleEn": "Coalesced Truths: Brighter Than the Sun",
-   "featured": [],
-   "weapon": "Brighter Than the Sun",
-   "fourStar": [
-    "Trend of the Universal Market",
-    "Geniuses' Repose",
-    "Shadowed by Night"
-   ],
-   "start": "2026-12-02T11:00:00+07:00",
-   "end": "2026-12-22T14:00:00+07:00",
-   "src": "official",
-   "img": "img/hsr/4a0b3bcdbf5410.webp",
-   "warpVer": "4.7",
-   "warpPhase": "II",
-   "pair": "hsr-ann-1406-p4",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
-  },
-  {
-   "id": "hsr-ann-1406-jing-yuan",
-   "game": "hsr",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Gặp Gỡ Khó Phai - Jing Yuan",
-   "titleEn": "Indelible Coterie: Jing Yuan",
-   "featured": [
-    "Jing Yuan"
-   ],
-   "fourStar": [
-    "Asta",
-    "Lynx",
-    "Yukong"
-   ],
-   "start": "2026-12-02T11:00:00+07:00",
-   "end": "2026-12-22T14:00:00+07:00",
-   "src": "official",
-   "img": "img/hsr/4a0b3bcdbf5410.webp",
-   "warpVer": "4.7",
-   "warpPhase": "II",
-   "pair": "hsr-ann-1406-p6",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png",
-   "portrait": "img/hsr/ffaf8927dcf9e8.webp"
-  },
-  {
-   "id": "hsr-ann-1406-before-dawn",
-   "game": "hsr",
-   "kind": "banner",
-   "bannerType": "lightcone",
-   "title": "Chân Ý Hội Tụ - Trước Buổi Bình Minh",
-   "titleEn": "Coalesced Truths: Before Dawn",
-   "featured": [],
-   "weapon": "Before Dawn",
-   "fourStar": [
-    "Trend of the Universal Market",
-    "Geniuses' Repose",
-    "Shadowed by Night"
-   ],
-   "start": "2026-12-02T11:00:00+07:00",
-   "end": "2026-12-22T14:00:00+07:00",
-   "src": "official",
-   "img": "img/hsr/4a0b3bcdbf5410.webp",
-   "warpVer": "4.7",
-   "warpPhase": "II",
-   "pair": "hsr-ann-1406-p6",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d3c6f707b0ef291e58c8a31b5da74abc_4736487153878343345.png"
-  },
-  {
    "id": "hsr-ann-1454",
    "game": "hsr",
    "start": "2026-12-11T03:00:00+07:00",
@@ -779,10 +603,20 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/7b5bf6f76c813acb82434e72a5777fba_6532407955847603934_transformed.png"
   },
   {
+   "id": "hsr-live-4.8",
+   "game": "hsr",
+   "kind": "livestream",
+   "title": "Livestream 4.8",
+   "start": "2026-12-11T18:30:00+07:00",
+   "end": "2026-12-11T20:30:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47713469"
+  },
+  {
    "id": "hsr-ann-1446",
    "game": "hsr",
-   "start": "2026-12-11T06:20:00+07:00",
-   "end": "2026-12-29T14:00:00+07:00",
+   "start": "2026-12-11T19:20:00+07:00",
+   "end": "2026-12-30T03:00:00+07:00",
    "src": "official",
    "img": "img/hsr/5e31bfd9e07292.webp",
    "url": "https://act.hoyoverse.com/puzzle/hkrpg/e20261204version_958882571e/index.html?game_biz=hkrpg_global&mode=fullscreen&win_mode=fullscreen&sign_type=2&auth_appid=rpg_version_page_480&authkey_ver=1&activity_id=X0DIHLL8ra",
@@ -794,16 +628,6 @@
    "free": false,
    "summary": "Trang Triển Lãm Chủ Đề phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" đã ra mắt, xoay quanh ảo ảnh tuyệt diệt quay trở lại và một lữ khách từ vũ trụ khác. Người chơi truy cập trang triển lãm chủ đề và chia sẻ trang để nhận 20.000 Điểm Tín Dụng. Phần thưởng này áp dụng cho lần chia sẻ trang đầu tiên.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/330b5030c8da2d1d3aa36c67bfdf1d40_9218409513074474512.png"
-  },
-  {
-   "id": "hsr-live-4.8",
-   "game": "hsr",
-   "kind": "livestream",
-   "title": "Livestream 4.8",
-   "start": "2026-12-11T18:30:00+07:00",
-   "end": "2026-12-11T20:30:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47713469"
   },
   {
    "id": "hsr-endgame-moc",
@@ -1231,7 +1055,7 @@
    "id": "pp-cal-x-newyearfireworks",
    "game": "pp",
    "kind": "event",
-   "title": "Pháo Hoa Đón Năm Mới",
+   "title": "New Year Fireworks",
    "titleEn": "New Year Fireworks",
    "start": "2026-12-31T09:00:00+07:00",
    "end": "2027-01-04T02:59:00+07:00",
@@ -1261,7 +1085,7 @@
    "id": "pp-cal-x-cozywintercheckins",
    "game": "pp",
    "kind": "event",
-   "title": "Chút Đông Ấm Mỗi Ngày",
+   "title": "Cozy Winter Check-Ins",
    "titleEn": "Cozy Winter Check-Ins",
    "start": "2027-01-18T09:00:00+07:00",
    "end": "2027-02-22T02:59:00+07:00",
@@ -1269,9 +1093,7 @@
    "url": "https://www.hoyolab.com/article/47753609",
    "rewardBy": "sonnet",
    "summary": "Đây là sự kiện điểm danh mùa đông. Người chơi đăng nhập và điểm danh trong thời gian diễn ra để nhận quà.",
-   "approxStart": true,
-   "reward": "Gỗ Thô ×10, Xu ×4000, Mầm Luca ×250, Thạch Anh ×5, Cá Hầm Củ Quả và 11 món khác",
-   "free": true
+   "approxStart": true
   },
   {
    "id": "pp-cal-x-newoutfitseverblisseverjoy",
@@ -1309,7 +1131,7 @@
    "id": "pp-cal-x-springrevelwoolsomereunion",
    "game": "pp",
    "kind": "event",
-   "title": "Lễ Hội Xuân - Sum Vầy Ấm Áp",
+   "title": "Spring Revel: Woolsome Reunion",
    "titleEn": "Spring Revel: Woolsome Reunion",
    "start": "2027-01-25T09:00:00+07:00",
    "end": "2027-02-22T02:59:00+07:00",
@@ -1337,7 +1159,7 @@
    "id": "pp-cal-x-gravitydayastarlitencounter",
    "game": "pp",
    "kind": "event",
-   "title": "Ngày Dẫn Sao: Cuộc Gặp Gỡ Dưới Ánh Sao",
+   "title": "Gravity Day: A Starlit Encounter",
    "titleEn": "Gravity Day: A Starlit Encounter",
    "start": "2027-02-14T09:00:00+07:00",
    "end": "2027-02-17T02:59:00+07:00",
@@ -1387,18 +1209,6 @@
    "approxEnd": true,
    "note": "Ngày kết thúc dự kiến (mỗi Set khoảng 4 tháng)",
    "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c31535ee876aaaa636616f9144e49734b34fee82-1920x1080.jpg?accountingTag=TFT?w=1200&amp;h=630&amp;fm=webp&amp;fit=crop&amp;crop=center"
-  },
-  {
-   "id": "ww-v3.8",
-   "game": "ww",
-   "kind": "patch",
-   "title": "Phiên bản 3.8 \"Lilies in a Dying Dream\"",
-   "start": "2026-11-12T03:00:00+07:00",
-   "end": "2026-12-22T03:00:00+07:00",
-   "src": "official",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5783",
-   "img": "img/ww/82be8a508b2101.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1794326400000/cselekr70qwkawu0tn-1794391345509.png"
   },
   {
    "end": "2026-12-21T10:59:00+07:00",
@@ -1608,18 +1418,6 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5813",
    "rewardBy": "haiku"
-  },
-  {
-   "id": "ww-v4.0",
-   "game": "ww",
-   "kind": "patch",
-   "title": "Phiên bản 4.0 \"Homebound, Into Twilight, Scars and All\"",
-   "start": "2026-12-22T03:00:00+07:00",
-   "end": "2027-02-02T03:00:00+07:00",
-   "src": "official",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5881",
-   "img": "",
-   "approxEnd": true
   },
   {
    "bannerType": "character",
@@ -1849,8 +1647,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-07T04:00:00+07:00",
-   "end": "2027-01-03T19:59:00+07:00",
+   "start": "2026-12-07T11:00:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -1881,7 +1679,7 @@
   {
    "id": "zzz-ann-1364",
    "game": "zzz",
-   "start": "2026-12-14T04:00:00+07:00",
+   "start": "2026-12-14T11:00:00+07:00",
    "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/eb1f59e6631244.webp",
@@ -1913,7 +1711,7 @@
   {
    "id": "zzz-ann-1369",
    "game": "zzz",
-   "start": "2026-12-21T04:00:00+07:00",
+   "start": "2026-12-21T11:00:00+07:00",
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/bb1c16c183ddda.webp",
@@ -1930,7 +1728,7 @@
   {
    "id": "zzz-ann-1362",
    "game": "zzz",
-   "start": "2026-12-21T04:15:00+07:00",
+   "start": "2026-12-21T11:15:00+07:00",
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/097ded93fa5d6f.webp",
@@ -1942,14 +1740,13 @@
    "titleEn": "Starbound Rendezvous",
    "free": true,
    "reward": "Polychrome ×240",
-   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
    "summary": "Hẹn Ước Trên Đường Sao là sự kiện đăng nhập, người chơi tích lũy đăng nhập đủ 7 ngày để nhận thưởng. Điều kiện là Cấp Inter-Knot ≥5 và đã hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối, đồng thời mở khóa tính năng Sự Kiện. Phần thưởng chính gồm Film Màu ×240, phụ kiện Người Kết Nối \"Pom-Pom Bò Bò\" và nhiều phần thưởng khác.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/0d92676d3bc42a65e6281998f9a6e43a_4939594555619382808_transformed.png"
   },
   {
    "id": "zzz-ann-1365",
    "game": "zzz",
-   "start": "2026-12-21T04:30:00+07:00",
+   "start": "2026-12-21T11:30:00+07:00",
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/6ddf879edc7c7f.webp",
@@ -1961,7 +1758,6 @@
    "titleEn": "Operation Maximum Decibels",
    "free": true,
    "reward": "Polychrome, Boopon",
-   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
    "summary": "Đại Chiến Sóng Âm Cực Đại là minigame chơi theo nhịp nhạc tại Fantasy Resort, nơi người chơi trò chuyện với Bangboo, điều khiển thiết bị âm thanh và bắt đầu Thời Khắc Âm Nhạc. Có 5 bài hát được mở khóa lần lượt, mỗi bài có chế độ Dễ và Khó, yêu cầu hoàn thành màn trình diễn theo nhịp. Điều kiện là Cấp Inter-Knot ≥20 và đã hoàn thành chính tuyến Chương 1 - Giữa Giờ; phần thưởng gồm Film Màu, Boopon và nguyên liệu bồi dưỡng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/d8d74a0e6c383778216f76e40b3e209f_8870879531431395054_transformed.png"
   },
@@ -2304,7 +2100,7 @@
    "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5",
    "expires": null,
    "expiresNote": "Chưa rõ hạn",
-   "found": "2026-12-18",
+   "found": "2026-12-16",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "addedAt": "2026-12-17T04:51:07+07:00"
@@ -2543,6 +2339,36 @@
  ],
  "upcoming": [
   {
+   "id": "gi-up-qingping",
+   "game": "gi",
+   "name": "Qingping",
+   "status": "official",
+   "src": "official",
+   "sourceName": "HoYoLAB",
+   "sources": [
+    "nanoka",
+    "HoYoLAB",
+    "Genshin Impact Wiki"
+   ],
+   "url": "https://www.hoyolab.com/article/47905815",
+   "when": "Đã công bố chính thức",
+   "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
+   "rarity": "4★",
+   "element": "Cryo",
+   "weapon": "Catalyst",
+   "portraitV": 4,
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/2/22/NPC_Jincui.png/revision/latest/scale-to-width-down/500?cb=20261107203147",
+   "referer": "https://genshin-impact.fandom.com/",
+   "wiki": "https://genshin-impact.fandom.com/wiki/Jincui",
+   "imgFile": null,
+   "img": "img/gi/499b69dcce9b50.webp",
+   "face": "img/gi/496529271b4d3d.webp",
+   "via": "ai",
+   "confirmedPlayable": false
+  },
+  {
    "id": "gi-up-dainsleif",
    "game": "gi",
    "name": "Dainsleif",
@@ -2556,7 +2382,7 @@
    "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
    "when": "Sắp ra mắt",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
    "referer": "https://genshin-impact.fandom.com/",
@@ -2569,16 +2395,17 @@
    "game": "gi",
    "name": "Pingmo",
    "status": "beta",
-   "src": "community",
-   "sourceName": "nanoka",
+   "src": "wiki",
+   "sourceName": "Genshin Impact Wiki",
    "sources": [
-    "nanoka"
+    "nanoka",
+    "Genshin Impact Wiki"
    ],
-   "url": "https://nanoka.cc/",
-   "when": "Beta (datamine)",
+   "url": "https://genshin-impact.fandom.com/wiki/Pingmo",
+   "when": "Sắp ra mắt",
    "note": "Theo dữ liệu beta (datamine nanoka.cc), chưa công bố chính thức.",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "rarity": "5★",
    "element": "Hydro",
    "weapon": "Polearm",
@@ -2593,32 +2420,6 @@
     "Madame Ping"
    ],
    "npcBefore": true
-  },
-  {
-   "id": "gi-up-qingping",
-   "game": "gi",
-   "name": "Qingping",
-   "status": "beta",
-   "src": "community",
-   "sourceName": "nanoka",
-   "sources": [
-    "nanoka"
-   ],
-   "url": "https://nanoka.cc/",
-   "when": "Beta (datamine)",
-   "note": "Theo dữ liệu beta (datamine nanoka.cc), chưa công bố chính thức.",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
-   "rarity": "4★",
-   "element": "Cryo",
-   "weapon": "Catalyst",
-   "portraitV": 4,
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/2/22/NPC_Jincui.png/revision/latest/scale-to-width-down/500?cb=20261107203147",
-   "referer": "https://genshin-impact.fandom.com/",
-   "wiki": "https://genshin-impact.fandom.com/wiki/Jincui",
-   "imgFile": null,
-   "img": "img/gi/499b69dcce9b50.webp",
-   "face": "img/gi/496529271b4d3d.webp"
   },
   {
    "id": "hsr-up-astra-yao",
@@ -2637,7 +2438,7 @@
    "note": "Công bố qua bài \"Giới Thiệu Nhân Vật | Astra Yao\"",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-17T10:00:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/26/Character_Astra_Yao_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261211162126",
    "imgFile": "File:Character Astra Yao Splash Art.png",
    "wiki": "https://honkai-star-rail.fandom.com/wiki/Astra_Yao",
@@ -2665,7 +2466,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Berta III\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:45:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/ad/Innominate_Negative_Berta_III.png/revision/latest/scale-to-width-down/900?cb=20261211133907",
    "imgFile": "File:Innominate Negative Berta III.png",
@@ -2693,7 +2494,7 @@
    "note": "Công bố qua bài \"Giới Thiệu Nhân Vật | Ellen\"",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-16T10:00:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/8a/Character_Ellen_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261211162142",
    "imgFile": "File:Character Ellen Splash Art.png",
    "wiki": "https://honkai-star-rail.fandom.com/wiki/Ellen",
@@ -2723,7 +2524,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T11:00:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Character_Firefly_%E2%80%A2_Afterflare_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191306",
    "imgFile": "File:Character Firefly • Afterflare Splash Art.png",
@@ -2757,7 +2558,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:40:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Character_Hearthlorn_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191223",
    "imgFile": "File:Character Hearthlorn Splash Art.png",
@@ -2783,7 +2584,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Obsidian\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:50:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5c/Innominate_Negative_Obsidian.png/revision/latest/scale-to-width-down/900?cb=20261211133657",
    "imgFile": "File:Innominate Negative Obsidian.png",
@@ -2809,7 +2610,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Terminus\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:35:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/07/Aeon_Terminus.png/revision/latest/scale-to-width-down/900?cb=20261211132650",
    "imgFile": "File:Aeon Terminus.png",
@@ -2835,7 +2636,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T13:00:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/NPC_The_Other_Trailblazer_%28F%29.png/revision/latest?cb=20261122181140",
    "imgFile": "File:NPC The Other Trailblazer (F).png",
@@ -2862,7 +2663,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Xuan Quan\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:55:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/f4/Innominate_Negative_Xuan_Quan.png/revision/latest/scale-to-width-down/900?cb=20261211133554",
    "imgFile": "File:Innominate Negative Xuan Quan.png",
@@ -2893,7 +2694,7 @@
    "imgFile": "File:Anna Card.jpg",
    "face": "img/ww/6ef35090c20914.webp",
    "firstSeen": "2026-12-16T08:57:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "Kuro Games",
    "sources": [
     "Kuro Games",
@@ -2928,7 +2729,7 @@
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki",
@@ -2959,7 +2760,7 @@
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -2985,7 +2786,7 @@
    "note": "Công bố qua bài \"Resonator Review | Astral Mapping—Mornye\"",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-19T10:15:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/0/0a/Distant_May_the_Starlights_Be_2026-01-15.jpg/revision/latest/scale-to-width-down/900?cb=20260115032742",
    "imgFile": null,
    "portraitV": 4,
@@ -3010,7 +2811,7 @@
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3036,7 +2837,7 @@
    "note": "Công bố qua bài \"Resonator Review | Fury-Type Arsenal—Rebecca\"",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-16T15:11:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c5/Rebecca_Card.jpg/revision/latest/scale-to-width-down/506?cb=20260602120436",
    "imgFile": null,
    "portraitV": 4,
@@ -3061,7 +2862,7 @@
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3087,7 +2888,7 @@
    "note": "Công bố qua bài \"Resonator Review | Guiding Starlance—Aemeath\"",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-18T23:14:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/f/fc/Aemeath_Card.jpg/revision/latest/scale-to-width-down/506?cb=20260103095631",
    "imgFile": null,
    "portraitV": 4,
@@ -3112,7 +2913,7 @@
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3138,7 +2939,7 @@
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3164,7 +2965,7 @@
    "note": "Công bố qua bài \"Resonator Review | Xeno-Domain Hacking—Lucy\"",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-16T14:51:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "imgSrc": "https://static.wikia.nocookie.net/wutheringwaves/images/3/32/Lucy_Card.jpg/revision/latest/scale-to-width-down/506?cb=20260603133404",
    "imgFile": null,
    "portraitV": 4,
@@ -3190,7 +2991,7 @@
    "note": "Banner đã công bố trên thông báo chính thức.",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
@@ -3216,7 +3017,7 @@
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
    "face": "img/zzz/17aad1f8cdc1a9.webp",
    "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
@@ -3250,7 +3051,7 @@
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
    "face": "img/zzz/d5f053c8446de7.webp",
    "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-22T02:48:00+07:00",
+   "updatedAt": "2026-12-23T00:33:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
@@ -3303,12 +3104,6 @@
    "reward": "Còi Biển Nhỏ ×10",
    "url": "https://gameta.gg/petit-planet/vi/events/planet-growth-rewards/",
    "when": "Từ 04/12, kéo dài đến khi nhận hết phần thưởng"
-  },
-  {
-   "id": "pp-gm-chu-tiem-dai-dien-cafe-hoang-da",
-   "game": "pp",
-   "title": "Chủ Tiệm Đại Diện Cafe Hoang Dã",
-   "when": "Chưa công bố ngày"
   }
  ]
 }

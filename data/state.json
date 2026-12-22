@@ -81,6 +81,8 @@
    "45941011",
    "45941004",
    "45858067",
+   "47905815",
+   "47903316",
    "47893012",
    "47882741",
    "47881218",
@@ -117,9 +119,7 @@
    "47722951",
    "47711261",
    "47710161",
-   "47710156",
-   "47709315",
-   "47695382"
+   "47710156"
   ],
   "zzz": [
    "47893246",
@@ -345,6 +345,7 @@
    "46520087"
   ],
   "hsr": [
+   "47904098",
    "47893861",
    "47892678",
    "47868266",
@@ -384,7 +385,6 @@
    "46439490",
    "46428208",
    "46375144",
-   "46328730",
    "47758139",
    "47580005",
    "47413545",
@@ -425,6 +425,7 @@
    "41323754",
    "41318012",
    "41068376",
+   "47903289",
    "47881217",
    "47867689",
    "47867192",
@@ -463,8 +464,7 @@
    "47425538",
    "47424980",
    "47424584",
-   "47424274",
-   "47415456"
+   "47424274"
   ]
  },
  "steamIds": {
@@ -472,8 +472,8 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-22T03:19:48.300Z",
- "articles": 8,
+ "lastRun": "2026-12-22T17:33:28.004Z",
+ "articles": 690,
  "portraits": {
   "hsr:lc:Upon the First Echo of 'Aha'": {
    "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest/scale-to-width-down/480?cb=20261111034006",
@@ -565,18 +565,8 @@
   "pp:Miền Hoa Nở": null,
   "pp:Đung Đưa Trời Mây": null,
   "pp:Sao Nảy Mầm": null,
-  "ww:Anna": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c6/Anna_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118032924",
-   "file": "File:Anna Card.jpg",
-   "page": "https://wutheringwaves.fandom.com/wiki/Anna",
-   "referer": "https://wutheringwaves.fandom.com/"
-  },
-  "ww:Lucielle": {
-   "src": "https://static.wikia.nocookie.net/wutheringwaves/images/4/41/Lucielle_Card.jpg/revision/latest/scale-to-width-down/900?cb=20261118033501",
-   "file": "File:Lucielle Card.jpg",
-   "page": "https://wutheringwaves.fandom.com/wiki/Lucielle",
-   "referer": "https://wutheringwaves.fandom.com/"
-  },
+  "ww:Anna": null,
+  "ww:Lucielle": null,
   "ww:Yangyang: Xuanling": {
    "src": "https://static.wikia.nocookie.net/wutheringwaves/images/0/01/Yangyang_Xuanling_Full_Sprite.png/revision/latest/scale-to-width-down/900?cb=20260725151912",
    "file": "File:Yangyang Xuanling Full Sprite.png",
@@ -659,14 +649,14 @@
  "portraitsV": 4,
  "suggestAt": "2026-12-21T19:48:57.014Z",
  "lastGameRun": {
-  "gi": "2026-12-21T19:48:57.014Z",
-  "zzz": "2026-12-21T19:48:57.014Z",
-  "hsr": "2026-12-21T19:48:57.014Z",
-  "pp": "2026-12-21T19:48:57.014Z",
-  "ww": "2026-12-21T19:48:57.014Z",
-  "tft": "2026-12-21T19:48:57.014Z",
+  "gi": "2026-12-22T17:33:28.004Z",
+  "zzz": "2026-12-22T17:33:28.004Z",
+  "hsr": "2026-12-22T17:33:28.004Z",
+  "pp": "2026-12-22T17:33:28.004Z",
+  "ww": "2026-12-22T17:33:28.004Z",
+  "tft": "2026-12-22T17:33:28.004Z",
   "idv": "2026-12-22T03:19:48.300Z",
-  "steam": "2026-12-21T19:48:57.014Z"
+  "steam": "2026-12-22T17:33:28.004Z"
  },
  "telegramSeen": {
   "StarRailLeaks": [

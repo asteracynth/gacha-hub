@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-22T10:19:00+07:00",
+ "updatedAt": "2026-12-23T00:33:00+07:00",
  "items": [
+  {
+   "id": "gi-post-47905815",
+   "game": "gi",
+   "tag": "character",
+   "title": "Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu",
+   "summary": "Bài viết kể về Qingping, kỳ thủ cờ vây từng đạt hạng nhất khi còn rất trẻ nhưng sau một chuỗi thất bại đã đánh mất phong độ. Cô nay chú tâm vào \"Vong Ưu Thư\" và các ván đấu của cô được Hầu Chương và Giới Hồ bình luận.",
+   "url": "https://www.hoyolab.com/article/47905815",
+   "img": "img/gi/025563f2e130c7.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/485cee2d3be93e0daf8c5d2ab831932b_940173832355298385.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-22T17:03:00+07:00"
+  },
+  {
+   "id": "hsr-post-47904098",
+   "game": "hsr",
+   "tag": "event",
+   "title": "Bước Nhảy Sự Kiện Phiên Bản 4.8 (Kỳ 1)",
+   "summary": "Thông báo nêu lịch quay thưởng phiên bản 4.8 (đợt 1), từ 23/12/2026 đến 01/02/2027 (UTC+8), với tỷ lệ rơi tăng cho nhân vật hợp tác từ Zenless Zone Zero là Ellen và Astra Yao, cùng các nhân vật và Nón Ánh Sáng 4 sao khác. Robin • Summeretto và \"Rise and Sing\" cũng quay lại với thời hạn riêng.",
+   "url": "https://www.hoyolab.com/article/47904098",
+   "img": "img/hsr/13191f09f1e924.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/dfff3812a803cc128bfa9d05bffe5bb0_8806544558599933800.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-22T13:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47903316",
+   "game": "gi",
+   "tag": "news",
+   "title": "Lang Thang Trần Thế, Sao Trời Ngân Ca",
+   "summary": "Câu chuyện về Bình Mộng (Pingmo), một Streetward Rambler, người được trẻ em trong khu phố quý mến và thường dùng câu \"Madame Ping said so herself!\" để kết thúc tranh cãi. Bà từ chối nhận Mora từ phụ huynh, họ thường đáp lại bằng trà hoặc bánh.",
+   "url": "https://www.hoyolab.com/article/47903316",
+   "img": "img/gi/611154b4f35ce6.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/9cc041481f7e598cd285a9186a0e3b55_1067997418594499403.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-22T11:03:00+07:00"
+  },
+  {
+   "id": "hsr-post-47903289",
+   "game": "hsr",
+   "tag": "news",
+   "title": "Ký Sự Du Mộng Planarcadia",
+   "summary": "Kỳ nghỉ thư giãn tại Planarcadia bị gián đoạn khi Bụi Linh (Wispae) tràn qua, kéo theo những lữ khách từ nơi khác cùng các đồng đội \"Um Ne\" rơi vào sân khấu mất kiểm soát. Đây là phần nội dung hợp tác dạng tập thể sắp được triển khai.",
+   "url": "https://www.hoyolab.com/article/47903289",
+   "img": "img/hsr/f950ea0352d58c.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/0c7cae1d62cc3c081e7b21dd0adbbde3_2158685247596010135.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-22T11:00:00+07:00"
+  },
+  {
+   "id": "hsr-ann-1441",
+   "game": "hsr",
+   "tag": "event",
+   "title": "Chi Tiết Sự Kiện \"Ký Sự Du Mộng Planarcadia\"",
+   "summary": "Giới Thiệu Khai Phá Tiếp Diễn \"Ký Sự Du Mộng Planarcadia\" Một kỳ nghỉ vốn dĩ nhàn nhã, lại chạm trán một cuộc khủng hoảng không ngờ tới: Bụi Linh càn quét thiên đường vui vẻ, các lữ khách phương xa…",
+   "url": "https://hsr.hoyoverse.com/en-us/news",
+   "img": "img/hsr/fc2ee24d71ffb5.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/cd91ef52b1a1393e1008d7fd3eeeca21_7490802478827723855_transformed.png",
+   "source": "Thông báo game",
+   "date": "2026-12-22T11:00:00+07:00"
+  },
+  {
+   "id": "ww-kuro-6055",
+   "game": "ww",
+   "tag": "news",
+   "title": "V4.0 Wuthering Waves Battle Rush",
+   "summary": "Dear Rovers, The Wuthering Waves Battle Rush is now live! Record and share your most exciting battle moments with the hashtags #WutheringWaves and #WuwaBattle on X (Twitter)/YouTube Shorts/TikTok to…",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6055",
+   "img": "img/ww/2518a3f68753c8.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797782400000/u6rigcnswlmdao0trc-1797850212074.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-21T17:51:00+07:00"
+  },
   {
    "id": "ww-kuro-6043",
    "game": "ww",
@@ -18,7 +90,7 @@
    "game": "zzz",
    "tag": "event",
    "title": "Giới Thiệu Sự Kiện \"Đại Chiến Sóng Âm Cực Đại\"",
-   "summary": "Event Duration 2026/12/23 10:00 (server time) – 2027/01/12 03:59 (server time) Requirements Reach Inter-Knot Lv.",
+   "summary": "Sự kiện \"Đại Chiến Sóng Âm Cực Đại\" diễn ra từ 23/12/2026 đến 12/01/2027 (giờ máy chủ), yêu cầu Inter-Knot Lv. 20 và hoàn thành Chương 1 - Interlude của Main Story. Mỗi ngày mở thêm một bài hát trong tổng số 5 bài, mỗi bài có độ khó Dễ và Khó, và phần thưởng gồm Polychrome, Boopon và vật liệu nâng cấp.",
    "url": "https://www.hoyolab.com/article/47893246",
    "img": "img/zzz/5bcb131bed0ea9.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/79ccbf84572e9e6c1037f9b959fd9798_2970679355366206132.png",
@@ -42,7 +114,7 @@
    "game": "gi",
    "tag": "news",
    "title": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
-   "summary": "〓Event Rewards〓 〓Event Duration〓 Event Duration: 2026/12/23 10:00 - 2027/01/26 03:59 Disturbance Outbreak: 2026/12/23 10:00 - 2027/01/02 03:59 〓Eligibility〓 Adventure Rank 20 or above And complete…",
+   "summary": "Sự kiện \"Ảo Cảnh Hiểm Ác\" mang tên \"Khiêu Chiến Địa Mạch Nhiễu Loạn\" mở từ 23/12/2026 đến 26/01/2027, trong đó phần Disturbance Outbreak kết thúc sớm hơn vào 02/01/2027. Điều kiện tham gia là Cấp Phiêu Lưu 20 trở lên và đã hoàn thành phần Prologue Act III \"Song of the Dragon and Freedom\" của Archon Quest.",
    "url": "https://www.hoyolab.com/article/47893012",
    "img": "img/gi/b587cc5e05a928.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/6f9df0129c86401d4d357fd2cc162ef0_7662180304618275614.jpg",
@@ -72,6 +144,18 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/080b1a19c88bdf2f1b8bbd60556d6232_4313006357616069422.png",
    "source": "HoYoLAB",
    "date": "2026-12-21T10:00:00+07:00"
+  },
+  {
+   "id": "ww-kuro-6037",
+   "game": "ww",
+   "tag": "update",
+   "title": "Patch Notes for Version 4.0: Homebound, Into Twilight, Scars and All",
+   "summary": "Dear Rovers, Thank you for your continued support. The following is a summary of content that will become available in Version 4.0: Homebound, Into Twilight, Scars and All.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6037",
+   "img": "img/ww/26c8837a7fbed4.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797782400000/avvf7dgk7piirhdooz-1797860077813.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-21T09:42:00+07:00"
   },
   {
    "id": "hsr-post-47881217",
@@ -380,8 +464,8 @@
    "title": "Resonator Review | Fury-Type Arsenal—Rebecca",
    "summary": "Bài đánh giá Resonator Rebecca thuộc nhóm Fury-Type (Arsenal), sử dụng súng shotgun và có lối chiến đấu như một quả cầu lửa.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5958",
-   "img": "img/ww/8426ef701d5697.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/yqk8vyfl64wpgixl2f-1797408556366.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-16T15:11:00+07:00"
   },
@@ -636,90 +720,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/a2aa9db3721c99b81e3025f455e3ce07_2014886148369283910.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-15T09:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5919",
-   "game": "ww",
-   "tag": "news",
-   "title": "Regarding Minimum Operating System Versions Supported for Wuthering Waves on iOS and Mac",
-   "summary": "Thông báo về phiên bản hệ điều hành tối thiểu được hỗ trợ cho Wuthering Waves trên iOS và Mac, áp dụng từ phiên bản 4.0 theo chính sách mới của hai nền tảng này. Nội dung bài bị cắt ở phần cuối.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5919",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-14T16:33:00+07:00"
-  },
-  {
-   "id": "gi-post-47788213",
-   "game": "gi",
-   "tag": "update",
-   "title": "Bản Tin Sự Kiện Phiên Bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\" - Kỳ 1",
-   "summary": "Hello, Traveler~ Version 7.3 \"The World She Loves\" is coming! Let's take a look at what kind of benefits and events will be in this new Version update~ *Please refer to Version 7.3 notices for…",
-   "url": "https://www.hoyolab.com/article/47788213",
-   "img": "img/gi/256864693404ea.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/679e7c79860aaf076606bdf9550e4aa8_1467011004975806877.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-14T11:10:00+07:00"
-  },
-  {
-   "id": "gi-post-47788145",
-   "game": "gi",
-   "tag": "update",
-   "title": "Thông Báo Sự Kiện Cầu Nguyện Phiên Bản 7.3 Kỳ 1",
-   "summary": "Event Wish \"Darkest Night Turns to Dawn\" - Boosted Drop Rate for \"Frostcrown Revival\" Anastasya (Cryo)!",
-   "url": "https://www.hoyolab.com/article/47788145",
-   "img": "img/gi/893b8677da8f39.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/2132d9d05d44391d1059d8a4ec7d7346_8345817293167637070.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "zzz-post-47788146",
-   "game": "zzz",
-   "tag": "event",
-   "title": "Giới Thiệu Sự Kiện \"Tấm Lòng Không Ngờ Đến!\"",
-   "summary": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Requirements Reach Inter-Knot Lv.",
-   "url": "https://www.hoyolab.com/article/47788146",
-   "img": "img/zzz/50736b7e9148cf.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/f0158bff0e71aefb889e8bbbb5112dcd_4479072118600752613.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47788144",
-   "game": "hsr",
-   "tag": "dev",
-   "title": "Radio Nhà Phát Triển | Đổi nhân vật tự chọn miễn phí, trailer cập nhật lối chơi",
-   "summary": "A brand-new volume of the Developer Radio is here~ Come check out all the latest updates!",
-   "url": "https://www.hoyolab.com/article/47788144",
-   "img": "img/hsr/c55b9fecc2b9d2.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/930211deebb6636adab9e281cc628c0d_3486838864020377795.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "gi-post-47788140",
-   "game": "gi",
-   "tag": "media",
-   "title": "[Genshin Impact] Giới Thiệu Nhân Vật - Anastasya: Bình Minh",
-   "summary": "O Night! After so long in sorrow and solitude, do you still remember the light of the Polestar?",
-   "url": "https://www.hoyolab.com/article/47788140",
-   "img": "img/gi/e7a61d6f5b8bd3.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/34b3cc38fb5e49aabe9579894d016c01_9078553579068852500.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-14T11:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22037",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Bình Minh Sau Đêm Dài\": UP Xác Suất Vương Miện Băng Tái Sinh - Anastasya (Băng)!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/531c733f3ff3cb.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-14T11:00:00+07:00"
   }
  ]
 }
