@@ -1,30 +1,30 @@
 {
- "updatedAt": "2026-12-23T02:57:29+07:00",
+ "updatedAt": "2026-12-23T05:09:24+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "status": "claimed",
-   "reward": "Mầm Luca ×10",
-   "at": "2026-12-22T06:39:13+07:00"
+   "reward": "Mảnh Gỗ Vỡ ×5",
+   "at": "2026-12-23T05:09:21+07:00"
   },
   "gi": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "status": "claimed",
-   "reward": "Lương Khoáng Tinh Đúc ×5",
-   "at": "2026-12-22T06:39:14+07:00"
+   "reward": "Mora ×5000",
+   "at": "2026-12-23T05:09:22+07:00"
   },
   "zzz": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "status": "claimed",
-   "reward": "Nguồn W-Engine Biến Tần ×3",
-   "at": "2026-12-22T06:39:15+07:00"
+   "reward": "Denny ×3000",
+   "at": "2026-12-23T05:09:23+07:00"
   },
   "hsr": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "status": "claimed",
-   "reward": "Thức Uống Năng Lượng (Không Đường) ×1",
-   "at": "2026-12-22T06:39:17+07:00"
+   "reward": "Nhật Ký Thám Hiểm ×3",
+   "at": "2026-12-23T05:09:24+07:00"
   }
  },
  "codes": {
