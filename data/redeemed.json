@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:39:17+07:00",
+ "updatedAt": "2026-12-23T02:57:29+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -748,28 +748,6 @@
    "game": "hsr",
    "code": "OMEGA",
    "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-17T19:38:44+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "AEONAHA",
-   "reward": "",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-17T19:38:44+07:00"
-  },
-  {
-   "game": "hsr",
-   "code": "7B4VU9SSYEVT",
-   "reward": "50 stellar jade and 10k credits",
    "expires": null,
    "expiresNote": "Kiểm tra tự động (hoyo-codes)",
    "found": null,
