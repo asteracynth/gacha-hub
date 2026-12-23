@@ -7,6 +7,31 @@ export const DEFAULT_CRAWL = Object.freeze({ enabled: true, everyHours: 24 });
 // GitHub Actions scheduled crons can start 1-2.5+ hours late; a 3-hour tolerance (safe because the
 // shortest cadence is 12h) ensures a delayed previous run doesn't cause the next on-time slot to be skipped.
 export const TOLERANCE_MS = 3 * 60 * 60 * 1000;
+// Re-crawl 6h after a patch start once servers finish maintenance and banners are live.
+export const PATCH_POST_MAINT_MS = 6 * 60 * 60 * 1000;
+
+export function patchStartsFromItems(items) {
+  const out = {};
+  if (!Array.isArray(items)) return out;
+  for (const item of items) {
+    if (!item || item.kind !== 'patch' || typeof item.game !== 'string' || !item.game) continue;
+    if (typeof item.start !== 'string' || !Number.isFinite(Date.parse(item.start))) continue;
+    (out[item.game] ||= []).push(item.start);
+  }
+  return out;
+}
+
+function hasCrossedPatchCheckpoint(starts, lastMs, nowMs) {
+  if (!Array.isArray(starts) || !starts.length) return false;
+  for (const s of starts) {
+    const startMs = typeof s === 'number' ? s : Date.parse(s);
+    if (!Number.isFinite(startMs)) continue;
+    if (lastMs < startMs && startMs <= nowMs) return true;
+    const afterMaintMs = startMs + PATCH_POST_MAINT_MS;
+    if (lastMs < afterMaintMs && afterMaintMs <= nowMs) return true;
+  }
+  return false;
+}
 
 export function gameCrawlConfig(prefs, game) {
   const raw = prefs?.crawl?.[game];
@@ -27,7 +52,7 @@ function parseOnly(only) {
   return list.length ? list : null;
 }
 
-export function dueGames(prefs, lastGameRun, now = new Date(), { force = false, only = null, games = CRAWL_GAMES, toleranceMs = TOLERANCE_MS } = {}) {
+export function dueGames(prefs, lastGameRun, now = new Date(), { force = false, only = null, games = CRAWL_GAMES, toleranceMs = TOLERANCE_MS, patchStarts = null } = {}) {
   const onlyList = parseOnly(only);
   if (onlyList) {
     const valid = new Set(games);
@@ -41,6 +66,7 @@ export function dueGames(prefs, lastGameRun, now = new Date(), { force = false, 
 
   const nowMs = now instanceof Date ? +now : +new Date(now);
   const lastMap = lastGameRun && typeof lastGameRun === 'object' ? lastGameRun : {};
+  const patchMap = patchStarts && typeof patchStarts === 'object' ? patchStarts : null;
   const due = [];
   for (const game of games) {
     const { enabled, everyHours } = gameCrawlConfig(prefs, game);
@@ -51,7 +77,8 @@ export function dueGames(prefs, lastGameRun, now = new Date(), { force = false, 
     const lastMs = Date.parse(last);
     if (!Number.isFinite(lastMs)) { due.push(game); continue; }
     const intervalMs = Math.max(0, everyHours * 36e5 - toleranceMs);
-    if (nowMs - lastMs >= intervalMs) due.push(game);
+    if (nowMs - lastMs >= intervalMs) { due.push(game); continue; }
+    if (patchMap && hasCrossedPatchCheckpoint(patchMap[game], lastMs, nowMs)) due.push(game);
   }
   return due;
 }

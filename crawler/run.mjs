@@ -12,7 +12,7 @@ import { enrichAliases } from './alias.mjs';
 import { mergeItems, mergeCodes, predictVersions, mergeUpcoming } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN, http, stripInternalKeys } from './lib/util.mjs';
-import { dueGames } from './lib/schedule.mjs';
+import { dueGames, patchStartsFromItems } from './lib/schedule.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
 import { crawlIdv } from './sources/idv.mjs';
@@ -77,7 +77,7 @@ const SOURCES = {
 const force = /^(1|true|yes)$/i.test(String(process.env.CRAWL_FORCE || '').trim());
 const only = String(process.env.CRAWL_ONLY || '').trim();
 state.lastGameRun = state.lastGameRun && typeof state.lastGameRun === 'object' ? state.lastGameRun : {};
-const dueList = dueGames(prefs, state.lastGameRun, now, { force, only, games: [...Object.keys(SOURCES), 'steam'] });
+const dueList = dueGames(prefs, state.lastGameRun, now, { force, only, games: [...Object.keys(SOURCES), 'steam'], patchStarts: patchStartsFromItems(feed.items) });
 const due = new Set(dueList);
 if (!due.size) {
   log('không có game nào đến hạn cào, bỏ qua');

@@ -43,13 +43,14 @@ jobs:
         run: |
           node --input-type=module -e '
             import { readFileSync, appendFileSync } from "node:fs";
-            import { dueGames } from "./crawler/lib/schedule.mjs";
+            import { dueGames, patchStartsFromItems } from "./crawler/lib/schedule.mjs";
             const read = (p, fb) => { try { return JSON.parse(readFileSync(p, "utf8")); } catch { return fb; } };
             const prefs = read("data/prefs.json", {});
             const state = read("data/state.json", {});
+            const feed = read("data/feed.json", { items: [] });
             const force = /^(1|true|yes)$/i.test(String(process.env.CRAWL_FORCE || "").trim());
             const only = String(process.env.CRAWL_ONLY || "").trim();
-            const games = dueGames(prefs, state.lastGameRun || {}, new Date(), { force, only });
+            const games = dueGames(prefs, state.lastGameRun || {}, new Date(), { force, only, patchStarts: patchStartsFromItems(feed.items) });
             console.log(games.length ? "Cần cào: " + games.join(", ") : "Không có game nào đến hạn, bỏ qua.");
             if (process.env.GITHUB_OUTPUT) {
               appendFileSync(process.env.GITHUB_OUTPUT, "run=" + (games.length > 0) + "\ngames=" + games.join(",") + "\n");

@@ -5,6 +5,7 @@ import {
   ALLOWED_HOURS,
   TOLERANCE_MS,
   gameCrawlConfig,
+  patchStartsFromItems,
   dueGames
 } from '../../crawler/lib/schedule.mjs';
 
@@ -153,4 +154,85 @@ test('only forces specified games even if recently run or disabled, and filters 
   assert.deepEqual(dueGames(prefs, last, now, { only: 'nonexistent' }), []);
   // blank only falls back to normal schedule
   assert.deepEqual(dueGames(prefs, last, now, { only: '   ', games: ['gi', 'ww', 'steam'] }), []);
+});
+
+test('patchStartsFromItems extracts valid patch start times per game and ignores bad input', () => {
+  assert.deepEqual(patchStartsFromItems(null), {});
+  assert.deepEqual(patchStartsFromItems('nope'), {});
+  const items = [
+    { game: 'hsr', kind: 'patch', start: '2026-12-23T05:00:00+07:00' },
+    { game: 'hsr', kind: 'patch', start: '2027-02-03T05:00:00+07:00', predicted: true },
+    { game: 'hsr', kind: 'event', start: '2026-12-24T05:00:00+07:00' },
+    { game: 'gi', kind: 'patch', start: 'invalid-date' },
+    { game: 'gi', kind: 'patch', start: null },
+    { game: '', kind: 'patch', start: '2026-12-23T05:00:00+07:00' },
+    null
+  ];
+  assert.deepEqual(patchStartsFromItems(items), {
+    hsr: ['2026-12-23T05:00:00+07:00', '2027-02-03T05:00:00+07:00']
+  });
+});
+
+test('patch start checkpoint triggers early crawl (real HSR 4.8 case) and +6h checkpoint triggers once', () => {
+  const patchStarts = patchStartsFromItems([
+    { game: 'hsr', kind: 'patch', start: '2026-12-23T05:00:00+07:00' } // 2026-12-22T22:00:00Z
+  ]);
+  const prefs = { crawl: { hsr: { enabled: true, everyHours: 24 } } };
+
+  // Real HSR case: crawled at 00:33 VN, patch started 05:00 VN, check at 09:17 VN -> due
+  assert.deepEqual(
+    dueGames(prefs, { hsr: '2026-12-22T17:33:28Z' }, new Date('2026-12-23T02:17:00Z'), { games: ['hsr'], patchStarts }),
+    ['hsr']
+  );
+
+  // Without patchStarts, behaviour is unchanged (not due)
+  assert.deepEqual(
+    dueGames(prefs, { hsr: '2026-12-22T17:33:28Z' }, new Date('2026-12-23T02:17:00Z'), { games: ['hsr'] }),
+    []
+  );
+
+  // Before S + 6h (11:00 VN = 04:00Z) after crawling at 09:17 VN -> not due
+  assert.deepEqual(
+    dueGames(prefs, { hsr: '2026-12-23T02:17:00Z' }, new Date('2026-12-23T03:59:00Z'), { games: ['hsr'], patchStarts }),
+    []
+  );
+
+  // After second checkpoint S + 6h (11:00 VN = 04:00Z) -> due
+  assert.deepEqual(
+    dueGames(prefs, { hsr: '2026-12-23T02:17:00Z' }, new Date('2026-12-23T04:00:00Z'), { games: ['hsr'], patchStarts }),
+    ['hsr']
+  );
+
+  // No repeat after crawling past S + 6h (back to normal interval)
+  assert.deepEqual(
+    dueGames(prefs, { hsr: '2026-12-23T04:05:00Z' }, new Date('2026-12-23T10:17:00Z'), { games: ['hsr'], patchStarts }),
+    []
+  );
+});
+
+test('patch checkpoints respect disabled games, future patches, overdue old patches and bad dates', () => {
+  const patchStarts = {
+    hsr: ['2026-12-23T05:00:00+07:00'],
+    gi: ['2026-12-30T05:00:00+07:00'],
+    ww: ['2026-11-01T05:00:00+07:00'],
+    zzz: ['not-a-date', null]
+  };
+  const prefs = {
+    crawl: {
+      hsr: { enabled: false, everyHours: 24 },
+      gi: { enabled: true, everyHours: 24 },
+      ww: { enabled: true, everyHours: 24 },
+      zzz: { enabled: true, everyHours: 24 }
+    }
+  };
+  const last = {
+    hsr: '2026-12-22T17:33:28Z',
+    gi: '2026-12-23T00:00:00Z',
+    ww: '2026-12-23T00:00:00Z',
+    zzz: '2026-12-23T00:00:00Z'
+  };
+  assert.deepEqual(
+    dueGames(prefs, last, new Date('2026-12-23T02:17:00Z'), { games: ['hsr', 'gi', 'ww', 'zzz'], patchStarts }),
+    []
+  );
 });
