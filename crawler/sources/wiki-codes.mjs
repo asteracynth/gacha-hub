@@ -4,7 +4,7 @@
 //   GI:      {{Code Row|code|server|reward|discovery|expiry|notes|ref=...}}
 //   HSR/ZZZ: {{Redemption Code Row|code|ref=...|server|reward|discovery|expiry}}
 // ref= is named and skipped, so the positional values are always code, server, reward, discovery, expiry.
-// Expiry: "YYYY-MM-DD" or "YYYY-MM-DD HH:MM"; "unknown", "indef" and "exp" mean no known expiry.
+// Expiry: "YYYY-MM-DD" or "YYYY-MM-DD HH:MM"; "unknown", "indef" or blank mean no known expiry; "exp" means already expired.
 import { http } from '../lib/util.mjs';
 
 const PAGES = { gi: ['genshin-impact.fandom.com', 'Promotional_Code'], zzz: ['zenless-zone-zero.fandom.com', 'Redemption_Code'], hsr: ['honkai-star-rail.fandom.com', 'Redemption_Code'] };
@@ -47,15 +47,16 @@ function rewardOk(s) {
   return v !== '' && !/^(NA|EU|SEA|CN|SAR|A|G)$/i.test(v) && !/^\d{4}-\d{2}-\d{2}/.test(v);
 }
 
-// Expiry: { kind: 'date', iso, time } | { kind: 'unknown' } | { kind: 'bad' }.
+// Expiry: { kind: 'date', iso, time } | { kind: 'unknown' } | { kind: 'expired' } | { kind: 'bad' }.
 function parseExpiry(s) {
   const v = (s || '').trim();
-  if (/^(unknown|indef|indefinite|exp)?$/i.test(v)) return { kind: 'unknown' };
+  if (/^exp(ired)?$/i.test(v)) return { kind: 'expired' };
+  if (/^(unknown|indef|indefinite)?$/i.test(v)) return { kind: 'unknown' };
   const m = /^(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{1,2}):(\d{2}))?$/.exec(v);
   if (!m) return { kind: 'bad' };
   const hh = (m[4] || '23').padStart(2, '0'), mi = m[5] || '59';
   const time = Date.UTC(+m[1], +m[2] - 1, +m[3], +hh, +mi);
-  if (new Date(time).getUTCDate() !== +m[3]) return { kind: 'bad' };
+  if (+hh > 23 || +mi > 59 || new Date(time).getUTCDate() !== +m[3]) return { kind: 'bad' };
   return { kind: 'date', iso: `${m[1]}-${m[2]}-${m[3]}T${hh}:${mi}:00+00:00`, time };
 }
 
@@ -79,7 +80,7 @@ export async function crawlWikiCodes(game, { fetchJson = http, now = Date.now() 
     if (foundTime === null || ex.kind === 'bad' || !rewardOk(reward)) bad++;
     // a missing discovery date only matters when the expiry is unknown too
     if (ex.kind === 'bad' || !rewardOk(reward) || (foundTime === null && ex.kind !== 'date')) continue;
-    if (/^(CN|SAR)$/i.test(server || '')) continue;
+    if (ex.kind === 'expired' || /^(CN|SAR)$/i.test(server || '')) continue;
     // known expiry: drop once past; unknown expiry: keep only codes found in the last 120 days
     if (ex.kind === 'date' ? ex.time < now : now - foundTime >= 120 * DAY) continue;
     const list = (reward || '').replace(/^\{\{Item List\|/i, '').replace(/\|mode=\w+\}\}$|\}\}$/g, '');

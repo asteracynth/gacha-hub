@@ -38,12 +38,14 @@ test('expired codes are dropped: past date expiry, and "YYYY-MM-DD HH:MM" expiry
   assert.ok(names(at).includes('AHABLESSYOU'));
 });
 
-test('unknown expiry (exp / indef / unknown) keeps the 120-day rule on the discovery date', async () => {
+test('"exp" means expired: dropped even when found recently; indef/unknown follow the 120-day rule', async () => {
+  // the wiki lists STARRAILFATE2026 (found 2026-07-24, "exp") under its "expired" marker
   const at = await run('hsr', fx('hsr'), '2026-08-30T00:00:00Z');
-  assert.ok(names(at).includes('STARRAILFATE2026'), 'exp, found 2026-07-24: 37 days old');
+  assert.ok(!names(at).includes('STARRAILFATE2026'), 'exp: already expired');
   assert.ok(!names(at).includes('OMEGA'), 'indef, found 2025-11-07: too old');
-  const late = await run('hsr', fx('hsr'), '2026-12-23T00:00:00Z');
-  assert.ok(!names(late).includes('STARRAILFATE2026'), 'found 2026-07-24: 152 days old');
+  const row = (c, f, e) => `{{Redemption Code Row|${c}|A|{{Item List|Mora*1}}|${f}|${e}}}`;
+  const r = await run('hsr', [row('INDEF1', '2026-12-01', 'indef'), row('UNKNOWN1', '2026-12-01', 'unknown'), row('OLD1', '2026-08-01', 'unknown'), row('BADTIME', '2026-12-20', '2026-12-30 12:75')].join('\n'), '2026-12-23T00:00:00Z');
+  assert.deepEqual(names(r).sort(), ['INDEF1', 'UNKNOWN1']);
 });
 
 test('missing or invalid discovery date never lets an unknown-expiry code through', async () => {
