@@ -55,7 +55,7 @@ export function mergeItems(oldItems, results, now = new Date()) {
 export function carry(n, o) {
   if (!n.reward && o.reward) { n.reward = o.reward; n.free = o.free ?? true; }
   // a hand-made or predicted banner note ("Giờ ước tính") must not describe the official banner that replaces it
-  const replaced = (o.src === 'community' || o.predicted) && n.src === 'official';
+  const replaced = o.kind === 'banner' && (o.src === 'community' || o.predicted) && n.src === 'official';
   if (!n.note && o.note && !CRAWLER_ID.test(o.id) && !replaced) n.note = o.note;
   if (!n.featured?.length && o.featured?.length) n.featured = o.featured;
   if (!n.img && o.img) { n.img = o.img; if (o.imgSrc) n.imgSrc = o.imgSrc; }

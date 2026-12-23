@@ -126,3 +126,10 @@ test('the next version is the nearest later one, and 4.10 comes after 4.9', asyn
   assert.deepEqual(patches(await crawlKuro(fakeKuro([notes('4.9'), mk(2, '4.10', 'January 30th')], body))), ['ww-v4.9', 'ww-v4.10']);
   assert.deepEqual(patches(await crawlKuro(fakeKuro([notes('4.0'), mk(3, '4.2', 'March 15th'), mk(2, '4.1', 'January 30th')], body))), ['ww-v4.0', 'ww-v4.1']);
 });
+
+test('a community event note still carries over to the official event', () => {
+  const ev = { game: 'ww', kind: 'event', title: 'Square Up: Game of Fate', start: '2026-12-22T10:00:00+07:00', end: '2027-01-10T10:00:00+07:00' };
+  const out = mergeItems([{ ...ev, id: 'ww-ev-1', src: 'community', note: 'Cần UL 20' }], { ww: { ok: true, items: [{ ...ev, id: 'ww-ann-1', src: 'official' }] } }, new Date(NOW));
+  assert.equal(out.length, 1);
+  assert.equal(out[0].note, 'Cần UL 20');
+});
