@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "steam-1852363463754377",
+   "game": "inZOI",
+   "title": "Notice Regarding CONNECT Service Connection Issue",
+   "summary": "Hello, Creators.This is the inZOI Team.We have confirmed an issue where, due to a problem with the CONNECT service, an error message is displayed and the service is unavailable when accessing \\ > \\ > \\ in-game.Recovery work is currently und",
+   "date": "2026-12-23",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754377",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
    "id": "steam-1852363463746944",
    "game": "inZOI",
    "title": "Script Mod Starter Sprint – Winners Announcement Postponed",
@@ -42,17 +53,6 @@
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731755",
    "source": "Steam",
    "tag": "news",
-   "big": false
-  },
-  {
-   "id": "steam-1852363463727223",
-   "game": "inZOI",
-   "title": "[v0.12.3] Hotfix Details",
-   "summary": "Hello, Creators.We would like to inform you that the following hotfix has been applied to inZOI. Please refer to the details below for more information.◆ Hotfix Details◽️ Patch Date: December 17, 2026 ◽️ Build Version: Windows PC Steam: 202",
-   "date": "2026-12-17",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727223",
-   "source": "Steam",
-   "tag": "update",
    "big": false
   },
   {
@@ -180,5 +180,5 @@
    "img": "img/steam/1d53dc6cb62213.webp"
   }
  ],
- "updatedAt": "2026-12-23T00:33:00+07:00"
+ "updatedAt": "2026-12-23T16:06:00+07:00"
 }

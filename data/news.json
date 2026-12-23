@@ -1,10 +1,70 @@
 {
- "updatedAt": "2026-12-23T09:17:00+07:00",
+ "updatedAt": "2026-12-23T16:06:00+07:00",
  "items": [
+  {
+   "id": "hsr-post-47915375",
+   "game": "hsr",
+   "tag": "news",
+   "title": "Nhắc Nhở Chiêu Mộ Test \"Kế Hoạch Bước Nhảy Ngân Hà\"",
+   "summary": "Honkai: Star Rail thông báo đợt test bảo mật quy mô nhỏ mới của Dự án Bước Nhảy Ngân Hà, dành cho người đăng ký trước 09:59 ngày 28/12/2026 (UTC+8). Người tham gia phải giữ bí mật nội dung test và ký Thỏa thuận Dịch vụ Thử nghiệm.",
+   "url": "https://www.hoyolab.com/article/47915375",
+   "img": "img/hsr/0d4caaf9eb33c3.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/ab80abee194c5b57d6b9b30589739977_5585020491653573645.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-23T14:00:00+07:00"
+  },
+  {
+   "id": "hsr-ann-1463",
+   "game": "hsr",
+   "tag": "news",
+   "title": "Lời Mời Tham Gia \"Kế Hoạch Bước Nhảy Ngân Hà\"",
+   "summary": "Honkai: Star Rail chính thức mở đăng ký dài hạn cho Kế Hoạch Bước Nhảy Ngân Hà, nhằm chọn người chơi theo từng đợt để tham gia các đợt test bảo mật của phiên bản sau. Thời điểm kết thúc đăng ký sẽ được thông báo sau.",
+   "url": "https://hsr.hoyoverse.com/en-us/news",
+   "img": "img/hsr/000fa86898bb20.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/04/20/1edc6593c1a9bb8d00231acd27f9d817_4132493856519520183_transformed.png",
+   "source": "Thông báo game",
+   "date": "2026-12-23T11:00:00+07:00"
+  },
+  {
+   "id": "hsr-post-47913275",
+   "game": "hsr",
+   "tag": "news",
+   "title": "Lịch Trình Tham Quan Vũ Trụ Tôi Đề Xuất🎡",
+   "summary": "Honkai: Star Rail mời người chơi đề xuất lịch trình tham quan Planarcadia cho Ellen và Astra Yao, đang được tăng tỷ lệ xuất hiện. Có 20 người được chọn ngẫu nhiên nhận 1.000 Ngọc Ánh Sao, sự kiện kết thúc lúc 22:59 ngày 30/12 (UTC+8).",
+   "url": "https://www.hoyolab.com/article/47913275",
+   "img": "img/hsr/01a34d216daef1.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/462bc081d4ef813091c50ecd9c8fb5a5_6807394042876362823.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-23T10:15:00+07:00"
+  },
+  {
+   "id": "hsr-post-47912836",
+   "game": "hsr",
+   "tag": "news",
+   "title": "[Thưởng Ngọc Ánh Sao] Tham Gia Thảo Luận Hợp Tác Honkai: Star Rail × Zenless Zone Zero Giành Ngọc Ánh Sao",
+   "summary": "Hợp tác Honkai: Star Rail × Zenless Zone Zero chính thức bắt đầu từ 23/12/2026 đến 20/01/2027, với nhân vật 5 sao giới hạn Astra Yao. Người chơi chia sẻ ảnh Ellen hoặc Astra Yao chụp tại Planarcadia để nhận thưởng cố định là nền trang cá nhân, khung avatar và 120 người được nhận 60 Ngọc Ánh Sao.",
+   "url": "https://www.hoyolab.com/article/47912836",
+   "img": "img/hsr/f32183b8282f38.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/932cbd418c88af5f9d47d1f19dc713a0_2066237900894701719.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-23T09:00:00+07:00"
+  },
+  {
+   "id": "hsr-post-47911800",
+   "game": "hsr",
+   "tag": "update",
+   "title": "Hướng Dẫn Cập Nhật Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\"",
+   "summary": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Hello, Trailblazers!",
+   "url": "https://www.hoyolab.com/article/47911800",
+   "img": "img/hsr/652ada6f7a56bd.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/b706028d56aaadff77f91a89643e2eec_2779295246422603868.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-23T06:00:00+07:00"
+  },
   {
    "id": "gi-post-47905815",
    "game": "gi",
-   "tag": "character",
+   "tag": "news",
    "title": "Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu",
    "summary": "Bài viết kể về Qingping, kỳ thủ cờ vây từng đạt hạng nhất khi còn rất trẻ nhưng sau một chuỗi thất bại đã đánh mất phong độ. Cô nay chú tâm vào \"Vong Ưu Thư\" và các ván đấu của cô được Hầu Chương và Giới Hồ bình luận.",
    "url": "https://www.hoyolab.com/article/47905815",
@@ -660,66 +720,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/bdbe67d11c225d4383c3c38221c5016f_1319383705114077172.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-15T14:30:00+07:00"
-  },
-  {
-   "id": "gi-post-47800063",
-   "game": "gi",
-   "tag": "news",
-   "title": "\"Kho Báu Kỳ Vực - Thế Trận Khéo Léo\" Cập Nhật Ngoại Hình Người Mẫu",
-   "summary": "Sự kiện \"Kho Báu Kỳ Vực - Thế Trận Khéo Léo\" cập nhật ngoại hình Manekin, nhận qua Event Ode, Thi đấu trí tuệ hoặc Cửa hàng Miliastra; chơi các stage Miliastra Wonderland đã trang bị Bộ đồ hoặc Áo choàng thử đồ sẽ nhận 60 Primogems.",
-   "url": "https://www.hoyolab.com/article/47800063",
-   "img": "img/gi/edbf4f1423c06a.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0c4d7ba8d785035046bdb9e191a47b39_4583049745286638184.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-15T14:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5937",
-   "game": "ww",
-   "tag": "news",
-   "title": "New Region Preview I | New Federation: Sierra Buffalo, Coming Soon!",
-   "summary": "Bài xem trước khu vực mới I, giới thiệu Federation mới Sierra Buffalo sắp ra mắt, cùng môi trường và sự kiện của khu vực này.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5937",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-15T11:27:00+07:00"
-  },
-  {
-   "id": "hsr-post-47798917",
-   "game": "hsr",
-   "tag": "news",
-   "title": "\"Tìm thấy tôi, và... phía sau tôi\"",
-   "summary": "Bài đăng có tiêu đề \"Tìm thấy tôi, và... phía sau tôi\", nêu rằng Finality cho người chơi mượn tầm nhìn của họ trong nửa phút.",
-   "url": "https://www.hoyolab.com/article/47798917",
-   "img": "img/hsr/944cbf7c0e5f42.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/48112f0fb5052fa872be3a4009a65b4a_8198701902802732419.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-15T11:00:00+07:00"
-  },
-  {
-   "id": "gi-post-47798916",
-   "game": "gi",
-   "tag": "media",
-   "title": "[Genshin Impact] Giới Thiệu Nhân Vật - Danica: Lưỡi Neo Xoay Chuyển",
-   "summary": "Giới thiệu nhân vật Danica trong Genshin Impact với lưỡi neo xoay chuyển. Nội dung nhấn mạnh khả năng gạt bỏ mọi trở ngại, kể cả đồng minh, bằng lưỡi kiếm.",
-   "url": "https://www.hoyolab.com/article/47798916",
-   "img": "img/gi/1b1e7cd2fdafd2.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/6ae9220874324a644830c2a5ba525b8e_708042320126108640.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-15T11:00:00+07:00"
-  },
-  {
-   "id": "pp-post-47798202",
-   "game": "pp",
-   "tag": "media",
-   "title": "PV Cách Chơi Petit Planet | Lễ Hội Quà Tinh Tú",
-   "summary": "PV cách chơi Petit Planet cho sự kiện giới hạn Lễ Hội Quà Tinh Tú (Starry Surprise Day), bắt đầu lúc 06:00 ngày 16/12 theo giờ server.",
-   "url": "https://www.hoyolab.com/article/47798202",
-   "img": "img/pp/33355f52d450bc.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/a2aa9db3721c99b81e3025f455e3ce07_2014886148369283910.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-15T09:00:00+07:00"
   }
  ]
 }

@@ -1459,5 +1459,32 @@
   "at": "2026-12-22T17:33:28.004Z",
   "names": [],
   "playable": null
+ },
+ "sum:hsr-ann-1502:ce829f6789": "Sự kiện điểm danh dành cho người chơi đã liên kết tài khoản Discord, kèm nhiều mã đổi thưởng mới cùng phiên bản 4.8. Để tham gia, cần hoàn thành liên kết tài khoản và tham gia server Discord chính thức. Lần đầu hoàn thành liên kết tài khoản còn nhận thêm 30 Ngọc Ánh Sao.",
+ "news:hsr-post-47915375": {
+  "text": "Honkai: Star Rail thông báo đợt test bảo mật quy mô nhỏ mới của Dự án Bước Nhảy Ngân Hà, dành cho người đăng ký trước 09:59 ngày 28/12/2026 (UTC+8). Người tham gia phải giữ bí mật nội dung test và ký Thỏa thuận Dịch vụ Thử nghiệm.",
+  "at": "2026-12-23T09:06:39.586Z"
+ },
+ "news:hsr-ann-1463": {
+  "text": "Honkai: Star Rail chính thức mở đăng ký dài hạn cho Kế Hoạch Bước Nhảy Ngân Hà, nhằm chọn người chơi theo từng đợt để tham gia các đợt test bảo mật của phiên bản sau. Thời điểm kết thúc đăng ký sẽ được thông báo sau.",
+  "at": "2026-12-23T09:06:39.586Z"
+ },
+ "news:hsr-post-47913275": {
+  "text": "Honkai: Star Rail mời người chơi đề xuất lịch trình tham quan Planarcadia cho Ellen và Astra Yao, đang được tăng tỷ lệ xuất hiện. Có 20 người được chọn ngẫu nhiên nhận 1.000 Ngọc Ánh Sao, sự kiện kết thúc lúc 22:59 ngày 30/12 (UTC+8).",
+  "at": "2026-12-23T09:06:39.586Z"
+ },
+ "news:hsr-post-47912836": {
+  "text": "Hợp tác Honkai: Star Rail × Zenless Zone Zero chính thức bắt đầu từ 23/12/2026 đến 20/01/2027, với nhân vật 5 sao giới hạn Astra Yao. Người chơi chia sẻ ảnh Ellen hoặc Astra Yao chụp tại Planarcadia để nhận thưởng cố định là nền trang cá nhân, khung avatar và 120 người được nhận 60 Ngọc Ánh Sao.",
+  "at": "2026-12-23T09:06:39.586Z"
+ },
+ "tg:StarRailLeaks:14842": {
+  "at": "2026-12-23T09:06:39.586Z",
+  "entries": [
+   {
+    "name": "Hearthlorn",
+    "confidence": "low",
+    "postId": "14842"
+   }
+  ]
  }
 }
