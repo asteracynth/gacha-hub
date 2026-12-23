@@ -15,7 +15,9 @@ const overlap = (a, b) => new Date(a.start) < new Date(b.end) && new Date(b.star
 const CRAWLER_ID = /-(ann|post|v\d|wiki|off|s\d)/;
 
 export function covers(n, o) {
-  if (n.game !== o.game || n.kind !== o.kind) return false;
+  // a calendar event may have been turned into an endgame mode by an earlier run, while its notice comes in as an event
+  const lateNotice = /-ann-/.test(n.id) && /-cal-/.test(o.id) && [n.kind, o.kind].every(k => k === 'event' || k === 'endgame');
+  if (n.game !== o.game || (n.kind !== o.kind && !lateNotice)) return false;
   if (n.kind === 'patch') { const vn = t => ver(t) || (String(t).match(/Mùa (\d+)/) || [])[1]; return !!vn(n.title) && vn(n.title) === vn(o.title); }
   if (!overlap(n, o)) return false;
   if (n.kind === 'banner') {

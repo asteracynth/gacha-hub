@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { applyAiEvents } from '../../crawler/ai/apply.mjs';
+import { mergeItems } from '../../crawler/merge.mjs';
 
 const URL_CAL = 'https://example.com/cal';
 const ev = (overrides = {}) => ({
@@ -346,4 +347,17 @@ test('case A: a carried free reward also marks the notice as free', () => {
   assert.equal(items.length, 1);
   assert.equal(items[0].reward, 'Primogem ×450');
   assert.equal(items[0].free, true);
+});
+
+test('merge: a leftover calendar item turned into endgame gives way to its notice, without re-reading the calendar', () => {
+  const base = { game: 'gi', title: 'Ảo Cảnh Hiểm Ác', titleEn: 'Stygian Onslaught', start: '2026-12-23T09:00:00+07:00', end: '2027-01-26T02:59:00+07:00', src: 'official' };
+  const cal = { ...base, id: 'gi-cal-7.3-stygianonslaught', kind: 'endgame', reward: 'Primogem ×450', free: true };
+  const rule = { ...base, id: 'gi-endgame-abyss', kind: 'endgame', title: 'La Hoàn Thâm Cảnh', titleEn: undefined, src: 'community' };
+  const other = { ...base, id: 'gi-cal-7.3-overflowingfavor', kind: 'event', title: 'Overflowing Favor', titleEn: 'Overflowing Favor' };
+  const notice = { ...base, id: 'gi-ann-21168', kind: 'event', free: false };
+  const out = mergeItems([cal, { ...notice, kind: 'endgame' }, rule, other], { gi: { ok: true, items: [notice] } }, new Date('2026-12-23T12:00:00+07:00'));
+  assert.deepEqual(out.map(i => i.id).sort(), ['gi-ann-21168', 'gi-cal-7.3-overflowingfavor', 'gi-endgame-abyss']);
+  const s = out.find(i => i.id === 'gi-ann-21168');
+  assert.equal(s.reward, 'Primogem ×450');
+  assert.equal(s.free, true);
 });
