@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:09:24+07:00",
+ "updatedAt": "2026-12-24T02:39:04+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -345,6 +345,12 @@
    "code": "GS73XDGELU",
    "status": "already_claimed",
    "at": "2026-12-17T09:29:09+07:00"
+  },
+  "hsr:STARRAILZZZERO": {
+   "game": "hsr",
+   "code": "STARRAILZZZERO",
+   "status": "claimed",
+   "at": "2026-12-24T02:39:04+07:00"
   }
  },
  "discoveredCodes": [
@@ -666,6 +672,17 @@
    "src": "community",
    "url": "https://zenless.hoyoverse.com/redemption",
    "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "STARRAILZZZERO",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-24T02:38:52+07:00"
   },
   {
    "game": "hsr",
