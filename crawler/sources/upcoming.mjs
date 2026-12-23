@@ -122,6 +122,10 @@ const TITLE_PATTERNS = [
     re: /\bResonator\s+Review\s*[|:—–-]\s*(.+)$/i
   },
   {
+    kind: 'review',
+    re: /\bProfile\s+Reveal\s*[|:—–-]\s*(.+)$/i
+  },
+  {
     kind: 'prefix',
     re: /\b(?:New\s+)?(?:(?:5-?Star|4-?Star|5★|4★|S-?Rank|A-?Rank)\s+)?(?:Character|Agent|Resonator)s?\s+(?:Record|Preview|Profile|Overview|Introduction|Reveal|Teaser|Demo|(?:Skill\s+|Combat\s+)?Showcase|Combat\s+Intel|Spotlight|Dossier|Intel)\s*[|:—–-]\s*(.+)$/i
   },
@@ -429,8 +433,9 @@ function cleanSingleSegment(raw, { isReview = false } = {}) {
   const trailQuoted = s.match(/^(.+?)\s+["“][^"”]{2,60}["”]$/);
   if (trailQuoted && trailQuoted[1].trim()) s = trailQuoted[1].trim();
 
-  // Handle "<Epithet> — <Name>" (especially Kuro Resonator Review) vs "<Name> —/- <Epithet>"
-  const dashParts = s.split(/\s+[—–-]\s+/);
+  // Handle "<Epithet> — <Name>" (especially Kuro Resonator Review) vs "<Name> —/- <Epithet>".
+  // Em/en dash may have no spaces ("Astral Mapping—Mornye"); a hyphen only counts with spaces ("Fury-Type" stays whole).
+  const dashParts = s.split(/\s*[—–]\s*|\s+-\s+/);
   if (dashParts.length >= 2) {
     const left = dashParts[0].trim();
     const right = dashParts[dashParts.length - 1].trim();
@@ -1067,6 +1072,12 @@ export function buildReleasedMap({ items = [], released = null, now = new Date()
   return byGame;
 }
 
+// Name part after the dash of a Kuro-style "<Epithet>—<Name>" entry (same split rule as cleanSingleSegment), or ''.
+function dashTailName(name) {
+  const parts = String(name || '').split(/\s*[—–]\s*|\s+-\s+/).filter(Boolean);
+  return parts.length >= 2 ? parts[parts.length - 1].trim() : '';
+}
+
 export function isReleasedCharacter(game, name, releasedByGame) {
   if (!releasedByGame) return false;
   const set = releasedByGame.get(game);
@@ -1077,6 +1088,9 @@ export function isReleasedCharacter(game, name, releasedByGame) {
     const base = normUpcomingName(String(name || '').replace(/\s*\([^)]*\)/g, ''));
     if (base && set.has(base)) return true;
   }
+  // Stale "<Epithet>—<Name>" entries (old reruns of Kuro review titles) match by their clean name.
+  const tail = normUpcomingName(dashTailName(name));
+  if (tail && set.has(tail)) return true;
   return false;
 }
 
