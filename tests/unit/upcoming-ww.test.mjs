@@ -87,3 +87,15 @@ test('mergeUpcoming removes the four stale ww entries when the article is re-cra
   const out = mergeUpcoming(old, incoming, { due: ['ww'], released, items: [], crawledArticles, now: NOW });
   assert.deepEqual(out, []);
 });
+
+test('SP/Alter variants written with a dash are not treated as the released base character', () => {
+  const rel = new Map([['hsr', new Set(['firefly'])], ['ww', new Set(['rebecca', 'mornye'])]]);
+  assert.equal(isReleasedCharacter('hsr', 'SP — Firefly', rel), false);
+  assert.equal(isReleasedCharacter('ww', 'Alter - Rebecca', rel), false);
+  assert.equal(isReleasedCharacter('ww', 'Astral Mapping—Mornye', rel), true);
+});
+
+test('a stray leading or trailing dash does not lose the name', () => {
+  assert.deepEqual(extractCharacterNamesFromTitle('Resonator Review | Mornye—'), ['Mornye']);
+  assert.deepEqual(extractCharacterNamesFromTitle('Resonator Review | —Mornye'), ['Mornye']);
+});

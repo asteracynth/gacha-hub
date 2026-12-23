@@ -435,7 +435,7 @@ function cleanSingleSegment(raw, { isReview = false } = {}) {
 
   // Handle "<Epithet> — <Name>" (especially Kuro Resonator Review) vs "<Name> —/- <Epithet>".
   // Em/en dash may have no spaces ("Astral Mapping—Mornye"); a hyphen only counts with spaces ("Fury-Type" stays whole).
-  const dashParts = s.split(/\s*[—–]\s*|\s+-\s+/);
+  const dashParts = s.split(/\s*[—–]\s*|\s+-\s+/).filter(Boolean);
   if (dashParts.length >= 2) {
     const left = dashParts[0].trim();
     const right = dashParts[dashParts.length - 1].trim();
@@ -1087,10 +1087,10 @@ export function isReleasedCharacter(game, name, releasedByGame) {
   if (!isVariantName(name)) {
     const base = normUpcomingName(String(name || '').replace(/\s*\([^)]*\)/g, ''));
     if (base && set.has(base)) return true;
+    // Stale "<Epithet>—<Name>" entries (old reruns of Kuro review titles) match by their clean name.
+    const tail = normUpcomingName(dashTailName(name));
+    if (tail && set.has(tail)) return true;
   }
-  // Stale "<Epithet>—<Name>" entries (old reruns of Kuro review titles) match by their clean name.
-  const tail = normUpcomingName(dashTailName(name));
-  if (tail && set.has(tail)) return true;
   return false;
 }
 
