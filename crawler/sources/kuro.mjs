@@ -26,6 +26,7 @@ export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
 
   // ---- versions ----
   const ver = t => (t.match(/Version (\d+\.\d+)/i) || [])[1];
+  const cmpVer = (a, b) => { const [x, y] = [a, b].map(t => t.split('.').map(Number)); return x[0] - y[0] || x[1] - y[1]; }; // 4.10 > 4.9
   const noteVer = a => (String(a.articleTitle || '').match(/Patch Notes for (?:Wuthering Waves )?Version (\d+\.\d+)/i) || [])[1];
   const previews = list.filter(a => /Version Preview \| Version \d+\.\d+/i.test(a.articleTitle || ''));
   const releaseOf = a => { // 'Scheduled for Release on November 12th (UTC+8)': year from the article date; 04:00 = maintenance start
@@ -40,10 +41,8 @@ export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
     return m ? parseServer(m[1]) : null;
   };
   const nameOf = t => (t.match(/Version \d+\.\d+[^"“]*["“]([^"”]+)["”]/) || t.match(/Version \d+\.\d+: (.+)$/) || [])[1];
-  // when version v went live (maintenance start): from the current notes, its own notes, or its preview title
-  let current = null;
+  // when version v went live (maintenance start): from its own notes, or its preview title
   const verStart = async v => {
-    if (current && current.v === v) return current.start;
     const n = list.find(a => noteVer(a) === v);
     const fromNotes = n && await maintStartOf(n);
     if (fromNotes) return fromNotes;
@@ -55,14 +54,13 @@ export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
   if (notes) {
     const { text, html: notesHtml } = await article(notes);
     const v = noteVer(notes);
-    const start = (await maintStartOf(notes)) || parseServer(notes.createTime);
+    const start = (await verStart(v)) || parseServer(notes.createTime); // article time: good enough for the patch, never for banners
     const endTxt = text.match(/conclusion of Version [\d.]+[\s\S]{0,300}?ends at:\s*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})/i);
-    const next = previews.find(p => +ver(p.articleTitle) > +v);
+    const next = previews.filter(p => cmpVer(ver(p.articleTitle), v) > 0).sort((x, y) => cmpVer(ver(x.articleTitle), ver(y.articleTitle)))[0]; // nearest later version
     const exact = endTxt ? new Date(+parseServer(endTxt[1]) + 60e3) : null;
     const nextRelease = next && releaseOf(next);
     const end = exact || nextRelease || new Date(+start + APPROX_DAYS * 864e5);
     const approx = !exact && !nextRelease;
-    current = { v, start, end };
     items.push({ id: `ww-v${v}`, game: 'ww', kind: 'patch', title: `Phiên bản ${v}${nameOf(notes.articleTitle) ? ` "${nameOf(notes.articleTitle)}"` : ''}`, start: isoVN(start), end: isoVN(end), src: 'official', url: page(notes.articleId), img: notes.suggestCover || imagesOf(notesHtml)[0] || '', ...(approx ? { approxEnd: true } : {}) });
     if (next && nextRelease && nextRelease > now) { // the next version's preview, as before: starts at its release
       items.push({ id: `ww-v${ver(next.articleTitle)}`, game: 'ww', kind: 'patch', title: `Phiên bản ${ver(next.articleTitle)}${nameOf(next.articleTitle) ? ` "${nameOf(next.articleTitle)}"` : ''}`, start: isoVN(nextRelease), end: isoVN(new Date(+nextRelease + APPROX_DAYS * 864e5)), src: 'official', url: page(next.articleId), img: next.suggestCover || '', approxEnd: true });

@@ -103,3 +103,26 @@ test('merge: a community prediction replaced by the official banner keeps no not
   assert.equal(anna[0].note, undefined);
   assert.ok(!out.some(i => i.id === 'ww-4.0-p1'));
 });
+
+const fakeKuro = (menu, bodies) => ({ now: Date.parse('2026-12-23T00:00:00Z'), fetchJson: async u => /ArticleMenu/.test(u) ? menu : { articleContent: `<p>${bodies[u.match(/article\/(\d+)\.json/)[1]] || ''}</p>` } });
+const convene = v => `[Night Drowned in Crimson] Featured Resonator Convene During the event, 5-Star Resonator: Anna, 4-Star Resonators: Chixia, Mortefi, and Lumi receive boosted drop rates! ✦Duration✦ Version ${v} update - 2027-01-14 09:59 (server time)`;
+
+test('notes without a maintenance time: banner start comes from the preview, or a warning, never from the article time', async () => {
+  const notes = { articleId: 1, createTime: '2026-12-21 18:00:00', articleTitle: 'Patch Notes for Version 4.0: X' };
+  const ban = { articleId: 2, createTime: '2026-12-19 11:00:00', articleTitle: '[Version 4.0 Featured Resonator/Weapon Convene: Phase I]' };
+  const prev = { articleId: 3, createTime: '2026-12-10 11:00:00', articleTitle: 'Wuthering Waves Version Preview | Version 4.0 "X" Scheduled for Release on December 22nd (UTC+8)' };
+  const a = await crawlKuro(fakeKuro([notes, ban, prev], { 2: convene('4.0') }));
+  assert.equal(a.items.find(i => i.kind === 'banner').start, '2026-12-22T10:00:00+07:00');
+  const b = await crawlKuro(fakeKuro([notes, ban], { 2: convene('4.0') }));
+  assert.equal(b.items.filter(i => i.kind === 'banner').length, 0);
+  assert.match(b.warn, /Anna/);
+});
+
+test('the next version is the nearest later one, and 4.10 comes after 4.9', async () => {
+  const mk = (id, v, d) => ({ articleId: id, createTime: '2026-12-20 11:00:00', articleTitle: `Wuthering Waves Version Preview | Version ${v} "X" Scheduled for Release on ${d} (UTC+8)` });
+  const notes = v => ({ articleId: 1, createTime: '2026-12-21 18:00:00', articleTitle: `Patch Notes for Version ${v}: X` });
+  const body = { 1: 'Maintenance Time: 2026-12-22 04:00 - 2026-12-22 11:00 (UTC+8)' };
+  const patches = r => r.items.filter(i => i.kind === 'patch').map(i => i.id);
+  assert.deepEqual(patches(await crawlKuro(fakeKuro([notes('4.9'), mk(2, '4.10', 'January 30th')], body))), ['ww-v4.9', 'ww-v4.10']);
+  assert.deepEqual(patches(await crawlKuro(fakeKuro([notes('4.0'), mk(3, '4.2', 'March 15th'), mk(2, '4.1', 'January 30th')], body))), ['ww-v4.0', 'ww-v4.1']);
+});
