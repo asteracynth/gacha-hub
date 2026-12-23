@@ -1,0 +1,37 @@
+==All Codes==
+All times listed below are according to UTC. Also note that "indefinite" does not mean "infinite"; a code can become unredeemable if it hits its max usage limit or if HoYoverse decides to revoke it.
+<!--
+To add to this list:
+1. Copy the following code:
+   {{Redemption Code Row|code|ref=<ref>Author Name (Publish Date). [https://example.com Title], Platform. Retrieved Date.</ref>|server|reward|discovery date|expiry}}
+   
+2. Replace "code" with the Zenless Zone Zero code (or the link to where you can get the codes). If what is provided is not a code, add the parameter "notacode=yes" before this.
+3. Add references in APA format under "ref=":
+      Replace "Author Name" with the name of the author of the source. Example: "Zenless Zone Zero"
+      Replace "Publish Date" with the date this reference was published. Example: "January 26, 2024"
+      Replace "https://example.com" with a working direct link to the source. Example: "https://www.youtube.com/live/WHwBqhMlo3I"
+      Replace "Title" with the title of the article, post, or video. Example: "Version 1.1 Special Program"
+      Replace "Platform" with the platform or website the source is located on. Example: "YouTube"
+      Replace "Date" with the current date. Example: "February 04, 2024"
+      Once finished, your reference should look something like this:
+         Zenless Zone Zero (January 26, 2024). [https://www.youtube.com/live/WHwBqhMlo3I Version 1.1 Special Program]. YouTube. Retrieved February 04, 2024.
+4. Replace "server" with NA (America), EU (Europe), SEA (Asia), CN (China), or SAR (TW/HK/Macao). Use 'A' for all servers. Use 'G' for Global servers (America, Europe, Asia, TW/HK/Macao, if the code is not available in CN server).
+5. Replace "reward" with the appropriate reward templates
+6. Replace "discovery date" with the date of discovery
+7. Replace "expiry" with the UTC date that the code expires. You can convert to UTC by searching Bing or Google. Use "exp" if the expiry date is not known.
+8. You can add optional notes by adding to the seventh parameter.
+-->
+{{Redemption Code Container|1=
+<!--active-->
+{{Redemption Code Row|RETURN2ZZZ|ref=<ref>Zenless Zone Zero (December 4, 2026). [https://youtu.be/9UzTrfTsx50 Agent enhancements + pick your own off-banner pool. Same old lineup, brand-new potential!], YouTube. Retrieved December 4, 2026.</ref><ref name="RETURN2ZZZ" group="Note"><code>ZZZ34SUNBRINGER</code> and <code>RETURN2ZZZ</code> share the same reward. Only one code can be redeemed per player account.</ref>|A|{{Item List|Polychrome*60;Denny*6,666|mode=br}}|2026-12-04|unknown}}
+{{Redemption Code Row|INKSHIFT34|ref=<!--<ref></ref>-->|A|{{Item List|Polychrome*20;Denny*2,222|mode=br}}|2026-11-21|unknown}}
+{{Redemption Code Row|LEVELUP34|ref=<!--<ref></ref>-->|A|{{Item List|Polychrome*20;Denny*2,222|mode=br}}|2026-11-21|unknown}}
+{{Redemption Code Row|HOLLOWRUN34|ref=<!--<ref></ref>-->|A|{{Item List|Polychrome*20;Denny*2,222|mode=br}}|2026-11-21|unknown}}
+{{Redemption Code Row|ZZZ34SUNBRINGER|ref=<ref name="RETURN2ZZZ" group="Note" />|A|{{Item List|Polychrome*60;Denny*6,666|mode=br}}|2026-11-20|unknown}}
+{{Redemption Code Row|ZZZHSRCOLLAB|ref=<!--<ref></ref>-->|A|{{Item List|Polychrome*50|mode=br}}|2026-11-20|unknown}}
+{{Redemption Code Row|ZENLESSGIFT|ref=<!--<ref></ref>-->|A|{{Item List|Polychrome*50;Official Investigator Log*2;W-Engine Power Supply*3;Bangboo Algorithm Module*1|mode=br}}|2024-07-04|indef}}
+}}
+
+==Notes==
+{{Reflist|note=1}}
+
