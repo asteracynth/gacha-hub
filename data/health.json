@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-23T09:06:39.586Z",
+ "updatedAt": "2026-12-23T09:14:53.714Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-23T09:06:39.586Z",
-   "lastRun": "2026-12-23T09:06:39.586Z",
+   "lastOk": "2026-12-23T09:14:53.714Z",
+   "lastRun": "2026-12-23T09:14:53.714Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 34 thông báo, 14 mục lịch",
@@ -90,36 +90,30 @@
  },
  "ai": {
   "status": "ok",
-  "done": [
-   "✨ The Petit Planet Season of Snowfall event calendar is here!: 21 event, thêm 4, điền quà 0 (đã đọc trước đó)",
-   "Upcoming Events in Wuthering Waves Version 3.8: 4 event, thêm 4, điền quà 0 (đã đọc trước đó)",
-   "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Special Program | Intel Report: 8 banner, thêm 4 (đã đọc trước đó)"
-  ],
-  "failed": [
-   "A Brief on the Version 4.8 Special Program: haiku-1 không đọc được banner nào | haiku-2 không đọc được banner nào | sonnet không đọc được banner nào"
-  ],
-  "summaries": "32 event có tóm tắt, mới 1 (Sonnet 0), lỗi 1, chờ 0",
-  "newsSummaries": "55 tin có tóm tắt, mới 4, lỗi 4, chờ 0",
-  "lastRun": "2026-12-23T09:06:39.586Z"
+  "done": [],
+  "failed": [],
+  "summaries": "10 event có tóm tắt, mới 0 (Sonnet 0), lỗi 0, chờ 0",
+  "newsSummaries": "14 tin có tóm tắt, mới 0, lỗi 0, chờ 0",
+  "lastRun": "2026-12-23T09:14:53.714Z"
  },
  "leaks": {
   "status": "ok",
-  "lastRun": "2026-12-23T09:06:39.586Z",
+  "lastRun": "2026-12-23T09:14:53.714Z",
   "note": "",
   "sources": {
    "wiki": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-23T09:06:39.586Z",
-    "count": 14,
+    "lastRun": "2026-12-23T09:14:53.714Z",
+    "count": 3,
     "note": ""
    },
    "nanoka": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-23T09:06:39.586Z",
-    "count": 8,
-    "note": "8 beta (4/4 game)"
+    "lastRun": "2026-12-23T09:14:53.714Z",
+    "count": 2,
+    "note": "2 beta (1/1 game)"
    },
    "telegram": {
     "enabled": true,

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:06:00+07:00",
+ "updatedAt": "2026-12-23T16:14:00+07:00",
  "items": [
   {
    "id": "hsr-post-47915375",
@@ -170,18 +170,6 @@
    "date": "2026-12-21T11:15:00+07:00"
   },
   {
-   "id": "gi-post-47893012",
-   "game": "gi",
-   "tag": "news",
-   "title": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
-   "summary": "Sự kiện \"Ảo Cảnh Hiểm Ác\" mang tên \"Khiêu Chiến Địa Mạch Nhiễu Loạn\" mở từ 23/12/2026 đến 26/01/2027, trong đó phần Disturbance Outbreak kết thúc sớm hơn vào 02/01/2027. Điều kiện tham gia là Cấp Phiêu Lưu 20 trở lên và đã hoàn thành phần Prologue Act III \"Song of the Dragon and Freedom\" của Archon Quest.",
-   "url": "https://www.hoyolab.com/article/47893012",
-   "img": "img/gi/b587cc5e05a928.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/6f9df0129c86401d4d357fd2cc162ef0_7662180304618275614.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-21T11:00:00+07:00"
-  },
-  {
    "id": "zzz-post-47893013",
    "game": "zzz",
    "tag": "event",
@@ -190,6 +178,18 @@
    "url": "https://www.hoyolab.com/article/47893013",
    "img": "img/zzz/406534478c059a.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/bf36f0daebad43613548d33ba78cec21_1888708424054827242.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-21T11:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47893012",
+   "game": "gi",
+   "tag": "news",
+   "title": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
+   "summary": "Sự kiện \"Ảo Cảnh Hiểm Ác\" mang tên \"Khiêu Chiến Địa Mạch Nhiễu Loạn\" mở từ 23/12/2026 đến 26/01/2027, trong đó phần Disturbance Outbreak kết thúc sớm hơn vào 02/01/2027. Điều kiện tham gia là Cấp Phiêu Lưu 20 trở lên và đã hoàn thành phần Prologue Act III \"Song of the Dragon and Freedom\" của Archon Quest.",
+   "url": "https://www.hoyolab.com/article/47893012",
+   "img": "img/gi/b587cc5e05a928.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/6f9df0129c86401d4d357fd2cc162ef0_7662180304618275614.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-21T11:00:00+07:00"
   },
@@ -578,18 +578,6 @@
    "date": "2026-12-16T11:05:00+07:00"
   },
   {
-   "id": "gi-post-47811355",
-   "game": "gi",
-   "tag": "news",
-   "title": "Sự Kiện \"Tìm Hiểu Nguyên Tắc Khác Biệt\": Thử Thách Đối Chiếu",
-   "summary": "Sự kiện 'Tìm Hiểu Nguyên Tắc Khác Biệt: Thử Thách Đối Chiếu' diễn ra từ 18/12/2026 đến 28/12/2026. Người chơi cần đạt Hạng Phiêu Lưu 20 và hoàn thành nhiệm vụ Archon Prologue Hồi III, đồng thời nên hoàn thành Chương VII Hồi VIII và nhiệm vụ thế giới trước để có trải nghiệm tốt nhất.",
-   "url": "https://www.hoyolab.com/article/47811355",
-   "img": "img/gi/3d27fc9fcd3fa6.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/5c4ab96e3746eb02c2774dd456fabe58_8542141783682904953.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-16T11:00:00+07:00"
-  },
-  {
    "id": "hsr-post-47811354",
    "game": "hsr",
    "tag": "media",
@@ -598,6 +586,18 @@
    "url": "https://www.hoyolab.com/article/47811354",
    "img": "img/hsr/659a4e6b987592.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/0231cfb04d19fc32e26a4e9ce3e48338_5541664450164373487.jpeg",
+   "source": "HoYoLAB",
+   "date": "2026-12-16T11:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47811355",
+   "game": "gi",
+   "tag": "news",
+   "title": "Sự Kiện \"Tìm Hiểu Nguyên Tắc Khác Biệt\": Thử Thách Đối Chiếu",
+   "summary": "Sự kiện 'Tìm Hiểu Nguyên Tắc Khác Biệt: Thử Thách Đối Chiếu' diễn ra từ 18/12/2026 đến 28/12/2026. Người chơi cần đạt Hạng Phiêu Lưu 20 và hoàn thành nhiệm vụ Archon Prologue Hồi III, đồng thời nên hoàn thành Chương VII Hồi VIII và nhiệm vụ thế giới trước để có trải nghiệm tốt nhất.",
+   "url": "https://www.hoyolab.com/article/47811355",
+   "img": "img/gi/3d27fc9fcd3fa6.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/5c4ab96e3746eb02c2774dd456fabe58_8542141783682904953.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-16T11:00:00+07:00"
   },

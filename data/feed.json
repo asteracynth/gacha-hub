@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:06:00+07:00",
+ "updatedAt": "2026-12-23T16:14:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -257,22 +257,6 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/5c4ab96e3746eb02c2774dd456fabe58_4583381303300188297_transformed.jpg"
   },
   {
-   "id": "gi-cal-7.3-stygianonslaught",
-   "game": "gi",
-   "kind": "endgame",
-   "title": "Ảo Cảnh Hiểm Ác",
-   "titleEn": "Stygian Onslaught",
-   "start": "2026-12-23T09:00:00+07:00",
-   "end": "2027-01-26T02:59:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47665080",
-   "rewardBy": "sonnet",
-   "approxStart": true,
-   "reward": "Primogem ×450",
-   "free": true,
-   "recur": "Mở theo từng phiên bản"
-  },
-  {
    "id": "gi-ann-21168",
    "game": "gi",
    "start": "2026-12-23T09:00:00+07:00",
@@ -284,7 +268,8 @@
    "title": "Ảo Cảnh Hiểm Ác",
    "fullTitle": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
    "titleEn": "Stygian Onslaught",
-   "free": false,
+   "free": true,
+   "reward": "Primogem ×450",
    "recur": "Mở theo từng phiên bản",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/6f9df0129c86401d4d357fd2cc162ef0_3064364988507720403_transformed.jpg"
   },
@@ -2060,6 +2045,94 @@
    "addedAt": "2026-12-11T15:32:32.714Z"
   },
   {
+   "game": "hsr",
+   "code": "5S6ZHRWTDNJB",
+   "reward": "60 stellar jade",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "4TKSX77Y58QK",
+   "reward": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "STARRAILGIFT",
+   "reward": "50 stellar jade, 10k credits, two traveler’s guides, and five bottled soda",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "IFYOUAREREADINGTHIS",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-23T09:06:39.586Z"
+  },
+  {
+   "game": "hsr",
+   "code": "FAREWELL",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-23T09:06:39.586Z"
+  },
+  {
+   "game": "hsr",
+   "code": "CTK5DRQVT48F",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
+   "game": "hsr",
+   "code": "CREATIONNYMPH",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-23T09:06:39.586Z"
+  },
+  {
+   "game": "hsr",
+   "code": "OMEGA",
+   "reward": "60 stellar jade and one fuel",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-08T12:01:44.580Z"
+  },
+  {
    "game": "gi",
    "code": "ULBBS93Q1I7R",
    "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5",
@@ -2190,180 +2263,9 @@
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "addedAt": "2026-12-06T15:05:39.750Z"
-  },
-  {
-   "game": "hsr",
-   "code": "5S6ZHRWTDNJB",
-   "reward": "60 stellar jade",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-08T12:01:44.580Z"
-  },
-  {
-   "game": "hsr",
-   "code": "4TKSX77Y58QK",
-   "reward": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-08T12:01:44.580Z"
-  },
-  {
-   "game": "hsr",
-   "code": "STARRAILGIFT",
-   "reward": "50 stellar jade, 10k credits, two traveler’s guides, and five bottled soda",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-08T12:01:44.580Z"
-  },
-  {
-   "game": "hsr",
-   "code": "IFYOUAREREADINGTHIS",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-23T09:06:39.586Z"
-  },
-  {
-   "game": "hsr",
-   "code": "FAREWELL",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-23T09:06:39.586Z"
-  },
-  {
-   "game": "hsr",
-   "code": "CTK5DRQVT48F",
-   "reward": "",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-08T12:01:44.580Z"
-  },
-  {
-   "game": "hsr",
-   "code": "CREATIONNYMPH",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-23T09:06:39.586Z"
-  },
-  {
-   "game": "hsr",
-   "code": "OMEGA",
-   "reward": "60 stellar jade and one fuel",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://hsr.hoyoverse.com/gift",
-   "addedAt": "2026-12-08T12:01:44.580Z"
   }
  ],
  "upcoming": [
-  {
-   "id": "gi-up-qingping",
-   "game": "gi",
-   "name": "Qingping",
-   "status": "official",
-   "src": "official",
-   "sourceName": "HoYoLAB",
-   "sources": [
-    "nanoka",
-    "HoYoLAB",
-    "Genshin Impact Wiki"
-   ],
-   "url": "https://www.hoyolab.com/article/47905815",
-   "when": "Đã công bố chính thức",
-   "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-23T16:06:00+07:00",
-   "rarity": "4★",
-   "element": "Cryo",
-   "weapon": "Catalyst",
-   "portraitV": 4,
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/2/22/NPC_Jincui.png/revision/latest/scale-to-width-down/500?cb=20261107203147",
-   "referer": "https://genshin-impact.fandom.com/",
-   "wiki": "https://genshin-impact.fandom.com/wiki/Jincui",
-   "imgFile": null,
-   "img": "img/gi/499b69dcce9b50.webp",
-   "face": "img/gi/496529271b4d3d.webp",
-   "via": "ai",
-   "confirmedPlayable": false
-  },
-  {
-   "id": "gi-up-dainsleif",
-   "game": "gi",
-   "name": "Dainsleif",
-   "status": "beta",
-   "src": "wiki",
-   "sourceName": "Genshin Impact Wiki",
-   "sources": [
-    "Genshin Impact Wiki"
-   ],
-   "url": "https://genshin-impact.fandom.com/wiki/Dainsleif",
-   "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
-   "when": "Sắp ra mắt",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-23T16:06:00+07:00",
-   "portraitV": 4,
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
-   "referer": "https://genshin-impact.fandom.com/",
-   "imgFile": "File:Character Dainsleif Card.png",
-   "img": "img/gi/d7c994f4b13795.webp",
-   "face": "img/gi/caffca440c1621.webp"
-  },
-  {
-   "id": "gi-up-pingmo",
-   "game": "gi",
-   "name": "Pingmo",
-   "status": "beta",
-   "src": "wiki",
-   "sourceName": "Genshin Impact Wiki",
-   "sources": [
-    "nanoka",
-    "Genshin Impact Wiki"
-   ],
-   "url": "https://genshin-impact.fandom.com/wiki/Pingmo",
-   "when": "Sắp ra mắt",
-   "note": "Theo dữ liệu beta (datamine nanoka.cc), chưa công bố chính thức.",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-23T16:06:00+07:00",
-   "rarity": "5★",
-   "element": "Hydro",
-   "weapon": "Polearm",
-   "portraitV": 4,
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/b/b2/NPC_Madame_Ping.png/revision/latest?cb=20230123052413",
-   "referer": "https://genshin-impact.fandom.com/",
-   "wiki": "https://genshin-impact.fandom.com/wiki/Madame_Ping",
-   "imgFile": null,
-   "img": "img/gi/de8b5360378a87.webp",
-   "face": "img/gi/905272c1897e29.webp",
-   "aliases": [
-    "Madame Ping"
-   ],
-   "npcBefore": true
-  },
   {
    "id": "hsr-up-berta-iii",
    "game": "hsr",
@@ -2834,6 +2736,89 @@
    "face": "img/zzz/eaa9f52095216f.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
    "updatedAt": "2026-12-17T19:32:00+07:00"
+  },
+  {
+   "id": "gi-up-qingping",
+   "game": "gi",
+   "name": "Qingping",
+   "status": "official",
+   "src": "official",
+   "sourceName": "HoYoLAB",
+   "sources": [
+    "nanoka",
+    "HoYoLAB",
+    "Genshin Impact Wiki"
+   ],
+   "url": "https://www.hoyolab.com/article/47905815",
+   "when": "Đã công bố chính thức",
+   "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-23T16:14:00+07:00",
+   "rarity": "4★",
+   "element": "Cryo",
+   "weapon": "Catalyst",
+   "portraitV": 4,
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/2/22/NPC_Jincui.png/revision/latest/scale-to-width-down/500?cb=20261107203147",
+   "referer": "https://genshin-impact.fandom.com/",
+   "wiki": "https://genshin-impact.fandom.com/wiki/Jincui",
+   "imgFile": null,
+   "img": "img/gi/499b69dcce9b50.webp",
+   "face": "img/gi/496529271b4d3d.webp",
+   "via": "ai",
+   "confirmedPlayable": false
+  },
+  {
+   "id": "gi-up-dainsleif",
+   "game": "gi",
+   "name": "Dainsleif",
+   "status": "beta",
+   "src": "wiki",
+   "sourceName": "Genshin Impact Wiki",
+   "sources": [
+    "Genshin Impact Wiki"
+   ],
+   "url": "https://genshin-impact.fandom.com/wiki/Dainsleif",
+   "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
+   "when": "Sắp ra mắt",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-23T16:14:00+07:00",
+   "portraitV": 4,
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
+   "referer": "https://genshin-impact.fandom.com/",
+   "imgFile": "File:Character Dainsleif Card.png",
+   "img": "img/gi/d7c994f4b13795.webp",
+   "face": "img/gi/caffca440c1621.webp"
+  },
+  {
+   "id": "gi-up-pingmo",
+   "game": "gi",
+   "name": "Pingmo",
+   "status": "beta",
+   "src": "wiki",
+   "sourceName": "Genshin Impact Wiki",
+   "sources": [
+    "nanoka",
+    "Genshin Impact Wiki"
+   ],
+   "url": "https://genshin-impact.fandom.com/wiki/Pingmo",
+   "when": "Sắp ra mắt",
+   "note": "Theo dữ liệu beta (datamine nanoka.cc), chưa công bố chính thức.",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-23T16:14:00+07:00",
+   "rarity": "5★",
+   "element": "Hydro",
+   "weapon": "Polearm",
+   "portraitV": 4,
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/b/b2/NPC_Madame_Ping.png/revision/latest?cb=20230123052413",
+   "referer": "https://genshin-impact.fandom.com/",
+   "wiki": "https://genshin-impact.fandom.com/wiki/Madame_Ping",
+   "imgFile": null,
+   "img": "img/gi/de8b5360378a87.webp",
+   "face": "img/gi/905272c1897e29.webp",
+   "aliases": [
+    "Madame Ping"
+   ],
+   "npcBefore": true
   }
  ],
  "floating": [
