@@ -7,16 +7,18 @@ import { isNewsWorthy } from './news.mjs';
 
 const BASE = 'https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/en/';
 const MONTHS = { january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12 };
+const LIVE_DELAY = 7 * 36e5; // a banner starts 7h after the maintenance start (= maintenance end), for notes and previews alike
+const APPROX_DAYS = 42; // end of a version when no exact end is known yet
 const page = id => `https://wutheringwaves.kurogame.com/en/main/news/detail/${id}`;
 const imagesOf = html => [...new Set([...html.replace(/&quot;/g, '"').replace(/&amp;/g, '&').matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map(m => m[1]).filter(u => /^https:/.test(u)))];
 
-export async function crawlKuro() {
-  const menu = await http(BASE + 'ArticleMenu.json');
+export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
+  const menu = await fetchJson(BASE + 'ArticleMenu.json');
   const list = (Array.isArray(menu) ? menu : menu.data || []).sort((x, y) => String(y.createTime).localeCompare(String(x.createTime)));
-  const items = [], pages = [], now = Date.now(), fetched = new Map();
+  const items = [], pages = [], fetched = new Map(), skipped = [];
   const article = async a => {
     if (fetched.has(a.articleId)) return fetched.get(a.articleId);
-    const d = await http(`${BASE}article/${a.articleId}.json`);
+    const d = await fetchJson(`${BASE}article/${a.articleId}.json`);
     const res = { html: String(d.articleContent || d.content || ''), text: htmlToText(d.articleContent || d.content || '') };
     fetched.set(a.articleId, res);
     return res;
@@ -24,34 +26,48 @@ export async function crawlKuro() {
 
   // ---- versions ----
   const ver = t => (t.match(/Version (\d+\.\d+)/i) || [])[1];
+  const noteVer = a => (String(a.articleTitle || '').match(/Patch Notes for (?:Wuthering Waves )?Version (\d+\.\d+)/i) || [])[1];
   const previews = list.filter(a => /Version Preview \| Version \d+\.\d+/i.test(a.articleTitle || ''));
-  const releaseOf = a => { // 'Scheduled for Release on November 12th (UTC+8)': year from the article date
+  const releaseOf = a => { // 'Scheduled for Release on November 12th (UTC+8)': year from the article date; 04:00 = maintenance start
     const m = a.articleTitle.match(/Release on (\w+) (\d{1,2})/i);
     if (!m || !MONTHS[m[1].toLowerCase()]) return null;
     const y = +String(a.createTime).slice(0, 4), mo = MONTHS[m[1].toLowerCase()];
     return fromServer(mo < +String(a.createTime).slice(5, 7) ? y + 1 : y, mo, m[2], 4, 0);
   };
+  const maintStartOf = async a => { // "✦Maintenance Time: 2026-12-22 04:00 - …" in the notes; null when the article has none
+    const { text } = await article(a);
+    const m = text.match(/Maintenance Time:\s*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})/);
+    return m ? parseServer(m[1]) : null;
+  };
   const nameOf = t => (t.match(/Version \d+\.\d+[^"“]*["“]([^"”]+)["”]/) || t.match(/Version \d+\.\d+: (.+)$/) || [])[1];
-  const notes = list.find(a => /Patch Notes for (Wuthering Waves )?Version \d+\.\d+/i.test(a.articleTitle || ''));
+  // when version v went live (maintenance start): from the current notes, its own notes, or its preview title
   let current = null;
+  const verStart = async v => {
+    if (current && current.v === v) return current.start;
+    const n = list.find(a => noteVer(a) === v);
+    const fromNotes = n && await maintStartOf(n);
+    if (fromNotes) return fromNotes;
+    const p = previews.find(x => ver(x.articleTitle) === v);
+    return p ? releaseOf(p) : null;
+  };
+
+  const notes = list.find(a => noteVer(a));
   if (notes) {
     const { text, html: notesHtml } = await article(notes);
-    const v = ver(notes.articleTitle);
-    const maint = text.match(/Maintenance Time:\s*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})/);
+    const v = noteVer(notes);
+    const start = (await maintStartOf(notes)) || parseServer(notes.createTime);
     const endTxt = text.match(/conclusion of Version [\d.]+[\s\S]{0,300}?ends at:\s*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})/i);
-    const start = maint ? parseServer(maint[1]) : parseServer(notes.createTime);
     const next = previews.find(p => +ver(p.articleTitle) > +v);
-    const end = endTxt ? new Date(+parseServer(endTxt[1]) + 60e3) : next && releaseOf(next) ? releaseOf(next) : null;
-    if (start && end) {
-      current = { v, start, end };
-      items.push({ id: `ww-v${v}`, game: 'ww', kind: 'patch', title: `Phiên bản ${v}${nameOf(notes.articleTitle) ? ` "${nameOf(notes.articleTitle)}"` : ''}`, start: isoVN(start), end: isoVN(end), src: 'official', url: page(notes.articleId), img: notes.suggestCover || imagesOf(notesHtml)[0] || '' });
-    }
-    if (next && releaseOf(next) && releaseOf(next) > now) {
-      const s = releaseOf(next);
-      items.push({ id: `ww-v${ver(next.articleTitle)}`, game: 'ww', kind: 'patch', title: `Phiên bản ${ver(next.articleTitle)}${nameOf(next.articleTitle) ? ` "${nameOf(next.articleTitle)}"` : ''}`, start: isoVN(s), end: isoVN(new Date(+s + 42 * 864e5)), src: 'official', url: page(next.articleId), img: next.suggestCover || '', approxEnd: true });
+    const exact = endTxt ? new Date(+parseServer(endTxt[1]) + 60e3) : null;
+    const nextRelease = next && releaseOf(next);
+    const end = exact || nextRelease || new Date(+start + APPROX_DAYS * 864e5);
+    const approx = !exact && !nextRelease;
+    current = { v, start, end };
+    items.push({ id: `ww-v${v}`, game: 'ww', kind: 'patch', title: `Phiên bản ${v}${nameOf(notes.articleTitle) ? ` "${nameOf(notes.articleTitle)}"` : ''}`, start: isoVN(start), end: isoVN(end), src: 'official', url: page(notes.articleId), img: notes.suggestCover || imagesOf(notesHtml)[0] || '', ...(approx ? { approxEnd: true } : {}) });
+    if (next && nextRelease && nextRelease > now) { // the next version's preview, as before: starts at its release
+      items.push({ id: `ww-v${ver(next.articleTitle)}`, game: 'ww', kind: 'patch', title: `Phiên bản ${ver(next.articleTitle)}${nameOf(next.articleTitle) ? ` "${nameOf(next.articleTitle)}"` : ''}`, start: isoVN(nextRelease), end: isoVN(new Date(+nextRelease + APPROX_DAYS * 864e5)), src: 'official', url: page(next.articleId), img: next.suggestCover || '', approxEnd: true });
     }
   }
-
   // ---- banners: the two latest Convene notices ----
   for (const a of list.filter(x => /Featured Resonator\/Weapon Convene: Phase/i.test(x.articleTitle || '')).slice(0, 2)) {
     const { text, html } = await article(a);
@@ -66,15 +82,18 @@ export async function crawlKuro() {
       const fourStar = four ? uniq(four.split(/,\s*|\s+and\s+/).map(x => x.replace(/^and\s+/, '').trim())) : [];
       const name = kind === 'Resonator' ? ((seg.match(/\[([^\]]+)\] is a Featured Resonator Convene/) || [])[1] || five) : five;
       const r = findRange(seg);
-      if (!five || !r || !r.end) { console.log(`[ww banner] bỏ qua một đoạn: ${seg.slice(0, 160)}`); continue; }
-      const start = r.start || (r.afterVersion && current && r.afterVersion === current.v ? new Date(+current.start + 7 * 36e5) : null);
-      if (!start || r.end < now - 2 * 864e5) continue;
+      if (!five || !r || !r.end) { console.log(`[ww banner] không đọc được một đoạn: ${seg.slice(0, 160)}`); skipped.push(five || `[${a.articleId}] không rõ tên`); continue; }
+      if (r.end < now - 2 * 864e5) continue; // already ended: not a problem
+      let start = r.start;
+      if (!start && r.afterVersion) { const vs = await verStart(r.afterVersion); if (vs) start = new Date(+vs + LIVE_DELAY); }
+      if (!start) { console.log(`[ww banner] không xác định được ngày bắt đầu: ${five} (sau bản ${r.afterVersion || '?'})`); skipped.push(five); continue; }
       const id = `ww-ann-${a.articleId}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
       items.push(kind === 'Resonator'
         ? { id, game: 'ww', kind: 'banner', bannerType: 'character', title: name, featured: [five], fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId), img: picOf(name) || '' }
         : { id, game: 'ww', kind: 'banner', bannerType: 'weapon', title: name, featured: [], weapon: five, fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId), img: picOf(name) || '' });
     }
   }
+  const warn = skipped.length ? `${skipped.length} banner Kuro không đọc được hoặc không rõ ngày bắt đầu, bỏ qua: ${skipped.join(', ')}` : '';
 
   // ---- event page of the newest version, for the AI step ----
   for (const a of list.filter(x => /Upcoming Events in Wuthering Waves Version/i.test(x.articleTitle || '')).slice(0, 1)) {
@@ -99,5 +118,5 @@ export async function crawlKuro() {
     const img = a.suggestCover || (body ? imagesOf(body.html)[0] : '') || '';
     articles.push({ id: `ww-kuro-${a.articleId}`, game: 'ww', title, text: body?.text || desc, img, url: page(a.articleId), date: created.toISOString(), source: 'Kuro Games' });
   }
-  return { items, pages, articles, note: `${list.length} bài, ${items.filter(i => i.kind === 'banner').length} banner, ${pages.length} trang event` };
+  return { items, pages, articles, warn, note: `${list.length} bài, ${items.filter(i => i.kind === 'banner').length} banner, ${pages.length} trang event` };
 }
