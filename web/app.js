@@ -58,7 +58,7 @@ const upcomingSrcName = u => u.sourceName || (u.wiki ? 'Wiki' : u.src === 'offic
 const upcomingSrcUrl = u => safeUrl(u.url) || safeUrl(u.wiki);
 const upcomingAka = u => {
   const al = (Array.isArray(u.aliases) ? u.aliases : []).map(a => String(a || '').trim()).filter(Boolean);
-  return (al.length ? `<div class="small">Còn gọi là ${al.map(esc).join(', ')}</div>` : '') + (u.npcBefore ? '<div class="small">Tên lúc ra mắt có thể khác</div>' : '');
+  return (al.length ? `<div class="small">Còn gọi là ${al.map(esc).join(', ')}</div>` : '') + (u.npcBefore && u.status !== 'official' ? '<div class="small">Tên lúc ra mắt có thể khác</div>' : '');
 };
 const upcomingMeta = u => [u.rarity, u.element, u.path || u.weapon].filter(Boolean).join(' · ');
 // official art when the crawler has downloaded it, a drawn placeholder otherwise
