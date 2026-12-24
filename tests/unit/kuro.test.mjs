@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { crawlKuro } from '../../crawler/sources/kuro.mjs';
+import { crawlKuro, eventSections } from '../../crawler/sources/kuro.mjs';
+import { applyAiEvents } from '../../crawler/ai/apply.mjs';
 import { mergeItems } from '../../crawler/merge.mjs';
 import { sourceWarning } from '../../crawler/lib/health.mjs';
 import { isoVN } from '../../crawler/lib/util.mjs';
@@ -132,4 +133,125 @@ test('a community event note still carries over to the official event', () => {
   const out = mergeItems([{ ...ev, id: 'ww-ev-1', src: 'community', note: 'Cần UL 20' }], { ww: { ok: true, items: [{ ...ev, id: 'ww-ann-1', src: 'official' }] } }, new Date(NOW));
   assert.equal(out.length, 1);
   assert.equal(out[0].note, 'Cần UL 20');
+});
+
+// ---- events: "[Name] <type> Event" sections of the newest Patch Notes ----
+const evOf = r => r.items.filter(i => i.kind === 'event');
+const EV4 = fx('kuro-article-6037-events.json');
+const menu37 = [{ articleId: 5571, createTime: '2026-09-29 19:18:45', articleTitle: 'Patch Notes for Wuthering Waves Version 3.7: Prism\'s Illusion, Heart\'s Illumination' }];
+
+test('events 4.0: dated sections become events, permanent ones are skipped without a warn', async () => {
+  const r = await crawlKuro({ fetchJson: fakeFetch({ articles: { 6037: EV4 } }), now: NOW });
+  assert.deepEqual(evOf(r).map(i => i.title).sort(), ['Beyond the Waves: Sierra Buffalo', 'Dream in the Shell', 'Gifts of Wilderness', 'Square Up: Game of Fate', 'Sync Simulation', 'Traces of the Past']);
+  const by = t => evOf(r).find(i => i.title === t);
+  assert.deepEqual({ id: by('Square Up: Game of Fate').id, start: by('Square Up: Game of Fate').start, end: by('Square Up: Game of Fate').end }, { id: 'ww-ann-6037-ev-square-up-game-of-fate', start: '2026-12-22T10:00:00+07:00', end: '2027-02-01T10:59:00+07:00' });
+  assert.equal(by('Traces of the Past').start, '2026-12-31T03:00:00+07:00'); // explicit date, 04:00 UTC+8: no LIVE_DELAY
+  assert.equal(by('Traces of the Past').end, '2027-01-14T02:59:00+07:00');
+  assert.equal(by('Gifts of Wilderness').start, '2026-12-22T10:00:00+07:00'); // "Version 4.0 Update": maintenance start + 7h
+  assert.equal(by('Gifts of Wilderness').end, '2027-02-01T02:59:00+07:00');
+  assert.equal(by('Dream in the Shell').start, '2027-01-14T09:00:00+07:00');
+  for (const e of evOf(r)) {
+    assert.equal(e.game, 'ww');
+    assert.equal(e.src, 'official');
+    assert.equal(e.url, 'https://wutheringwaves.kurogame.com/en/main/news/detail/6037');
+    assert.equal(e.titleEn, e.title);
+    assert.match(e._text, /event\./);
+  }
+  assert.match(by('Square Up: Game of Fate')._text, /Leisure event\. A game called/);
+  assert.match(r.note, /6 sự kiện/);
+  assert.equal(r.warn, '');
+  assert.ok(!r.items.some(i => /Mechsuit|Buffalo Gold|New Fed/.test(i.title)));
+});
+
+test('events: a dated section whose Duration cannot be read is counted in the warn, the rest is kept', async () => {
+  const bad = { ...EV4, articleContent: EV4.articleContent.replace('2027-01-21 04:00 - 2027-02-01 03:59', 'to be announced') };
+  const r = await crawlKuro({ fetchJson: fakeFetch({ articles: { 6037: bad } }), now: NOW });
+  assert.equal(evOf(r).length, 5);
+  assert.ok(!evOf(r).some(i => i.title.startsWith('Beyond')));
+  assert.match(r.warn, /1 sự kiện Kuro không đọc được ngày, bỏ qua: Beyond the Waves: Sierra Buffalo/);
+});
+
+test('events: ended events (more than 2 days) are skipped silently', async () => {
+  const r = await crawlKuro({ fetchJson: fakeFetch({ articles: { 6037: EV4 } }), now: Date.parse('2027-02-05T12:00:00+07:00') });
+  assert.equal(evOf(r).length, 0);
+  assert.equal(r.warn, '');
+});
+
+test('events: a 3.7 article with variant headings and durations (category bracket, Web, colon suffix, Duration with a bar)', async () => {
+  const r = await crawlKuro({ fetchJson: fakeFetch({ menu: menu37, articles: { 5571: fx('kuro-article-5571-events.json') } }), now: Date.parse('2026-10-01T12:00:00+07:00') });
+  const titles = evOf(r).map(i => i.title).sort();
+  assert.deepEqual(titles, ['Artisan\'s Search', 'Back to Solaris', 'Beyond the Waves: Land of Xuanfang', 'Cubie Wars', 'Dreams in the Capsule', 'Echo Erase', 'Gifts of Singing Drizzle', 'Gifts of Waking Moon', 'Waking Moon Fishing'].sort());
+  assert.equal(by37('Cubie Wars').start, '2026-09-30T10:00:00+07:00');
+  assert.equal(by37('Waking Moon Fishing').end, '2026-11-01T08:59:00+07:00'); // "(UTC+8)" 09:59
+  assert.equal(r.warn, '');
+  function by37(t) { return evOf(r).find(i => i.title === t); }
+});
+
+test('eventSections: header and duration variants seen in older notes', () => {
+  const text = [
+    '[Special Events] [Cubie Wars] Leisure Event', 'desc one', '✦Duration: Version 3.7 Update - 2026-11-11 11:59 (server time)',
+    '[Wuthering Exploration] Featured Exploration Event: Fogveil Pagoda', '✦Duration: 2026-09-17 04:00 - 2026-09-29 03:59 (server time)',
+    '[Gifts of Bygone Dreams] 7-Day Login Event', '✦Duration✦ Version 3.8 Update - 2026-12-21 03:59 (server time)',
+    '[Waking Moon Fishing] Web Event', 'line a', 'line b', '✦Duration: 2026-10-15 10:00 - 2026-11-01 09:59 (UTC+8)',
+    '[Maintenance Time & Compensation Details]', '✦Duration: 2026-01-01 - 2026-01-02',
+    '✦New Merch✦', '[Orphan] Event', '✦Duration: 2026-01-01 - 2026-01-02',
+    '[Convene] Featured Resonator Convene During the event, 5-Star Resonator: Anna',
+  ].join('\n');
+  const s = eventSections(text);
+  assert.deepEqual(s.map(x => [x.name, x.type, x.duration]), [
+    ['Cubie Wars', 'Leisure', 'Version 3.7 Update - 2026-11-11 11:59 (server time)'],
+    ['Wuthering Exploration', 'Featured Exploration', '2026-09-17 04:00 - 2026-09-29 03:59 (server time)'],
+    ['Gifts of Bygone Dreams', '7-Day Login', 'Version 3.8 Update - 2026-12-21 03:59 (server time)'],
+    ['Waking Moon Fishing', 'Web', '2026-10-15 10:00 - 2026-11-01 09:59 (UTC+8)'],
+  ]);
+  assert.equal(s[3].desc, 'line a line b');
+  assert.equal(s[0].desc, 'desc one');
+});
+
+// Merging with the picture calendar read by the AI step (English names, dates within days)
+test('AI calendar read later fills the official Kuro event instead of duplicating it', async () => {
+  const r = await crawlKuro({ fetchJson: fakeFetch({ articles: { 6037: EV4 } }), now: NOW });
+  const items = JSON.parse(JSON.stringify(r.items));
+  const before = items.length;
+  const cal = { title: 'Square Up: Game of Fate', start: '2026-12-22T10:00:00+07:00', end: '2027-02-01T10:59:00+07:00', timed: true, rewards: [{ name: 'Astrite', qty: 300 }], summary: 'Tham gia game' };
+  const out = applyAiEvents(items, { game: 'ww', ver: '4.0', events: [cal, { title: 'Traces of the Past', start: '2026-12-31T04:00:00+07:00', end: '2027-01-14T03:59:00+07:00', timed: true, rewards: [] }], url: 'https://example.com/cal', by: 'sonnet' });
+  assert.deepEqual(out, { added: 0, filled: 1 });
+  assert.equal(items.length, before);
+  const sq = items.filter(i => /square up/i.test(i.title));
+  assert.equal(sq.length, 1);
+  assert.equal(sq[0].id, 'ww-ann-6037-ev-square-up-game-of-fate');
+  assert.equal(sq[0].reward, 'Astrite ×300');
+  assert.equal(sq[0].free, true);
+  assert.equal(sq[0].rewardBy, 'sonnet');
+  assert.equal(sq[0].start, '2026-12-22T10:00:00+07:00');
+  assert.equal(sq[0].end, '2027-02-01T10:59:00+07:00');
+  assert.ok(!items.some(i => String(i.id).includes('-cal-')));
+});
+
+test('AI calendar item left over from an earlier run is replaced by the official event on merge, reward kept', async () => {
+  const r = await crawlKuro({ fetchJson: fakeFetch({ articles: { 6037: EV4 } }), now: NOW });
+  const old = [{ id: 'ww-cal-4.0-squareupgameoffate', game: 'ww', kind: 'event', title: 'Square Up: Game of Fate', titleEn: 'Square Up: Game of Fate', start: '2026-12-22T10:00:00+07:00', end: '2027-02-01T10:59:00+07:00', src: 'official', reward: 'Astrite ×300', free: true, rewardBy: 'sonnet' }];
+  const out = mergeItems(old, { ww: { ok: true, items: r.items } }, new Date(NOW));
+  const sq = out.filter(i => /square up/i.test(i.title));
+  assert.equal(sq.length, 1);
+  assert.equal(sq[0].id, 'ww-ann-6037-ev-square-up-game-of-fate');
+  assert.equal(sq[0].reward, 'Astrite ×300');
+});
+
+test('events: the next version\'s notes published early do not remove the running events of this version', async () => {
+  const menu = [
+    { articleId: 6200, createTime: '2027-01-30 10:00:00', articleTitle: 'Patch Notes for Version 4.1: Next' },
+    { articleId: 6037, createTime: '2026-12-21 10:00:00', articleTitle: 'Patch Notes for Version 4.0: Homebound' },
+  ];
+  const next = '✦Maintenance Time: 2027-02-02 04:00 - 2027-02-02 11:00 (UTC+8)\n[Next Party] Login Event\n✦Duration: Version 4.1 Update - 2027-03-10 03:59 (server time)';
+  const now = '[Old Party] Login Event\n✦Duration: 2026-12-31 04:00 - 2027-02-01 03:59 (server time)\n[Never Dated] Leisure Event\n✦Duration: to be announced';
+  const html = t => t.split('\n').map(l => `<p>${l}</p>`).join('');
+  const r = await crawlKuro({ now: Date.parse('2027-01-31T00:00:00Z'), fetchJson: async u => /ArticleMenu/.test(u) ? menu : { articleContent: html(/6200/.test(u) ? next : now) } });
+  assert.deepEqual(evOf(r).map(i => i.title).sort(), ['Next Party', 'Old Party']);
+  assert.equal(r.warn, '');
+});
+
+test('eventSections: a Duration belongs only to the section it closes', () => {
+  const r = eventSections('[A] Leisure Event\ntext\n✦Duration: 2026-12-31 04:00 - 2027-01-14 03:59 (server time)\nBlooms for the Shadow\n✦Duration: Permanently available');
+  assert.deepEqual(r.map(s => [s.name, /2026-12-31/.test(s.duration)]), [['A', true]]);
 });

@@ -1,7 +1,8 @@
 // Wuthering Waves: official Kuro Games website JSON (English; Kuro has no Vietnamese site).
 // - version: "Patch Notes for Version X" (maintenance start) and "Version Preview ... Scheduled for Release on …"
 // - banners: "[Version X Featured Resonator/Weapon Convene: Phase N]" (plain text with exact times)
-// - events: "Upcoming Events in Wuthering Waves Version X" is one long picture, read by the AI step
+// - events: "[Name] <type> Event" sections of the newest Patch Notes (text, with a dated Duration);
+//   "Upcoming Events in Wuthering Waves Version X" is one long picture, read by the AI step
 import { http, htmlToText, findRange, isoVN, parseServer, fromServer, uniq, picturesWithText } from '../lib/util.mjs';
 import { isNewsWorthy } from './news.mjs';
 
@@ -10,12 +11,29 @@ const MONTHS = { january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, j
 const LIVE_DELAY = 7 * 36e5; // a banner starts 7h after the maintenance start (= maintenance end), for notes and previews alike
 const APPROX_DAYS = 42; // end of a version when no exact end is known yet
 const page = id => `https://wutheringwaves.kurogame.com/en/main/news/detail/${id}`;
+// "[Name] Leisure Event", "[Special Events] [Cubie Wars] Leisure Event", "[X] Featured Exploration Event: Place", "[X] Web Event"
+const EV_HEAD = /^(?:\[[^\]]*\]\s*)?\[([^\]]+)\]\s+(.+?)\s+Event(?::.*)?$/;
+// the text of the article as lines → [{ name, type, desc, duration }]; a section ends at the next heading or header ("✦New Merch✦")
+export function eventSections(text) {
+  const out = [];
+  let cur = null;
+  for (const line of String(text || '').split('\n').map(l => l.trim())) {
+    const h = line.match(EV_HEAD);
+    if (h) { cur = { name: h[1].trim(), type: h[2].trim(), desc: [], duration: null }; out.push(cur); continue; }
+    if (!cur || /^\[/.test(line) || /^✦.*✦$/.test(line) || /^●/.test(line)) { cur = null; continue; }
+    const d = line.match(/^✦Duration✦?:?\s*(.+)$/i);
+    if (d) { cur.duration = d[1].trim(); cur = null; continue; } // the Duration closes the section
+    if (line) cur.desc.push(line);
+  }
+  return out.map(s => ({ ...s, desc: s.desc.join(' ') }));
+}
+const slugOf = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const imagesOf = html => [...new Set([...html.replace(/&quot;/g, '"').replace(/&amp;/g, '&').matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map(m => m[1]).filter(u => /^https:/.test(u)))];
 
 export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
   const menu = await fetchJson(BASE + 'ArticleMenu.json');
   const list = (Array.isArray(menu) ? menu : menu.data || []).sort((x, y) => String(y.createTime).localeCompare(String(x.createTime)));
-  const items = [], pages = [], fetched = new Map(), skipped = [];
+  const items = [], pages = [], fetched = new Map(), skipped = [], evSkipped = [];
   const article = async a => {
     if (fetched.has(a.articleId)) return fetched.get(a.articleId);
     const d = await fetchJson(`${BASE}article/${a.articleId}.json`);
@@ -66,6 +84,26 @@ export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
       items.push({ id: `ww-v${ver(next.articleTitle)}`, game: 'ww', kind: 'patch', title: `Phiên bản ${ver(next.articleTitle)}${nameOf(next.articleTitle) ? ` "${nameOf(next.articleTitle)}"` : ''}`, start: isoVN(nextRelease), end: isoVN(new Date(+nextRelease + APPROX_DAYS * 864e5)), src: 'official', url: page(next.articleId), img: next.suggestCover || '', approxEnd: true });
     }
   }
+  // ---- events: "[Name] <type> Event" sections with a dated Duration; permanent ones are skipped silently ----
+  // The two newest Patch Notes: the next version's notes come out before the update, while this version's events still run.
+  for (const a of list.filter(noteVer).slice(0, 2)) {
+    const { text } = await article(a);
+    const miss = s => { if (a === notes) evSkipped.push(s.name); };
+    for (const s of eventSections(text)) {
+      if (!s.duration) { miss(s); continue; }
+      if (/Permanently/i.test(s.duration)) continue;
+      const r = findRange(s.duration);
+      if (!r || !r.end) { console.log(`[ww event] không đọc được thời gian: ${s.name} (${s.duration})`); miss(s); continue; }
+      if (r.end < now - 2 * 864e5) continue; // already ended: not a problem
+      let start = r.start;
+      if (!start && r.afterVersion) { const vs = await verStart(r.afterVersion); if (vs) start = new Date(+vs + LIVE_DELAY); }
+      if (!start) { console.log(`[ww event] không xác định được ngày bắt đầu: ${s.name} (${s.duration})`); miss(s); continue; }
+      let id = `ww-ann-${a.articleId}-ev-${slugOf(s.name) || isoVN(r.end).slice(0, 10)}`;
+      if (items.some(x => x.id === id)) id += `-${isoVN(start).slice(0, 10)}`; // a second round of the same event
+      if (items.some(x => x.id === id)) continue;
+      items.push({ id, game: 'ww', kind: 'event', title: s.name, titleEn: s.name, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId), _text: [`${s.type} event.`, s.desc, `Duration: ${s.duration}`].filter(Boolean).join(' ') });
+    }
+  }
   // ---- banners: the two latest Convene notices ----
   for (const a of list.filter(x => /Featured Resonator\/Weapon Convene: Phase/i.test(x.articleTitle || '')).slice(0, 2)) {
     const { text, html } = await article(a);
@@ -91,7 +129,10 @@ export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
         : { id, game: 'ww', kind: 'banner', bannerType: 'weapon', title: name, featured: [], weapon: five, fourStar, start: isoVN(start), end: isoVN(r.end), src: 'official', url: page(a.articleId), img: picOf(name) || '' });
     }
   }
-  const warn = skipped.length ? `${skipped.length} banner Kuro không đọc được hoặc không rõ ngày bắt đầu, bỏ qua: ${skipped.join(', ')}` : '';
+  const warn = [
+    skipped.length ? `${skipped.length} banner Kuro không đọc được hoặc không rõ ngày bắt đầu, bỏ qua: ${skipped.join(', ')}` : '',
+    evSkipped.length ? `${evSkipped.length} sự kiện Kuro không đọc được ngày, bỏ qua: ${evSkipped.join(', ')}` : '',
+  ].filter(Boolean).join('; ');
 
   // ---- event page of the newest version, for the AI step ----
   for (const a of list.filter(x => /Upcoming Events in Wuthering Waves Version/i.test(x.articleTitle || '')).slice(0, 1)) {
@@ -116,5 +157,5 @@ export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
     const img = a.suggestCover || (body ? imagesOf(body.html)[0] : '') || '';
     articles.push({ id: `ww-kuro-${a.articleId}`, game: 'ww', title, text: body?.text || desc, img, url: page(a.articleId), date: created.toISOString(), source: 'Kuro Games' });
   }
-  return { items, pages, articles, warn, note: `${list.length} bài, ${items.filter(i => i.kind === 'banner').length} banner, ${pages.length} trang event` };
+  return { items, pages, articles, warn, note: `${list.length} bài, ${items.filter(i => i.kind === 'banner').length} banner, ${items.filter(i => i.kind === 'event').length} sự kiện, ${pages.length} trang event` };
 }
