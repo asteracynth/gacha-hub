@@ -14,6 +14,9 @@ const ver = s => (String(s || '').match(/\b(\d+\.\d+)\b/) || [])[1];
 const overlap = (a, b) => new Date(a.start) < new Date(b.end) && new Date(b.start) < new Date(a.end);
 const CRAWLER_ID = /-(ann|post|v\d|wiki|off|s\d)/;
 
+// banner of a livestream summary printed without dates: its names are official, its period is an estimate
+const estimated = i => i.kind === 'banner' && i.predicted && /-sum-/.test(i.id);
+
 export function covers(n, o) {
   // a calendar event may have been turned into an endgame mode by an earlier run, while its notice comes in as an event
   const lateNotice = /-ann-/.test(n.id) && /-cal-/.test(o.id) && [n.kind, o.kind].every(k => k === 'event' || k === 'endgame');
@@ -21,13 +24,18 @@ export function covers(n, o) {
   if (n.kind === 'patch') { const vn = t => ver(t) || (String(t).match(/Mùa (\d+)/) || [])[1]; return !!vn(n.title) && vn(n.title) === vn(o.title); }
   if (!overlap(n, o)) return false;
   if (n.kind === 'banner') {
+    // only the notice of the same half replaces it, not one that runs for the whole version
+    if (estimated(o)) {
+      const names = i => [...(i.featured || []), i.weapon, i.title].map(norm).filter(Boolean), key = norm(o.featured?.[0] || o.weapon);
+      return names(n).some(x => x.includes(key)) || (n.bannerType === o.bannerType && Math.abs(new Date(n.start) - new Date(o.start)) <= 2 * 864e5);
+    }
     const nf = (n.featured || []).map(norm), of = (o.featured || []).map(norm);
     if (nf.length && of.length) return of.some(x => nf.some(y => x && y && (x.includes(y) || y.includes(x))));
     return n.bannerType === o.bannerType && (n.bannerType === 'weapon' || n.bannerType === 'lightcone');
   }
   const same = (x, y) => { const a = norm(x), b = norm(String(y || '').replace(/\(.*?\)/g, '')); return !!a && !!b && b.length >= 6 && (a.includes(b.slice(0, 14)) || b.includes(a.slice(0, 14))); };
   // Vietnamese title or the English one (events read from a calendar picture only have English)
-  return same(n.title, o.title) || same(n.titleEn, o.titleEn || o.title) || same(n.titleEn, o.title);
+  return same(n.title, o.title) || same(n.titleEn, o.titleEn || o.title) || same(n.titleEn, o.title) || same(n.title, o.titleEn);
 }
 
 export function mergeItems(oldItems, results, now = new Date()) {
@@ -43,7 +51,7 @@ export function mergeItems(oldItems, results, now = new Date()) {
       const n = fresh.find(i => covers(i, o));
       if (n) { carry(n, o); continue; }
       // the official banner list is complete for its period: older banners overlapping it are wrong
-      if (o.kind === 'banner' && !CRAWLER_ID.test(o.id) && fresh.some(n => n.kind === 'banner' && n.bannerType === o.bannerType && Math.min(+new Date(n.end), +new Date(o.end)) - Math.max(+new Date(n.start), +new Date(o.start)) > 864e5)) continue;
+      if (o.kind === 'banner' && !estimated(o) && !CRAWLER_ID.test(o.id) && fresh.some(n => n.kind === 'banner' && n.bannerType === o.bannerType && Math.min(+new Date(n.end), +new Date(o.end)) - Math.max(+new Date(n.start), +new Date(o.start)) > 864e5)) continue;
       // a crawler item the source no longer returns was filtered or withdrawn: drop it
       if (CRAWLER_ID.test(o.id) && !o.predicted) continue;
       out.push(o); // not covered: future info, predictions, endgame, livestream
@@ -55,7 +63,8 @@ export function mergeItems(oldItems, results, now = new Date()) {
 }
 
 export function carry(n, o) {
-  if (!n.reward && o.reward) { n.reward = o.reward; n.free = o.free ?? true; }
+  // a stored reward with amounts says more than item names alone
+  if (o.reward && (!n.reward || (/×\s*\d/.test(o.reward) && !/×\s*\d/.test(n.reward)))) { n.reward = o.reward; n.free = o.free ?? true; }
   // a hand-made or predicted banner note ("Giờ ước tính") must not describe the official banner that replaces it
   const replaced = o.kind === 'banner' && (o.src === 'community' || o.predicted) && n.src === 'official';
   if (!n.note && o.note && !CRAWLER_ID.test(o.id) && !replaced) n.note = o.note;

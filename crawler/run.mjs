@@ -24,6 +24,7 @@ import { extractBanners, applySummaryBanners } from './ai/banners.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
 import { suggestGames } from './sources/suggest.mjs';
 import { summarize, summarizeNews, readNewsCache } from './ai/summarize.mjs';
+import { translateTitles, applyViTitles } from './ai/titles.mjs';
 import { pickNews, mergeNews } from './sources/news.mjs';
 import { crawlUpcoming, crawlWikiUpcoming, filterReleasedUpcoming } from './sources/upcoming.mjs';
 import { LEAK_SOURCES, crawlNanoka, crawlTelegramLeaks } from './sources/leaks.mjs';
@@ -223,9 +224,13 @@ if (dueGacha.length) {
     const ps = new Date(patch.start), pe = new Date(patch.end);
     const ctx = { anchor: new Date(+ps + 21 * 864e5), afterUpdate: new Date(+ps + 5 * 36e5), window: [new Date(+ps - 2 * 864e5), new Date(+pe + 30 * 864e5)] };
     try {
-      const res = await extractBanners({ key: 'ban:' + keyOf(j.images), title: j.title, urls: j.images, ctx, sharp, cache: aiCache });
-      if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}`); continue; }
-      const r = applySummaryBanners(items, { game, ver: j.ver, banners: res.banners, url: j.url });
+      const res = await extractBanners({ key: 'ban:' + keyOf(j.images), title: j.title, urls: j.images, ctx, sharp, cache: aiCache, now });
+      if (!res.ok) {
+        if (res.cached) ai.done.push(`${j.title}: chờ thử lại`);
+        else ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}`);
+        continue;
+      }
+      const r = applySummaryBanners(items, { game, ver: j.ver, banners: res.banners, url: j.url, patch: { start: patch.start, end: patch.end }, now });
       ai.done.push(`${j.title}: ${res.banners.length} banner, thêm ${r.added} (${res.cached ? 'đã đọc trước đó' : res.by})`);
       log('AI ', j.title, res.cached ? '(cache)' : res.by, `${res.banners.length} banner, +${r.added}`);
     } catch (e) { ai.failed.push(`${j.title}: ${e.message}`); log('LỖI  AI', j.title, e.message); }
@@ -596,6 +601,22 @@ if (floatRes.pp) {
   items = items.filter(i => !gone.has(i.id));
 }
 const allItems = [...keptItems, ...items];
+// Vietnamese titles for events that only have an English name (cached titles apply even without AI)
+const activeEvents = allItems.filter(i => i.kind === 'event' && new Date(i.end) > now);
+if (activeEvents.length) {
+  try {
+    const tr = await translateTitles(activeEvents, aiCache, { max: aiAvailable() ? 40 : 0, now });
+    applyViTitles(activeEvents, tr.titles);
+    health.ai = health.ai || { lastRun: now.toISOString() };
+    health.ai.titles = `${Object.keys(tr.titles).length} event có tiêu đề Việt, mới ${tr.done}, lỗi ${tr.failed}, chờ ${tr.waiting}`;
+    if (tr.done > 0 || tr.failed > 0 || tr.refreshed > 0) await write('ai-cache.json', aiCache);
+    log('AI tiêu đề:', health.ai.titles);
+  } catch (e) {
+    health.ai = health.ai || { lastRun: now.toISOString() };
+    if (Array.isArray(health.ai.failed)) health.ai.failed.push('tiêu đề: ' + e.message);
+    log('LỖI  AI tiêu đề', e.message);
+  }
+}
 const removed = await pruneImages([...allItems, ...allItems.map(i => ({ img: i.portrait })), ...(feed.upcoming || []), ...(feed.upcoming || []).map(u => ({ img: u.face })), ...newsItems, ...(offline.prices || []), ...(offline.suggestions || []), ...Object.values(games).map(v => ({ img: v.icon }))]);
 log('ảnh: tải', imgs.fetched, 'lỗi', imgs.failed, 'xoá', removed);
 
@@ -629,7 +650,7 @@ function mergeGameta(items) {
   const out = [];
   for (const i of items) {
     if (!i.id.startsWith('pp-gm-')) { out.push(i); continue; }
-    const o = official.find(x => norm(x.title) === norm(i.title) || (near(x.start, i.start) && near(x.end, i.end)));
+    const o = official.find(x => norm(x.title) === norm(i.title) || norm(x.titleEn || x.title) === norm(i.title) || (near(x.start, i.start) && near(x.end, i.end)));
     if (o) { if (i.reward && (!o.reward || !/[à-ỹ]/i.test(o.reward))) { o.reward = i.reward; o.free = true; } if (!o._text && i._text) o._text = i._text; continue; }
     out.push(i);
   }

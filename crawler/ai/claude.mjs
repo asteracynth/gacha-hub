@@ -30,7 +30,7 @@ export async function askJson(model, prompt, cwd, { turns = 20, allowedTools = [
 
 // Prunes `tg:*`, `news:*`, and `offchar:*` entries in ai-cache.json older than maxAgeDays (default 60).
 // Legacy entries missing a valid `at` timestamp are stamped with `now` so they start counting.
-export function pruneAiCache(cache, { now = new Date(), maxAgeDays = AI_CACHE_TTL_DAYS, prefixes = ['tg:', 'news:', 'offchar:'] } = {}) {
+export function pruneAiCache(cache, { now = new Date(), maxAgeDays = AI_CACHE_TTL_DAYS, prefixes = ['tg:', 'news:', 'offchar:', 'title:'] } = {}) {
   if (!cache || typeof cache !== 'object') return { removed: 0, backfilled: 0, kept: 0 };
   const nowDate = now instanceof Date ? now : new Date(now);
   const nowMs = +nowDate;
