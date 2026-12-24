@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:22:00+07:00",
+ "updatedAt": "2026-12-24T14:41:00+07:00",
  "items": [
   {
    "id": "hsr-post-47928233",
@@ -184,7 +184,7 @@
   {
    "id": "gi-post-47905815",
    "game": "gi",
-   "tag": "news",
+   "tag": "character",
    "title": "Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu",
    "summary": "Bài viết kể về Qingping, kỳ thủ cờ vây từng đạt hạng nhất khi còn rất trẻ nhưng sau một chuỗi thất bại đã đánh mất phong độ. Cô nay chú tâm vào \"Vong Ưu Thư\" và các ván đấu của cô được Hầu Chương và Giới Hồ bình luận.",
    "url": "https://www.hoyolab.com/article/47905815",
@@ -220,7 +220,7 @@
   {
    "id": "gi-post-47903316",
    "game": "gi",
-   "tag": "news",
+   "tag": "character",
    "title": "Lang Thang Trần Thế, Sao Trời Ngân Ca",
    "summary": "Câu chuyện về Bình Mộng (Pingmo), một Streetward Rambler, người được trẻ em trong khu phố quý mến và thường dùng câu \"Madame Ping said so herself!\" để kết thúc tranh cãi. Bà từ chối nhận Mora từ phụ huynh, họ thường đáp lại bằng trà hoặc bánh.",
    "url": "https://www.hoyolab.com/article/47903316",
@@ -302,18 +302,6 @@
    "date": "2026-12-21T11:15:00+07:00"
   },
   {
-   "id": "gi-post-47893012",
-   "game": "gi",
-   "tag": "news",
-   "title": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
-   "summary": "Sự kiện \"Ảo Cảnh Hiểm Ác\" mang tên \"Khiêu Chiến Địa Mạch Nhiễu Loạn\" mở từ 23/12/2026 đến 26/01/2027, trong đó phần Disturbance Outbreak kết thúc sớm hơn vào 02/01/2027. Điều kiện tham gia là Cấp Phiêu Lưu 20 trở lên và đã hoàn thành phần Prologue Act III \"Song of the Dragon and Freedom\" của Archon Quest.",
-   "url": "https://www.hoyolab.com/article/47893012",
-   "img": "img/gi/b587cc5e05a928.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/6f9df0129c86401d4d357fd2cc162ef0_7662180304618275614.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-21T11:00:00+07:00"
-  },
-  {
    "id": "zzz-post-47893013",
    "game": "zzz",
    "tag": "event",
@@ -322,6 +310,18 @@
    "url": "https://www.hoyolab.com/article/47893013",
    "img": "img/zzz/406534478c059a.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/bf36f0daebad43613548d33ba78cec21_1888708424054827242.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-21T11:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47893012",
+   "game": "gi",
+   "tag": "news",
+   "title": "Sự Kiện \"Ảo Cảnh Hiểm Ác\": Khiêu Chiến Địa Mạch Nhiễu Loạn",
+   "summary": "Sự kiện \"Ảo Cảnh Hiểm Ác\" mang tên \"Khiêu Chiến Địa Mạch Nhiễu Loạn\" mở từ 23/12/2026 đến 26/01/2027, trong đó phần Disturbance Outbreak kết thúc sớm hơn vào 02/01/2027. Điều kiện tham gia là Cấp Phiêu Lưu 20 trở lên và đã hoàn thành phần Prologue Act III \"Song of the Dragon and Freedom\" của Archon Quest.",
+   "url": "https://www.hoyolab.com/article/47893012",
+   "img": "img/gi/b587cc5e05a928.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/6f9df0129c86401d4d357fd2cc162ef0_7662180304618275614.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-21T11:00:00+07:00"
   },
