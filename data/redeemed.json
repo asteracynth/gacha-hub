@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:11:08+07:00",
+ "updatedAt": "2026-12-25T02:35:30+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -357,6 +357,12 @@
    "code": "PEPXMAS1225",
    "status": "claimed",
    "at": "2026-12-24T14:11:08+07:00"
+  },
+  "hsr:5A5VAMGNBAV3": {
+   "game": "hsr",
+   "code": "5A5VAMGNBAV3",
+   "status": "claimed",
+   "at": "2026-12-25T02:35:30+07:00"
   }
  },
  "discoveredCodes": [
@@ -700,6 +706,17 @@
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
    "addedAt": "2026-12-24T02:38:52+07:00"
+  },
+  {
+   "game": "hsr",
+   "code": "5A5VAMGNBAV3",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "addedAt": "2026-12-25T02:35:19+07:00"
   },
   {
    "game": "hsr",
