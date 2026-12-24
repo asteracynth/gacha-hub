@@ -16,8 +16,8 @@ const GOOD = [
 ];
 const BAD = /Icon|Side|Namecard|Sticker|Emoji|Emote|Chibi|Profile|Item|Ascension|Constellation|Talent|Birthday|Shop|Avatar|Teaser|Story|Event|Wallpaper|Banner|Weapon|Skill|Gacha_Splash_Weapon|Mini|Thumb|Map|Quest|Achievement|Signature|Voice|Sign|Card_Back/i;
 
-async function bestImage(host, title, nameToken) {
-  const r = await http(`https://${host}/api.php?action=query&titles=${encodeURIComponent(title)}&prop=images&imlimit=200&format=json`);
+async function bestImage(host, title, nameToken, fetchJson) {
+  const r = await fetchJson(`https://${host}/api.php?action=query&titles=${encodeURIComponent(title)}&prop=images&imlimit=200&format=json`);
   const files = (Object.values(r.query?.pages || {})[0]?.images || []).map(i => i.title);
   const scored = files
     .filter(f => f.toLowerCase().includes(nameToken.toLowerCase()) && !BAD.test(f) && /\.(png|webp|jpe?g)$/i.test(f))
@@ -27,22 +27,35 @@ async function bestImage(host, title, nameToken) {
   return scored[0]?.f || null;
 }
 
-async function fileUrl(host, file, width) {
-  const r = await http(`https://${host}/api.php?action=query&titles=${encodeURIComponent(file)}&prop=imageinfo&iiprop=url|size&iiurlwidth=${width}&format=json`);
+async function fileUrl(host, file, width, fetchJson) {
+  const r = await fetchJson(`https://${host}/api.php?action=query&titles=${encodeURIComponent(file)}&prop=imageinfo&iiprop=url|size&iiurlwidth=${width}&format=json`);
   const ii = Object.values(r.query?.pages || {})[0]?.imageinfo?.[0];
   return ii ? (ii.thumburl || ii.url) : null;
 }
 
-export async function findPortrait(game, name, { width = 900 } = {}) {
+// The wiki page of the character: a title equal to the name, else a title that starts with the name as a whole word.
+// Any other hit (a different character that the search happens to return, e.g. "Jincui" for "Qingping") is not used.
+export function pickWikiTitle(titles, name) {
+  const q = String(name || '').trim().toLowerCase();
+  const list = (Array.isArray(titles) ? titles : []).map(t => String(t || ''));
+  if (!q) return null;
+  const eq = list.find(t => t.trim().toLowerCase() === q);
+  if (eq) return eq;
+  const esc = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const starts = new RegExp(`^${esc}(?![\\p{L}\\p{N}])`, 'iu');
+  return list.find(t => starts.test(t.trim())) || null;
+}
+
+export async function findPortrait(game, name, { width = 900, fetchJson = http } = {}) {
   const host = WIKI[game], q = wikiName(name);
   if (!host || !q) return null;
-  const os = await http(`https://${host}/api.php?action=opensearch&search=${encodeURIComponent(q)}&limit=3&namespace=0&format=json`);
-  const title = (os[1] || []).find(t => t.toLowerCase() === q.toLowerCase()) || (os[1] || [])[0];
+  const os = await fetchJson(`https://${host}/api.php?action=opensearch&search=${encodeURIComponent(q)}&limit=3&namespace=0&format=json`);
+  const title = pickWikiTitle(os?.[1], q);
   if (!title) return null;
-  const file = await bestImage(host, title, q.split(/[\s:]/)[0]);
-  let src = file ? await fileUrl(host, file, width) : null;
+  const file = await bestImage(host, title, q.split(/[\s:]/)[0], fetchJson);
+  let src = file ? await fileUrl(host, file, width, fetchJson) : null;
   if (!src) { // fall back to the page's lead image
-    const r = await http(`https://${host}/api.php?action=query&titles=${encodeURIComponent(title)}&prop=pageimages&piprop=thumbnail&pithumbsize=${width}&format=json`);
+    const r = await fetchJson(`https://${host}/api.php?action=query&titles=${encodeURIComponent(title)}&prop=pageimages&piprop=thumbnail&pithumbsize=${width}&format=json`);
     src = Object.values(r.query?.pages || {})[0]?.thumbnail?.source || null;
   }
   return src ? { src, file, page: `https://${host}/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`, referer: `https://${host}/` } : null;

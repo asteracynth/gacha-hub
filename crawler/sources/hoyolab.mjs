@@ -3,6 +3,7 @@
 // articles for the AI extraction step.
 import { http, htmlToText, findRange, isoVN, uniq } from '../lib/util.mjs';
 import { classifyNews, NEWS_MAX_AGE_DAYS } from './news.mjs';
+import { parseProfileCard, pickCardImage } from '../lib/profile-card.mjs';
 
 const GID = { gi: 2, zzz: 8, hsr: 6, pp: 10 };
 const hdr = (lang = 'en-us') => ({ Origin: 'https://www.hoyolab.com', Referer: 'https://www.hoyolab.com/', 'x-rpc-language': lang, 'x-rpc-show-translated': 'false' });
@@ -62,7 +63,8 @@ export function extractPostText(post, { minLen = 0 } = {}) {
   return best.length >= minLen ? best : '';
 }
 
-export async function crawlHoyolab(game, { seen = new Set(), summarized = null, recognized = null, max = 20, now = Date.now(), fetchJson = http } = {}) {
+// retryText: seen posts whose full text must be read once more (ids; e.g. an earlier AI pass found no name in a short text)
+export async function crawlHoyolab(game, { seen = new Set(), summarized = null, recognized = null, retryText = null, max = 20, now = Date.now(), fetchJson = http } = {}) {
   const posts = [];
   const listDesc = x => extractPostText(x?.post, { minLen: 25 });
   for (const type of [1, 2, 3]) {
@@ -86,11 +88,12 @@ export async function crawlHoyolab(game, { seen = new Set(), summarized = null, 
         const cands = posts.filter(p =>
           !sched(p) &&
           seen.has(p.id) &&
-          !p.desc &&
+          (!p.desc || (retryText && retryText.has(p.id))) &&
           +p.created >= cutoffMs &&
           classifyNews({ title: p.title }).keep
         );
         const priority = p => {
+          if (retryText && retryText.has(p.id)) return 3;
           const unrec = !isRecognized(p) && /[|:•·]/.test(p.title);
           const unsumm = summarized ? !summarized.has(`${game}-post-${p.id}`) : false;
           if (unrec) return 2;
@@ -113,17 +116,26 @@ export async function crawlHoyolab(game, { seen = new Set(), summarized = null, 
   const fresh = [...schedPosts, ...unseen, ...needsTextBackfill];
   for (const p of fresh) {
     try {
-      const post = (await fetchJson(`${API}getPostFull?post_id=${p.id}`, { headers: hdr() })).data?.post?.post || {};
-      p.text = extractPostText(post);
+      const full = (await fetchJson(`${API}getPostFull?post_id=${p.id}`, { headers: hdr() })).data?.post || {};
+      p.text = extractPostText(full.post || {});
+      p.images = full.image_list || [];
     }
     catch (e) { p.error = e.message; }
   }
   // official Vietnamese twin of each post (posted at the same moment), used for names
   const vi = [];
   for (const type of [1, 2, 3]) {
-    try { const r = await fetchJson(`${API}getNewsList?gids=${GID[game]}&page_size=40&type=${type}`, { headers: hdr('vi-vn') }); for (const x of r.data?.list || []) vi.push({ type, title: x.post.subject, created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' }); } catch {}
+    try { const r = await fetchJson(`${API}getNewsList?gids=${GID[game]}&page_size=40&type=${type}`, { headers: hdr('vi-vn') }); for (const x of r.data?.list || []) vi.push({ type, id: String(x.post.post_id), title: x.post.subject, created: new Date(x.post.created_at * 1000), cover: x.cover_list?.[0]?.url || x.image_list?.[0]?.url || '' }); } catch {}
   }
   const twin = p => vi.filter(v => v.type === p.type && Math.abs(v.created - p.created) < 180e3).sort((a, b) => Math.abs(a.created - p.created) - Math.abs(b.created - p.created))[0];
+  // character reveal posts with a profile card: the near-square card picture, the Vietnamese post's one preferred
+  for (const p of game === 'gi' ? fresh : []) {
+    if (!p.text || !parseProfileCard(p.text)) continue;
+    const t = twin(p);
+    let viCard = null;
+    if (t?.id) try { viCard = pickCardImage((await fetchJson(`${API}getPostFull?post_id=${t.id}`, { headers: hdr('vi-vn') })).data?.post?.image_list); } catch {}
+    p.cardImg = viCard || pickCardImage(p.images) || undefined;
+  }
   const items = [];
   if (game === 'pp') {
     for (const p of posts.filter(p => p.text)) {
@@ -147,7 +159,7 @@ export async function crawlHoyolab(game, { seen = new Set(), summarized = null, 
   }
   const articles = posts.map(p => {
     const t = twin(p);
-    return { id: `${game}-post-${p.id}`, game, title: p.title, viTitle: t?.title || '', text: p.text || p.desc || '', img: t?.cover || p.cover, url: `https://www.hoyolab.com/article/${p.id}`, date: p.created.toISOString(), source: 'HoYoLAB' };
+    return { id: `${game}-post-${p.id}`, game, title: p.title, viTitle: t?.title || '', text: p.text || p.desc || '', img: t?.cover || p.cover, ...(p.cardImg ? { cardImg: p.cardImg } : {}), url: `https://www.hoyolab.com/article/${p.id}`, date: p.created.toISOString(), source: 'HoYoLAB' };
   });
   // Vietnamese covers first: art for versions that have no update notice yet
   // official livestream time: "Version 7.3 Special Program Preview … on 12/04/2026 at 07:00 AM (UTC-5)"
@@ -214,5 +226,6 @@ export async function crawlHoyolab(game, { seen = new Set(), summarized = null, 
   }
   const covers = [...posts.filter(p => p.cover).map(p => { const t = twin(p); return { title: p.title, cover: t?.cover || p.cover, created: p.created.toISOString() }; })];
   // official Vietnamese post titles: version names in Vietnamese before the in-game notice is out
-  return { items, articles, covers, calendars, livestreams, summaries, viTitles: vi.map(v => v.title), seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), note: `${posts.length} bài, đọc mới ${fresh.length}` };
+  const textRetried = needsTextBackfill.filter(p => retryText && retryText.has(p.id) && !p.error).map(p => p.id);
+  return { items, articles, covers, calendars, livestreams, summaries, viTitles: vi.map(v => v.title), seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), textRetried, note: `${posts.length} bài, đọc mới ${fresh.length}` };
 }

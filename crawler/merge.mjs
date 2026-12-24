@@ -1,4 +1,5 @@
 import { isoVN } from './lib/util.mjs';
+import { betterImage, imageRank, RANK } from './lib/img-rank.mjs';
 import { isValidCharacterName, isVariantName, buildReleasedMap, isReleasedCharacter } from './sources/upcoming.mjs';
 
 // Merge rules (plan §6):
@@ -463,7 +464,8 @@ function combineUpcoming(prev, inc, nowIso) {
     ? true
     : (prev.confirmedPlayable === false || inc.confirmedPlayable === false ? false : undefined);
 
-  const usePrevImg = !!prev.imgSrc;
+  // the picture travels with its referer, file, wiki page, local copy and face crop: never a mix of two
+  const imgFrom = betterImage(prev, inc) === 'inc' ? inc : prev;
   // Display name: the most official source wins when the names differ (e.g. datamine codename -> official name);
   // every other name the character is known by goes to `aliases`.
   let name = String(prev.name || '').trim() ? prev.name : inc.name;
@@ -497,13 +499,13 @@ function combineUpcoming(prev, inc, nowIso) {
     when,
     note: pick('note'),
     confirmedPlayable,
-    img: prev.img || inc.img,
-    imgSrc: usePrevImg ? prev.imgSrc : inc.imgSrc,
-    face: prev.face || inc.face,
-    referer: usePrevImg ? prev.referer : inc.referer,
-    wiki: prev.wiki || inc.wiki,
+    img: imgFrom.imgSrc ? imgFrom.img : (prev.img || inc.img),
+    imgSrc: imgFrom.imgSrc,
+    face: imgFrom.imgSrc ? imgFrom.face : (prev.face || inc.face),
+    referer: imgFrom.referer,
+    wiki: imgFrom === inc ? inc.wiki : (prev.wiki || (inc.imgSrc && imageRank(inc) === RANK.NONE ? undefined : inc.wiki)),
     portraitV: prev.portraitV ?? inc.portraitV,
-    imgFile: usePrevImg ? prev.imgFile : inc.imgFile,
+    imgFile: imgFrom.imgFile,
     firstSeen: earliestIso(prev.firstSeen, inc.firstSeen, nowIso),
     updatedAt: inc.updatedAt || nowIso
   };

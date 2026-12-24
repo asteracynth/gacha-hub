@@ -28,6 +28,7 @@ import { translateTitles, applyViTitles } from './ai/titles.mjs';
 import { pickNews, mergeNews } from './sources/news.mjs';
 import { crawlUpcoming, crawlWikiUpcoming, filterReleasedUpcoming } from './sources/upcoming.mjs';
 import { LEAK_SOURCES, crawlNanoka, crawlTelegramLeaks } from './sources/leaks.mjs';
+import { imageRank, isFinalImage, betterImage, RANK } from './lib/img-rank.mjs';
 let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
@@ -65,11 +66,24 @@ for (const u of (feed.upcoming || [])) {
   }
 }
 
+// posts the AI read without finding a name (before the profile-card rule) get their text read once more; then never again
+state.hoyolabTextRetried = Array.isArray(state.hoyolabTextRetried) ? state.hoyolabTextRetried : [];
+const retryText = new Set();
+for (const k of Object.keys(aiCache)) {
+  const pm = k.match(/^offchar:[a-z]+:[a-z]+-post-(\d+)$/);
+  if (pm && Array.isArray(aiCache[k]?.names) && !aiCache[k].names.length && !state.hoyolabTextRetried.includes(pm[1])) retryText.add(pm[1]);
+}
+// and the posts of stored characters whose picture is an NPC or unknown (the profile card may be in the full text)
+for (const u of (feed.upcoming || [])) {
+  const pm = String(u?.url || '').match(/hoyolab\.com\/article\/(\d+)/i);
+  if (pm && imageRank(u) === RANK.NONE && !state.hoyolabTextRetried.includes(pm[1])) retryText.add(pm[1]);
+}
+
 const SOURCES = {
-  gi: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  zzz: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  hsr: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab })], ['HoYo Codes', g => crawlHoyoCodes(g)], ['gameta.gg', g => crawlGameta(g), { expectsItems: true }]],
+  gi: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  zzz: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  hsr: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
+  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['HoYo Codes', g => crawlHoyoCodes(g)], ['gameta.gg', g => crawlGameta(g), { expectsItems: true }]],
   ww: [['Kuro Games', () => crawlKuro(), { expectsItems: true }]],
   tft: [['Riot Games', () => crawlRiot(), { expectsItems: true }]],
   idv: [['Identity V (chính thức + wiki)', () => crawlIdv(), { expectsItems: true }]]
@@ -118,6 +132,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
       if (r.summaries) summaries[game] = r.summaries;
       if (r.pages) eventPages.push(...r.pages.map(p => ({ game, ...p })));
       if (r.seenIds) state.hoyolabSeen[game] = r.seenIds.slice(-300);
+      if (r.textRetried?.length) state.hoyolabTextRetried = [...new Set([...state.hoyolabTextRetried, ...r.textRetried])];
       notes.push(`${name}: ${r.note}`);
       log('OK  ', game, name, r.note);
     } catch (e) {
@@ -520,10 +535,17 @@ if (dueGacha.length) {
 let portraits = 0;
 for (const u of feed.upcoming || []) {
   if (!due.has(u.game)) continue;
-  // drip-marketing cards are replaced by splash art once the wiki has it
-  if (u.imgSrc && u.portraitV === PORTRAIT_VERSION && !/Card/i.test(u.imgFile || '')) continue;
+  // a final picture (official card, full art, nanoka) is kept; an NPC picture, a card, an article cover or a page's lead picture is looked up again
+  if (u.imgSrc && u.portraitV === PORTRAIT_VERSION && isFinalImage(u)) continue;
   u.portraitV = PORTRAIT_VERSION;
-  try { const f = await findPortrait(u.game, u.name); if (f) { u.imgSrc = f.src; u.referer = f.referer; u.wiki = f.page; u.imgFile = f.file; portraits++; log('ảnh', u.name, '→', f.file || 'ảnh chính của trang'); } }
+  try {
+    const f = await findPortrait(u.game, u.name);
+    const cand = f ? { imgSrc: f.src, referer: f.referer, wiki: f.page, imgFile: f.file } : null;
+    // accepted only when it ranks better; the old local copy and face go with the old picture
+    if (cand && betterImage(u, cand) === 'inc') { Object.assign(u, cand); delete u.img; delete u.face; portraits++; log('ảnh', u.name, '→', f.file || 'ảnh chính của trang'); }
+    // a kept NPC picture: its wiki link points at the wrong page (Qingping -> Jincui)
+    else if (u.imgSrc && imageRank(u) === RANK.NONE) delete u.wiki;
+  }
   catch (e) { log('ảnh nhân vật lỗi', u.name, e.message); }
 }
 // banners: portrait of the featured character (thumbnail), and as art when the notice has none. Cached by name.
@@ -534,9 +556,11 @@ for (const b of items.filter(i => i.kind === 'banner' && i.bannerType !== 'light
   if (!name) continue;
   const key = `${b.game}:${name}`;
   try {
-    if (!(key in state.portraits) || /Card/i.test(state.portraits[key]?.file || '')) state.portraits[key] = await findPortrait(b.game, name);
+    // a missing character picture, an NPC picture or a card is looked up again: the wiki may have the real art by now
+    const had = state.portraits[key], npc = x => !!x && imageRank({ imgSrc: x.src, imgFile: x.file }) === RANK.NONE;
+    if (!(key in state.portraits) || (!had && b.featured?.length) || npc(had) || /Card/i.test(had?.file || '')) state.portraits[key] = await findPortrait(b.game, name);
     const f = state.portraits[key];
-    if (!f) continue;
+    if (!f || npc(f)) continue;
     const rec = { game: b.game, imgSrc: f.src, referer: f.referer, faceCrop: true };
     portraitRecs.push([b, rec]);
     if ((!b.img && !b.imgSrc) || /nocookie/.test(b.imgSrc || '')) { b.imgSrc = f.src; b.referer = f.referer; }

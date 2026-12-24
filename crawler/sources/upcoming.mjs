@@ -10,6 +10,7 @@
 import { http, isoVN, uniq } from '../lib/util.mjs';
 import { isDroppedNewsTitle } from './news.mjs';
 import { extractOfficialCharFallback, readOfficialCharCache } from '../ai/official-chars.mjs';
+import { parseProfileCard } from '../lib/profile-card.mjs';
 
 export const RADAR_UA = 'gacha-radar/1.0 (+https://github.com/asteracynth/gacha-hub)';
 export const UPCOMING_GAMES = ['gi', 'zzz', 'hsr', 'ww', 'pp'];
@@ -734,8 +735,25 @@ export function detectOfficialCharacterArticles(articles, {
   const resolvedArticles = new Set();
   const patternResolvedArticles = new Set();
 
-  // Pass 1: Fast path (TITLE_PATTERNS + CHAR_EPITHET_RE)
+  // Pass 1: Fast path (profile card in the text, then TITLE_PATTERNS + CHAR_EPITHET_RE)
   for (const a of eligible) {
+    // deterministic: "◆ Name: X" + "◆ Vision: Y" / "◆ Constellation: Z" in the post text (English or Vietnamese)
+    const card = a.game === 'gi' ? parseProfileCard(a.text) : null; // Vision and Constellation are Genshin terms
+    if (card && isValidCharacterName(card.name)) {
+      const det = {
+        article: a,
+        names: [card.name],
+        method: 'text',
+        signal: 'text',
+        confirmedPlayable: true,
+        element: card.element,
+        version: extractVersion(a.title, a.text, a.viTitle, a.vi)
+      };
+      detections.push(det);
+      resolvedArticles.add(a);
+      if (a.id) { byArticleId.set(String(a.id), det); articleIds.add(String(a.id)); }
+      continue;
+    }
     const fastNames = extractCharacterNamesFromTitle(a.title, a.viTitle);
     if (fastNames.length) {
       const det = {
@@ -889,7 +907,8 @@ function buildOfficialRecords(detections, nowDate) {
     const rarity = names.length === 1 ? extractRarity(`${a.title || ''} ${a.viTitle || ''}`) : undefined;
     const seenAt = a.date && !isNaN(new Date(a.date)) ? isoVN(new Date(a.date)) : nowIso;
     const url = isHttpUrl(a.url) ? a.url.trim() : '';
-    const imgSrc = names.length === 1 && isHttpUrl(a.img) ? a.img.trim() : undefined;
+    const coverImg = names.length === 1 && isHttpUrl(a.img) ? a.img.trim() : undefined;
+    const cardImg = names.length === 1 && isHttpUrl(a.cardImg) ? a.cardImg.trim() : undefined;
     const sourceName = String(a.source || 'Thông báo chính thức').trim();
     const via = det.method === 'ai' || det.signal === 'ai'
       ? 'ai'
@@ -916,7 +935,9 @@ function buildOfficialRecords(detections, nowDate) {
       };
       if (version) rec.version = version;
       if (rarity) rec.rarity = rarity;
-      if (imgSrc) { rec.imgSrc = imgSrc; rec.imgFile = 'ArticleCard'; }
+      if (det.element) rec.element = det.element;
+      if (cardImg) { rec.imgSrc = cardImg; rec.imgFile = 'OfficialCard'; }
+      else if (coverImg) { rec.imgSrc = coverImg; rec.imgFile = 'ArticleCard'; }
 
       const key = `${a.game}:${normUpcomingName(name)}`;
       const prev = byKey.get(key);
