@@ -2,7 +2,8 @@
 // banner art. The list's start_time is when the notice appears, not when the event opens, so the
 // real start comes from the "Duration" text in the content. Times are server time (UTC+8).
 import { http, htmlToText, parseServer, findRange, isoVN, uniq, picturesWithText } from '../lib/util.mjs';
-import { CURRENCY_NAMES, PAID_CURRENCY_NAMES, CURRENCY_NAMES_VI, TICKET_NAMES, REWARD_AMOUNT_RE, singularCurrency } from '../lib/currencies.mjs';
+import { CURRENCY_NAMES, PAID_CURRENCY_NAMES, CURRENCY_NAMES_VI, TICKET_NAMES, REWARD_AMOUNT_RE, PULL_CURRENCY_RE, singularCurrency } from '../lib/currencies.mjs';
+import { statedReward, PAID_SENTENCE_RE } from './event-rewards.mjs';
 
 const API = {
   gi: { base: 'https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/', q: 'game=hk4e&game_biz=hk4e_global&lang=en&bundle_id=hk4e_global&platform=pc&region=os_asia&level=60&uid=800000000', maint: 5 },
@@ -21,10 +22,14 @@ const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const pluralAlt = list => list.map(n => (/s$/i.test(n) ? `${escRe(n)}(?:es)?` : `${escRe(n)}s?`)).join('|');
 const SPEND_CUR_ALT = pluralAlt([...CURRENCY_NAMES, ...PAID_CURRENCY_NAMES]);
 const SPEND_CUR_VI_ALT = CURRENCY_NAMES_VI.map(escRe).join('|');
-const SPEND_TICKET_ALT = pluralAlt(TICKET_NAMES);
+// Boopon only pulls on the free Bangboo channel: spending it does not make an event paid
+const SPEND_TICKET_ALT = pluralAlt(TICKET_NAMES.filter(n => n !== 'Boopon'));
 
 const COST_BEFORE_RE = /\b(?:spend|consume|cost|costs|pay|exchange|use|using|requires?|requiring|refund|refunded|worth|price(?:\s+of)?|priced\s+at)\s+(?:up to\s+|a total of\s+|at least\s+)?$/i;
 const COST_AFTER_RE = /^\s*(?:(?:can be\s+|may be\s+|is\s+|are\s+|will be\s+)?(?:(?:exchanged|used|spent|consumed|required|needed)\s+(?:for|to\s+(?:exchange|obtain|get|draw|pull|buy|purchase|redeem))|refunded)\b|per\s+(?:draw|pull|attempt|spin|ticket|pass|invitation)\b|each\b)/i;
+
+// "receive an extra 30 Stellar Jades": the amount before the name counts only right after a "you get it" verb
+const AMOUNT_FIRST_RE = new RegExp(String.raw`\b(?:obtain|receive|claim|get|earn)\s+(?:an?\s+)?(?:(?:extra|additional|bonus|total of|up to)\s+)*(\d+(?:,\d{3})*)\s+(${pluralAlt([...CURRENCY_NAMES, ...TICKET_NAMES])})\b`, 'gi');
 
 export function rewardOf(text) {
   const s = String(text || '');
@@ -35,6 +40,12 @@ export function rewardOf(text) {
     const after = s.slice(end, Math.min(s.length, end + 60)).split(/[\n.!?]/)[0];
     if (COST_BEFORE_RE.test(before) || COST_AFTER_RE.test(after)) continue;
     hits.push(`${singularCurrency(m[1])} ×${m[2].replace(/,/g, '')}`);
+  }
+  for (const m of s.matchAll(AMOUNT_FIRST_RE)) {
+    const before = s.slice(Math.max(0, m.index - 100), m.index).split(/[\n.!?]/).pop();
+    const after = s.slice(m.index + m[0].length).slice(0, 60).split(/[\n.!?]/)[0];
+    if (PAID_SENTENCE_RE.test(before) || PAID_SENTENCE_RE.test(after) || COST_AFTER_RE.test(after)) continue;
+    hits.push(`${singularCurrency(m[2])} ×${m[1].replace(/,/g, '')}`);
   }
   return uniq(hits).slice(0, 3).join(', ');
 }
@@ -215,8 +226,10 @@ export async function crawlAnn(game) {
     } else {
       const vt = viTitle(a.ann_id), viText = VI[a.ann_id]?.text || '';
       const paid = isPaidEvent(title, text, vt, viText);
-      const reward = paid ? '' : rewardOf(text);
-      const ev = { ...base, kind: 'event', title: (vt && shortTitleVi(vt)) || shortTitle(title), fullTitle: vt || title, titleEn: shortTitle(title), free: !!reward && !paid };
+      const amounts = paid ? '' : rewardOf(text);
+      // no amounts in the text: take the items it names (a cosmetic is a reward, but not a free pull)
+      const reward = paid ? '' : amounts || statedReward(text);
+      const ev = { ...base, kind: 'event', title: (vt && shortTitleVi(vt)) || shortTitle(title), fullTitle: vt || title, titleEn: shortTitle(title), free: !!amounts || PULL_CURRENCY_RE.test(reward) };
       if (reward) ev.reward = reward;
       items.push(ev);
     }

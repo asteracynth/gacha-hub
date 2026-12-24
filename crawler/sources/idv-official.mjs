@@ -2,6 +2,8 @@
 // weekly "Maintenance Update" post is really the patch notes: it lists the running events with "Event Period: A - B".
 // Times on the page are UTC+8 ("(after maintenance)" = once the weekly update is live, about 11:00).
 import { http, htmlToText, fromServer, isoVN } from '../lib/util.mjs';
+import { statedReward } from './event-rewards.mjs';
+import { PULL_CURRENCY_RE } from '../lib/currencies.mjs';
 
 export const IDV_NEWS_URL = 'https://idv.easebar.com/news.html';
 const MONTHS = { january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12 };
@@ -91,7 +93,8 @@ export function buildIdvOfficial(posts, now = new Date()) {
       if (e.end < now - 2 * 864e5 || e.start - now > 120 * 864e5) continue;
       const key = `${slug(e.title)}-${dayId(e.start)}`;
       if (items.has(key)) continue; // newest post wins
-      items.set(key, { id: `idv-off-${key}`, game: 'idv', kind: 'event', title: e.title, start: isoVN(e.start), end: isoVN(e.end), src: 'official', url: post.url, _text: e.desc.slice(0, 3000) });
+      const reward = statedReward(e.desc);
+      items.set(key, { ...(reward ? { reward, free: PULL_CURRENCY_RE.test(reward) } : {}), id: `idv-off-${key}`, game: 'idv', kind: 'event', title: e.title, start: isoVN(e.start), end: isoVN(e.end), src: 'official', url: post.url, _text: e.desc.slice(0, 3000) });
       articles.push({ id: `idv-off-${key}`, game: 'idv', tag: 'event', title: e.title, text: `${e.desc} (${isoVN(e.start).slice(0, 10)} – ${isoVN(e.end).slice(0, 10)})`.trim(), url: post.url, date: new Date(`${post.date}T08:00:00+08:00`).toISOString(), source: 'Identity V (chính thức)' });
     }
   }
