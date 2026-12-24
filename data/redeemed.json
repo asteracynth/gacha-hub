@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T04:59:24+07:00",
+ "updatedAt": "2026-12-24T14:11:08+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -351,6 +351,12 @@
    "code": "STARRAILZZZERO",
    "status": "claimed",
    "at": "2026-12-24T02:39:04+07:00"
+  },
+  "pp:PEPXMAS1225": {
+   "game": "pp",
+   "code": "PEPXMAS1225",
+   "status": "claimed",
+   "at": "2026-12-24T14:11:08+07:00"
   }
  },
  "discoveredCodes": [
@@ -507,6 +513,17 @@
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
    "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PEPXMAS1225",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-24T14:11:04+07:00"
   },
   {
    "game": "gi",
