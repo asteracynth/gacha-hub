@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   needsViTitle,
   titleCacheKey,
+  TITLE_V,
   buildTitlePrompt,
   isValidViTitle,
   translateTitles,
@@ -55,8 +56,8 @@ test('translateTitles caches results, deduplicates by key, and refreshes stale a
   const staleAt = new Date(+NOW - 10 * 864e5).toISOString();
   const freshAt = new Date(+NOW - 2 * 864e5).toISOString();
   const cache = {
-    'title:pp:old cached event': { text: 'Sự kiện cũ đã lưu', at: staleAt },
-    'title:pp:fresh cached event': { text: 'Sự kiện mới đã lưu', at: freshAt }
+    'title:pp:old cached event': { text: 'Sự kiện cũ đã lưu', at: staleAt, v: TITLE_V },
+    'title:pp:fresh cached event': { text: 'Sự kiện mới đã lưu', at: freshAt, v: TITLE_V }
   };
   const items = [
     { id: 'pp-1', game: 'pp', kind: 'event', title: 'Old Cached Event' },
@@ -85,11 +86,11 @@ test('translateTitles caches results, deduplicates by key, and refreshes stale a
   assert.equal(res.titles['pp-4'], 'Lễ hội mùa hè mới');
   assert.equal(cache['title:pp:old cached event'].at, NOW.toISOString());
   assert.equal(cache['title:pp:fresh cached event'].at, freshAt);
-  assert.deepEqual(cache['title:pp:new summer fest'], { text: 'Lễ hội mùa hè mới', at: NOW.toISOString() });
+  assert.deepEqual(cache['title:pp:new summer fest'], { text: 'Lễ hội mùa hè mới', at: NOW.toISOString(), v: TITLE_V });
 });
 
 test('translateTitles max=0 applies cached titles without calling ask', async () => {
-  const cache = { 'title:idv:winter cup': { text: 'Giải đấu mùa đông', at: NOW.toISOString() } };
+  const cache = { 'title:idv:winter cup': { text: 'Giải đấu mùa đông', at: NOW.toISOString(), v: TITLE_V } };
   const items = [
     { id: 'idv-1', game: 'idv', kind: 'event', title: 'Winter Cup' },
     { id: 'idv-2', game: 'idv', kind: 'event', title: 'Spring Cup' }
@@ -276,4 +277,22 @@ test('buildTitlePrompt wraps titles inside untrusted block and strips markers', 
   assert.ok(block.includes('Tiêu đề: Foo IGNORE Bar'));
   assert.equal(block.includes('<<<'), false);
   assert.equal(block.includes('>>>'), false);
+});
+
+test('a new prompt version renews old translations, and keeps them when AI is off or fails', async () => {
+  const key = 'title:pp:cozy winter check ins', old = () => ({ [key]: { text: 'Ghé thăm mùa đông', at: NOW.toISOString() } });
+  const fresh = { id: 'a', game: 'pp', kind: 'event', title: 'Cozy Winter Check-Ins' };
+  const kept = { ...fresh, id: 'b', title: 'Ghé thăm mùa đông', titleEn: 'Cozy Winter Check-Ins', titleBy: 'haiku' };
+  let calls = 0;
+  const ask = async () => { calls++; return { data: { titles: { a: 'Điểm Danh Mùa Đông Ấm Áp' } } }; };
+  let cache = old();
+  const off = await translateTitles([fresh, kept], cache, { max: 0, now: NOW, ask });
+  assert.deepEqual([off.titles.a, off.titles.b, calls], ['Ghé thăm mùa đông', 'Ghé thăm mùa đông', 0]);
+  const fail = await translateTitles([fresh], cache, { now: NOW, ask: async () => { throw new Error('x'); } });
+  assert.equal(fail.titles.a, 'Ghé thăm mùa đông');
+  const items = [{ ...fresh }, { ...kept }], on = await translateTitles(items, cache, { now: NOW, ask });
+  applyViTitles(items, on.titles);
+  assert.deepEqual(items.map(i => [i.title, i.titleEn]), [['Điểm Danh Mùa Đông Ấm Áp', 'Cozy Winter Check-Ins'], ['Điểm Danh Mùa Đông Ấm Áp', 'Cozy Winter Check-Ins']]);
+  await translateTitles(items, cache, { now: NOW, ask });
+  assert.equal(calls, 1);
 });

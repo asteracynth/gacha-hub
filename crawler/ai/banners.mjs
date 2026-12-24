@@ -110,7 +110,7 @@ export async function extractBanners({ key, title, urls, ctx, sharp, cache, now 
 // A banner notice, when out, always wins: it has the exact Vietnamese channel name and picture.
 // names printed in capitals ('THẬP PHƯƠNG RÈN TINH TÚ') are written as in game text
 const nameCase = s => s === s.toUpperCase() ? s.toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (m, a, c) => a + c.toUpperCase()) : s;
-const UNDATED_NOTE = 'Tên theo bài tổng quan livestream chính thức; ngày là dự kiến theo nửa phiên bản, chờ thông báo trong game';
+const UNDATED_NOTE = 'Tên theo bài tổng quan livestream chính thức; ngày tính theo nửa phiên bản';
 
 export function applySummaryBanners(items, { game, ver, banners: raw, url, patch, now = new Date() }) {
   const banners = raw.map(b => ({ ...b, featured: nameCase(b.featured) }));

@@ -11,7 +11,7 @@ const CTX_48 = {
 };
 const fakePrepare = async () => ({ dir: null, files: ['p1.jpg'] });
 const SUMMARY_URL = 'https://www.hoyolab.com/article/48000000';
-const UNDATED_NOTE = 'Tên theo bài tổng quan livestream chính thức; ngày là dự kiến theo nửa phiên bản, chờ thông báo trong game';
+const UNDATED_NOTE = 'Tên theo bài tổng quan livestream chính thức; ngày tính theo nửa phiên bản';
 
 const hsr48Raw = [
   { featured: 'Robin • Summeretto', type: 'character', phase: 1, start: null, end: null },
