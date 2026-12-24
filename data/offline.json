@@ -3,8 +3,8 @@
   {
    "id": "steam-1852363463754377",
    "game": "inZOI",
-   "title": "Notice Regarding CONNECT Service Connection Issue",
-   "summary": "Hello, Creators.This is the inZOI Team.We have confirmed an issue where, due to a problem with the CONNECT service, an error message is displayed and the service is unavailable when accessing \\ > \\ > \\ in-game.Recovery work is currently und",
+   "title": "[Resolved] Notice Regarding CONNECT Service Connection Issue",
+   "summary": "※ Update: Service Restored (December 24)The CONNECT service has been restored, and you can now access it as normal.We apologize for the inconvenience and thank you for your patience.Hello, Creators.This is the inZOI Team.We have confirmed a",
    "date": "2026-12-23",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754377",
    "source": "Steam",
@@ -36,12 +36,12 @@
   {
    "id": "steam-1852363463737272",
    "game": "inZOI",
-   "title": "Constantly Improving",
+   "title": "Constantly Improving (Updated)",
    "summary": "Happy Friday!Thank you for playing inZOI and continuing to share your feedback and reports with us this week. We've been reviewing your comments across various communities to better understand your reactions to the new content and identify ",
    "date": "2026-12-18",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737272",
    "source": "Steam",
-   "tag": "news",
+   "tag": "update",
    "big": false
   },
   {
@@ -180,5 +180,5 @@
    "img": "img/steam/1d53dc6cb62213.webp"
   }
  ],
- "updatedAt": "2026-12-23T16:06:00+07:00"
+ "updatedAt": "2026-12-24T14:06:00+07:00"
 }

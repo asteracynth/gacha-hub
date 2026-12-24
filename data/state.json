@@ -81,6 +81,8 @@
    "45941011",
    "45941004",
    "45858067",
+   "47927318",
+   "47926823",
    "47905815",
    "47903316",
    "47893012",
@@ -117,9 +119,7 @@
    "47723023",
    "47722989",
    "47722951",
-   "47711261",
-   "47710161",
-   "47710156"
+   "47711261"
   ],
   "zzz": [
    "47893246",
@@ -162,6 +162,8 @@
    "47034890",
    "46913357",
    "46864094",
+   "47927319",
+   "47918093",
    "47871431",
    "47643023",
    "47629509",
@@ -200,8 +202,6 @@
    "45489552",
    "45443736",
    "45353991",
-   "45349825",
-   "45225869",
    "47913801",
    "47913651",
    "47867688",
@@ -385,6 +385,7 @@
    "46449452",
    "46439490",
    "46428208",
+   "47927320",
    "47913275",
    "47912836",
    "47758139",
@@ -424,7 +425,8 @@
    "42168235",
    "41938650",
    "41760146",
-   "41323754",
+   "47928233",
+   "47926825",
    "47915375",
    "47914862",
    "47913650",
@@ -462,9 +464,7 @@
    "47559323",
    "47558482",
    "47507004",
-   "47464625",
-   "47436372",
-   "47425538"
+   "47464625"
   ]
  },
  "steamIds": {
@@ -472,8 +472,8 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-23T09:14:53.714Z",
- "articles": 149,
+ "lastRun": "2026-12-24T07:06:35.275Z",
+ "articles": 692,
  "portraits": {
   "hsr:lc:Upon the First Echo of 'Aha'": {
    "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest/scale-to-width-down/480?cb=20261111034006",
@@ -652,19 +652,25 @@
   "ww:Aemeath": null,
   "ww:Everbright Polestar": null,
   "ww:Mornye": null,
-  "ww:Starfield Calibrator": null
+  "ww:Starfield Calibrator": null,
+  "hsr:Aventurine • Waveflair": {
+   "src": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/2b/Character_Aventurine_%E2%80%A2_Waveflair_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20260912040648",
+   "file": "File:Character Aventurine • Waveflair Splash Art.png",
+   "page": "https://honkai-star-rail.fandom.com/wiki/Aventurine_%E2%80%A2_Waveflair",
+   "referer": "https://honkai-star-rail.fandom.com/"
+  }
  },
  "portraitsV": 4,
  "suggestAt": "2026-12-21T19:48:57.014Z",
  "lastGameRun": {
-  "gi": "2026-12-23T09:14:53.714Z",
-  "zzz": "2026-12-23T09:06:39.586Z",
-  "hsr": "2026-12-23T09:06:39.586Z",
-  "pp": "2026-12-23T09:06:39.586Z",
-  "ww": "2026-12-23T09:06:39.586Z",
-  "tft": "2026-12-23T09:06:39.586Z",
-  "idv": "2026-12-23T09:06:39.586Z",
-  "steam": "2026-12-23T09:06:39.586Z"
+  "gi": "2026-12-24T07:06:35.275Z",
+  "zzz": "2026-12-24T07:06:35.275Z",
+  "hsr": "2026-12-24T07:06:35.275Z",
+  "pp": "2026-12-24T07:06:35.275Z",
+  "ww": "2026-12-24T07:06:35.275Z",
+  "tft": "2026-12-24T07:06:35.275Z",
+  "idv": "2026-12-24T07:06:35.275Z",
+  "steam": "2026-12-24T07:06:35.275Z"
  },
  "telegramSeen": {
   "StarRailLeaks": [
@@ -701,7 +707,14 @@
    "14839",
    "14840",
    "14841",
-   "14842"
+   "14842",
+   "14872",
+   "14873",
+   "14874",
+   "14876",
+   "14877",
+   "14879",
+   "14890"
   ]
  },
  "aliasLookup": {
@@ -752,6 +765,11 @@
   },
   "ww:lucielle": {
    "at": "2026-12-18T16:14:12.640Z",
+   "alias": null,
+   "npcBefore": false
+  },
+  "hsr:fireflyafterflare": {
+   "at": "2026-12-24T07:06:35.275Z",
    "alias": null,
    "npcBefore": false
   }

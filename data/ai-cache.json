@@ -1486,5 +1486,292 @@
     "postId": "14842"
    }
   ]
+ },
+ "ban:a8be901bda772a14": {
+  "ok": true,
+  "by": "haiku",
+  "title": "A Brief on the Version 4.8 Special Program",
+  "at": "2026-12-24T07:06:35.275Z",
+  "banners": [
+   {
+    "featured": "Ellen",
+    "type": "character",
+    "phase": 3,
+    "start": null,
+    "end": null
+   },
+   {
+    "featured": "Vui Lòng Không Xếp Lịch Vào Ngày Mưa",
+    "type": "weapon",
+    "phase": 3,
+    "start": null,
+    "end": null
+   },
+   {
+    "featured": "Astra Yao",
+    "type": "character",
+    "phase": 3,
+    "start": null,
+    "end": null
+   },
+   {
+    "featured": "Tỏa Sáng Như Cô Ấy",
+    "type": "weapon",
+    "phase": 3,
+    "start": null,
+    "end": null
+   },
+   {
+    "featured": "Robin • Summeretto",
+    "type": "character",
+    "phase": 1,
+    "start": null,
+    "end": null
+   },
+   {
+    "featured": "Bạn Sẽ Đứng Dậy Cất Tiếng Hát",
+    "type": "weapon",
+    "phase": 1,
+    "start": null,
+    "end": null
+   },
+   {
+    "featured": "Aventurine • Waveflair",
+    "type": "character",
+    "phase": 2,
+    "start": null,
+    "end": null
+   },
+   {
+    "featured": "Ném Mùa Hè Vào Bọt Sóng",
+    "type": "weapon",
+    "phase": 2,
+    "start": null,
+    "end": null
+   }
+  ],
+  "tries": [
+   {
+    "model": "haiku-1",
+    "problems": []
+   },
+   {
+    "model": "haiku-2",
+    "problems": []
+   }
+  ]
+ },
+ "sum:hsr-ann-1505:a86949a669": "Album nhạc sự kiện mới 'Astral Theater 4' của Honkai: Star Rail, gồm 31 bản nhạc gốc do đội ngũ HOYO-MiX sáng tác riêng cho game. Người chơi có thể nghe album qua liên kết trong thông báo. Thông báo không nêu điều kiện tham gia hay phần thưởng.",
+ "sum:idv-off-lucky-dice-20261224:a0d5844867": "Sự kiện 'Lucky Dice' được mở trong thời gian giới hạn và mang lại lại các phần thưởng từ những sự kiện 'Call of the Abyss' trước đây. Thông báo không nêu cụ thể cách tham gia.",
+ "sum:idv-off-house-of-wonders-20261224:88bd0c1c5f": "'House of Wonders' là sự kiện theo chủ đề đầu năm mới, kể về hành trình tìm kiếm câu trả lời về tình bạn và sự trưởng thành tại Mushroom House. Thông báo không nêu cách tham gia hay phần thưởng cụ thể.",
+ "sum:idv-off-character-day-kevin-ayuso-20261226:0a8de893e3": "Sự kiện Character Day mừng sinh nhật nhân vật Kevin Ayuso (Cowboy). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; người đã nhận thưởng năm trước có thể nhận thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng của các năm trước có thể đổi tại Cửa Hàng Sự Kiện.",
+ "sum:idv-off-character-day-victor-grantz-20261224:f5f22be014": "Sự kiện Character Day mừng sinh nhật nhân vật Victor Grantz (Postman). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; người đã nhận thưởng năm trước có thể nhận thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng của các năm trước có thể đổi tại Cửa Hàng Sự Kiện.",
+ "sum:ww-ann-6037-ev-square-up-game-of-fate:818503c58c": "Sự kiện giải trí 'Square Up: Game of Fate', một trò chơi được yêu thích quanh Sierra Buffalo, được đồn đại có liên quan đến một dự án của Old Eden. Thông báo không nêu cách chơi hay phần thưởng.",
+ "sum:ww-ann-6037-ev-traces-of-the-past:9f86d85f32": "Sự kiện giải trí 'Traces of the Past': người chơi mang theo những bức ảnh cũ và tìm lại các địa điểm được chụp trong ảnh tại Tân Liên Bang, từ đó tự trải nghiệm và ghi nhớ khu vực. Thông báo không nêu phần thưởng cụ thể.",
+ "sum:ww-ann-6037-ev-sync-simulation:0ad6ae809b": "Sync Simulation là sự kiện chiến đấu thuộc thử thách Mechsuit, khuyến khích người chơi chiến đấu nhịp nhàng cùng nhau và tìm ra nhịp độ riêng. Bài không nêu cách tham gia cụ thể cũng như phần thưởng.",
+ "sum:ww-ann-6037-ev-beyond-the-waves-sierra-buffalo:7c4addc730": "Beyond the Waves: Sierra Buffalo là sự kiện khám phá nổi bật. Mỗi ngày người chơi hoàn thành nhiệm vụ sự kiện một lần để nhận một số lượng Nhật ký phiêu lưu nhất định. Mỗi Nhật ký phiêu lưu có thể đổi lấy một Gói phiêu lưu.",
+ "sum:ww-ann-6037-ev-gifts-of-wilderness:24ea0f4e19": "Gifts of Wilderness là sự kiện đăng nhập 7 ngày. Người chơi đăng nhập để nhận phần thưởng đăng nhập của ngày hiện tại từ trang sự kiện. Bài không nêu rõ nội dung phần thưởng.",
+ "sum:ww-ann-6037-ev-dream-in-the-shell:236a2aeb18": "Dream in the Shell là sự kiện đăng nhập giới hạn thời gian. Người chơi đăng nhập để nhận phần thưởng đăng nhập của ngày hiện tại từ trang sự kiện. Bài không nêu rõ nội dung phần thưởng.",
+ "news:hsr-post-47928233": {
+  "text": "Album nhạc sự kiện Honkai: Star Rail \"Astral Theater Vol. 4\" đã phát hành, gồm 31 bản nhạc gốc do đội HOYO-MiX thực hiện.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "news:hsr-post-47927320": {
+  "text": "Sự kiện chúc phúc ngày lễ (24/12/2026 – 03/01/2027): người chơi trả lời lời chúc của Ellen và để lại lời chúc trong phần bình luận, hoặc gửi thiệp chúc mừng để có cơ hội nhận Stellar Jade và thẻ quà tặng.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "news:zzz-post-47927319": {
+  "text": "Sự kiện có thưởng \"4 Khoảnh Khắc Zenless Zone Zero Của Tôi Năm 2026\" (đến 09/01/2027): người chơi chia sẻ tác phẩm về game kèm hashtag #2026ZZZBest4, giải thưởng là 100 móc khóa Bangboo Eous.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "news:gi-post-47927318": {
+  "text": "Danica, Quản gia trưởng của Cung điện Zapolyarny, dự định mời khách mời từ nhiều lĩnh vực đến Snezhnaya để chia sẻ chuyên môn, và Vesna là người đầu tiên chuẩn bị cho kế hoạch này.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "news:hsr-post-47926825": {
+  "text": "Thông báo chào mừng đến Astropolis, nêu quy định và cảnh báo dành cho người đến Trung tâm ASC, đồng thời có phần hướng dẫn thu nhận sự vật dị thể.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "news:zzz-post-47918093": {
+  "text": "Sự kiện giveaway Discord hợp tác Zenless Zone Zero x Honkai: Star Rail (23/12/2026 – 06/01/2027): liên kết tài khoản để nhận 30 Polychrome và một vai trò riêng, cùng cơ hội trúng thưởng Polychrome và huy hiệu.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "news:idv-off-lucky-dice-20261224": {
+  "text": "Sự kiện \"Lucky Dice\" có thời hạn (24/12/2026 – 20/01/2027), mang lại phần thưởng từ các sự kiện \"Call of the Abyss\" trước đây.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "news:idv-off-house-of-wonders-20261224": {
+  "text": "Bài viết mang tinh thần năm mới về \"House of Wonders\" (24/12/2026 – 06/01/2027): nhân vật rời Nhà Nấm lên đường tìm lại người bạn cũ và câu trả lời về tình bạn, trưởng thành, kèm lời chúc đầu năm.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "offchar:ww:ww-kuro-6069": {
+  "at": "2026-12-24T07:06:35.275Z",
+  "names": [],
+  "playable": null
+ },
+ "tg:StarRailLeaks:14872": {
+  "at": "2026-12-24T07:06:35.275Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14873": {
+  "at": "2026-12-24T07:06:35.275Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14874": {
+  "at": "2026-12-24T07:06:35.275Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14876": {
+  "at": "2026-12-24T07:06:35.275Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14877": {
+  "at": "2026-12-24T07:06:35.275Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14879": {
+  "at": "2026-12-24T07:06:35.275Z",
+  "entries": [
+   {
+    "name": "Firefly SP",
+    "confidence": "low",
+    "postId": "14879"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14890": {
+  "at": "2026-12-24T07:06:35.275Z",
+  "entries": [
+   {
+    "name": "Lynx",
+    "confidence": "low",
+    "postId": "14890",
+    "version": "5.0"
+   }
+  ]
+ },
+ "title:gi:new year s blessings from the land of snow": {
+  "text": "Lời chúc năm mới từ Vùng Đất Tuyết",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:gi:the wind s refrain the flower s name": {
+  "text": "Khúc ca của gió, tên của hoa",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:gi:strategic planning insightful inquiry": {
+  "text": "Hoạch định chiến lược: Tìm hiểu sâu sắc",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:gi:overflowing favor": {
+  "text": "Ân huệ tràn đầy",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:idv:lucky dice": {
+  "text": "Xúc xắc may mắn",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:idv:house of wonders": {
+  "text": "\"Ngôi Nhà Kỳ Diệu\"",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:idv:character day kevin ayuso": {
+  "text": "Ngày nhân vật (Kevin Ayuso)",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:idv:character day victor grantz": {
+  "text": "Ngày nhân vật (Victor Grantz)",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:idv:magical christmas adventure": {
+  "text": "Cuộc phiêu lưu Giáng sinh huyền diệu",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:idv:yuletide nocturne public map": {
+  "text": "Bản đồ công cộng “Yuletide Nocturne”",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:idv:yuletide gift hunt": {
+  "text": "Săn quà “Yuletide Gift Hunt”",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:idv:2026 ijl fall tournament finals": {
+  "text": "Chung kết giải đấu mùa Thu IJL 2026",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:complete daily footprints to redeem neighbor keepsakes": {
+  "text": "Hoàn thành Dấu Chân Hằng Ngày để đổi Kỷ Vật Láng Giềng",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:a chance encounter in the snow a new chapter in the winter story of the season of snowfall": {
+  "text": "Cuộc gặp tình cờ giữa tuyết, mở ra chương mới trong câu chuyện mùa đông của Mùa Tuyết Rơi.",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:new year fireworks": {
+  "text": "Pháo Hoa Năm Mới",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:new outfits wildbloom promenade wildbloom saunter": {
+  "text": "Trang phục mới: Wildbloom Promenade & Wildbloom Saunter",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:cozy winter check ins": {
+  "text": "Ghé thăm mùa đông ấm áp",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:new outfits everbliss everjoy": {
+  "text": "Trang phục mới: Everbliss & Everjoy",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:new furniture set everfortune": {
+  "text": "Bộ nội thất mới: Everfortune",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:spring revel woolsome reunion": {
+  "text": "Lễ hội Xuân: Woolsome Reunion",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:traditions come to life": {
+  "text": "Truyền thống sống dậy",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:gravity day a starlit encounter": {
+  "text": "Ngày Trọng Lực: Cuộc gặp dưới ánh sao",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:lanterns light up the night": {
+  "text": "Đèn lồng thắp sáng đêm",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:ww:square up game of fate": {
+  "text": "Square Up: Ván Định Mệnh",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:ww:traces of the past": {
+  "text": "Dấu Vết Quá Khứ",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:ww:sync simulation": {
+  "text": "Mô Phỏng Đồng Bộ",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:ww:beyond the waves sierra buffalo": {
+  "text": "Vượt Qua Những Con Sóng: Sierra Buffalo",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:ww:gifts of wilderness": {
+  "text": "Quà Tặng Từ Hoang Dã",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:ww:dream in the shell": {
+  "text": "Giấc Mơ Trong Vỏ Sò",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:season of snowfall a leisurely winter day": {
+  "text": "Mùa Tuyết Rơi: Một Ngày Đông Thong Thả",
+  "at": "2026-12-24T07:06:35.275Z"
+ },
+ "title:pp:season of snowfall starsea meet three limited time neighbors": {
+  "text": "\"Mùa Tuyết Rơi\" Starsea: Gặp Gỡ Ba Láng Giềng Giới Hạn Thời Gian",
+  "at": "2026-12-24T07:06:35.275Z"
  }
 }
