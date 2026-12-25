@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-25T13:50:00+07:00",
+ "updatedAt": "2026-12-26T00:14:00+07:00",
  "items": [
+  {
+   "id": "zzz-post-47942553",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Kênh Discord chính thức của Zenless Zone Zero đã cán mốc một triệu thành viên toàn cầu!",
+   "summary": "Kênh Discord chính thức của Zenless Zone Zero đã vượt mốc 1 triệu thành viên trên toàn cầu. Server hỗ trợ 9 ngôn ngữ, thường xuyên tổ chức sự kiện cộng đồng và có phần thưởng độc quyền trên nền tảng.",
+   "url": "https://www.hoyolab.com/article/47942553",
+   "img": "img/zzz/380e68118044bd.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/c009d688a804328ba09528def0bd682b_8997443797944219210.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-25T18:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47942054",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Ngày Dài Khép Lại | Chia Sẻ Kho Video",
+   "summary": "Bộ hình nền từ Kho Video Phiên bản 3.4 đã có thể tải về và sử dụng. Bài viết kèm liên kết đến các hình nền khác.",
+   "url": "https://www.hoyolab.com/article/47942054",
+   "img": "img/zzz/0696ac68bd11e0.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/1f425e3c986971d29908843895d5cfa8_2219111299212084621.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-25T17:00:00+07:00"
+  },
+  {
+   "id": "zzz-ann-281",
+   "game": "zzz",
+   "tag": "update",
+   "title": "Thông Báo Chương Trình Livestream Đặc Biệt Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\"",
+   "summary": "Livestream đặc biệt Phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" sẽ phát sóng lúc 19:30 ngày 30/12 (UTC+8) để kỷ niệm Ngày Khánh Thành, với sự trở lại của một nữ ca sĩ và các bản tin độc quyền từ phóng viên hậu trường. Chương trình cũng sẽ phát mã đổi thưởng giới hạn trong thời gian livestream.",
+   "url": "https://zenless.hoyoverse.com/en-us/news",
+   "img": "img/zzz/ee19563cd6792f.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/5e4810f84d46c43ba002e67eb20d5c9c_2746389371605390190_transformed.png",
+   "source": "Thông báo game",
+   "date": "2026-12-25T17:00:00+07:00"
+  },
   {
    "id": "zzz-post-47938925",
    "game": "zzz",
@@ -684,42 +720,6 @@
    "imgSrc": "",
    "source": "Identity V (chính thức)",
    "date": "2026-12-17T07:00:00+07:00"
-  },
-  {
-   "id": "gi-post-47832778",
-   "game": "gi",
-   "tag": "update",
-   "title": "Genshin Impact - Discord Quest Phiên Bản 7.3",
-   "summary": "Phiên bản 7.3 'The World She Loves' đã ra mắt cùng sự kiện Discord Quest. Người chơi hoàn thành nhiệm vụ có cơ hội nhận Primogem và các phần thưởng giới hạn thời gian.",
-   "url": "https://www.hoyolab.com/article/47832778",
-   "img": "img/gi/ad477d52fa824a.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/55edcb784fa69e6a6f8b6dd9aab3fbbb_8917669221500950223.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-17T02:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5964",
-   "game": "ww",
-   "tag": "character",
-   "title": "Profile Reveal | Crimson Ravine—Anna",
-   "summary": "Hé lộ hồ sơ nhân vật Anna, \"Nữ chủ nhân của Eden Cũ\", một bóng hình xám đi lại giữa đen và trắng.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5964",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-16T20:43:00+07:00"
-  },
-  {
-   "id": "gi-post-47821413",
-   "game": "gi",
-   "tag": "update",
-   "title": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
-   "summary": "Chương trình khuyến khích Miliastra Wonderland trong phiên bản 7.3 diễn ra từ 16/12/2026 đến 26/01/2027. Các tác giả có màn Wonderland được người chơi trải nghiệm sẽ đủ điều kiện nhận thu nhập từ sáng tạo.",
-   "url": "https://www.hoyolab.com/article/47821413",
-   "img": "img/gi/8b42e3ac995c6f.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-16T17:00:00+07:00"
   }
  ]
 }

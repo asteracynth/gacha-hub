@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:50:00+07:00",
+ "updatedAt": "2026-12-26T00:14:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -34,8 +34,8 @@
   {
    "id": "gi-ann-22034",
    "game": "gi",
-   "start": "2026-12-04T19:30:00+07:00",
-   "end": "2027-01-14T22:59:00+07:00",
+   "start": "2026-12-04T12:30:00+07:00",
+   "end": "2027-01-14T15:59:00+07:00",
    "src": "official",
    "img": "img/gi/70d56aff1a36d8.webp",
    "url": "https://act.hoyoverse.com/ys/event/e20261204album/index.html?game_biz=hk4e_global",
@@ -47,6 +47,20 @@
    "free": false,
    "summary": "Trạm Kỷ Niệm Teyvat là sổ tay kỷ niệm ghi lại câu chuyện và trải nghiệm của đội ngũ phát triển qua các chặng đường đã qua. Hiện thư viện đã mở chương Nhà Lữ Hành và Paimon, các chương tiếp theo sẽ lần lượt mở miễn phí. Nhà Lữ Hành có hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật trong game để tham gia. Bài viết không nêu phần thưởng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/76d0f22cdbdba3f48b1020cb2e59f6dc_8645878979330067693_transformed.jpg"
+  },
+  {
+   "id": "gi-v7.3",
+   "game": "gi",
+   "kind": "patch",
+   "title": "Phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\"",
+   "titleEn": "The World She Loves",
+   "start": "2026-12-15T22:00:00+07:00",
+   "end": "2027-01-26T22:00:00+07:00",
+   "src": "official",
+   "img": "img/gi/465d13854af75b.webp",
+   "version": "7.3",
+   "notice": "Nhà Lữ Hành thân mến:\nDưới đây là nội dung cập nhật và đền bù của phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\".\n\n〓Nội Dung Đền Bù〓\nĐền bù đóng server cập nhật: Nguyên Thạch ×300 (Đóng server bảo trì mỗi giờ đền bù 60 Nguyên Thạch)\nĐền bù sửa lỗi: Nguyên Thạch ×300 (Vui lòng tham khảo thư đền bù tương ứng để xem các mục đền bù)\n\n〓Phạm Vi Đền Bù〓\nĐền bù đóng server cập nhật: Nhà Lữ Hành đạt hạng mạo hiểm từ cấp 5 trở lên trước 2026/12/16 06:00.\nThời gian nhận đến trước khi kết thúc phiên bản 7.3.\n\nĐền bù sửa lỗi: Nhà Lữ Hành đạt hạng mạo hiểm từ cấp 5 trở lên trước 2026/12/16 06:00.\nNhà Lữ Hành vui lòng online nhận thư trước 2026/12/19 06:00.\n\nTrong vòng 5 giờ sau khi hoàn thành bảo trì, tổ chế tác sẽ gửi bồi thường đến Nhà Lữ Hành qua thư trong game. Thư có thời hạn 30 ngày, hãy kịp thời nhận nhé.\n\n〓Thời Gian Cập Nhật〓\nBắt đầu từ 2026/12/16 06:00, dự kiến hoàn thành sau 5 tiếng.\n\n〓Cách Cập Nhật Client〓\nPC: Sau khi đóng game, mở lại trình khởi chạy, nhấn cập nhật.\niOS: Vào App Store, nhấn cập nhật.\nAndroid: Sau khi vào trò chơi, hoàn thành cập nhật theo thông báo trong game.\nPlayStation®: Mở giao diện Hệ Thống - Chọn Genshin Impact - Nhấn nút OPTIONS trên tay cầm - Chọn Xác Nhận Cập Nhật (Check for Update).\nXbox Series X|S: Mở giao diện chính của hệ thống - Chọn \"Trò Chơi & Ứng Dụng Của Tôi\" - Chọn \"Quản Lý\" - Tìm Genshin Impact ở trang \"Cập Nhật\" và xác nhận cập nhật.\n\nNếu gặp bất kỳ vấn đề nào về cài đặt, hãy liên hệ CSKH, chúng tôi sẽ giúp bạn giải quyết.\n\n〓Nội Dung Cập Nhật〓\n(I) Nhân Vật Mới\nVương Miện Băng Tái Sinh - Anastasya (Băng) (5★)◇ Gnosis: Băng\n◇ Vũ khí: Cung\n◇ Nữ Hoàng của toàn Snezhnaya, người mà Fatui luôn trung thành, Ma Thần Băng thề chống lại Thiên Lý.\n\nAnastasya là một nhân vật Nguyên Tố Băng có thể đồng thời giúp đội ngũ kích hoạt phản ứng Tinh-Siêu Dẫn/Tinh-Khuếch Tán, đồng thời có thể linh hoạt lựa chọn phương thức tấn công trong sân hoặc ngoài sân.\n\nHầu Cận Băng Cung - Danica (Lôi) (5★)◇ Chốt Tinh Tú: Lôi\n◇ Vũ khí: Trọng Kiếm\n◇ Hầu gái trưởng của Cung Điện Zapolyarny, hành sự cẩn thận, chiến lực mạnh mẽ.\n\nDanica là nhân vật Nguyên Tố Lôi chuyên hỗ trợ đồng đội, có thể khiến đồng đội kích hoạt phản ứng Tinh-Siêu Dẫn.\n\n(II) Trang Bị Mới\nVũ Khí Giới Hạn\n\nCung - Ngày Bạc (5★)Khi người trang bị thi triển Kỹ Năng Nguyên Tố hoặc Kỹ Năng Nộ, nhận hiệu ứng \"Di Lễ Vương Miện Nhạt Màu\": Tăng Tấn Công và Sát Thương Bạo Kích của phản ứng Tinh Tú Lấp Lánh. Trong thời gian hiệu ứng duy trì, khi người trang bị kích hoạt phản ứng Tinh Tú Lấp Lánh hoặc gây sát thương phản ứng Tinh Tú Lấp Lánh, thời gian duy trì hiệu ứng sẽ được gia hạn, đồng thời hồi phục Năng Lượng Nguyên Tố cho người trang bị.\nNgười trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên.\n\nTrọng Kiếm - Thủy Triều Mùa Xuân (5★)Người trang bị tăng Tấn Công. Khi đòn đánh thuộc Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận hiệu quả \"Chuẩn Mực Hầu Cận\": Tăng sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả sẽ được cường hóa: Tăng thêm Tấn Công của người trang bị và sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra.\nNgười trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên.\n\n◆ Vũ khí giới hạn có thể nhận được thông qua Cầu Nguyện, vui lòng theo dõi thông báo sự kiện chính thức để biết thêm chi tiết.\n\nVũ Khí Sự Kiện\n\nTrọng Kiếm - Nanh Sư Tử Rực Lửa (4★)Sau khi người trang bị không ra trận một khoảng thời gian, nhận hiệu quả \"Hoán Sinh Tinh Hỏa\": Tăng Tấn Công. Khi người trang bị xuất trận trong chiến đấu sẽ gây sát thương phạm vi lên các kẻ địch ở gần.\nKhi người trang bị không ở ngoài trận quá một khoảng thời gian nhất định, hiệu ứng \"Hoán Sinh Tinh Hỏa\" sẽ bị xóa bỏ.\n\n◆ Trọng Kiếm - Nanh Sư Tử Rực Lửa và nguyên liệu tinh luyện của nó có thể nhận được trong sự kiện \"Bài Ca Của Gió Và Tên Của Hoa\".\n\nThánh Di Vật Mới\n\nBuổi Đầu Của Lịch Sử (4★ - 5★)◇ Bộ 2 món: Tấn Công tăng 18%.\n◇ Bộ 4 món: Khi người trang bị thi triển Kỹ Năng Nguyên Tố, Kỹ Năng Nộ hoặc thực hiện Tấn Công Thường, sẽ nhận được 1 \"Ánh Sao\", tối đa sở hữu 2. Khi có Ánh Sao, người trang bị sẽ nhận được \"Ánh Sáng Bất Diệt\": Sát Thương Nguyên Tố Băng gây ra tăng 20% Tỷ Lệ Bạo Kích, nếu sát thương đó là sát thương phản ứng Tinh Tú Lấp Lánh, Tỷ Lệ Bạo Kích tăng thêm 20%. Khi người trang bị trong trận, mỗi 3s sẽ xóa 1 Ánh Sao. Sau khi toàn bộ Ánh Sao đã tắt, sẽ xóa bỏ Ánh Sáng Bất Diệt.\n\nPhụng Trời Dẫn Ngọc (4★ - 5★)◇ Bộ 2 món: Tăng 20% Hiệu Quả Nạp Nguyên Tố.\n◇ Bộ 4 món: Sát thương Kỹ Năng Nguyên Tố và Kỹ Năng Nộ của người trang bị tăng 25%. Khi Đèn Tiêu bay lên lần nữa, có lẽ sẽ nhận được chúc phúc hoàn toàn mới...\n\nCách nhận: Khiêu chiến Bí Cảnh Chúc Phúc \"Vết Sẹo Bị Bóng Tối Ăn Mòn\" tại Novokitezhgrad, Snezhnaya.\n\n(III) Cốt Truyện Mới\nNhiệm Vụ Ma Thần\n\nChương 7 - Màn 7 \"Gửi Bình Minh Thuần Khiết\"Mở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm vụ:\n• Hạng mạo hiểm ≥18\n• Hoàn thành Nhiệm Vụ Ma Thần Chương 7 - Màn 6 \"Ngày Hôm Qua Gửi Từ Bờ Bên Kia\"\n◇ Nhiệm vụ này hỗ trợ sử dụng tính năng Chế Độ Chuyên Tâm\n\nChương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\"Mở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm vụ:\n• Hạng mạo hiểm ≥18\n• Hoàn thành Nhiệm Vụ Ma Thần Chương 7 - Màn 7 \"Gửi Bình Minh Thuần Khiết\"\n◇ Nhiệm vụ này hỗ trợ sử dụng tính năng Chế Độ Chuyên Tâm\n\n※ Nhà Lữ Hành có Hạng mạo hiểm ≥18 và đã hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\", dù chưa hoàn thành các chương tiền truyện của Nhiệm Vụ Ma Thần: Chương 7 (như Bài Ca Không Nguyệt - Màn 10), vẫn có thể dịch chuyển đến Snezhnaya qua điểm dịch chuyển tự động mở khóa và trực tiếp nhận Nhiệm Vụ Ma Thần: Chương 7 - Màn 1 \"Đất Nước Của Tuyết Không Được Thần Thương Yêu\".\n\nNhiệm Vụ Thế Giới\n\nTu Dưỡng Của Nữ Hầu Hoàng GiaMở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm …",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/08/7ac35f89e24e2f5618b5322ee6e1b4a6_646674003696989439_transformed.png"
   },
   {
    "id": "gi-ann-22076",
@@ -66,36 +80,9 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/4e9ffa77457668487bedf6ed01362510_1354855672372873494_transformed.jpg"
   },
   {
-   "id": "gi-endgame-abyss",
-   "game": "gi",
-   "kind": "endgame",
-   "title": "La Hoàn Thâm Cảnh",
-   "titleEn": "Spiral Abyss",
-   "start": "2026-12-16T03:00:00+07:00",
-   "end": "2027-01-16T02:59:00+07:00",
-   "reward": "Tối đa 800 Primogem",
-   "recur": "Reset ngày 16 hằng tháng, 04:00 giờ server",
-   "every": 31,
-   "src": "rule"
-  },
-  {
-   "id": "gi-v7.3",
-   "game": "gi",
-   "kind": "patch",
-   "title": "Phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\"",
-   "titleEn": "The World She Loves",
-   "start": "2026-12-16T05:00:00+07:00",
-   "end": "2027-01-27T05:00:00+07:00",
-   "src": "official",
-   "img": "img/gi/465d13854af75b.webp",
-   "version": "7.3",
-   "notice": "Nhà Lữ Hành thân mến:\nDưới đây là nội dung cập nhật và đền bù của phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\".\n\n〓Nội Dung Đền Bù〓\nĐền bù đóng server cập nhật: Nguyên Thạch ×300 (Đóng server bảo trì mỗi giờ đền bù 60 Nguyên Thạch)\nĐền bù sửa lỗi: Nguyên Thạch ×300 (Vui lòng tham khảo thư đền bù tương ứng để xem các mục đền bù)\n\n〓Phạm Vi Đền Bù〓\nĐền bù đóng server cập nhật: Nhà Lữ Hành đạt hạng mạo hiểm từ cấp 5 trở lên trước 2026/12/16 06:00.\nThời gian nhận đến trước khi kết thúc phiên bản 7.3.\n\nĐền bù sửa lỗi: Nhà Lữ Hành đạt hạng mạo hiểm từ cấp 5 trở lên trước 2026/12/16 06:00.\nNhà Lữ Hành vui lòng online nhận thư trước 2026/12/19 06:00.\n\nTrong vòng 5 giờ sau khi hoàn thành bảo trì, tổ chế tác sẽ gửi bồi thường đến Nhà Lữ Hành qua thư trong game. Thư có thời hạn 30 ngày, hãy kịp thời nhận nhé.\n\n〓Thời Gian Cập Nhật〓\nBắt đầu từ 2026/12/16 06:00, dự kiến hoàn thành sau 5 tiếng.\n\n〓Cách Cập Nhật Client〓\nPC: Sau khi đóng game, mở lại trình khởi chạy, nhấn cập nhật.\niOS: Vào App Store, nhấn cập nhật.\nAndroid: Sau khi vào trò chơi, hoàn thành cập nhật theo thông báo trong game.\nPlayStation®: Mở giao diện Hệ Thống - Chọn Genshin Impact - Nhấn nút OPTIONS trên tay cầm - Chọn Xác Nhận Cập Nhật (Check for Update).\nXbox Series X|S: Mở giao diện chính của hệ thống - Chọn \"Trò Chơi & Ứng Dụng Của Tôi\" - Chọn \"Quản Lý\" - Tìm Genshin Impact ở trang \"Cập Nhật\" và xác nhận cập nhật.\n\nNếu gặp bất kỳ vấn đề nào về cài đặt, hãy liên hệ CSKH, chúng tôi sẽ giúp bạn giải quyết.\n\n〓Nội Dung Cập Nhật〓\n(I) Nhân Vật Mới\nVương Miện Băng Tái Sinh - Anastasya (Băng) (5★)◇ Gnosis: Băng\n◇ Vũ khí: Cung\n◇ Nữ Hoàng của toàn Snezhnaya, người mà Fatui luôn trung thành, Ma Thần Băng thề chống lại Thiên Lý.\n\nAnastasya là một nhân vật Nguyên Tố Băng có thể đồng thời giúp đội ngũ kích hoạt phản ứng Tinh-Siêu Dẫn/Tinh-Khuếch Tán, đồng thời có thể linh hoạt lựa chọn phương thức tấn công trong sân hoặc ngoài sân.\n\nHầu Cận Băng Cung - Danica (Lôi) (5★)◇ Chốt Tinh Tú: Lôi\n◇ Vũ khí: Trọng Kiếm\n◇ Hầu gái trưởng của Cung Điện Zapolyarny, hành sự cẩn thận, chiến lực mạnh mẽ.\n\nDanica là nhân vật Nguyên Tố Lôi chuyên hỗ trợ đồng đội, có thể khiến đồng đội kích hoạt phản ứng Tinh-Siêu Dẫn.\n\n(II) Trang Bị Mới\nVũ Khí Giới Hạn\n\nCung - Ngày Bạc (5★)Khi người trang bị thi triển Kỹ Năng Nguyên Tố hoặc Kỹ Năng Nộ, nhận hiệu ứng \"Di Lễ Vương Miện Nhạt Màu\": Tăng Tấn Công và Sát Thương Bạo Kích của phản ứng Tinh Tú Lấp Lánh. Trong thời gian hiệu ứng duy trì, khi người trang bị kích hoạt phản ứng Tinh Tú Lấp Lánh hoặc gây sát thương phản ứng Tinh Tú Lấp Lánh, thời gian duy trì hiệu ứng sẽ được gia hạn, đồng thời hồi phục Năng Lượng Nguyên Tố cho người trang bị.\nNgười trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên.\n\nTrọng Kiếm - Thủy Triều Mùa Xuân (5★)Người trang bị tăng Tấn Công. Khi đòn đánh thuộc Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận hiệu quả \"Chuẩn Mực Hầu Cận\": Tăng sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả sẽ được cường hóa: Tăng thêm Tấn Công của người trang bị và sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra.\nNgười trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên.\n\n◆ Vũ khí giới hạn có thể nhận được thông qua Cầu Nguyện, vui lòng theo dõi thông báo sự kiện chính thức để biết thêm chi tiết.\n\nVũ Khí Sự Kiện\n\nTrọng Kiếm - Nanh Sư Tử Rực Lửa (4★)Sau khi người trang bị không ra trận một khoảng thời gian, nhận hiệu quả \"Hoán Sinh Tinh Hỏa\": Tăng Tấn Công. Khi người trang bị xuất trận trong chiến đấu sẽ gây sát thương phạm vi lên các kẻ địch ở gần.\nKhi người trang bị không ở ngoài trận quá một khoảng thời gian nhất định, hiệu ứng \"Hoán Sinh Tinh Hỏa\" sẽ bị xóa bỏ.\n\n◆ Trọng Kiếm - Nanh Sư Tử Rực Lửa và nguyên liệu tinh luyện của nó có thể nhận được trong sự kiện \"Bài Ca Của Gió Và Tên Của Hoa\".\n\nThánh Di Vật Mới\n\nBuổi Đầu Của Lịch Sử (4★ - 5★)◇ Bộ 2 món: Tấn Công tăng 18%.\n◇ Bộ 4 món: Khi người trang bị thi triển Kỹ Năng Nguyên Tố, Kỹ Năng Nộ hoặc thực hiện Tấn Công Thường, sẽ nhận được 1 \"Ánh Sao\", tối đa sở hữu 2. Khi có Ánh Sao, người trang bị sẽ nhận được \"Ánh Sáng Bất Diệt\": Sát Thương Nguyên Tố Băng gây ra tăng 20% Tỷ Lệ Bạo Kích, nếu sát thương đó là sát thương phản ứng Tinh Tú Lấp Lánh, Tỷ Lệ Bạo Kích tăng thêm 20%. Khi người trang bị trong trận, mỗi 3s sẽ xóa 1 Ánh Sao. Sau khi toàn bộ Ánh Sao đã tắt, sẽ xóa bỏ Ánh Sáng Bất Diệt.\n\nPhụng Trời Dẫn Ngọc (4★ - 5★)◇ Bộ 2 món: Tăng 20% Hiệu Quả Nạp Nguyên Tố.\n◇ Bộ 4 món: Sát thương Kỹ Năng Nguyên Tố và Kỹ Năng Nộ của người trang bị tăng 25%. Khi Đèn Tiêu bay lên lần nữa, có lẽ sẽ nhận được chúc phúc hoàn toàn mới...\n\nCách nhận: Khiêu chiến Bí Cảnh Chúc Phúc \"Vết Sẹo Bị Bóng Tối Ăn Mòn\" tại Novokitezhgrad, Snezhnaya.\n\n(III) Cốt Truyện Mới\nNhiệm Vụ Ma Thần\n\nChương 7 - Màn 7 \"Gửi Bình Minh Thuần Khiết\"Mở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm vụ:\n• Hạng mạo hiểm ≥18\n• Hoàn thành Nhiệm Vụ Ma Thần Chương 7 - Màn 6 \"Ngày Hôm Qua Gửi Từ Bờ Bên Kia\"\n◇ Nhiệm vụ này hỗ trợ sử dụng tính năng Chế Độ Chuyên Tâm\n\nChương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\"Mở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm vụ:\n• Hạng mạo hiểm ≥18\n• Hoàn thành Nhiệm Vụ Ma Thần Chương 7 - Màn 7 \"Gửi Bình Minh Thuần Khiết\"\n◇ Nhiệm vụ này hỗ trợ sử dụng tính năng Chế Độ Chuyên Tâm\n\n※ Nhà Lữ Hành có Hạng mạo hiểm ≥18 và đã hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\", dù chưa hoàn thành các chương tiền truyện của Nhiệm Vụ Ma Thần: Chương 7 (như Bài Ca Không Nguyệt - Màn 10), vẫn có thể dịch chuyển đến Snezhnaya qua điểm dịch chuyển tự động mở khóa và trực tiếp nhận Nhiệm Vụ Ma Thần: Chương 7 - Màn 1 \"Đất Nước Của Tuyết Không Được Thần Thương Yêu\".\n\nNhiệm Vụ Thế Giới\n\nTu Dưỡng Của Nữ Hầu Hoàng GiaMở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm …",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/08/7ac35f89e24e2f5618b5322ee6e1b4a6_646674003696989439_transformed.png"
-  },
-  {
    "id": "gi-ann-22037",
    "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
+   "start": "2026-12-16T03:00:00+07:00",
    "end": "2027-01-05T16:59:00+07:00",
    "src": "official",
    "img": "img/gi/8d04e46a436647.webp",
@@ -118,7 +105,7 @@
   {
    "id": "gi-ann-22038",
    "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
+   "start": "2026-12-16T03:00:00+07:00",
    "end": "2027-01-05T16:59:00+07:00",
    "src": "official",
    "img": "img/gi/c7e5c195a8c11d.webp",
@@ -141,7 +128,7 @@
   {
    "id": "gi-ann-22043",
    "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
+   "start": "2026-12-16T03:00:00+07:00",
    "end": "2027-01-05T16:59:00+07:00",
    "src": "official",
    "img": "img/gi/f4c8050067b856.webp",
@@ -158,8 +145,8 @@
   {
    "id": "gi-ann-22040",
    "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
-   "end": "2027-01-27T06:00:00+07:00",
+   "start": "2026-12-16T03:00:00+07:00",
+   "end": "2027-01-26T23:00:00+07:00",
    "src": "official",
    "img": "img/gi/ab78878002e9dd.webp",
    "notice": "Khi Nhà Lữ Hành đạt hạng mạo hiểm và đáp ứng các điều kiện cần trước tương ứng, sẽ tự động nhận Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\".\nHoàn thành \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\" có thể nhận được phần thưởng nhiệm vụ đặc biệt: \"Món Quà Nhỏ Dành Cho Danica\", công thức \"Bánh Cuộn Giòn Quả Mọng\".\n※ Dùng \"Món Quà Nhỏ Dành Cho Danica\", có thể đổi kiểu phụ kiện tóc khác cho Danica.\n\n〓Thời Gian Mở Nhiệm Vụ〓\nMở vĩnh viễn sau khi cập nhật phiên bản 7.3\n※ Hoàn thành toàn bộ nhiệm vụ Tu Dưỡng Của Nữ Hầu Hoàng Gia cần 6 ngày, Nhà Lữ Hành hãy sắp xếp thời gian hợp lý.\n\n〓Điều Kiện Cần Trước Của Nhiệm Vụ〓\nHạng mạo hiểm ≥18\nHoàn thành Nhiệm Vụ Ma Thần: Chương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\"\nMở khóa Nơi Tụ Họp: Cục Vận Tải Đường Sắt Hoàng Gia và nâng cấp Nơi Tụ Họp lên cấp 2",
@@ -176,7 +163,7 @@
   {
    "id": "gi-ann-22041",
    "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
+   "start": "2026-12-16T03:00:00+07:00",
    "end": "2026-12-30T22:59:00+07:00",
    "src": "official",
    "img": "img/gi/ceb1a357bc0a37.webp",
@@ -193,7 +180,7 @@
   {
    "id": "gi-ann-22042",
    "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
+   "start": "2026-12-16T03:00:00+07:00",
    "end": "2027-01-25T02:59:00+07:00",
    "src": "official",
    "img": "img/gi/0929ae02b4de49.webp",
@@ -210,8 +197,8 @@
   {
    "id": "gi-ann-20661",
    "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
-   "end": "2027-01-27T06:00:00+07:00",
+   "start": "2026-12-16T03:00:00+07:00",
+   "end": "2027-01-26T23:00:00+07:00",
    "src": "official",
    "img": "img/gi/e73dd60c7761ea.webp",
    "notice": "〓Thưởng Sự Kiện〓\n\n〓Thời Gian Sự Kiện〓\nMở xuyên suốt trong thời gian phiên bản 7.3\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥32\nVà hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\"\nHoàn thành Nhiệm Vụ Thế Giới \"Chiến Trường Xúc Xắc, Mèo Và Thẻ Bài\"\n\n〓Giới Thiệu Sự Kiện〓\n● Sau khi mở sự kiện, Nhà Lữ Hành có thể đến chỗ \"Tiểu Hoàng Tử\" trong Quán Rượu Đuôi Mèo để chọn ải và khiêu chiến.\n● Sự kiện lần này bao gồm 4 ải, một số ải sẽ có điều kiện thắng hoặc thua chỉ định khác nhau. Mỗi ải còn có quy tắc đặc biệt liên quan mật thiết đến điều kiện thắng hoặc thua.\n● Nhà Lữ Hành cần tận dụng triệt để quy tắc đặc biệt, né tránh các điều kiện thua để hoàn thành khiêu chiến.\n● Sau khi hoàn thành ải khiêu chiến, Nhà Lữ Hành sẽ nhận được phần thưởng của ải tương ứng.",
@@ -227,7 +214,7 @@
   {
    "id": "gi-ann-21971",
    "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
+   "start": "2026-12-16T03:00:00+07:00",
    "end": "2027-01-26T13:59:00+07:00",
    "src": "official",
    "img": "img/gi/87faef2fb6c19b.webp",
@@ -241,6 +228,19 @@
    "reward": "Primogem ×400",
    "summary": "Nơi Tinh Thạch Mọc Lên Như Rừng mở khóa khu vực mới ở Snezhnaya gồm Novokitezhgrad và Đỉnh Sải Cánh sau khi cập nhật phiên bản. Hoàn thành nhiệm vụ thám hiểm tương ứng trong thời gian quy định sẽ nhận thêm 400 Nguyên Thạch. Phần thưởng có thời hạn nhận riêng của sự kiện.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/008c8ca4b90e6f8baa25f7fc94ef8bc3_526505639887133842_transformed.png"
+  },
+  {
+   "id": "gi-endgame-abyss",
+   "game": "gi",
+   "kind": "endgame",
+   "title": "La Hoàn Thâm Cảnh",
+   "titleEn": "Spiral Abyss",
+   "start": "2026-12-16T03:00:00+07:00",
+   "end": "2027-01-16T02:59:00+07:00",
+   "reward": "Tối đa 800 Primogem",
+   "recur": "Reset ngày 16 hằng tháng, 04:00 giờ server",
+   "every": 31,
+   "src": "rule"
   },
   {
    "id": "gi-ann-22044",
@@ -367,8 +367,8 @@
    "game": "gi",
    "kind": "livestream",
    "title": "Livestream 7.4",
-   "start": "2027-01-15T19:00:00+07:00",
-   "end": "2027-01-15T21:00:00+07:00",
+   "start": "2027-01-14T19:00:00+07:00",
+   "end": "2027-01-14T21:00:00+07:00",
    "predicted": true,
    "src": "rule",
    "note": "Dự đoán: thường 12 ngày trước phiên bản"
@@ -392,8 +392,8 @@
    "game": "gi",
    "kind": "patch",
    "title": "Phiên bản 7.4",
-   "start": "2027-01-27T05:00:00+07:00",
-   "end": "2027-03-10T05:00:00+07:00",
+   "start": "2027-01-26T22:00:00+07:00",
+   "end": "2027-03-09T22:00:00+07:00",
    "predicted": true,
    "src": "rule",
    "note": "Dự đoán theo chu kỳ 42 ngày"
@@ -869,14 +869,12 @@
    "id": "idv-off-character-day-victor-grantz-20261224",
    "game": "idv",
    "kind": "event",
-   "title": "Ngày Nhân Vật (Victor Grantz)",
+   "title": "Character Day (Victor Grantz)",
    "start": "2026-12-24T23:00:00+07:00",
    "end": "2026-12-25T22:59:00+07:00",
    "src": "official",
    "url": "https://idv.163.com/en/news/announcement/20261223/35288_1323798.html",
-   "summary": "Sự kiện Character Day mừng sinh nhật nhân vật Victor Grantz (Postman). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; người đã nhận thưởng năm trước có thể nhận thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng của các năm trước có thể đổi tại Cửa Hàng Sự Kiện.",
-   "titleEn": "Character Day (Victor Grantz)",
-   "titleBy": "haiku"
+   "summary": "Sự kiện Character Day mừng sinh nhật nhân vật Victor Grantz (Postman). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; người đã nhận thưởng năm trước có thể nhận thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng của các năm trước có thể đổi tại Cửa Hàng Sự Kiện."
   },
   {
    "id": "idv-off-character-day-kevin-ayuso-20261226",
@@ -1039,7 +1037,7 @@
    "id": "pp-cal-x-bestiesmadetomatchformateamof3foraguaran",
    "game": "pp",
    "kind": "event",
-   "title": "Kết Bạn Trời Sao, Xịn Thế Này Nè",
+   "title": "Besties, Made to Match! Form a team of 3 for a guaranteed Archiboo top!",
    "titleEn": "Besties, Made to Match! Form a team of 3 for a guaranteed Archiboo top!",
    "start": "2026-12-04T09:00:00+07:00",
    "end": "2026-12-25T02:59:00+07:00",
@@ -1797,7 +1795,7 @@
    "id": "zzz-ann-1364",
    "game": "zzz",
    "start": "2026-12-14T11:00:00+07:00",
-   "end": "2027-01-04T02:59:00+07:00",
+   "end": "2027-01-04T09:59:00+07:00",
    "src": "official",
    "img": "img/zzz/eb1f59e6631244.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/16 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến chỗ Nữ Sinh Lên Kế Hoạch Sự Kiện tại Học Viện Aurelia để tham gia sự kiện.\n• Trong thời gian sự kiện, tại chỗ Nữ Sinh Lên Kế Hoạch Sự Kiện có thể xem tổng cộng 14 Lời Nhắn Chân Thành. Người Kết Nối mỗi ngày đăng nhập game sẽ xem được ngay 1 lời nhắn, lần đầu tiêu hao Điện Lượng mỗi ngày sẽ nhận được 1 Thiệp Tâm Ý, tiêu hao 1 Thiệp Tâm Ý có thể xem thêm 1 Lời Nhắn Chân Thành.\n• Khi xem Lời Nhắn Chân Thành và huy hiệu avatar tương ứng, có thể nhận được Món Quà Tâm Ý tương ứng. Mỗi lời nhắn khác nhau sẽ đi kèm một Món Quà Tâm Ý khác nhau. Nội dung chi tiết của quà tặng có thể xem ở góc dưới bên trái giao diện sự kiện.\n• Xem Lời Nhắn Chân Thành, sẽ nhận được Film Màu, Boopon và các loại thưởng nguyên liệu bồi dưỡng.",
@@ -1829,7 +1827,7 @@
    "id": "zzz-ann-1369",
    "game": "zzz",
    "start": "2026-12-21T11:00:00+07:00",
-   "end": "2027-01-12T02:59:00+07:00",
+   "end": "2027-01-12T09:59:00+07:00",
    "src": "official",
    "img": "img/zzz/bb1c16c183ddda.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥5, hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối đồng thời mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\nTrong thời gian sự kiện \"Um Ne\" Trên Trời Rơi Xuống, tích lũy đăng nhập 7 ngày sẽ nhận được Boopon ×10!",
@@ -1847,7 +1845,7 @@
    "id": "zzz-ann-1362",
    "game": "zzz",
    "start": "2026-12-21T11:15:00+07:00",
-   "end": "2027-01-12T02:59:00+07:00",
+   "end": "2027-01-12T09:59:00+07:00",
    "src": "official",
    "img": "img/zzz/097ded93fa5d6f.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥5, hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối đồng thời mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện \"Hẹn Ước Trên Đường Sao\", tích lũy đăng nhập 7 ngày sẽ nhận được Film Màu ×240, phụ kiện Người Kết Nối \"Pom-Pom Bò Bò\" và nhiều phần thưởng khác!",
@@ -1865,7 +1863,7 @@
    "id": "zzz-ann-1365",
    "game": "zzz",
    "start": "2026-12-21T11:30:00+07:00",
-   "end": "2027-01-12T02:59:00+07:00",
+   "end": "2027-01-12T09:59:00+07:00",
    "src": "official",
    "img": "img/zzz/6ddf879edc7c7f.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Fantasy Resort để trò chuyện với các Bangboo, điều khiển thiết bị âm thanh và bắt đầu Thời Khắc Âm Nhạc Bangboo!\n• Trong thời gian sự kiện, mỗi ngày sẽ lần lượt mở khóa các bài hát khác nhau, tổng cộng có 5 bài hát. Mỗi bài hát có hai chế độ \"Dễ\" và \"Khó\", Người Kết Nối cần hoàn thành màn trình diễn theo nhịp điệu nhạc.\n• Hoàn thành sự kiện, sẽ nhận được Film Màu, Boopon và các loại nguyên liệu bồi dưỡng khác.",
@@ -1890,7 +1888,25 @@
    "reward": "Tối đa 780 Polychrome",
    "recur": "Đổi kỳ khoảng mỗi 2 tuần, 04:00 giờ server (theo trang kỳ trên wiki)",
    "every": 14,
-   "src": "wiki"
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense%2FCritical_Node%2F2026-12-25"
+  },
+  {
+   "id": "zzz-ann-281",
+   "game": "zzz",
+   "start": "2026-12-25T17:00:00+07:00",
+   "end": "2026-12-30T18:30:00+07:00",
+   "src": "official",
+   "img": "img/zzz/f0ece4cfad6b07.webp",
+   "notice": "Người Kết Nối thân mến\nChương Trình Livestream Đặc Biệt Zenless Zone Zero Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\" sẽ chính thức lên sóng vào lúc 19:30 30/12 (UTC+8)!\n\nBình minh của Roscaelifer lại đến, nhân dịp chào mừng Ngày Kỷ Niệm Khánh Thành, nữ ca sĩ đã vắng bóng bấy lâu nay nay trở lại cất tiếng hát~!\nGiữa đại lễ hoành tráng, Thời Báo Ridu lại liên tục tung ra những bản tin giật gân!?\nCác phóng viên hậu trường cũng sẽ có mặt tại trường quay của kỳ này, mang đến cho mọi người thêm nhiều tin độc quyền!\n\nTrong thời gian livestream chương trình cũng sẽ phát mã đổi thưởng giới hạn, Người Kết Nối nhớ đón xem đúng giờ, đừng bỏ lỡ nhé~\nĐến đăng ký trước",
+   "approxStart": true,
+   "kind": "event",
+   "title": "Trong Thời Đại Của Chúng Ta",
+   "fullTitle": "Thông Báo Chương Trình Livestream Đặc Biệt Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\"",
+   "titleEn": "Version 3.5 \"In Our Times\" Special Program Announcement",
+   "free": false,
+   "summary": "Chương trình livestream đặc biệt cho Zenless Zone Zero phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\", có sự trở lại của nữ ca sĩ nhân dịp Ngày Kỷ Niệm Khánh Thành, các bản tin từ Thời Báo Ridu và phóng viên hậu trường. Người chơi tham gia bằng cách xem livestream và có thể đăng ký trước. Phần thưởng chính là mã đổi thưởng giới hạn được phát trong thời gian livestream.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/5e4810f84d46c43ba002e67eb20d5c9c_2746389371605390190_transformed.png"
   },
   {
    "end": "2027-01-12T02:59:00+07:00",
@@ -2683,7 +2699,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Lang Thang Trần Thế, Sao Trời Ngân Ca\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "rarity": "5★",
    "element": "Hydro",
    "weapon": "Polearm",
@@ -2699,7 +2715,7 @@
    "img": "img/gi/00438266c95906.webp",
    "face": "img/gi/dea72718d8da0e.webp",
    "announcedAt": "2026-12-22T11:03:00+07:00",
-   "date": "2027-01-27T05:00:00+07:00",
+   "date": "2027-01-26T22:00:00+07:00",
    "dateApprox": true
   },
   {
@@ -2717,7 +2733,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "rarity": "4★",
    "element": "Cryo",
    "weapon": "Catalyst",
@@ -2729,7 +2745,7 @@
    "img": "img/gi/16b00512485950.webp",
    "face": "img/gi/d9549ff441d34c.webp",
    "announcedAt": "2026-12-22T17:03:00+07:00",
-   "date": "2027-01-27T05:00:00+07:00",
+   "date": "2027-01-26T22:00:00+07:00",
    "dateApprox": true
   },
   {
@@ -2746,7 +2762,7 @@
    "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
    "when": "Sắp ra mắt",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
    "referer": "https://genshin-impact.fandom.com/",
@@ -2769,7 +2785,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Berta III\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:45:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
    "imgFile": "ArticleCard",
@@ -2799,7 +2815,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T11:00:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Character_Firefly_%E2%80%A2_Afterflare_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191306",
    "imgFile": "File:Character Firefly • Afterflare Splash Art.png",
@@ -2839,7 +2855,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:40:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Character_Hearthlorn_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191223",
    "imgFile": "File:Character Hearthlorn Splash Art.png",
@@ -2871,7 +2887,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Obsidian\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:50:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
    "imgFile": "ArticleCard",
@@ -2898,7 +2914,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Terminus\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:35:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
    "imgFile": "ArticleCard",
@@ -2925,7 +2941,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T13:00:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/af2c94c666a8bd9b64330cb5e6184092_753698064202350325.png",
    "imgFile": "ArticleCard",
@@ -2953,7 +2969,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Xuan Quan\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:55:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
    "imgFile": "ArticleCard",
@@ -2985,7 +3001,7 @@
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki",
@@ -3016,7 +3032,7 @@
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3042,7 +3058,7 @@
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3068,7 +3084,7 @@
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3094,7 +3110,7 @@
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3120,7 +3136,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Polemos\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:25:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "announcedAt": "2026-12-22T15:25:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg",
    "imgFile": "ArticleCard",
@@ -3144,7 +3160,7 @@
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3171,7 +3187,7 @@
    "note": "Banner đã công bố trên thông báo chính thức.",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
@@ -3197,7 +3213,7 @@
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
    "face": "img/zzz/17aad1f8cdc1a9.webp",
    "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
@@ -3231,7 +3247,7 @@
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
    "face": "img/zzz/d5f053c8446de7.webp",
    "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "updatedAt": "2026-12-26T00:14:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
@@ -3244,8 +3260,8 @@
    "via": "title",
    "confirmedPlayable": true,
    "ids": [
-    "zzz-up-hugie",
-    "zzz-up-hugie-hermond"
+    "zzz-up-hugie-hermond",
+    "zzz-up-hugie"
    ],
    "announcedAt": "2026-11-28T10:00:00+07:00"
   },
@@ -3256,7 +3272,6 @@
    "status": "leak",
    "when": "Bản 3.6",
    "id": "zzz-up-6",
-   "date": "2027-02-24T05:00:00+07:00",
    "src": "community",
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7a/Agent_Nicole_Demara_Portrait.png/revision/latest/scale-to-width-down/900?cb=20240707011646",
    "referer": "https://zenless-zone-zero.fandom.com/",
@@ -3267,6 +3282,7 @@
    "face": "img/zzz/eaa9f52095216f.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
    "updatedAt": "2026-12-17T19:32:00+07:00",
+   "date": "2027-02-24T05:00:00+07:00",
    "dateApprox": true
   }
  ],

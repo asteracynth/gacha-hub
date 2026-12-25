@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "steam-1852363463762120",
+   "game": "inZOI",
+   "title": "Merry Christmas",
+   "summary": "Hello everyone, and Merry Christmas In Korea too, Christmas has become a cultural holiday that goes beyond religion, one tied to family, gifts, decorations, and year-end celebrations. I worked really hard again this year, and time has flown",
+   "date": "2026-12-25",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762120",
+   "source": "Steam",
+   "tag": "news",
+   "big": false
+  },
+  {
    "id": "steam-1852363463754377",
    "game": "inZOI",
    "title": "[Resolved] Notice Regarding CONNECT Service Connection Issue",
@@ -42,17 +53,6 @@
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737272",
    "source": "Steam",
    "tag": "update",
-   "big": false
-  },
-  {
-   "id": "steam-1852363463731755",
-   "game": "inZOI",
-   "title": "inZOI Joins the Steam Winter Sale!",
-   "summary": "Hello, Creators! The Steam Winter Sale is here! For a limited time, you can get inZOI at 20% off. Create your own Zois, design your dream home, build meaningful relationships, and bring the life you've always imagined to life. Explore even ",
-   "date": "2026-12-17",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731755",
-   "source": "Steam",
-   "tag": "news",
    "big": false
   },
   {
@@ -180,5 +180,5 @@
    "img": "img/steam/1d53dc6cb62213.webp"
   }
  ],
- "updatedAt": "2026-12-25T13:50:00+07:00"
+ "updatedAt": "2026-12-26T00:14:00+07:00"
 }

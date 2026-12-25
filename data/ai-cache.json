@@ -1899,5 +1899,27 @@
  "tg:StarRailLeaks:14953": {
   "at": "2026-12-25T06:50:34.750Z",
   "entries": []
+ },
+ "sum:zzz-ann-281:9c5031a05c": "Chương trình livestream đặc biệt cho Zenless Zone Zero phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\", có sự trở lại của nữ ca sĩ nhân dịp Ngày Kỷ Niệm Khánh Thành, các bản tin từ Thời Báo Ridu và phóng viên hậu trường. Người chơi tham gia bằng cách xem livestream và có thể đăng ký trước. Phần thưởng chính là mã đổi thưởng giới hạn được phát trong thời gian livestream.",
+ "news:zzz-post-47942553": {
+  "text": "Kênh Discord chính thức của Zenless Zone Zero đã vượt mốc 1 triệu thành viên trên toàn cầu. Server hỗ trợ 9 ngôn ngữ, thường xuyên tổ chức sự kiện cộng đồng và có phần thưởng độc quyền trên nền tảng.",
+  "at": "2026-12-25T17:14:25.482Z"
+ },
+ "news:zzz-post-47942054": {
+  "text": "Bộ hình nền từ Kho Video Phiên bản 3.4 đã có thể tải về và sử dụng. Bài viết kèm liên kết đến các hình nền khác.",
+  "at": "2026-12-25T17:14:25.482Z"
+ },
+ "news:zzz-ann-281": {
+  "text": "Livestream đặc biệt Phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" sẽ phát sóng lúc 19:30 ngày 30/12 (UTC+8) để kỷ niệm Ngày Khánh Thành, với sự trở lại của một nữ ca sĩ và các bản tin độc quyền từ phóng viên hậu trường. Chương trình cũng sẽ phát mã đổi thưởng giới hạn trong thời gian livestream.",
+  "at": "2026-12-25T17:14:25.482Z"
+ },
+ "offchar:zzz:zzz-post-47942054": {
+  "at": "2026-12-25T17:14:25.482Z",
+  "names": [],
+  "playable": null
+ },
+ "tg:StarRailLeaks:14954": {
+  "at": "2026-12-25T17:14:25.482Z",
+  "entries": []
  }
 }
