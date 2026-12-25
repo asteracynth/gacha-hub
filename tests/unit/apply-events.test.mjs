@@ -361,3 +361,15 @@ test('merge: a leftover calendar item turned into endgame gives way to its notic
   assert.equal(s.reward, 'Primogem ×450');
   assert.equal(s.free, true);
 });
+
+test('a paid event does not become free from the leftover calendar item', () => {
+  const base = { game: 'gi', kind: 'event', start: '2026-12-23T09:00:00+07:00', end: '2027-01-26T02:59:00+07:00' };
+  const items = [
+    { ...base, id: 'gi-cal-7.3-stygianonslaught', title: 'Stygian Onslaught', reward: 'Primogem ×300', free: true },
+    { ...base, id: 'gi-ann-21168', title: 'Ảo Cảnh Hiểm Ác', titleEn: 'Stygian Onslaught', src: 'official', paid: true }
+  ];
+  applyAiEvents(items, { game: 'gi', ver: '7.3', events: [ev()], url: URL_CAL, by: 'sonnet' });
+  const it = items.find(i => i.id === 'gi-ann-21168');
+  assert.equal(it.reward, undefined);
+  assert.notEqual(it.free, true);
+});

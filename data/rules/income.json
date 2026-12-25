@@ -4,6 +4,13 @@
  "games": {
   "gi": {
    "currency": "Primogem",
+   "hardPity": 90,
+   "tickets": [
+    "Intertwined Fate"
+   ],
+   "standardTickets": [
+    "Acquaint Fate"
+   ],
    "daily": 60,
    "card": [
     "Welkin Moon",
@@ -16,6 +23,13 @@
   },
   "zzz": {
    "currency": "Polychrome",
+   "hardPity": 90,
+   "tickets": [
+    "Encrypted Master Tape"
+   ],
+   "standardTickets": [
+    "Master Tape"
+   ],
    "daily": 60,
    "card": [
     "Inter-Knot Membership",
@@ -28,6 +42,13 @@
   },
   "ww": {
    "currency": "Astrite",
+   "hardPity": 80,
+   "tickets": [
+    "Radiant Tide"
+   ],
+   "standardTickets": [
+    "Lustrous Tide"
+   ],
    "daily": 60,
    "card": [
     "Lunite Subscription",
@@ -40,6 +61,13 @@
   },
   "hsr": {
    "currency": "Stellar Jade",
+   "hardPity": 90,
+   "tickets": [
+    "Star Rail Special Pass"
+   ],
+   "standardTickets": [
+    "Star Rail Pass"
+   ],
    "daily": 60,
    "card": [
     "Express Supply Pass",

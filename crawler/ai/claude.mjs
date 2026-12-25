@@ -18,14 +18,37 @@ export function buildClaudeArgs(model, prompt, { turns = 20, allowedTools = ['Re
   return args;
 }
 
-export async function askJson(model, prompt, cwd, { turns = 20, allowedTools = ['Read'] } = {}) {
+// One time budget for all AI calls of a run (time with at least one call in flight), so a slow model
+// cannot take the whole job: what does not fit waits for the next run.
+const CALL_MS = 420000, MIN_CALL_MS = 20000;
+let budgetMs = Infinity, spentMs = 0, inFlight = 0, since = 0;
+export function setAiBudget(ms) { budgetMs = ms; spentMs = 0; since = Date.now(); }
+export const aiTimeLeft = () => budgetMs - spentMs - (inFlight ? Date.now() - since : 0);
+
+// e.answered marks an error that comes after the model really answered (callers may cache that);
+// a missing CLI, quota, network or timeout error has no such mark.
+const answered = e => Object.assign(e, { answered: true });
+
+export async function askJson(model, prompt, cwd, { turns = 20, allowedTools = ['Read'], exec = run } = {}) {
   const t0 = Date.now();
   const args = buildClaudeArgs(model, prompt, { turns, allowedTools });
-  const { stdout } = await run('claude', args, { cwd, maxBuffer: 20e6, timeout: 420000, env: process.env });
+  const left = aiTimeLeft();
+  if (left < MIN_CALL_MS) throw new Error('hết thời gian AI của lượt này, chờ lượt sau');
+  if (!inFlight++) since = Date.now();
+  let stdout;
+  try { ({ stdout } = await exec('claude', args, { cwd, maxBuffer: 20e6, timeout: Math.floor(Math.min(CALL_MS, left)), env: process.env })); }
+  catch (e) { if (/"error_max_turns"/.test(String(e.stdout || ''))) answered(e); throw e; }
+  finally { if (!--inFlight) spentMs += Date.now() - since; }
   const res = JSON.parse(stdout);
+  if (res.is_error) {
+    const e = new Error(String(res.result || res.subtype || 'Claude CLI báo lỗi').slice(0, 200));
+    throw res.subtype === 'error_max_turns' ? answered(e) : e;
+  }
   const m = String(res.result || '').match(/\{[\s\S]*\}/);
-  if (!m) throw new Error('model không trả JSON');
-  return { data: JSON.parse(m[0]), ms: Date.now() - t0, usd: res.total_cost_usd || 0, model };
+  if (!m) throw answered(new Error('model không trả JSON'));
+  let data;
+  try { data = JSON.parse(m[0]); } catch (e) { throw answered(e); }
+  return { data, ms: Date.now() - t0, usd: res.total_cost_usd || 0, model };
 }
 
 // Prunes `tg:*`, `news:*`, and `offchar:*` entries in ai-cache.json older than maxAgeDays (default 60).

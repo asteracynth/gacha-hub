@@ -50,7 +50,7 @@ export function rewardOf(text) {
   return uniq(hits).slice(0, 3).join(', ');
 }
 
-const PAID_TITLE_RE = /\b(purchase|bundles?|top-?ups?|supply packs?|gift packs?|gift box(?:es)?|battle pass|nameless honor|gnostic hymn|outfit sale|spending event|(?:fashion|outfit|costume)\s+(?:draw|gacha|pull|raffle))\b|rút thời trang|rút trang phục|túi hỗ trợ|gói quà|nạp tích lũy|tích lũy nạp|mở bán hạn giờ|vinh dự vô danh|nhật ký hành trình/i;
+const PAID_TITLE_RE = /\b(purchase|bundles?|top-?ups?|supply packs?|gift packs?|gift box(?:es)?|battle pass|nameless honor|nameless glory|nameless medal|gnostic hymn|gnostic chorus|pioneer podcast|city fund|huân chương khách vô danh|bài ca trân châu|outfit sale|spending event|(?:fashion|outfit|costume)\s+(?:draw|gacha|pull|raffle))\b|rút thời trang|rút trang phục|túi hỗ trợ|gói quà|nạp tích lũy|tích lũy nạp|mở bán hạn giờ|vinh dự vô danh|nhật ký hành trình/i;
 const PAID_TEXT_RE = new RegExp([
   // "first draw/pull is free" or "subsequent draws consume/cost..."
   String.raw`\bfirst\s+(?:draw|pull|attempt|spin|try)\s+(?:is|will be)\s+free\b`,
@@ -121,6 +121,22 @@ function webLink(html) {
 
 const noticeText = t => { t = String(t || '').replace(/\n{3,}/g, '\n\n').trim(); return t.length > 6000 ? t.slice(0, 6000).replace(/\s+\S*$/, '') + ' …' : t; };
 
+// getAnnList sometimes answers in European or American server time while still saying timezone 8 (seen 2026-12:
+// the end of Genshin 7.3 moved 13 hours back in some crawls). The text of each notice is always in Asia time, so the notices
+// whose text has an end date show the difference: the hours to add back, when at least 2 agree and outnumber the exact ones.
+export function listShift(anns, textOf, tz = 8) {
+  const votes = new Map();
+  for (const a of anns) {
+    const listed = parseServer(a.end_time, tz), real = findRange(textOf(a.ann_id) || '')?.end;
+    if (!listed || !real) continue;
+    const h = (real - listed) / 36e5, r = Math.round(h);
+    if (Math.abs(h - r) > 0.05 || (r !== 0 && (r < 5 || r > 15))) continue; // Europe 6-7 h, America 12-13 h behind
+    votes.set(r, (votes.get(r) || 0) + 1);
+  }
+  const [best, n] = [...votes].sort((x, y) => y[1] - x[1])[0] || [0, 0];
+  return best && n >= 2 && n > (votes.get(0) || 0) ? best : 0;
+}
+
 export async function crawlAnn(game) {
   const cfg = API[game];
   const [list, content] = await Promise.all([http(`${cfg.base}getAnnList?${cfg.q}`), http(`${cfg.base}getAnnContent?${cfg.q}`)]);
@@ -142,7 +158,9 @@ export async function crawlAnn(game) {
   // a notice can be listed under two groups: read it once
   const anns = anns0.filter((a, k) => anns0.findIndex(b => b.ann_id === a.ann_id) === k);
   const tz = Number.isFinite(+list.data?.timezone) ? +list.data.timezone : 8;
-  const listTime = v => parseServer(v, tz);
+  // hours to add when this answer was written in another region's time (see listShift)
+  const shift = listShift(anns, id => htmlToText(body[id]?.content), tz);
+  const listTime = v => { const d = parseServer(v, tz); return d && shift ? new Date(+d + shift * 36e5) : d; };
   const now = Date.now(), items = [], articles = [];
   let patch = null;
 
@@ -231,11 +249,13 @@ export async function crawlAnn(game) {
       const reward = paid ? '' : amounts || statedReward(text);
       const ev = { ...base, kind: 'event', title: (vt && shortTitleVi(vt)) || shortTitle(title), fullTitle: vt || title, titleEn: shortTitle(title), free: !!amounts || PULL_CURRENCY_RE.test(reward) };
       if (reward) ev.reward = reward;
+      if (paid) ev.paid = true; // an older reward must not be carried onto it
       items.push(ev);
     }
   }
   if (game === 'zzz') items.push(...laterChannels(patch, items));
-  return { items, articles, patch, note: `${anns.length} thông báo, ${items.length} mục lịch` };
+  // notices whose text was read: a record one of them no longer yields is wrong, not missing
+  return { items, articles, patch, readIds: anns.filter(a => htmlToText(body[a.ann_id]?.content)).map(a => `${game}-ann-${a.ann_id}`), note: `${anns.length} thông báo, ${items.length} mục lịch${shift ? `, bù lệch ${shift} giờ` : ''}` };
 }
 
 // ZZZ: the version notice names every channel of the version; the notice of a channel opening in the

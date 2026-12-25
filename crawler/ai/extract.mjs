@@ -133,27 +133,31 @@ export function recordExtraction(cache, key, { chosen, by = null, title = '', ur
   return out;
 }
 
-export async function extractPictures({ key, title, urls, ctx, sharp, cache, now = new Date(), failTtlMs = FAIL_RETRY_DAYS * 864e5 }) {
+export async function extractPictures({ key, title, urls, ctx, sharp, cache, now = new Date(), failTtlMs = FAIL_RETRY_DAYS * 864e5, ask = askJson, prepare: prepareFn = prepare }) {
   const hit = getCachedExtraction(cache, key, { title, urls, now, failTtlMs });
   if (hit) return { ...hit, cached: true };
-  const { dir, files } = await prepare(urls, sharp);
+  const { dir, files } = await prepareFn(urls, sharp);
   const prompt = PROMPT(title, files);
   const tries = [];
   try {
-    const [a, b] = await Promise.allSettled([askJson(HAIKU, prompt, dir), askJson(HAIKU, prompt, dir)]);
+    const [a, b] = await Promise.allSettled([ask(HAIKU, prompt, dir), ask(HAIKU, prompt, dir)]);
+    let noAnswer = [a, b].some(x => x.status === 'rejected' && !x.reason?.answered);
     const ca = a.status === 'fulfilled' ? clean(a.value.data, ctx) : { problems: [String(a.reason?.message || a.reason)], events: [] };
     const cb = b.status === 'fulfilled' ? clean(b.value.data, ctx) : { problems: [String(b.reason?.message || b.reason)], events: [] };
     tries.push({ model: 'haiku-1', problems: ca.problems }, { model: 'haiku-2', problems: cb.problems });
     let chosen = null, by = null;
     if (!ca.problems.length && !cb.problems.length && signature(ca.events) === signature(cb.events)) { chosen = ca.events; by = 'haiku'; }
+    // nobody could be reached: asking a third time only spends the run's time
+    else if ([a, b].every(x => x.status === 'rejected' && !x.reason?.answered)) log(`AI: không gọi được cho "${title}", để lượt sau`);
     else {
       log(`AI: Haiku chưa chắc chắn cho "${title}" (${[...ca.problems, ...cb.problems].slice(0, 3).join('; ') || 'hai lần trả lời khác nhau'}), gọi Sonnet`);
       try {
-        const s = await askJson(SONNET, prompt, dir), cs = clean(s.data, ctx);
+        const s = await ask(SONNET, prompt, dir), cs = clean(s.data, ctx);
         tries.push({ model: 'sonnet', problems: cs.problems });
         if (!cs.problems.length) { chosen = cs.events; by = 'sonnet'; }
-      } catch (e) { tries.push({ model: 'sonnet', problems: [e.message] }); }
+      } catch (e) { if (!e.answered) noAnswer = true; tries.push({ model: 'sonnet', problems: [e.message] }); }
     }
-    return recordExtraction(cache, key, { chosen, by, title, urls, tries, now });
-  } finally { await rm(dir, { recursive: true, force: true }); }
+    // missing CLI, quota, network, timeout: nothing is cached, the next run asks again
+    return recordExtraction(!chosen && noAnswer ? null : cache, key, { chosen, by, title, urls, tries, now });
+  } finally { if (dir) await rm(dir, { recursive: true, force: true }); }
 }

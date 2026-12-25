@@ -1,6 +1,7 @@
 import { isoVN } from './lib/util.mjs';
 import { betterImage, imageRank, RANK } from './lib/img-rank.mjs';
 import { isValidCharacterName, isVariantName, buildReleasedMap, isReleasedCharacter } from './sources/upcoming.mjs';
+import { PULL_CURRENCIES } from './lib/currencies.mjs';
 
 // Merge rules (plan §6):
 // - a game whose sources failed keeps its previous data untouched;
@@ -8,6 +9,9 @@ import { isValidCharacterName, isVariantName, buildReleasedMap, isReleasedCharac
 //   when the crawler found none;
 // - older items not covered stay (future announcements, predictions, endgame, livestream);
 // - items that ended more than 2 days ago are dropped;
+// - a running or future crawler item missing from the answer stays until ITEM_MISS_LIMIT successful
+//   crawls in a row did not have it (lists are often partial); one that was replaced, or whose own
+//   notice was read again without it, leaves at once; a source that warned (partial) does not count;
 // - every game with a known version cycle always has its current and next version.
 
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
@@ -39,6 +43,10 @@ export function covers(n, o) {
   return same(n.title, o.title) || same(n.titleEn, o.titleEn || o.title) || same(n.titleEn, o.title) || same(n.title, o.titleEn);
 }
 
+// counted on the item itself (`missed`): it disappears with the item and resets when the item returns
+export const ITEM_MISS_LIMIT = 3;
+const PARENT_ID = /^[a-z]+-(?:ann|post)-\d+/;
+
 export function mergeItems(oldItems, results, now = new Date()) {
   const out = [];
   for (const game of new Set([...oldItems.map(i => i.game), ...Object.keys(results)])) {
@@ -53,8 +61,13 @@ export function mergeItems(oldItems, results, now = new Date()) {
       if (n) { carry(n, o); continue; }
       // the official banner list is complete for its period: older banners overlapping it are wrong
       if (o.kind === 'banner' && !estimated(o) && !CRAWLER_ID.test(o.id) && fresh.some(n => n.kind === 'banner' && n.bannerType === o.bannerType && Math.min(+new Date(n.end), +new Date(o.end)) - Math.max(+new Date(n.start), +new Date(o.start)) > 864e5)) continue;
-      // a crawler item the source no longer returns was filtered or withdrawn: drop it
-      if (CRAWLER_ID.test(o.id) && !o.predicted) continue;
+      // a crawler item the source no longer returns was filtered or withdrawn, or the answer was partial
+      if (CRAWLER_ID.test(o.id) && !o.predicted) {
+        const missed = (o.missed || 0) + (res.partial ? 0 : 1);
+        if (!(new Date(o.end) > now) || res.read?.has((o.id.match(PARENT_ID) || [])[0]) || missed >= ITEM_MISS_LIMIT) continue;
+        out.push(missed ? { ...o, missed } : o);
+        continue;
+      }
       out.push(o); // not covered: future info, predictions, endgame, livestream
     }
     out.push(...fresh);
@@ -63,9 +76,11 @@ export function mergeItems(oldItems, results, now = new Date()) {
   return out.filter(i => new Date(i.end) > cutoff);
 }
 
+const PAID_CURRENCY_RE = new RegExp(Object.values(PULL_CURRENCIES).flatMap(g => [g.paidCurrency, g.paidCurrencyVi]).filter(Boolean).join('|'), 'i');
+
 export function carry(n, o) {
-  // a stored reward with amounts says more than item names alone
-  if (o.reward && (!n.reward || (/×\s*\d/.test(o.reward) && !/×\s*\d/.test(n.reward)))) { n.reward = o.reward; n.free = o.free ?? true; }
+  // a stored reward with amounts says more than item names alone; never onto a paid event, never paid currency
+  if (o.reward && !n.paid && !PAID_CURRENCY_RE.test(o.reward) && (!n.reward || (/×\s*\d/.test(o.reward) && !/×\s*\d/.test(n.reward)))) { n.reward = o.reward; n.free = o.free ?? true; }
   // a hand-made or predicted banner note ("Giờ ước tính") must not describe the official banner that replaces it
   const replaced = o.kind === 'banner' && (o.src === 'community' || o.predicted) && n.src === 'official';
   if (!n.note && o.note && !CRAWLER_ID.test(o.id) && !replaced) n.note = o.note;
@@ -89,19 +104,118 @@ export function predictVersions(items, cycles, now = new Date()) {
   return items;
 }
 
+// Codes of one game from several sources; `from` remembers who lists each code.
+// runs: [{ source, healthy, codes }]; healthy is false when the source threw or warned.
+export function gatherCodes(runs) {
+  const map = new Map();
+  for (const { source, codes } of runs) {
+    for (const c of codes || []) {
+      const key = String(c.code || '').trim().toUpperCase();
+      if (!key) continue;
+      const prev = map.get(key);
+      if (!prev) map.set(key, { ...c, code: key, from: [source] });
+      else {
+        if (!prev.reward && c.reward) prev.reward = c.reward;
+        if (!prev.from.includes(source)) prev.from.push(source);
+      }
+    }
+  }
+  return { codes: [...map.values()], failed: runs.filter(r => !r.healthy).map(r => r.source) };
+}
+
+// codes stored before `from` existed: the wiki ones are src 'wiki', the rest come from hoyo-codes
+const codeSources = c => c.from || [c.src === 'wiki' ? 'wiki' : 'hoyo-codes'];
+const CODE_KEEP_DAYS = 30;
+
 export function mergeCodes(oldCodes, results, now = new Date()) {
   const out = [];
   const games = new Set([...oldCodes.map(c => c.game), ...Object.keys(results)]);
   for (const game of games) {
     const res = results[game], old = oldCodes.filter(c => c.game === game);
     if (!res || !res.ok) { out.push(...old); continue; }
+    const failed = res.failed || [];
     for (const c of res.codes) {
       const prev = old.find(o => o.code === c.code);
       out.push({ ...c, addedAt: prev?.addedAt || now.toISOString() });
     }
+    // kept only when every source that listed it failed this time (a healthy one that dropped it is right)
+    for (const o of old) {
+      const from = codeSources(o);
+      if (!failed.length || res.codes.some(c => c.code === o.code) || !from.every(s => failed.includes(s))) continue;
+      const missingSince = o.missingSince || now.toISOString();
+      if (now - new Date(missingSince) <= CODE_KEEP_DAYS * 864e5) out.push({ ...o, from, missingSince });
+    }
   }
   return out.filter(c => !c.expires || new Date(c.expires) > now);
 }
+
+// Petit Planet has no "version update" notice: a season runs at least as long as the official events
+// and calls that carry its name.
+export function extendSeasonPatch(items) {
+  for (const p of items.filter(i => i.game === 'pp' && i.kind === 'patch')) {
+    const key = norm((p.title.match(/Season of [A-Z][a-z]+/) || [])[0]);
+    if (!key) continue;
+    const last = items.filter(i => i.game === 'pp' && i.src === 'official' && (i.kind === 'event' || i.kind === 'banner') && norm(`${i.title} ${i.titleEn || ''}`).includes(key))
+      .map(i => i.end).sort((a, b) => new Date(a) - new Date(b)).pop();
+    if (last && new Date(last) > new Date(p.end)) Object.assign(p, { end: last, approxEnd: true, note: 'Ngày kết thúc mùa ước tính theo các sự kiện chính thức của mùa' });
+  }
+  return items;
+}
+
+// Characters without a release date get the start of their version, marked dateApprox. Recomputed
+// every run from the patch items; a real date (no dateApprox) is never touched.
+const VAGUE_WHEN_RE = /\d\.x\b|các bản/i;
+const DRIP_GAMES = new Set(['gi', 'zzz', 'hsr']);
+
+// When the post a stored entry links to was published. Run before mergeUpcoming, which may move
+// the link away from the post; the date is kept from then on.
+export function stampAnnounced(upcoming, articles) {
+  const posted = new Map(articles.filter(a => a.url && Date.parse(a.date)).map(a => [a.url, isoVN(new Date(a.date))]));
+  return upcoming.map(u => !u.announcedAt && posted.has(u.url) ? { ...u, announcedAt: posted.get(u.url) } : u);
+}
+
+export function estimateUpcomingDates(upcoming, items, now = new Date()) {
+  const out = upcoming.map(u => {
+    if (!u.dateApprox) return u;
+    const { date, dateApprox, ...rest } = u;
+    return rest;
+  });
+  for (let k = 0; k < out.length; k++) {
+    const u = out[k];
+    if (u.date || VAGUE_WHEN_RE.test(u.when || '')) continue;
+    const patches = items.filter(i => i.game === u.game && i.kind === 'patch' && ver(i.title))
+      .map(p => ({ start: +new Date(p.start), end: +new Date(p.end), v: ver(p.title).split('.').map(Number) }))
+      .sort((a, b) => a.start - b.start);
+    const last = patches[patches.length - 1];
+    if (!last) continue;
+    const version = u.version || (String(u.when || '').match(/(?:bản|version)\s*(\d+\.\d+)/i) || [])[1];
+    let start;
+    if (version) {
+      const [, major, minor] = (String(version).match(/^(\d+)\.(\d+)$/) || []).map(Number);
+      const hit = patches.find(p => p.v[0] === major && p.v[1] === minor);
+      if (hit) start = hit.start;
+      else {
+        // a new major number follows x.8 or x.9 only, and only when the target says so
+        const steps = major === last.v[0] ? minor - last.v[1] : major === last.v[0] + 1 && minor === 0 && last.v[1] >= 8 ? 1 : 0;
+        if (steps > 0 && steps <= 6) start = last.end + (steps - 1) * (last.end - last.start);
+      }
+    } else if (u.status === 'official' && u.announcedAt && DRIP_GAMES.has(u.game)) {
+      // announced without a version: HoYoverse presents the characters of the next one
+      const t = +new Date(u.announcedAt);
+      start = patches.find(p => p.start <= t && t < p.end)?.end;
+    }
+    if (start > +now) out[k] = { ...u, date: isoVN(new Date(start)), dateApprox: true };
+  }
+  return out.sort(byUpcomingOrder);
+}
+
+const byUpcomingOrder = (a, b) => {
+  const rank = u => { const t = Date.parse(u.date || ''); return Number.isFinite(t) ? t : Infinity; };
+  return a.game.localeCompare(b.game)
+    || (rank(a) - rank(b))
+    || ((UPCOMING_STATUS_RANK[b.status] || 0) - (UPCOMING_STATUS_RANK[a.status] || 0))
+    || a.name.localeCompare(b.name);
+};
 
 export const normChar = s => String(s || '')
   .toLowerCase()
@@ -506,6 +620,7 @@ function combineUpcoming(prev, inc, nowIso) {
     wiki: imgFrom === inc ? inc.wiki : (prev.wiki || (inc.imgSrc && imageRank(inc) === RANK.NONE ? undefined : inc.wiki)),
     portraitV: prev.portraitV ?? inc.portraitV,
     imgFile: imgFrom.imgFile,
+    announcedAt: earliestIso(prev.announcedAt, inc.announcedAt),
     firstSeen: earliestIso(prev.firstSeen, inc.firstSeen, nowIso),
     updatedAt: inc.updatedAt || nowIso
   };
@@ -594,6 +709,8 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
     if (!u || !u.game || !u.name) continue;
     if (!isDue(u.game)) { kept.push(u); continue; }
     const item = { ...u };
+    // an estimate never takes part in merging or expiry: it is computed again afterwards
+    if (item.dateApprox) { delete item.date; delete item.dateApprox; }
     if (!item.firstSeen) item.firstSeen = nowIso;
     if (!item.updatedAt) item.updatedAt = nowIso;
     const srcs = mergeSources(item, null);
@@ -658,16 +775,7 @@ export function mergeUpcoming(oldUpcoming, incoming, { due = null, items = [], r
     dueOut.push(u);
   }
 
-  const dateRank = u => {
-    const t = Date.parse(u.date || '');
-    return Number.isFinite(t) ? t : Infinity;
-  };
-  dueOut.sort((a, b) =>
-    a.game.localeCompare(b.game)
-    || (dateRank(a) - dateRank(b))
-    || ((UPCOMING_STATUS_RANK[b.status] || 0) - (UPCOMING_STATUS_RANK[a.status] || 0))
-    || a.name.localeCompare(b.name)
-  );
+  dueOut.sort(byUpcomingOrder);
 
   return [...kept, ...dueOut];
 }

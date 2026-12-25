@@ -21,8 +21,25 @@ const KIND = {patch:'phiên bản', banner:'banner', event:'sự kiện', endgam
 // ---------- local state (this device only) ----------
 const LS = 'gacha-radar';
 const load = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { return {}; } };
-const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, spend:{}, seen:null, gamePage:'gi', showUnofficial:true}, load());
+const L = Object.assign({claimed:[], used:[], daily:{key:'', done:[]}, starred:[], pulls:{}, wallet:{}, prio:{}, spend:{}, seen:null, gamePage:'gi', showUnofficial:true, skin:'default'}, load());
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(L)); } catch (e) {} };
+const SKINS = {
+  default: {n:'Mặc định', tc:['#F1EEF8','#17152A'], prev:`<svg viewBox="0 0 88 44" aria-hidden="true"><rect width="88" height="44" fill="#F1EEF8"/><rect x="8" y="8" width="42" height="28" rx="6" fill="#FFFFFF" stroke="#DCD6EC" stroke-width="2"/><rect x="14" y="15" width="22" height="5" rx="2.5" fill="#1E1B3A"/><rect x="14" y="24" width="30" height="4" rx="2" fill="#9C88F0"/><circle cx="68" cy="22" r="10" fill="#7B63E0"/><circle cx="68" cy="22" r="4" fill="#FFFFFF"/></svg>`},
+  garden: {n:'Vườn hoa', tc:['#FFF1F4','#1B1422'], prev:`<svg viewBox="0 0 88 44" aria-hidden="true"><rect width="88" height="44" fill="#FFF1F4"/><path d="M0 30 Q26 20 52 28 T88 26 V44 H0Z" fill="#BFE3B4"/><rect x="8" y="8" width="38" height="22" rx="7" fill="#FFFFFF" stroke="#F7C6D6" stroke-width="2"/><rect x="14" y="15" width="20" height="4" rx="2" fill="#5B1F3C"/><g transform="translate(65,18)"><circle cx="0" cy="-6" r="5" fill="#F28BAE"/><circle cx="6" cy="-2" r="5" fill="#F28BAE"/><circle cx="4" cy="5" r="5" fill="#F28BAE"/><circle cx="-4" cy="5" r="5" fill="#F28BAE"/><circle cx="-6" cy="-2" r="5" fill="#F28BAE"/><circle r="3.4" fill="#F6D365"/></g></svg>`},
+  farm: {n:'Nông trại pixel', tc:['#DDF0FA','#142236'], prev:`<svg viewBox="0 0 44 22" shape-rendering="crispEdges" aria-hidden="true"><rect width="44" height="22" fill="#DDF0FA"/><rect x="0" y="16" width="44" height="2" fill="#6FB04A"/><rect x="0" y="18" width="44" height="4" fill="#8A5A2B"/><rect x="4" y="4" width="18" height="11" fill="#FBEBC4"/><rect x="4" y="4" width="18" height="1" fill="#8A5A2B"/><rect x="4" y="14" width="18" height="1" fill="#8A5A2B"/><rect x="4" y="4" width="1" height="11" fill="#8A5A2B"/><rect x="21" y="4" width="1" height="11" fill="#8A5A2B"/><rect x="7" y="8" width="10" height="2" fill="#4A2C14"/><rect x="33" y="2" width="4" height="4" fill="#F7D046"/><rect x="34" y="1" width="2" height="6" fill="#F7D046"/><rect x="32" y="3" width="6" height="2" fill="#F7D046"/><rect x="31" y="11" width="1" height="5" fill="#3E8232"/><rect x="29" y="8" width="5" height="4" fill="#F7C93B"/><rect x="30" y="7" width="3" height="6" fill="#F7C93B"/><rect x="31" y="9" width="1" height="2" fill="#6E3F14"/></svg>`}
+};
+const SKIN_KEYS = Object.keys(SKINS);
+function applySkin(name) {
+  const s = SKIN_KEYS.includes(name) ? name : 'default';
+  if (s === 'default') document.documentElement.removeAttribute('data-skin');
+  else document.documentElement.setAttribute('data-skin', s);
+  const ml = document.querySelector('meta[name="theme-color"][media*="light"]');
+  const md = document.querySelector('meta[name="theme-color"][media*="dark"]');
+  if (ml) ml.content = SKINS[s].tc[0];
+  if (md) md.content = SKINS[s].tc[1];
+  return s;
+}
+L.skin = applySkin(L.skin);
 const S = {game:'all', charTab:'soon', newsGame:null, newsLimit:6, D:null, err:null, fresh:new Set(), sync:'', crawlMsg:null, thWarn:null, tokMsg:null, focusTok:false, prevTab:'today', canBack:false};
 let NOW = new Date();
 
@@ -43,6 +60,10 @@ const gm = k => G[k] || {n:k || '?', c:'#C9C3DE', t:'#ECE8F6'};
 const tick = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const starSvg = on => `<svg width="22" height="22" viewBox="0 0 24 24" fill="${on?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>`;
 const newTag = id => S.fresh.has(id) ? '<span class="new">Mới</span>' : '';
+// side 's' or 'e': only the date that is shown; without it, either one
+const isApproxItem = (i, side) => !!(i && (i.predicted || (side !== 'e' && i.approxStart) || (side !== 's' && i.approxEnd)));
+const approxTag = (i, badge, side) => !isApproxItem(i, side) ? '' : (badge ? ' <span class="small">(dự kiến)</span>' : ' (dự kiến)');
+const upApprox = u => (u && u.dateApprox) ? ' (dự kiến)' : '';
 const isUnofficial = u => !!(u && (u.status === 'leak' || u.src === 'community' || u.src === 'wiki'));
 const upcomingTags = u => {
   if (!u) return '';
@@ -109,9 +130,9 @@ function normalize(feed, offline, prefs, health, income, daily, games, redeemed,
   // Identity V: seasons and events only, no essence banners or character tracking
   const its = (feed.items || []).filter(i => !(NO_BANNER.includes(i.game) && i.kind === 'banner')).map(i => Object.assign({}, i, {s:P(i.start), e:P(i.end)})).filter(i => i.s && i.e && i.e > i.s);
   // an endgame mode runs without a break: the next rounds follow on from the current one (about 2 months ahead)
-  const horizon = Date.now() + 70 * 864e5, nextOf = (d, every) => every >= 28 && every <= 31 ? new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate(), d.getUTCHours(), d.getUTCMinutes())) : new Date(+d + every * 864e5);
+  const horizon = Date.now() + 70 * 864e5;
   for (const i of its.filter(i => i.kind === 'endgame' && i.every > 0)) {
-    for (let s = i.e, k = 0; +s < horizon && k < 12; k++) { const e = nextOf(s, i.every); its.push(Object.assign({}, i, {id:i.id + '~' + s.toISOString().slice(0, 10), s, e, start:s.toISOString(), end:e.toISOString(), cycle:true, summary:undefined})); s = e; }
+    for (let s = i.e, k = 0; +s < horizon && k < 12; k++) { const e = Planner.nextEndgameDate(s, i.every); if (!e) break; its.push(Object.assign({}, i, {id:i.id + '~' + s.toISOString().slice(0, 10), s, e, start:s.toISOString(), end:e.toISOString(), cycle:true, summary:undefined})); s = e; }
   }
   const feedCodes = feed.codes || [];
   const codes = mergeDisplayCodes(feedCodes, redeemed && redeemed.discoveredCodes);
@@ -131,6 +152,8 @@ async function loadData() {
     const [feed, offline, prefs, health, income, daily, games, redeemed, news] = await Promise.all(['feed','offline','prefs','health','rules/income','rules/daily','games','redeemed','news'].map(p => fetchJson('data/' + p + '.json').catch(e => p === 'feed' ? Promise.reject(e) : null)));
     S.D = normalize(feed, offline, prefs, health, income, daily, games, redeemed, news);
     S.err = null;
+    const mig = Planner.migrateWallets(L, S.D.upcoming, S.D.income);
+    if (mig.migrated) { L.wallet = mig.wallet; save(); }
     // "Mới": ids not present the last time the app was opened
     const ids = [...S.D.items.filter(i => !i.cycle).map(i => i.id), ...S.D.codes.map(c => c.id), ...S.D.upcoming.map(u => u.id)];
     if (Array.isArray(L.seen)) { const old = new Set(L.seen); S.fresh = new Set(ids.filter(id => !old.has(id))); }
@@ -141,36 +164,53 @@ async function loadData() {
   render();
 }
 
-// ---------- pull planner ----------
-// '450 Primogem' or 'Primogem ×450' (several entries are summed).
-// Canonical pull currency list lives in crawler/lib/currencies.mjs and data/rules/income.json.
-const amt = r => {
-  const t = String(r || ''), n = x => +String(x).replace(/[.,]/g, '');
-  const names = [...new Set(['Primogem', 'Polychrome', 'Astrite', 'Stellar Jade', ...Object.values(D()?.income?.games || {}).map(g => g.currency).filter(Boolean)])];
-  const alt = names.map(s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
-  const cur = [...t.matchAll(new RegExp(`([\\d.,]+)\\s*(?:${alt})|(?:${alt})s?\\s*[×x]\\s*([\\d.,]+)`, 'gi'))].reduce((a, m) => a + n(m[1] || m[2]), 0);
-  // a Star Rail Pass is one pull (160 Stellar Jade)
-  const pass = [...t.matchAll(/Star Rail (?:Special )?Passes?\s*[×x]\s*([\d.,]+)/gi)].reduce((a, m) => a + n(m[1]) * 160, 0);
-  return cur + pass;
-};
+// ---------- pull planner (delegated to Planner in planner.js) ----------
+const amt = r => Planner.parseReward(r, D()?.income);
 const spend = g => Object.assign({card:false, bp:false}, L.spend[g]);
+const getWallet = g => Planner.clampWallet(L.wallet && L.wallet[g], Planner.hardPityOf(g, D()?.income));
+const setWallet = (g, patch) => {
+  const hp = Planner.hardPityOf(g, D()?.income);
+  L.wallet = Object.assign({}, L.wallet, {[g]: Planner.clampWallet(Object.assign({}, getWallet(g), patch), hp)});
+  save();
+};
+function planForGame(game, list) {
+  return Planner.planGame(game, list, {
+    now: NOW,
+    items: D().items,
+    income: D().income,
+    wallet: getWallet(game),
+    spend: spend(game),
+    claimed: L.claimed,
+    prio: (L.prio && L.prio[game]) || []
+  });
+}
 function plan(u) {
-  const inc = D().income.games[u.game], have = pullsOf(u);
-  if (!inc || !u.d) return {have, total:have, parts:[]};
-  const days = Math.max(0, (u.d - NOW) / 864e5), sp = spend(u.game), parts = [];
-  parts.push(['Nhiệm vụ hằng ngày', inc.daily * days]);
-  if (sp.card) parts.push([inc.card[0], inc.card[1] * days]);
-  if (sp.bp) parts.push([inc.bp[0], inc.bp[1] / (D().income.patchDays || 42) * days]);
-  const ev = items().filter(i => i.game === u.game && i.kind === 'event' && i.free && i.s < u.d && !L.claimed.includes(i.id)).reduce((a, i) => a + amt(i.reward), 0);
-  parts.push(['Quà event chưa nhận', ev]);
-  let eg = 0;
-  for (const i of items().filter(i => i.game === u.game && i.kind === 'endgame' && !i.cycle && i.s < u.d)) {
-    const r = amt(i.reward); if (!L.claimed.includes(i.id)) eg += r;
-    if (i.every > 0) for (let st = +i.e; st < +u.d; st += i.every * 864e5) eg += r;
-  }
-  parts.push(['Endgame (thưởng tối đa)', eg]);
-  const ps = parts.map(([n, v]) => [n, v / 160]);
-  return {have, parts:ps, total:Math.floor(have + ps.reduce((a, [, v]) => a + v, 0))};
+  if (!u || !u.game) return {have:0, total:null, available:null, parts:[], status:'no_date', label:'Chưa có ngày ra', fourStar:false, dated:false};
+  const peers = D().upcoming.filter(x => x.game === u.game && (isStar(x) || x.id === u.id));
+  const gp = planForGame(u.game, peers);
+  return gp.byId[u.id] || {have:gp.wallet.pulls, total:null, available:null, parts:[], status:'no_date', label:'Chưa có ngày ra', fourStar:false, dated:false};
+}
+function walletBar(game, uid) {
+  const inc = D().income.games[game];
+  if (!inc) return '';
+  const w = getWallet(game), hp = Planner.hardPityOf(game, D()?.income);
+  const pId = uid ? `wlp-${esc(uid)}` : `wlp-${esc(game)}`;
+  const ptId = uid ? `wlpt-${esc(uid)}` : `wlpt-${esc(game)}`;
+  const gId = uid ? `wlg-${esc(uid)}` : `wlg-${esc(game)}`;
+  return `<div class="wbar" data-wbar="${esc(game)}"><label class="wf" for="${pId}"><span>Lượt đang có</span><input id="${pId}" type="number" min="0" inputmode="numeric" value="${w.pulls}" data-wfield="pulls" data-wgame="${esc(game)}"></label><label class="wf" for="${ptId}"><span>Pity</span><input id="${ptId}" type="number" min="0" max="${hp - 1}" inputmode="numeric" value="${w.pity}" data-wfield="pity" data-wgame="${esc(game)}"></label><label class="wf wchk" for="${gId}"><input id="${gId}" type="checkbox"${w.guaranteed ? ' checked' : ''} data-wfield="guaranteed" data-wgame="${esc(game)}"><span>Đang bảo hiểm</span></label></div>`;
+}
+// cards stay in date order; the number between the arrows is how much the player wants each one
+const prioIds = list => list.filter(u => u.d && !Planner.isFourStar(u)).sort((a,b) => a.d - b.d).map(u => u.id);
+function waitCards(game, list) {
+  const order = Planner.prioOrder(L.prio && L.prio[game], prioIds(list));
+  return planForGame(game, list).results.map(r => {
+    const rank = order.indexOf(r.u.id);
+    return waitCard(r.u, r, {canMove: rank >= 0 && order.length > 1, rank: rank + 1, isFirst: rank === 0, isLast: rank === order.length - 1, game});
+  }).join('');
+}
+function waitGroup(game, list) {
+  const g = gm(game), cards = waitCards(game, list);
+  return `<div class="wgroup" data-wgroup="${esc(game)}"><div class="wgroup-head"><span class="dot" style="background:${g.c}"></span><b>${esc(g.n)}</b></div>${walletBar(game)}<div class="list" data-wlist="${esc(game)}">${cards}</div></div>`;
 }
 
 // ---------- Hôm nay ----------
@@ -186,10 +226,13 @@ function viewToday() {
   for (const i of items()) { if (!inG(i.game) || i.s <= NOW || hrs(i.s) > 7*24) continue; const k = dd(i.s); (days[k] = days[k] || {d:i.s, l:[]}).l.push(i); }
   let h = `<div class="top"><div><div class="sub">${WD[vw(NOW)]} ${dd(NOW)}</div><h1>Hôm nay có gì?</h1></div>${S.fresh.size ? `<span class="new">${S.fresh.size} mới</span>` : ''}</div>`;
   h += `<div class="reset"><span>Ngày mới trong game sau</span><b class="num" id="rclock">${clock(nextReset() - NOW)}</b><span class="small">03:00 giờ VN · Genshin, ZZZ, Star Rail, WuWa, Petit Planet</span></div>${chips()}`;
-  let colA = `<section><div class="sechead"><h2>Nhận trước khi hết hạn</h2><span class="small">${due.filter(d => !L.claimed.includes(d.id)).length} việc</span></div>` + (due.length ? `<div class="tickets">${due.map(i => { const g = gm(i.game), [n,u] = left(i.e), done = L.claimed.includes(i.id); return `<article class="ticket${done?' done':''}" style="background:${g.c}"><div class="kind"><span>${esc(g.n)}</span><span>${i.kind === 'endgame' ? 'Endgame sắp kết thúc' : 'Quà sắp hết hạn'}</span></div><div class="row" style="gap:5px;align-items:baseline"><span class="num">${n}</span><span style="font-weight:600">${u} nữa</span></div><div class="tear">${esc(i.title)}</div>${i.reward ? `<div class="rw">${esc(i.reward)}</div>` : ''}<button class="claim" data-claim="${esc(i.id)}" aria-pressed="${done}">${done ? tick + ' Đã nhận' : 'Đánh dấu đã nhận'}</button></article>`; }).join('')}</div>` : `<div class="empty">Không có quà nào hết hạn trong 3 ngày tới.</div>`) + `</section>`;
-  colA += `<section><div class="sechead"><h2>Nhân vật đang chờ</h2><a href="#chars" class="small">Chọn thêm</a></div>` + (stars.length ? `<div class="list">${stars.map(waitCard).join('')}</div>` : `<div class="empty">Chưa theo dõi nhân vật nào. Vào tab Nhân vật và chạm ngôi sao.</div>`) + `</section>`;
+  let colA = `<section><div class="sechead"><h2>Nhận trước khi hết hạn</h2><span class="small">${due.filter(d => !L.claimed.includes(d.id)).length} việc</span></div>` + (due.length ? `<div class="tickets">${due.map(i => { const g = gm(i.game), [n,u] = left(i.e), done = L.claimed.includes(i.id); return `<article class="ticket${done?' done':''}" style="background:${g.c}"><div class="kind"><span>${esc(g.n)}</span><span>${i.kind === 'endgame' ? 'Endgame sắp kết thúc' : 'Quà sắp hết hạn'}</span></div><div class="row" style="gap:5px;align-items:baseline"><span class="num">${n}</span><span style="font-weight:600">${u} nữa</span>${isApproxItem(i, 'e') ? '<span class="small" style="color:inherit;opacity:.8">dự kiến</span>' : ''}</div><div class="tear">${esc(i.title)}</div>${i.reward ? `<div class="rw">${esc(i.reward)}</div>` : ''}<button class="claim" data-claim="${esc(i.id)}" aria-pressed="${done}">${done ? tick + ' Đã nhận' : 'Đánh dấu đã nhận'}</button></article>`; }).join('')}</div>` : `<div class="empty">Không có quà nào hết hạn trong 3 ngày tới.</div>`) + `</section>`;
+  const byGame = new Map();
+  for (const u of stars) { if (!byGame.has(u.game)) byGame.set(u.game, []); byGame.get(u.game).push(u); }
+  const waitHtml = stars.length ? [...byGame.entries()].map(([g, list]) => waitGroup(g, list)).join('') : `<div class="empty">Chưa theo dõi nhân vật nào. Vào tab Nhân vật và chạm ngôi sao.</div>`;
+  colA += `<section><div class="sechead"><h2>Nhân vật đang chờ</h2><a href="#chars" class="small">Chọn thêm</a></div>${waitHtml}</section>`;
   const dk = Object.values(days).sort((a,b) => a.d - b.d);
-  let colB = dk.length ? `<section><h2 style="margin-bottom:6px">7 ngày tới</h2><div class="card">${dk.map(x => `<div class="day"><div class="d"><b>${vd(x.d)}</b><span class="small">${['CN','T2','T3','T4','T5','T6','T7'][vw(x.d)]}</span></div><div>${x.l.sort((a,b) => a.s - b.s).map(i => `<button class="ag" data-item="${esc(i.id)}"><span class="dot" style="background:${gm(i.game).c}"></span><span class="grow"><b style="font-weight:600">${esc(gm(i.game).n)}</b> ${KIND[i.kind]}: ${esc((i.featured || []).length ? i.featured.join(' & ') : i.title)}${i.predicted ? ' <span class="small">(dự kiến)</span>' : ''}</span><span class="small">${hm(i.s)}</span></button>`).join('')}</div></div>`).join('')}</div></section>` : '';
+  let colB = dk.length ? `<section><h2 style="margin-bottom:6px">7 ngày tới</h2><div class="card">${dk.map(x => `<div class="day"><div class="d"><b>${vd(x.d)}</b><span class="small">${['CN','T2','T3','T4','T5','T6','T7'][vw(x.d)]}</span></div><div>${x.l.sort((a,b) => a.s - b.s).map(i => `<button class="ag" data-item="${esc(i.id)}"><span class="dot" style="background:${gm(i.game).c}"></span><span class="grow"><b style="font-weight:600">${esc(gm(i.game).n)}</b> ${KIND[i.kind]}: ${esc((i.featured || []).length ? i.featured.join(' & ') : i.title)}${approxTag(i, true, 's')}</span><span class="small">${hm(i.s)}</span></button>`).join('')}</div></div>`).join('')}</div></section>` : '';
   // codes last: compact two-column cards, used ones folded away
   const stamps = autoStamps();
   if (stamps) colB += stamps;
@@ -268,11 +311,20 @@ function codeCard(c) {
     : a?.status === 'invalid' || a?.status === 'expired' ? `<span class="cc-tag srv">Hết hiệu lực</span>` : '';
   return `<div class="cc${used || dead ? ' used' : ''}${c.code.length > 13 ? ' wide' : ''}"><div class="code">${esc(c.code)}</div><div class="cc-t"><div class="small">${esc(gm(c.game).n)} · ${exp}</div>${c.reward ? `<div class="small cc-r">${esc(c.reward)}</div>` : ''}${badge}</div><div class="cc-b"><button class="ib" data-copy="${esc(c.code)}" aria-label="Copy code ${esc(c.code)}" title="Copy">${ICON.copy}</button><button class="ib" data-used="${esc(c.id)}" aria-label="${used ? 'Bỏ đánh dấu đã nhập' : 'Đánh dấu đã nhập'}" title="${used ? 'Bỏ đánh dấu' : 'Đã nhập'}">${used ? ICON.undo : ICON.done}</button></div></div>`;
 }
-function waitCard(u) {
-  const g = gm(u.game), p = plan(u).total, on = u.d && u.d <= NOW, [n,un] = u.d ? left(u.d) : ['?',''];
-  const pct = Math.min(100, p / 180 * 100), col = p >= 90 ? 'var(--ok)' : g.c;
+const spendNote = r => r.canSpend === null || !r.hurtTarget ? '' : `<div class="small">${r.canSpend > 0 ? `Quay tối đa ${r.canSpend} lượt thì vẫn chắc có ${esc(r.hurtTarget.name)}` : `Nên để dành cho ${esc(r.hurtTarget.name)}`}</div>`;
+function waitCard(u, r, opt) {
+  const g = gm(u.game), pr = r || plan(u), on = u.d && u.d <= NOW, [n,un] = u.d ? left(u.d) : ['?',''];
   const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
-  return `<button class="wait card" data-plan="${esc(u.id)}">${por(u.game, u.name, 64, 76, u.img, u.face)}<div><div class="row" style="gap:6px;flex-wrap:wrap"><span style="font-weight:600;line-height:1.25">${esc(u.name)}</span>${isUnofficial(u) ? upcomingTags(u) : ''}</div>${upcomingAka(u)}<div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${D().income.games[u.game] && u.d ? `<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:50%"></i></div><div class="small" style="margin-top:3px">Ngày ra có khoảng <b style="color:var(--ink)">${p} lượt</b>${p >= 180 ? ', đủ chắc chắn có' : p >= 90 ? ', đã qua mốc 90' : `, thiếu ${90 - p} lượt tới mốc 90`}</div>` : ''}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on ? 'Đang' : n}</div><div class="small">${on ? 'chạy' : u.d ? un + ' nữa' : 'chưa có ngày'}</div></div></button>`;
+  const showMeter = pr.dated && pr.hasIncome && !pr.fourStar;
+  const pct = showMeter ? Math.min(100, pr.available / Math.max(1, pr.costSure || 180) * 100) : 0;
+  const col = pr.status === 'sure' || pr.status === 'one' ? 'var(--ok)' : g.c;
+  const statusCls = pr.status === 'sure' || pr.status === 'one' ? 'pl-ok' : pr.status === 'short' ? 'pl-warn' : '';
+  let line = '';
+  if (!pr.dated) line = `<div class="small">Chưa có ngày ra</div>`;
+  else if (pr.fourStar) line = `<div class="small">${esc(pr.label)}</div>`;
+  else if (pr.hasIncome) line = `<div class="meter" aria-hidden="true"><span style="width:${pct}%;background:${col}"></span><i style="left:${Math.round((pr.costOne || 90) / Math.max(1, pr.costSure || 180) * 100)}%"></i></div><div class="small" style="margin-top:3px"><b class="${statusCls}">${esc(pr.label)}</b> · còn khoảng <b style="color:var(--ink)">${pr.available} lượt</b></div>${spendNote(pr)}`;
+  const prioBtns = opt && opt.canMove ? `<div class="prio-btns"><button type="button" class="ib prio-b" data-prio="${esc(opt.game)}:${esc(u.id)}:-1" aria-label="Ưu tiên ${esc(u.name)} lên trước" title="Lên"${opt.isFirst ? ' disabled' : ''}>▲</button><span class="prio-n" title="Ưu tiên ${opt.rank}"><span class="sr">Ưu tiên </span>${opt.rank}</span><button type="button" class="ib prio-b" data-prio="${esc(opt.game)}:${esc(u.id)}:1" aria-label="Ưu tiên ${esc(u.name)} xuống sau" title="Xuống"${opt.isLast ? ' disabled' : ''}>▼</button></div>` : '';
+  return `<div class="wait card${opt && opt.canMove ? ' has-prio' : ''}"><button class="wait-hit" data-plan="${esc(u.id)}">${por(u.game, u.name, 64, 76, u.img, u.face)}<div><div class="row" style="gap:6px;flex-wrap:wrap"><span style="font-weight:600;line-height:1.25">${esc(u.name)}</span>${isUnofficial(u) ? upcomingTags(u) : ''}</div>${upcomingAka(u)}<div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}${u.d ? upApprox(u) : ''}</div>${line}</div><div style="text-align:center"><div class="num" style="font-size:30px;line-height:1">${on ? 'Đang' : n}</div><div class="small">${on ? 'chạy' : u.d ? un + ' nữa' : 'chưa có ngày'}</div></div></button>${prioBtns}</div>`;
 }
 
 // ---------- Lịch ----------
@@ -293,7 +345,7 @@ function viewCalendar() {
       const grp = list.filter(i => kinds.includes(i.kind)).sort((a,b) => a.s - b.s), lanes = [];
       for (const i of grp) {
         const a0 = x(i.s), point = i.kind === 'livestream', b0 = point ? a0 : Math.max(a0 + 18, x(i.e)), w = b0 - a0;
-        let lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? (i.bannerType === 'lightcone' ? 'Nón ánh sáng ' : 'Vũ khí ') + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.title) + (i.predicted ? ' (dự kiến)' : '');
+        let lab = (i.s < t0 && !point ? '◂ ' : '') + (i.kind === 'banner' ? ((i.featured || []).length ? i.featured.join(' & ') : i.weapon ? (i.bannerType === 'lightcone' ? 'Nón ánh sáng ' : 'Vũ khí ') + i.weapon : (BT[i.bannerType] || '') + ' ' + i.title) : i.title) + approxTag(i, false, i.s < NOW ? 'e' : undefined);
         // a long version name under a livestream mark loses its quoted subtitle rather than being covered
         if (i.kind === 'patch' && grp.some(o => o.kind === 'livestream' && x(o.s) > a0 + 40 && x(o.s) < a0 + textW(lab) + 18)) lab = lab.replace(/\s*"[^"]*"/, '');
         const tw = point ? 4 : textW(lab) + 18, bw = point ? 0 : Math.max(w, tw);
@@ -301,7 +353,7 @@ function viewCalendar() {
         // livestreams sit on the version bar itself instead of taking a row
         // each endgame mode keeps its own row, its rounds one after another
         let li = point && lanes.length ? 0 : i.kind === 'endgame' ? lanes.findIndex(l => l.key === i.title) : lanes.findIndex(l => l.end <= a0 + 2); if (li < 0) { lanes.push({end:0, html:'', key:i.title}); li = lanes.length - 1; }
-        const id = esc(i.id), pred = i.predicted ? ';border-style:dashed;opacity:.8' : '';
+        const id = esc(i.id), pred = isApproxItem(i, i.s < NOW ? 'e' : undefined) ? ';border-style:dashed;opacity:.8' : '';
         let el;
         if (point) el = `<button class="mk" data-item="${id}" aria-label="${esc(lab)}" title="${esc(lab)}" style="left:${a0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${g.c}"/><path d="M10 8l6 4-6 4z" fill="#1E1B3A"/></svg></button>`;
         else {
@@ -318,7 +370,7 @@ function viewCalendar() {
     }
     return `<div class="gname" style="width:${W}px"><span><span class="dot" style="background:${g.c}"></span>${esc(g.n)}</span></div>${html || '<div class="lane small" style="padding-left:10px">Chưa có dữ liệu</div>'}`;
   }).join('');
-  return `<div class="top"><h1>Lịch game</h1></div>${chips()}
+  return `<div class="top"><h1>Lịch game</h1><button type="button" class="btn soft" data-ics-open>Lưu vào lịch điện thoại</button></div>${chips()}
   <div class="thwrap" aria-hidden="true"><div class="thead" id="th" style="width:${W}px">${head}</div></div><div class="gwrap" id="gw"><div class="gin" style="width:${W}px"><div class="gbody">${grid}<i class="nowl" style="left:${x(NOW)}px"></i>${rows}</div></div></div>
   <div class="legend"><span><i style="width:18px;height:12px;border-radius:4px;background:#9C88F0"></i>Banner</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px solid #9C88F0"></i>Sự kiện</span><span><i style="width:18px;height:12px;border-radius:4px;background:repeating-linear-gradient(135deg,#9C88F0 0 3px,#E2DCFA 3px 6px)"></i>Phiên bản</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 10-9 10-9-10z" fill="#9C88F0"/></svg>Endgame</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#9C88F0"/></svg>Livestream</span><span><i style="width:18px;height:12px;border-radius:4px;border:2px dashed #9C88F0"></i>Dự kiến</span></div>`;
 }
@@ -339,7 +391,7 @@ function viewChars() {
       const srcCntHtml = srcs.length > 1 ? `<span title="${esc(srcs.join(', '))}">${srcs.length} nguồn</span>` : '';
       const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
       const srcHtml = sn ? (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">${esc(sn)} ↗</a>` : `<span>${esc(sn)}</span>`) : (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">Nguồn ↗</a>` : '');
-      return `<article class="ch">${por(u.game, u.name, '100%', 150, u.img, u.face)}<button class="star" data-star="${esc(u.id)}" aria-pressed="${on}" aria-label="Theo dõi ${esc(u.name)}">${starSvg(on)}</button><div class="info"><div class="row" style="gap:5px;flex-wrap:wrap">${upcomingTags(u)}${newTag(u.id)}</div><button class="ch-nm nm" data-plan="${esc(u.id)}">${esc(u.name)}</button>${upcomingAka(u)}<div class="small"><span class="dot" style="background:${gm(u.game).c};display:inline-block;margin-right:5px"></span>${esc(gm(u.game).n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}<div class="small" style="color:var(--ink);font-weight:600">${u.d ? 'Từ ' + dd(u.d) : 'Chưa có ngày'}</div>${srcHtml || srcCntHtml || fs ? `<div class="small ch-src">${srcHtml}${srcCntHtml}${fs ? `<span>Thấy ${dd(fs)}</span>` : ''}</div>` : ''}</div></article>`;
+      return `<article class="ch">${por(u.game, u.name, '100%', 150, u.img, u.face)}<button class="star" data-star="${esc(u.id)}" aria-pressed="${on}" aria-label="Theo dõi ${esc(u.name)}">${starSvg(on)}</button><div class="info"><div class="row" style="gap:5px;flex-wrap:wrap">${upcomingTags(u)}${newTag(u.id)}</div><button class="ch-nm nm" data-plan="${esc(u.id)}">${esc(u.name)}</button>${upcomingAka(u)}<div class="small"><span class="dot" style="background:${gm(u.game).c};display:inline-block;margin-right:5px"></span>${esc(gm(u.game).n)}${whenTxt ? ', ' + esc(whenTxt) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}<div class="small" style="color:var(--ink);font-weight:600">${u.d ? 'Từ ' + dd(u.d) + upApprox(u) : 'Chưa có ngày'}</div>${srcHtml || srcCntHtml || fs ? `<div class="small ch-src">${srcHtml}${srcCntHtml}${fs ? `<span>Thấy ${dd(fs)}</span>` : ''}</div>` : ''}</div></article>`;
     }).join('')}</div>` : `<div class="empty">${unoffCnt && !showU ? 'Các nhân vật sắp ra hiện đều là tin unofficial (đang ẩn). <a href="#settings">Bật lại trong Cài đặt</a>.' : 'Chưa có nhân vật sắp ra cho game này.'}</div>`;
   } else h += running.length ? `<div class="bgrid">${running.map(bannerCard).join('')}</div>` : `<div class="empty">Không có banner nào đang chạy.</div>`;
   return h;
@@ -349,7 +401,7 @@ function viewChars() {
 function bannerCard(i) {
   const g = gm(i.game), [n,u] = left(i.e), nm = (i.featured || []).join(' & ') || (i.weapon ? i.weapon : i.title), art = safeImg(i.img);
   const pic = art && !String(i.imgSrc || '').includes('nocookie') ? `<img class="bart" src="${esc(art)}" alt="" loading="lazy">` : `<div class="bpor">${por(i.game, nm, '100%', 160, i.img, i.portrait)}</div>`;
-  return `<button class="bcard card" data-item="${esc(i.id)}">${pic}<div class="bmeta"><div><span class="tag st-live">${esc(BT[i.bannerType] || 'Banner')}</span> <span class="small">${esc(g.n)}</span><div style="font-weight:600;margin-top:4px;line-height:1.3">${esc(nm)}</div>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}<div class="small">tới ${dd(i.e)} ${hm(i.e)}${i.predicted ? ' (dự kiến)' : ''}</div></div><div style="text-align:center;flex:none"><div class="num" style="font-size:28px;line-height:1">${n}</div><div class="small">${u} nữa</div></div></div></button>`;
+  return `<button class="bcard card" data-item="${esc(i.id)}">${pic}<div class="bmeta"><div><span class="tag st-live">${esc(BT[i.bannerType] || 'Banner')}</span> <span class="small">${esc(g.n)}</span><div style="font-weight:600;margin-top:4px;line-height:1.3">${esc(nm)}</div>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}<div class="small">tới ${dd(i.e)} ${hm(i.e)}${approxTag(i, false, 'e')}</div></div><div style="text-align:center;flex:none"><div class="num" style="font-size:28px;line-height:1">${n}</div><div class="small">${u} nữa</div></div></div></button>`;
 }
 
 // ---------- Game ----------
@@ -363,11 +415,11 @@ function viewGames() {
   const games = Object.entries(G);
   let h = `<div class="top"><h1>Game</h1></div><div class="gicons" role="group" aria-label="Chọn game" style="--n:${games.length}">${games.map(([kk,gg]) => { const ic = safeImg((D().games[kk] || {}).icon); return `<button class="gi" data-gp="${kk}" aria-pressed="${kk === k}" style="--gc:${gg.c}">${ic ? `<img src="${esc(ic)}" alt="" width="56" height="56">` : `<span class="gi-f" style="background:${gg.c}">${esc(gg.n.slice(0, 2))}</span>`}<span>${esc(gg.n)}</span></button>`; }).join('')}</div>`;
   const art = cur && safeImg(cur.img);
-  h += `<section class="hero" style="background:${g.c}">${art ? `<img class="vart" src="${esc(art)}" alt="Art phiên bản ${esc(cur.title)}" loading="lazy">` : ''}<div class="row" style="justify-content:space-between;align-items:flex-start"><div><div style="font-size:13px;font-weight:600">${esc(g.n)} đang ở</div><div class="num" style="font-size:26px;line-height:1.1">${esc(cur ? cur.title : 'Chưa rõ phiên bản')}</div></div>${cur ? `<div style="text-align:right"><div class="num" style="font-size:34px;line-height:1">${left(cur.e)[0]}</div><div style="font-size:12px">${left(cur.e)[1]} còn lại</div></div>` : ''}</div>${cur ? `<div class="vbar" role="img" aria-label="Đã qua ${pct}% phiên bản"><span style="width:${pct}%"></span></div><div class="row" style="justify-content:space-between;font-size:13px"><span>${dd(cur.s)}</span><span>${dd(cur.e)}</span></div>` : ''}${next ? `<div style="font-size:14px">Tiếp theo: <b>${esc(next.title)}</b>, ${WD[vw(next.s)].toLowerCase()} ${dd(next.s)}${next.predicted ? ' (dự kiến)' : ''}</div>` : ''}</section>`;
-  if (ls || eg.length) h += `<section class="card"><h2 style="margin-bottom:8px">Mốc quan trọng</h2><div class="kv">${ls ? `<span>${esc(ls.title)}${ls.predicted ? ' (dự kiến)' : ''}</span><b>${dd(ls.s)} ${hm(ls.s)}</b>` : ''}${eg.map(i => `<span>${esc(i.title)} kết thúc<br><span class="small">${esc(i.recur || '')}${i.reward ? ', ' + esc(i.reward) : ''}</span></span><b>${dd(i.e)}</b>`).join('')}</div></section>`;
+  h += `<section class="hero" style="background:${g.c}">${art ? `<img class="vart" src="${esc(art)}" alt="Art phiên bản ${esc(cur.title)}" loading="lazy">` : ''}<div class="row" style="justify-content:space-between;align-items:flex-start"><div><div style="font-size:13px;font-weight:600">${esc(g.n)} đang ở</div><div class="num vname" style="font-size:26px;line-height:1.1">${esc(cur ? cur.title : 'Chưa rõ phiên bản')}</div></div>${cur ? `<div style="text-align:right"><div class="num" style="font-size:34px;line-height:1">${left(cur.e)[0]}</div><div style="font-size:12px">${left(cur.e)[1]} còn lại</div></div>` : ''}</div>${cur ? `<div class="vbar" role="img" aria-label="Đã qua ${pct}% phiên bản"><span style="width:${pct}%"></span></div><div class="row" style="justify-content:space-between;font-size:13px"><span>${dd(cur.s)}</span><span>${dd(cur.e)}</span></div>` : ''}${next ? `<div style="font-size:14px">Tiếp theo: <b>${esc(next.title)}</b>, ${WD[vw(next.s)].toLowerCase()} ${dd(next.s)}${approxTag(next)}</div>` : ''}</section>`;
+  if (ls || eg.length) h += `<section class="card"><h2 style="margin-bottom:8px">Mốc quan trọng</h2><div class="kv">${ls ? `<span>${esc(ls.title)}${approxTag(ls, false, 's')}</span><b>${dd(ls.s)} ${hm(ls.s)}</b>` : ''}${eg.map(i => `<span>${esc(i.title)} kết thúc${approxTag(i, false, 'e')}<br><span class="small">${esc(i.recur || '')}${i.reward ? ', ' + esc(i.reward) : ''}</span></span><b>${dd(i.e)}</b>`).join('')}</div></section>`;
   // every event of the game: running now, then coming
   const evs = all.filter(i => (i.kind === 'event' || i.kind === 'endgame') && i.e > NOW).sort((a,b) => a.s - b.s);
-  const evRow = i => `<button class="evr" data-item="${esc(i.id)}"><span class="evd"><b>${dd(i.s)}</b><span>${dd(i.e)}</span></span><span class="grow"><span class="evt">${esc(i.title)}${i.kind === 'endgame' ? ' <span class="tag st-beta">Endgame</span>' : ''}</span>${i.reward ? `<span class="small">Quà: ${esc(i.reward)}</span>` : ''}${i.summary && i.kind !== 'endgame' ? `<span class="small evs">${esc(i.summary)}</span>` : ''}</span><span class="small" style="flex:none">${i.s <= NOW ? `còn ${left(i.e).join(' ')}` : `${left(i.s).join(' ')} nữa`}</span></button>`;
+  const evRow = i => `<button class="evr" data-item="${esc(i.id)}"><span class="evd"><b>${dd(i.s)}</b><span>${dd(i.e)}</span></span><span class="grow"><span class="evt">${esc(i.title)}${i.kind === 'endgame' ? ' <span class="tag st-beta">Endgame</span>' : ''}${approxTag(i, true, i.s <= NOW ? 'e' : 's')}</span>${i.reward ? `<span class="small">Quà: ${esc(i.reward)}</span>` : ''}${i.summary && i.kind !== 'endgame' ? `<span class="small evs">${esc(i.summary)}</span>` : ''}</span><span class="small" style="flex:none">${i.s <= NOW ? `còn ${left(i.e).join(' ')}` : `${left(i.s).join(' ')} nữa`}</span></button>`;
   const runEv = evs.filter(i => i.s <= NOW), soonEv = evs.filter(i => i.s > NOW);
   const fl = D().floating.filter(f => f.game === k);
   const flRow = f => `<button class="evr" data-float="${esc(f.id)}"><span class="evd"><b>?</b></span><span class="grow"><span class="evt">${esc(f.title)}</span>${f.reward ? `<span class="small">Quà: ${esc(f.reward)}</span>` : ''}</span><span class="small" style="flex:none;max-width:9em;text-align:right">${esc(f.when)}</span></button>`;
@@ -462,6 +514,10 @@ function viewSettings() {
   <div class="set-wrap">
     <section class="card set-sec">
       <h2>Hiển thị</h2>
+      <div>
+        <div style="font-weight:600;margin-bottom:6px">Giao diện</div>
+        <div class="skin-grid" role="radiogroup" aria-label="Chọn giao diện">${SKIN_KEYS.map(k => `<button type="button" class="skin-card" role="radio" data-skin="${k}" aria-checked="${(L.skin || 'default') === k}" tabindex="${(L.skin || 'default') === k ? 0 : -1}"><span class="skin-prev">${SKINS[k].prev}</span><span class="skin-name">${esc(SKINS[k].n)}</span></button>`).join('')}</div>
+      </div>
       <div class="set-row">
         <div class="grow"><div style="font-weight:600">Hiện tin unofficial</div><div class="small">Hiện nhân vật sắp ra từ nguồn leak, datamine và wiki cộng đồng trong tab Nhân vật. Lưu trên máy này.</div></div>
         <button type="button" class="sw" role="switch" aria-checked="${showU}" aria-label="Hiện tin unofficial" data-unofficial></button>
@@ -537,7 +593,36 @@ function openSheet(html) {
 }
 function openItem(id) {
   const i = D().items.find(x => x.id === id); if (!i) return; const g = gm(i.game), nm = (i.featured || []).length ? i.featured.join(' & ') : i.title;
-  openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.kind === 'banner' ? BT[i.bannerType] || 'Banner' : KIND[i.kind])}</span></div>${safeImg(i.img) && !String(i.imgSrc || '').includes('nocookie') ? `<img class="sart" src="${esc(safeImg(i.img))}" alt="" loading="lazy">` : i.kind === 'banner' && (i.featured || []).length ? por(i.game, nm, '100%', 180) : ''}<h2>${esc(nm)}</h2>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}${i.titleBy && i.titleEn && i.titleEn !== i.title ? `<div class="small">${esc(i.titleEn)}</div>` : ''}${i.predicted ? `<div class="small" style="color:var(--warn)">${i.kind === 'banner' ? 'Ngày là dự kiến, chờ thông báo trong game.' : 'Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.'}</div>` : ''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.weapon ? `<div>${i.bannerType === 'lightcone' ? 'Nón ánh sáng' : 'Vũ khí'}: ${esc(i.weapon)}</div>` : ''}${(i.fourStar || []).length ? `<div>4★: ${esc(i.fourStar.join(', '))}</div>` : ''}${i.summary && i.kind !== 'endgame' ? `<p class="sum">${esc(i.summary)}</p>` : ''}${i.reward ? `<div>Quà: ${esc(i.reward)}</div>` : ''}${i.recur ? `<div class="small">${esc(i.recur)}</div>` : ''}${i.note ? `<div class="small">${esc(i.note)}</div>` : ''}<div class="small">Nguồn: ${esc(SRC[i.src] || i.src || 'chưa rõ')}</div>${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener" style="font-weight:600">${/act\.hoyoverse|webstatic\.hoyoverse/.test(i.url) ? 'Mở trang sự kiện web' : 'Đọc thông báo gốc'}</a>` : ''}${i.notice ? `<details class="notice"><summary>Thông báo gốc trong game</summary><div>${esc(i.notice)}</div></details>` : ''}`);
+  openSheet(`<div class="row" style="gap:8px"><span class="tag" style="background:${g.c};color:#1E1B3A">${esc(g.n)}</span><span class="small">${esc(i.kind === 'banner' ? BT[i.bannerType] || 'Banner' : KIND[i.kind])}</span></div>${safeImg(i.img) && !String(i.imgSrc || '').includes('nocookie') ? `<img class="sart" src="${esc(safeImg(i.img))}" alt="" loading="lazy">` : i.kind === 'banner' && (i.featured || []).length ? por(i.game, nm, '100%', 180) : ''}<h2>${esc(nm)}</h2>${nm !== i.title ? `<div class="small">${esc(i.title)}</div>` : ''}${i.titleBy && i.titleEn && i.titleEn !== i.title ? `<div class="small">${esc(i.titleEn)}</div>` : ''}${isApproxItem(i) ? `<div class="small" style="color:var(--warn)">${i.predicted ? (i.kind === 'banner' ? 'Ngày là dự kiến, chờ thông báo trong game.' : 'Dự kiến theo chu kỳ của game, chưa có thông báo chính thức.') : 'Ngày giờ là ước lượng, chờ thông báo chính thức.'}</div>` : ''}<div>${WD[vw(i.s)]} ${dd(i.s)} ${hm(i.s)} đến ${dd(i.e)} ${hm(i.e)} (giờ VN)</div>${i.weapon ? `<div>${i.bannerType === 'lightcone' ? 'Nón ánh sáng' : 'Vũ khí'}: ${esc(i.weapon)}</div>` : ''}${(i.fourStar || []).length ? `<div>4★: ${esc(i.fourStar.join(', '))}</div>` : ''}${i.summary && i.kind !== 'endgame' ? `<p class="sum">${esc(i.summary)}</p>` : ''}${i.reward ? `<div>Quà: ${esc(i.reward)}</div>` : ''}${i.recur ? `<div class="small">${esc(i.recur)}</div>` : ''}${i.note ? `<div class="small">${esc(i.note)}</div>` : ''}<div class="small">Nguồn: ${esc(SRC[i.src] || i.src || 'chưa rõ')}</div>${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener" style="font-weight:600">${/act\.hoyoverse|webstatic\.hoyoverse/.test(i.url) ? 'Mở trang sự kiện web' : 'Đọc thông báo gốc'}</a>` : ''}${i.notice ? `<details class="notice"><summary>Thông báo gốc trong game</summary><div>${esc(i.notice)}</div></details>` : ''}`);
+}
+function openIcsSheet() {
+  const present = Object.keys(G).filter(k => D().items.some(i => i.game === k && !i.cycle));
+  const defGames = S.game !== 'all' && present.includes(S.game) ? [S.game] : present;
+  const kindList = [['banner','Banner (lúc bắt đầu)'], ['event','Sự kiện có quà sắp hết hạn (trước 24h)'], ['endgame','Endgame sắp hết hạn (trước 24h)'], ['livestream','Livestream (lúc bắt đầu)']];
+  openSheet(`<h2>Lưu vào lịch điện thoại</h2>
+  <p class="small" style="margin:0">Chọn game và mục cần lưu thành tệp .ics. Tệp giữ ngày tại lúc tải; ngày đổi thì tải lại.</p>
+  <fieldset class="ics-fs"><legend class="small">Game</legend><div class="ics-grid">${present.map(k => `<label class="ics-chk"><input type="checkbox" name="icsg" value="${esc(k)}"${defGames.includes(k) ? ' checked' : ''}><span class="dot" style="background:${G[k].c}"></span><span>${esc(G[k].n)}</span></label>`).join('')}</div></fieldset>
+  <fieldset class="ics-fs"><legend class="small">Loại mốc</legend><div class="ics-col">${kindList.map(([k, lab]) => `<label class="ics-chk"><input type="checkbox" name="icsk" value="${k}" checked><span>${esc(lab)}</span></label>`).join('')}</div></fieldset>
+  <div class="small" id="icsmsg" role="status"></div>
+  <button type="button" class="btn teal" data-ics-dl>Tải tệp .ics</button>`);
+}
+function downloadIcs() {
+  const games = [...document.querySelectorAll('input[name="icsg"]:checked')].map(el => el.value);
+  const kinds = [...document.querySelectorAll('input[name="icsk"]:checked')].map(el => el.value);
+  const msg = document.getElementById('icsmsg');
+  if (!games.length || !kinds.length) { if (msg) msg.textContent = 'Chọn ít nhất 1 game và 1 loại mốc.'; return; }
+  const gameNames = Object.fromEntries(Object.entries(G).map(([k, v]) => [k, v.n]));
+  const text = Ics.buildCalendar(D().items.filter(i => !i.cycle && i.e > NOW), {games, kinds, now: NOW, gameNames, bannerTypes: BT});
+  const blob = new Blob([text], {type: 'text/calendar;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'gacha-radar.ics';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  if (msg) msg.textContent = 'Đã tạo tệp gacha-radar.ics.';
 }
 function openFloat(id) {
   const f = D().floating.find(x => x.id === id); if (!f) return; const g = gm(f.game);
@@ -545,7 +630,10 @@ function openFloat(id) {
 }
 function planBox(u) {
   const r = plan(u), f = v => (Math.round(v * 10) / 10).toLocaleString('vi-VN');
-  return `<div class="card" style="background:var(--bg)"><div class="kv"><span>Hiện có</span><b>${f(r.have)}</b>${r.parts.map(([n,v]) => `<span>${esc(n)}</span><b>+${f(v)}</b>`).join('')}</div><div class="row" style="justify-content:space-between;border-top:1px solid var(--line);margin-top:8px;padding-top:8px"><span>Ngày ${dd(u.d)} có khoảng</span><span class="num" style="font-size:30px;line-height:1">${r.total} lượt</span></div><div class="small">${r.total >= 180 ? 'Đủ chắc chắn có nhân vật (180 lượt).' : r.total >= 90 ? `Đủ mốc 90 lượt. Cần thêm ${180 - r.total} để chắc chắn có.` : `Cần thêm ${90 - r.total} lượt để tới mốc 90.`}</div></div>`;
+  if (!r.dated) return `<div class="card" style="background:var(--bg)"><div class="small">Chưa có ngày ra.</div></div>`;
+  if (r.fourStar) return `<div class="card" style="background:var(--bg)"><div class="small">${esc(r.label)}</div></div>`;
+  const statusCls = r.status === 'sure' || r.status === 'one' ? 'pl-ok' : 'pl-warn';
+  return `<div class="card" style="background:var(--bg)"><div class="kv"><span>Hiện có (ví chung)</span><b>${f(r.have)}</b>${r.parts.map(([n,v]) => `<span>${esc(n)}</span><b>+${f(v)}</b>`).join('')}${r.reservedBefore > 0 ? `<span>Dành cho người ưu tiên hơn</span><b>-${f(r.reservedBefore)}</b>` : ''}</div><div class="row" style="justify-content:space-between;border-top:1px solid var(--line);margin-top:8px;padding-top:8px"><span>Ngày ${dd(u.d)}${upApprox(u)} còn khoảng</span><span class="num" style="font-size:30px;line-height:1">${r.available} lượt</span></div><div class="small"><b class="${statusCls}">${esc(r.label)}</b> · Mốc 1 lần 5★: ${r.costOne} · Chắc chắn: ${r.costSure}</div>${spendNote(r)}</div>`;
 }
 function openPlan(id) {
   const u = D().upcoming.find(x => x.id === id); if (!u) return; const g = gm(u.game), inc = D().income.games[u.game], sp = spend(u.game);
@@ -555,14 +643,16 @@ function openPlan(id) {
   const whenTxt = u.when || (u.version ? 'Phiên bản ' + u.version : '');
   const unoffWarn = isUnofficial(u) ? `<div class="unoff-warn">Tin unofficial (chưa xác nhận chính thức) — thông tin và lịch ra mắt có thể thay đổi.</div>` : '';
   const srcLine = sn || su || fs ? `<div class="small plan-src">${sn ? `Nguồn: ${su ? `<a href="${esc(su)}" target="_blank" rel="noopener">${esc(sn)} ↗</a>` : esc(sn)}${srcListTxt}` : (su ? `<a href="${esc(su)}" target="_blank" rel="noopener">Xem nguồn ↗</a>${srcListTxt}` : '')}${fs ? `${sn || su ? ' · ' : ''}Thấy lần đầu ${dd(fs)}` : ''}</div>` : '';
-  openSheet(`<div class="row">${por(u.game, u.name, 72, 86, u.img, u.face)}<div class="grow"><div class="row" style="gap:5px;flex-wrap:wrap;margin-bottom:4px">${upcomingTags(u)}</div><h2>${esc(u.name)}</h2>${upcomingAka(u)}<div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}${u.d ? ', từ ' + dd(u.d) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}</div></div>${unoffWarn}${u.note ? `<div class="small">${esc(u.note)}</div>` : ''}${srcLine}${inc && u.d ? `<label class="f" for="pl">Lượt quay hiện có (${esc(inc.currency)} chia 160, cộng vé quay)<input id="pl" type="number" min="0" inputmode="numeric" value="${pullsOf(u)}" data-pulls="${esc(u.id)}"></label><div class="daily"><button class="dchk" data-spend="${u.game}:card:${esc(u.id)}" aria-pressed="${sp.card}"><span class="box" style="border-color:${g.c}">${sp.card ? tick : ''}</span><span>Có thẻ tháng<br><span class="small">${esc(inc.card[0])}</span></span></button><button class="dchk" data-spend="${u.game}:bp:${esc(u.id)}" aria-pressed="${sp.bp}"><span class="box" style="border-color:${g.c}">${sp.bp ? tick : ''}</span><span>Có battle pass<br><span class="small">${esc(inc.bp[0])}</span></span></button></div><div id="plb">${planBox(u)}</div><div class="small">Thu nhập đang là số ước tính. Quà event đã đánh dấu nhận không được cộng.</div>` : '<div class="small">Chưa có ngày ra hoặc game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${isStar(u) ? 'Bỏ theo dõi' : 'Theo dõi'}</button>`);
+  const is4 = Planner.isFourStar(u);
+  openSheet(`<div class="row">${por(u.game, u.name, 72, 86, u.img, u.face)}<div class="grow"><div class="row" style="gap:5px;flex-wrap:wrap;margin-bottom:4px">${upcomingTags(u)}</div><h2>${esc(u.name)}</h2>${upcomingAka(u)}<div class="small">${esc(g.n)}${whenTxt ? ', ' + esc(whenTxt) : ''}${u.d ? ', từ ' + dd(u.d) + upApprox(u) : ''}</div>${meta ? `<div class="small">${esc(meta)}</div>` : ''}</div></div>${unoffWarn}${u.note ? `<div class="small">${esc(u.note)}</div>` : ''}${srcLine}${inc && u.d ? (is4 ? `<div id="plb">${planBox(u)}</div>` : `${walletBar(u.game, u.id)}<div class="daily"><button class="dchk" data-spend="${u.game}:card:${esc(u.id)}" aria-pressed="${sp.card}"><span class="box" style="border-color:${g.c}">${sp.card ? tick : ''}</span><span>Có thẻ tháng<br><span class="small">${esc(inc.card[0])}</span></span></button><button class="dchk" data-spend="${u.game}:bp:${esc(u.id)}" aria-pressed="${sp.bp}"><span class="box" style="border-color:${g.c}">${sp.bp ? tick : ''}</span><span>Có battle pass<br><span class="small">${esc(inc.bp[0])}</span></span></button></div><div id="plb" data-plb-id="${esc(u.id)}">${planBox(u)}</div><div class="small">Thu nhập đang là số ước tính. Quà event đã đánh dấu nhận không được cộng.</div>`) : '<div class="small">Chưa có ngày ra hoặc game này không tính theo lượt quay.</div>'}<button class="btn soft" data-star="${esc(u.id)}">${isStar(u) ? 'Bỏ theo dõi' : 'Theo dõi'}</button>`);
 }
 
 // ---------- render + events ----------
 function status() {
   if (S.err) return `<p class="status">${esc(S.err)} <button data-reload>Thử lại</button></p>`;
   const up = D().updatedAt;
-  return `${S.sync ? `<p class="status" role="status" style="color:var(--ink);font-weight:600">${esc(S.sync)}</p>` : ''}<p class="status">${navigator.onLine === false ? 'Đang offline, hiển thị dữ liệu đã lưu. ' : ''}${up ? `Dữ liệu cập nhật lúc ${hm(up)} ngày ${dd(up)}` : ''}</p>`;
+  const stale = up && (NOW - up > 36 * 36e5);
+  return `${S.sync ? `<p class="status" role="status" style="color:var(--ink);font-weight:600">${esc(S.sync)}</p>` : ''}${stale ? `<p class="status stale-warn" role="status">Dữ liệu đã cũ hơn 36 giờ.</p>` : ''}<p class="status">${navigator.onLine === false ? 'Đang offline, hiển thị dữ liệu đã lưu. ' : ''}${up ? `Dữ liệu cập nhật lúc ${hm(up)} ngày ${dd(up)}` : ''}</p>`;
 }
 function render() {
   NOW = new Date();
@@ -603,6 +693,7 @@ document.addEventListener('click', e => {
   else if (ds.ngame) { S.newsGame = ds.ngame; S.newsLimit = 6; }
   else if (ds.newsMore !== undefined) { S.newsLimit += 6; }
   else if (ds.ctab) S.charTab = ds.ctab;
+  else if (ds.skin) { L.skin = applySkin(ds.skin); save(); document.querySelectorAll('.skin-card[data-skin]').forEach(el => { const on = el.dataset.skin === L.skin; el.setAttribute('aria-checked', String(on)); el.tabIndex = on ? 0 : -1; }); return; }
   else if (ds.unofficial !== undefined) L.showUnofficial = L.showUnofficial === false;
   else if (ds.gp) L.gamePage = ds.gp;
   else if (ds.claim) L.claimed = tog(L.claimed, ds.claim);
@@ -630,13 +721,40 @@ document.addEventListener('click', e => {
   else if (ds.nadd !== undefined) { openSheet(`<h2>Theo dõi tin game</h2><label class="f" for="nadd">Tên game trên Steam<input id="nadd" type="text" autocomplete="off" placeholder="Ví dụ Hollow Knight: Silksong" style="height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px"></label><button class="btn ink" data-naddok>Theo dõi</button>`); return; }
   else if (ds.naddok !== undefined) { const v = document.getElementById('nadd').value.trim(); if (v) changePrefs(p => { if (!(p.newsGames || []).includes(v)) p.newsGames = [...(p.newsGames || []), v]; }, `Đã theo dõi tin ${v}`); document.getElementById('dlg').close(); return; }
   else if (ds.item) { openItem(ds.item); return; }
+  else if (ds.icsOpen !== undefined) { openIcsSheet(); return; }
+  else if (ds.icsDl !== undefined) { downloadIcs(); return; }
+  else if (ds.prio) {
+    const [g, id, dirStr] = ds.prio.split(':');
+    const dir = Number(dirStr) || 0;
+    const datedIds = prioIds(D().upcoming.filter(u => u.game === g && isStar(u)));
+    L.prio = Object.assign({}, L.prio, {[g]: Planner.movePrio(L.prio && L.prio[g], datedIds, id, dir)});
+  }
   else if (ds.plan) { openPlan(ds.plan); return; }
   else if (ds.spend) { const [g,k,uid] = ds.spend.split(':'); L.spend = Object.assign({}, L.spend, {[g]: Object.assign(spend(g), {[k]: !spend(g)[k]})}); save(); openPlan(uid); return; }
   else if (ds.copy) { Promise.resolve().then(() => navigator.clipboard.writeText(ds.copy)).then(() => { t.textContent = 'Đã copy'; }).catch(() => { t.textContent = 'Giữ vào code để copy'; }); return; }
   else return;
   save(); render();
 });
+function syncWalletViews(game) {
+  const wlist = document.querySelector(`[data-wlist="${game}"]`);
+  if (wlist) {
+    const stars = D().upcoming.filter(u => isStar(u) && u.game === game && inG(u.game)).sort((a,b) => (a.d || Infinity) - (b.d || Infinity));
+    wlist.innerHTML = waitCards(game, stars);
+  }
+  const plb = document.getElementById('plb');
+  if (plb && plb.dataset.plbId) {
+    const u = D().upcoming.find(x => x.id === plb.dataset.plbId);
+    if (u && u.game === game) plb.innerHTML = planBox(u);
+  }
+}
 document.addEventListener('change', e => {
+  const wf = e.target.dataset.wfield;
+  if (wf === 'guaranteed') {
+    const g = e.target.dataset.wgame;
+    setWallet(g, {guaranteed: !!e.target.checked});
+    syncWalletViews(g);
+    return;
+  }
   const cr = e.target.dataset.crawl;
   if (cr) {
     const v = e.target.value, info = CRAWL_LIST.find(([k]) => k === cr), name = info ? info[1] : cr, lab = (CRAWL_OPTS.find(([x]) => x === v) || [])[1] || v;
@@ -670,7 +788,30 @@ document.addEventListener('change', e => {
   if (w) changePrefs(p => { (p.wishlist || []).forEach(x => { if (x.name === w.name) x.threshold = v; }); }, `Báo ${w.name} khi giảm từ ${v}%`);
 });
 document.addEventListener('submit', e => { if (e.target.id !== 'wadd') return; e.preventDefault(); const v = document.getElementById('waddn').value.trim(); if (v) changePrefs(p => { if (!(p.wishlist || []).some(x => x.name.toLowerCase() === v.toLowerCase())) p.wishlist = [...(p.wishlist || []), {name:v, threshold:30}]; }, `Đã thêm ${v}, giá có sau lần cập nhật tiếp theo`); });
-document.addEventListener('input', e => { const id = e.target.dataset.pulls; if (!id) return; L.pulls[id] = Math.max(0, +e.target.value || 0); save(); const u = D().upcoming.find(x => x.id === id), r = document.getElementById('plb'); if (u && r) r.innerHTML = planBox(u); });
+document.addEventListener('input', e => {
+  const wf = e.target.dataset.wfield;
+  if (wf === 'pulls' || wf === 'pity') {
+    const g = e.target.dataset.wgame;
+    const hp = Planner.hardPityOf(g, D()?.income);
+    const raw = Number(e.target.value);
+    const val = wf === 'pity' ? Math.max(0, Math.min(hp - 1, Math.floor(Number.isFinite(raw) ? raw : 0))) : Math.max(0, Math.floor(Number.isFinite(raw) ? raw : 0));
+    if (e.target.value !== '' && String(val) !== e.target.value) e.target.value = String(val);
+    setWallet(g, {[wf]: val});
+    syncWalletViews(g);
+    return;
+  }
+});
+document.addEventListener('keydown', e => {
+  const cur = e.target.closest('.skin-card[data-skin]');
+  if (!cur) return;
+  const step = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
+  if (!step) return;
+  e.preventDefault();
+  const idx = SKIN_KEYS.indexOf(cur.dataset.skin);
+  const next = SKIN_KEYS[(idx + step + SKIN_KEYS.length) % SKIN_KEYS.length];
+  L.skin = applySkin(next); save();
+  document.querySelectorAll('.skin-card[data-skin]').forEach(el => { const on = el.dataset.skin === L.skin; el.setAttribute('aria-checked', String(on)); el.tabIndex = on ? 0 : -1; if (on) el.focus(); });
+});
 document.getElementById('dlg').addEventListener('close', render);
 window.addEventListener('hashchange', () => { S.crawlMsg = null; S.thWarn = null; if (location.hash !== '#settings') { S.tokMsg = null; S.canBack = false; } render(); if (!S.focusTok) window.scrollTo(0, 0); });
 window.addEventListener('online', loadData);

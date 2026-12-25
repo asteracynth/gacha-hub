@@ -933,6 +933,7 @@ function buildOfficialRecords(detections, nowDate) {
         firstSeen: seenAt,
         updatedAt: nowIso
       };
+      if (seenAt !== nowIso) rec.announcedAt = seenAt;
       if (version) rec.version = version;
       if (rarity) rec.rarity = rarity;
       if (det.element) rec.element = det.element;
@@ -964,6 +965,8 @@ function buildOfficialRecords(detections, nowDate) {
           sources: uniq([...(prev.sources || []), ...(rec.sources || [])]),
           firstSeen
         };
+        const announced = [prev.announcedAt, rec.announcedAt].filter(Boolean).sort()[0];
+        if (announced) merged.announcedAt = announced;
         if (!merged.version) delete merged.version;
         if (!merged.rarity) delete merged.rarity;
         if (!merged.imgSrc) { delete merged.imgSrc; delete merged.imgFile; }
@@ -1091,6 +1094,17 @@ export function buildReleasedMap({ items = [], released = null, now = new Date()
   }
 
   return byGame;
+}
+
+// Banners leave the feed soon after they end, so released names are also stored (state.json),
+// newest last, bounded per game.
+export const RELEASED_MEMORY = 600;
+export function rememberReleased(stored, { items = [], released = null, now = new Date() } = {}) {
+  const out = { ...(stored || {}) };
+  for (const [game, set] of buildReleasedMap({ items, released, now, includeProtagonists: false })) {
+    out[game] = [...(out[game] || []).filter(n => !set.has(n)), ...set].slice(-RELEASED_MEMORY);
+  }
+  return out;
 }
 
 // Name part after the dash of a Kuro-style "<Epithet>—<Name>" entry (same split rule as cleanSingleSegment), or ''.

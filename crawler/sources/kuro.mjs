@@ -157,5 +157,5 @@ export async function crawlKuro({ fetchJson = http, now = Date.now() } = {}) {
     const img = a.suggestCover || (body ? imagesOf(body.html)[0] : '') || '';
     articles.push({ id: `ww-kuro-${a.articleId}`, game: 'ww', title, text: body?.text || desc, img, url: page(a.articleId), date: created.toISOString(), source: 'Kuro Games' });
   }
-  return { items, pages, articles, warn, note: `${list.length} bài, ${items.filter(i => i.kind === 'banner').length} banner, ${items.filter(i => i.kind === 'event').length} sự kiện, ${pages.length} trang event` };
+  return { items, pages, articles, warn, readIds: [...fetched.keys()].map(id => `ww-ann-${id}`), note: `${list.length} bài, ${items.filter(i => i.kind === 'banner').length} banner, ${items.filter(i => i.kind === 'event').length} sự kiện, ${pages.length} trang event` };
 }

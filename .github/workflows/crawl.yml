@@ -27,7 +27,7 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 17
     outputs:
       ran: ${{ steps.due.outputs.run }}
     steps:
@@ -43,14 +43,14 @@ jobs:
         run: |
           node --input-type=module -e '
             import { readFileSync, appendFileSync } from "node:fs";
-            import { dueGames, patchStartsFromItems } from "./crawler/lib/schedule.mjs";
+            import { dueGames, patchStartsFromItems, isScheduledRun } from "./crawler/lib/schedule.mjs";
             const read = (p, fb) => { try { return JSON.parse(readFileSync(p, "utf8")); } catch { return fb; } };
             const prefs = read("data/prefs.json", {});
             const state = read("data/state.json", {});
             const feed = read("data/feed.json", { items: [] });
             const force = /^(1|true|yes)$/i.test(String(process.env.CRAWL_FORCE || "").trim());
             const only = String(process.env.CRAWL_ONLY || "").trim();
-            const games = dueGames(prefs, state.lastGameRun || {}, new Date(), { force, only, patchStarts: patchStartsFromItems(feed.items) });
+            const games = dueGames(prefs, state.lastGameRun || {}, new Date(), { force, only, patchStarts: patchStartsFromItems(feed.items), lastScheduledRun: isScheduledRun(process.env) ? state.lastScheduledRun : null });
             console.log(games.length ? "Cần cào: " + games.join(", ") : "Không có game nào đến hạn, bỏ qua.");
             if (process.env.GITHUB_OUTPUT) {
               appendFileSync(process.env.GITHUB_OUTPUT, "run=" + (games.length > 0) + "\ngames=" + games.join(",") + "\n");
@@ -74,12 +74,26 @@ jobs:
         if: steps.due.outputs.run == 'true'
         run: npm i -g @anthropic-ai/claude-code --prefer-offline --no-audit --no-fund >/dev/null 2>&1 || echo "không cài được Claude CLI, bỏ qua bước AI"
       - name: Lấy dữ liệu từ nguồn
+        id: crawl
         if: steps.due.outputs.run == 'true'
+        timeout-minutes: 13
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CRAWL_FORCE: ${{ inputs.force && '1' || '' }}
           CRAWL_ONLY: ${{ inputs.only || '' }}
         run: node crawler/run.mjs
+      # a cut run keeps what the AI already read, so the next run does not pay for it again
+      - name: Giữ cache AI khi lượt cào bị cắt
+        if: failure() && steps.crawl.outcome == 'failure'
+        run: |
+          node -e 'JSON.parse(require("fs").readFileSync("data/ai-cache.json","utf8"))'
+          git config user.name "gacha-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/ai-cache.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Giữ cache AI của lượt cào bị cắt [skip ci]"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
       - name: Kiểm tra dữ liệu
         if: steps.due.outputs.run == 'true'
         run: node scripts/check-data.mjs

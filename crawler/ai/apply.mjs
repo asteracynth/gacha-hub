@@ -2,6 +2,7 @@
 // that already exist (matched by English name and dates) and events not announced yet.
 // Official Vietnamese names and exact times from the notices always win.
 import { PULL_CURRENCY_RE } from '../lib/currencies.mjs';
+import { isPaidEvent } from '../sources/hoyo-ann.mjs';
 
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
 const slug = s => norm(s).slice(0, 40);
@@ -35,7 +36,9 @@ export function applyAiEvents(items, { game, ver, events, url, by }) {
       const te = norm(i.titleEn || ''), tv = norm(i.title);
       return (te.length >= 6 && (te.includes(t.slice(0, 12)) || t.includes(te.slice(0, 12)))) || (tv.length >= 6 && tv.includes(t.slice(0, 12)));
     })() && near(i.start, e.start, 4));
-    const reward = rewardText(e.rewards);
+    // a battle pass or shop event: the picture lists paid-tier rewards, which are not free
+    const paid = match?.paid || isPaidEvent(match?.titleEn || e.title) || isPaidEvent(match?.title);
+    const reward = paid ? '' : rewardText(e.rewards);
     if (match) {
       const had = { reward: Boolean(match.reward), free: match.free !== undefined, rewardBy: Boolean(match.rewardBy), summary: Boolean(match.summary) };
       if (!match.summary && e.summary) match.summary = e.summary;
@@ -50,8 +53,8 @@ export function applyAiEvents(items, { game, ver, events, url, by }) {
         // carry leftover calendar metadata only where the matched item and event both lack it
         if (!had.summary && !e.summary && cal.summary) match.summary = cal.summary;
         // free describes the reward, so it moves together with it
-        if (!had.reward && !reward && cal.reward) { match.reward = cal.reward; match.free = cal.free || match.free; }
-        else if (!had.free && !reward && cal.free !== undefined) match.free = cal.free;
+        if (!paid && !had.reward && !reward && cal.reward) { match.reward = cal.reward; match.free = cal.free || match.free; }
+        else if (!paid && !had.free && !reward && cal.free !== undefined) match.free = cal.free;
         if (!had.rewardBy && !reward && cal.rewardBy) match.rewardBy = cal.rewardBy;
       }
       if (match.src !== 'official') { match.start = e.start; if (e.end) match.end = e.end; match.titleEn = e.title; match.src = 'official'; match.url = url; }

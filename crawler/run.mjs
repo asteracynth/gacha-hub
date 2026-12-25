@@ -1,6 +1,6 @@
 // Daily crawl: official sources → data/*.json. No AI yet (step 3).
 // A source that fails leaves that game's previous data untouched and is reported in health.json.
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, rename } from 'node:fs/promises';
 import { crawlAnn } from './sources/hoyo-ann.mjs';
 import { crawlHoyolab } from './sources/hoyolab.mjs';
 import { crawlWikiCodes } from './sources/wiki-codes.mjs';
@@ -9,16 +9,16 @@ import { crawlGameta } from './sources/gameta.mjs';
 import { crawlSteam } from './sources/steam.mjs';
 import { findPortrait, findWikiAlias, PORTRAIT_VERSION } from './sources/wiki-images.mjs';
 import { enrichAliases } from './alias.mjs';
-import { mergeItems, mergeCodes, predictVersions, mergeUpcoming } from './merge.mjs';
+import { mergeItems, mergeCodes, gatherCodes, predictVersions, mergeUpcoming, extendSeasonPatch, estimateUpcomingDates, stampAnnounced } from './merge.mjs';
 import { localizeImages, pruneImages } from './images.mjs';
 import { log, isoVN, http, stripInternalKeys } from './lib/util.mjs';
-import { dueGames, patchStartsFromItems } from './lib/schedule.mjs';
+import { dueGames, patchStartsFromItems, isScheduledRun, recordRun } from './lib/schedule.mjs';
 import { crawlKuro } from './sources/kuro.mjs';
 import { crawlRiot } from './sources/riot.mjs';
 import { crawlIdv } from './sources/idv.mjs';
 import { sourceWarning, gameHealth } from './lib/health.mjs';
 import { endgameItems, livestreamItems, zzzEndgame, hsrEndgame } from './rules.mjs';
-import { aiAvailable, askJson, pruneAiCache } from './ai/claude.mjs';
+import { aiAvailable, askJson, pruneAiCache, setAiBudget } from './ai/claude.mjs';
 import { extractPictures, keyOf, getCachedExtraction } from './ai/extract.mjs';
 import { extractBanners, applySummaryBanners } from './ai/banners.mjs';
 import { applyAiEvents } from './ai/apply.mjs';
@@ -26,14 +26,16 @@ import { suggestGames } from './sources/suggest.mjs';
 import { summarize, summarizeNews, readNewsCache } from './ai/summarize.mjs';
 import { translateTitles, applyViTitles } from './ai/titles.mjs';
 import { pickNews, mergeNews } from './sources/news.mjs';
-import { crawlUpcoming, crawlWikiUpcoming, filterReleasedUpcoming } from './sources/upcoming.mjs';
+import { crawlUpcoming, crawlWikiUpcoming, filterReleasedUpcoming, rememberReleased } from './sources/upcoming.mjs';
 import { LEAK_SOURCES, crawlNanoka, crawlTelegramLeaks } from './sources/leaks.mjs';
 import { imageRank, isFinalImage, betterImage, RANK } from './lib/img-rank.mjs';
 let sharp = null; try { sharp = (await import('sharp')).default; } catch {}
 
 const D = p => new URL(`../data/${p}`, import.meta.url);
 const read = async (p, fb) => { try { return JSON.parse(await readFile(D(p), 'utf8')); } catch { return fb; } };
-const write = (p, v) => writeFile(D(p), JSON.stringify(v, null, 1) + '\n');
+// written aside then renamed: a run cut by the step timeout never leaves half a file
+const write = async (p, v) => { await writeFile(D(p + '.tmp'), JSON.stringify(v, null, 1) + '\n'); await rename(D(p + '.tmp'), D(p)); };
+setAiBudget(Number(process.env.AI_BUDGET_MS) || 6 * 60e3);
 const now = new Date();
 
 const feed = await read('feed.json', { items: [], codes: [], upcoming: [] });
@@ -80,10 +82,10 @@ for (const u of (feed.upcoming || [])) {
 }
 
 const SOURCES = {
-  gi: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  zzz: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  hsr: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g)], ['HoYo Codes', g => crawlHoyoCodes(g)]],
-  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['HoYo Codes', g => crawlHoyoCodes(g)], ['gameta.gg', g => crawlGameta(g), { expectsItems: true }]],
+  gi: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g), { codes: 'wiki' }], ['HoYo Codes', g => crawlHoyoCodes(g), { codes: 'hoyo-codes' }]],
+  zzz: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g), { codes: 'wiki' }], ['HoYo Codes', g => crawlHoyoCodes(g), { codes: 'hoyo-codes' }]],
+  hsr: [['Thông báo trong game', g => crawlAnn(g), { expectsItems: true }], ['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['Wiki (code)', g => crawlWikiCodes(g), { codes: 'wiki' }], ['HoYo Codes', g => crawlHoyoCodes(g), { codes: 'hoyo-codes' }]],
+  pp: [['HoYoLAB', g => crawlHoyolab(g, { seen: new Set(state.hoyolabSeen[g] || []), summarized: summarizedNews, recognized: recognizedHoyolab, retryText })], ['HoYo Codes', g => crawlHoyoCodes(g), { codes: 'hoyo-codes' }], ['gameta.gg', g => crawlGameta(g), { expectsItems: true }]],
   ww: [['Kuro Games', () => crawlKuro(), { expectsItems: true }]],
   tft: [['Riot Games', () => crawlRiot(), { expectsItems: true }]],
   idv: [['Identity V (chính thức + wiki)', () => crawlIdv(), { expectsItems: true }]]
@@ -92,7 +94,8 @@ const SOURCES = {
 const force = /^(1|true|yes)$/i.test(String(process.env.CRAWL_FORCE || '').trim());
 const only = String(process.env.CRAWL_ONLY || '').trim();
 state.lastGameRun = state.lastGameRun && typeof state.lastGameRun === 'object' ? state.lastGameRun : {};
-const dueList = dueGames(prefs, state.lastGameRun, now, { force, only, games: [...Object.keys(SOURCES), 'steam'], patchStarts: patchStartsFromItems(feed.items) });
+const scheduled = isScheduledRun(process.env);
+const dueList = dueGames(prefs, state.lastGameRun, now, { force, only, games: [...Object.keys(SOURCES), 'steam'], patchStarts: patchStartsFromItems(feed.items), lastScheduledRun: scheduled ? state.lastScheduledRun : null });
 const due = new Set(dueList);
 if (!due.size) {
   log('không có game nào đến hạn cào, bỏ qua');
@@ -105,7 +108,8 @@ const viTitles = {}, floatRes = {}, itemRes = {}, codeRes = {}, articles = [], c
 for (const [game, list] of Object.entries(SOURCES)) {
   if (!due.has(game)) continue;
   const ok = [], bad = [], warned = [], notes = [];
-  let items = [], codeMap = null;
+  let items = [];
+  const codeRuns = [], read = new Set();
   for (const [name, fn, opts] of list) {
     try {
       const r = await fn(game);
@@ -115,16 +119,8 @@ for (const [game, list] of Object.entries(SOURCES)) {
       if (r.items) items.push(...r.items);
       if (r.floating) floatRes[game] = r.floating;
       if (r.viTitles) viTitles[game] = r.viTitles;
-      if (r.codes) {
-        if (!codeMap) codeMap = new Map();
-        for (const c of r.codes) {
-          const key = String(c.code || '').trim().toUpperCase();
-          if (!key) continue;
-          const prevCode = codeMap.get(key);
-          if (!prevCode) codeMap.set(key, { ...c, code: key });
-          else if (!prevCode.reward && c.reward) prevCode.reward = c.reward;
-        }
-      }
+      if (opts?.codes) codeRuns.push({ source: opts.codes, healthy: !warnMsg, codes: r.codes || [], answered: true });
+      for (const id of r.readIds || []) read.add(id);
       if (r.articles) articles.push(...r.articles);
       if (r.covers) covers[game] = r.covers;
       if (r.calendars) calendars[game] = r.calendars;
@@ -137,6 +133,7 @@ for (const [game, list] of Object.entries(SOURCES)) {
       log('OK  ', game, name, r.note);
     } catch (e) {
       bad.push(name);
+      if (opts?.codes) codeRuns.push({ source: opts.codes, healthy: false, codes: [] });
       notes.push(`${name} lỗi: ${e.message}`);
       log('LỖI ', game, name, e.message);
     }
@@ -145,8 +142,8 @@ for (const [game, list] of Object.entries(SOURCES)) {
   const mainOk = ok.includes(list[0][0]);
   if (mainOk) crawledOk.add(game);
   if (game === 'pp') items = mergeGameta(items);
-  itemRes[game] = { ok: mainOk && items.length > 0, items };
-  if (codeMap) codeRes[game] = { ok: true, codes: [...codeMap.values()] };
+  itemRes[game] = { ok: mainOk && items.length > 0, items, read, partial: warned.some(w => w.name === list[0][0]) };
+  if (codeRuns.some(r => r.answered)) codeRes[game] = { ok: true, ...gatherCodes(codeRuns) };
   const prev = health.games[game] || {};
   health.games[game] = {
     source: list.map(([n]) => n).join(' + '),
@@ -162,6 +159,7 @@ const dueGacha = Object.keys(SOURCES).filter(g => due.has(g));
 const keptItems = (feed.items || []).filter(i => !due.has(i.game));
 const dueOldItems = (feed.items || []).filter(i => due.has(i.game));
 
+extendSeasonPatch(dueOldItems); // before the merge: a season still running must not be dropped as ended
 let items = dueGacha.length ? mergeItems(dueOldItems, itemRes, now).filter(i => !/^tft-v\d/.test(i.id)) : []; // TFT is tracked by Set now, not by patch
 // Identity V: only seasons and events are tracked (essence banners run all season)
 if (due.has('idv')) {
@@ -183,12 +181,16 @@ items = items.filter(i => i.src !== 'sample');
 for (const e of endgameItems(now).filter(i => due.has(i.game))) { items = items.filter(i => i.id !== e.id); items.push(e); }
 // ZZZ endgame from the wiki cycle pages, corrected by the version notice
 if (due.has('zzz')) {
-  try { const notice = articles.filter(a => a.id.startsWith('zzz-ann-')).map(a => a.text).join('\n'); items = items.filter(i => !(i.game === 'zzz' && i.kind === 'endgame')); items.push(...await zzzEndgame(notice, now)); }
+  // a mode the wiki did not answer for keeps its running cycle (items past their end were already dropped)
+  try {
+    const notice = articles.filter(a => a.id.startsWith('zzz-ann-')).map(a => a.text).join('\n'), eg = await zzzEndgame(notice, now);
+    if (eg.length) { items = items.filter(i => !(i.game === 'zzz' && i.kind === 'endgame' && (!i.id.startsWith('zzz-endgame-') || eg.some(e => e.id === i.id)))); items.push(...eg); }
+  }
   catch (e) { log('LỖI  endgame ZZZ', e.message); }
 }
 // Honkai: Star Rail endgame from the wiki season pages (kept as it was when the wiki is unreachable)
 if (due.has('hsr')) {
-  try { const eg = await hsrEndgame(now); if (eg.length) { items = items.filter(i => !(i.game === 'hsr' && i.kind === 'endgame' && !eg.some(e => e.id === i.id) && i.id.startsWith('hsr-endgame-'))); for (const e of eg) { items = items.filter(i => i.id !== e.id); items.push(e); } } }
+  try { const eg = await hsrEndgame(now); items = [...items.filter(i => !eg.some(e => e.id === i.id)), ...eg]; }
   catch (e) { log('LỖI  endgame HSR', e.message); }
 }
 for (const [game, list] of Object.entries(livestreams)) for (const l of list) {
@@ -225,6 +227,7 @@ if (dueGacha.length) {
       const ctx = { anchor: new Date(+anchor + 20 * 864e5), window: patch ? [new Date(+new Date(patch.start) - 20 * 864e5), new Date(+new Date(patch.end) + 20 * 864e5)] : [new Date(+anchor - 30 * 864e5), new Date(+anchor + 90 * 864e5)] };
       try {
         const res = await extractPictures({ key, title: j.title, urls: j.images, ctx, sharp, cache: aiCache, now });
+        await write('ai-cache.json', aiCache);
         if (!res.ok) { ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}${res.cached ? ' (đã cache lỗi, thử lại sau)' : ''}`); continue; }
         const r = applyAiEvents(items, { game: j.game, ver: j.ver, events: res.events, url: j.url, by: res.by });
         ai.done.push(`${j.title}: ${res.events.length} event, thêm ${r.added}, điền quà ${r.filled} (${res.cached ? 'đã đọc trước đó' : res.by})`);
@@ -240,6 +243,7 @@ if (dueGacha.length) {
     const ctx = { anchor: new Date(+ps + 21 * 864e5), afterUpdate: new Date(+ps + 5 * 36e5), window: [new Date(+ps - 2 * 864e5), new Date(+pe + 30 * 864e5)] };
     try {
       const res = await extractBanners({ key: 'ban:' + keyOf(j.images), title: j.title, urls: j.images, ctx, sharp, cache: aiCache, now });
+      await write('ai-cache.json', aiCache);
       if (!res.ok) {
         if (res.cached) ai.done.push(`${j.title}: chờ thử lại`);
         else ai.failed.push(`${j.title}: ${res.tries.map(t => `${t.model} ${t.problems.slice(0, 2).join(', ')}`).join(' | ')}`);
@@ -255,7 +259,7 @@ if (dueGacha.length) {
     const text = Object.fromEntries(articles.map(a => [a.id, a.vi || a.text]));
     const entries = items.filter(i => i.kind === 'event' && new Date(i.end) > now).map(i => ({ id: i.id, title: i.title, text: i._text || text[i.id] || '' })).filter(e => e.text);
     if (entries.length) {
-      try { const r = await summarize(entries, aiCache); for (const i of items) if (r.summaries[i.id]) i.summary = r.summaries[i.id]; ai.summaries = `${Object.keys(r.summaries).length} event có tóm tắt, mới ${r.done} (Sonnet ${r.sonnet}), lỗi ${r.failed}, chờ ${r.waiting}`; log('AI tóm tắt:', ai.summaries); }
+      try { const r = await summarize(entries, aiCache); await write('ai-cache.json', aiCache); for (const i of items) if (r.summaries[i.id]) i.summary = r.summaries[i.id]; ai.summaries = `${Object.keys(r.summaries).length} event có tóm tắt, mới ${r.done} (Sonnet ${r.sonnet}), lỗi ${r.failed}, chờ ${r.waiting}`; log('AI tóm tắt:', ai.summaries); }
       catch (e) { ai.failed.push('tóm tắt: ' + e.message); }
     }
   }
@@ -330,6 +334,8 @@ if (dueGacha.length) {
   const prevLeaks = health.leaks?.sources && typeof health.leaks.sources === 'object' ? health.leaks.sources : {};
   const leakSourcesHealth = { ...prevLeaks };
   const allBannerItems = [...keptItems, ...items];
+  const seenBanners = [...(feed.items || []), ...allBannerItems];
+  state.released = rememberReleased(state.released, { items: seenBanners, now });
   const incomingUpcoming = [];
   let releasedByGame = new Map();
   let rawWikiNames = new Map();
@@ -341,7 +347,8 @@ if (dueGacha.length) {
       due,
       now,
       enabled: LEAK_SOURCES.wiki,
-      items: allBannerItems
+      items: allBannerItems,
+      released: state.released
     });
     rawWikiNames = wikiRes.rawNamesByGame || new Map();
     wikiErrors = wikiRes.errors || [];
@@ -399,6 +406,9 @@ if (dueGacha.length) {
     leakSourcesHealth.nanoka = { enabled: LEAK_SOURCES.nanoka, status: 'error', lastRun: now.toISOString(), count: 0, note: e.message };
     log('LỖI  nanoka', e.message);
   }
+
+  state.released = rememberReleased(state.released, { items: seenBanners, released: releasedByGame, now });
+  releasedByGame = new Map(Object.entries(state.released));
 
   // Corroboration pool for official Layer 1a signal (ii): wiki + nanoka + existing non-telegram upcoming
   const corrobForOfficial = new Map();
@@ -513,7 +523,7 @@ if (dueGacha.length) {
     if (nAlias) log('OK   bí danh nhân vật', nAlias);
   } catch (e) { log('LỖI  bí danh', e.message); }
   feed.upcoming = mergeUpcoming(
-    feed.upcoming || [],
+    stampAnnounced(feed.upcoming || [], articles),
     incomingAll,
     { due, items: allBannerItems, released: releasedByGame, crawledArticles: crawledArticleUrls, now }
   );
@@ -625,6 +635,8 @@ if (floatRes.pp) {
   items = items.filter(i => !gone.has(i.id));
 }
 const allItems = [...keptItems, ...items];
+extendSeasonPatch(allItems);
+if (dueGacha.length) feed.upcoming = estimateUpcomingDates(feed.upcoming || [], allItems, now);
 // Vietnamese titles for events that only have an English name (cached titles apply even without AI)
 const activeEvents = allItems.filter(i => i.kind === 'event' && new Date(i.end) > now);
 if (activeEvents.length) {
@@ -650,7 +662,7 @@ feed.codes = codes;
 if (dueGacha.length || !feed.updatedAt) feed.updatedAt = isoVN(now);
 health.updatedAt = now.toISOString();
 state.lastRun = now.toISOString();
-for (const g of crawledOk) state.lastGameRun[g] = now.toISOString();
+recordRun(state, crawledOk, now.toISOString(), scheduled);
 if (dueGacha.length) state.articles = articles.length;
 
 if (dueGacha.length) {

@@ -227,5 +227,6 @@ export async function crawlHoyolab(game, { seen = new Set(), summarized = null, 
   const covers = [...posts.filter(p => p.cover).map(p => { const t = twin(p); return { title: p.title, cover: t?.cover || p.cover, created: p.created.toISOString() }; })];
   // official Vietnamese post titles: version names in Vietnamese before the in-game notice is out
   const textRetried = needsTextBackfill.filter(p => retryText && retryText.has(p.id) && !p.error).map(p => p.id);
-  return { items, articles, covers, calendars, livestreams, summaries, viTitles: vi.map(v => v.title), seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), textRetried, note: `${posts.length} bài, đọc mới ${fresh.length}` };
+  const readIds = schedPosts.filter(p => p.text && !p.error).map(p => `${game}-post-${p.id}`);
+  return { items, readIds, articles, covers, calendars, livestreams, summaries, viTitles: vi.map(v => v.title), seenIds: posts.filter(p => p.text || seen.has(p.id)).map(p => p.id), textRetried, note: `${posts.length} bài, đọc mới ${fresh.length}` };
 }

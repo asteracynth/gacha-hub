@@ -93,6 +93,7 @@ export async function crawlWikiCodes(game, { fetchJson = http, now = Date.now() 
     const at = wt.search(/code/i);
     console.log(`[wiki ${game}] không đọc được dòng code nào. Mẫu trang:\n` + wt.slice(Math.max(0, at - 200), at + 1500));
   }
-  const warn = rows && bad * 2 > rows ? `wiki ${game}: ${bad}/${rows} dòng code có ngày hoặc phần thưởng không đọc được, có thể wiki đã đổi cấu trúc bảng` : null;
+  const warn = !rows ? `wiki ${game}: đọc được 0 dòng code, có thể wiki đã đổi cấu trúc bảng`
+    : bad * 2 > rows ? `wiki ${game}: ${bad}/${rows} dòng code có ngày hoặc phần thưởng không đọc được, có thể wiki đã đổi cấu trúc bảng` : null;
   return { codes, note: `${codes.length} code còn hiệu lực trên wiki`, ...(warn ? { warn } : {}) };
 }

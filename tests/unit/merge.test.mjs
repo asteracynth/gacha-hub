@@ -120,7 +120,7 @@ test('mergeItems drops rule items and withdrawn crawler items, replaces covered 
   const now = new Date('2026-06-15T12:00:00+07:00');
   const oldItems = [
     { id: 'gi-v5.5-predicted', game: 'gi', kind: 'patch', title: 'Phiên bản 5.5', start: '2026-06-20T10:00:00+07:00', end: '2026-08-01T10:00:00+07:00', src: 'rule', predicted: true },
-    { id: 'gi-ann-withdrawn', game: 'gi', kind: 'event', title: 'Withdrawn', start: '2026-06-10T10:00:00+07:00', end: '2026-06-25T10:00:00+07:00', src: 'official' },
+    { id: 'gi-ann-withdrawn', missed: 2, game: 'gi', kind: 'event', title: 'Withdrawn', start: '2026-06-10T10:00:00+07:00', end: '2026-06-25T10:00:00+07:00', src: 'official' },
     { id: 'gi-live-future', game: 'gi', kind: 'livestream', title: 'Livestream 5.5', start: '2026-06-18T19:00:00+07:00', end: '2026-06-18T21:00:00+07:00', src: 'official' },
     { id: 'gi-cal-festival', game: 'gi', kind: 'event', title: 'Windblume Festival', start: '2026-06-12T10:00:00+07:00', end: '2026-06-24T10:00:00+07:00', reward: 'Primogem ×1000', free: true }
   ];

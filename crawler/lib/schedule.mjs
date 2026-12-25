@@ -52,7 +52,24 @@ function parseOnly(only) {
   return list.length ? list : null;
 }
 
-export function dueGames(prefs, lastGameRun, now = new Date(), { force = false, only = null, games = CRAWL_GAMES, toleranceMs = TOLERANCE_MS, patchStarts = null } = {}) {
+// Only a cron run moves the schedule clock: a manual crawl must not make the next cron runs skip.
+export function isScheduledRun(env = {}) {
+  return env.GITHUB_EVENT_NAME === 'schedule' && !String(env.CRAWL_FORCE || '').trim() && !String(env.CRAWL_ONLY || '').trim();
+}
+
+export function recordRun(state, games, nowIso, scheduled) {
+  state.lastGameRun ||= {};
+  state.lastScheduledRun ||= {};
+  for (const g of games) {
+    if (scheduled) state.lastScheduledRun[g] = nowIso;
+    // first manual crawl: the clock stays at the last crawl before it
+    else if (!state.lastScheduledRun[g] && state.lastGameRun[g]) state.lastScheduledRun[g] = state.lastGameRun[g];
+    state.lastGameRun[g] = nowIso;
+  }
+}
+
+// lastScheduledRun: given by cron runs only; the cadence is then counted from it, patch checkpoints from any crawl
+export function dueGames(prefs, lastGameRun, now = new Date(), { force = false, only = null, games = CRAWL_GAMES, toleranceMs = TOLERANCE_MS, patchStarts = null, lastScheduledRun = null } = {}) {
   const onlyList = parseOnly(only);
   if (onlyList) {
     const valid = new Set(games);
@@ -77,7 +94,8 @@ export function dueGames(prefs, lastGameRun, now = new Date(), { force = false, 
     const lastMs = Date.parse(last);
     if (!Number.isFinite(lastMs)) { due.push(game); continue; }
     const intervalMs = Math.max(0, everyHours * 36e5 - toleranceMs);
-    if (nowMs - lastMs >= intervalMs) { due.push(game); continue; }
+    const clockMs = Date.parse(lastScheduledRun?.[game]);
+    if (nowMs - (Number.isFinite(clockMs) ? clockMs : lastMs) >= intervalMs) { due.push(game); continue; }
     if (patchMap && hasCrossedPatchCheckpoint(patchMap[game], lastMs, nowMs)) due.push(game);
   }
   return due;
