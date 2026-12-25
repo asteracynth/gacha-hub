@@ -357,7 +357,7 @@ function viewCalendar() {
         let el;
         if (point) el = `<button class="mk" data-item="${id}" aria-label="${esc(lab)}" title="${esc(lab)}" style="left:${a0-9}px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${g.c}"/><path d="M10 8l6 4-6 4z" fill="#1E1B3A"/></svg></button>`;
         else {
-          const st = i.kind === 'banner' ? `background:${g.c};border-color:${g.c}` : i.kind === 'event' ? `background:var(--card);border-color:${g.c}` : i.kind === 'endgame' ? `background:repeating-linear-gradient(90deg,${g.t} 0 10px,var(--card) 10px 14px);border-color:${g.c};border-style:dotted` : `background:repeating-linear-gradient(135deg,${g.c} 0 5px,${g.t} 5px 10px);border-color:${g.c}`;
+          const st = i.kind === 'banner' ? `background:${g.c};border-color:${g.c}` : i.kind === 'event' ? `background:var(--card);border-color:${g.c}` : i.kind === 'endgame' ? `background:repeating-linear-gradient(90deg,${g.t} 0 10px,#fff 10px 14px);border-color:${g.c};border-style:dotted` : `background:repeating-linear-gradient(135deg,${g.c} 0 5px,${g.t} 5px 10px);border-color:${g.c}`;
           const cls = i.kind === 'event' ? ' ev' : i.kind === 'patch' ? ' pt' : '';
           // a short event is drawn wide enough for its name
           // a livestream mark over the start of a version name pushes the name past it

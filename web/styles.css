@@ -130,7 +130,7 @@ nav.tabs a[aria-current=page] span{display:inline}
 .gbar{position:absolute;top:4px;height:24px;border-radius:8px;border:2px solid;padding:0;z-index:1;display:flex;align-items:center;overflow:hidden;font-size:12px;font-weight:600;color:#1E1B3A;text-align:left}
 .gbar .gl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px;line-height:1.2;flex:none;max-width:100%}
 .gbar.ev{color:var(--ink)}
-.gbar.pt .gl{background:color-mix(in srgb,var(--card) 82%,transparent);border-radius:5px;margin-left:3px;padding:1px 6px}
+.gbar.pt .gl{background:rgba(255,255,255,.82);border-radius:5px;margin-left:3px;padding:1px 6px}
 .glab{position:absolute;top:4px;height:24px;display:flex;align-items:center;padding:0 4px;white-space:nowrap;font-size:12px;font-weight:600;color:var(--ink);background:none;border:0;z-index:1}
 .mk{position:absolute;top:3px;height:26px;display:flex;align-items:center;gap:4px;border:0;background:var(--card);border-radius:13px;padding:0 4px;box-shadow:0 1px 3px rgba(30,27,58,.25);font-size:12px;font-weight:600;white-space:nowrap;z-index:3;color:var(--ink)}
 .mk svg{flex:none}
