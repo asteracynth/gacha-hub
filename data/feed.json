@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:41:00+07:00",
+ "updatedAt": "2026-12-25T13:50:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -34,8 +34,8 @@
   {
    "id": "gi-ann-22034",
    "game": "gi",
-   "start": "2026-12-04T06:30:00+07:00",
-   "end": "2027-01-14T09:59:00+07:00",
+   "start": "2026-12-04T19:30:00+07:00",
+   "end": "2027-01-14T22:59:00+07:00",
    "src": "official",
    "img": "img/gi/70d56aff1a36d8.webp",
    "url": "https://act.hoyoverse.com/ys/event/e20261204album/index.html?game_biz=hk4e_global",
@@ -47,168 +47,6 @@
    "free": false,
    "summary": "Trạm Kỷ Niệm Teyvat là sổ tay kỷ niệm ghi lại câu chuyện và trải nghiệm của đội ngũ phát triển qua các chặng đường đã qua. Hiện thư viện đã mở chương Nhà Lữ Hành và Paimon, các chương tiếp theo sẽ lần lượt mở miễn phí. Nhà Lữ Hành có hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật trong game để tham gia. Bài viết không nêu phần thưởng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/76d0f22cdbdba3f48b1020cb2e59f6dc_8645878979330067693_transformed.jpg"
-  },
-  {
-   "id": "gi-v7.3",
-   "game": "gi",
-   "kind": "patch",
-   "title": "Phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\"",
-   "titleEn": "The World She Loves",
-   "start": "2026-12-15T16:00:00+07:00",
-   "end": "2027-01-26T16:00:00+07:00",
-   "src": "official",
-   "img": "img/gi/465d13854af75b.webp",
-   "version": "7.3",
-   "notice": "Nhà Lữ Hành thân mến:\nDưới đây là nội dung cập nhật và đền bù của phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\".\n\n〓Nội Dung Đền Bù〓\nĐền bù đóng server cập nhật: Nguyên Thạch ×300 (Đóng server bảo trì mỗi giờ đền bù 60 Nguyên Thạch)\nĐền bù sửa lỗi: Nguyên Thạch ×300 (Vui lòng tham khảo thư đền bù tương ứng để xem các mục đền bù)\n\n〓Phạm Vi Đền Bù〓\nĐền bù đóng server cập nhật: Nhà Lữ Hành đạt hạng mạo hiểm từ cấp 5 trở lên trước 2026/12/16 06:00.\nThời gian nhận đến trước khi kết thúc phiên bản 7.3.\n\nĐền bù sửa lỗi: Nhà Lữ Hành đạt hạng mạo hiểm từ cấp 5 trở lên trước 2026/12/16 06:00.\nNhà Lữ Hành vui lòng online nhận thư trước 2026/12/19 06:00.\n\nTrong vòng 5 giờ sau khi hoàn thành bảo trì, tổ chế tác sẽ gửi bồi thường đến Nhà Lữ Hành qua thư trong game. Thư có thời hạn 30 ngày, hãy kịp thời nhận nhé.\n\n〓Thời Gian Cập Nhật〓\nBắt đầu từ 2026/12/16 06:00, dự kiến hoàn thành sau 5 tiếng.\n\n〓Cách Cập Nhật Client〓\nPC: Sau khi đóng game, mở lại trình khởi chạy, nhấn cập nhật.\niOS: Vào App Store, nhấn cập nhật.\nAndroid: Sau khi vào trò chơi, hoàn thành cập nhật theo thông báo trong game.\nPlayStation®: Mở giao diện Hệ Thống - Chọn Genshin Impact - Nhấn nút OPTIONS trên tay cầm - Chọn Xác Nhận Cập Nhật (Check for Update).\nXbox Series X|S: Mở giao diện chính của hệ thống - Chọn \"Trò Chơi & Ứng Dụng Của Tôi\" - Chọn \"Quản Lý\" - Tìm Genshin Impact ở trang \"Cập Nhật\" và xác nhận cập nhật.\n\nNếu gặp bất kỳ vấn đề nào về cài đặt, hãy liên hệ CSKH, chúng tôi sẽ giúp bạn giải quyết.\n\n〓Nội Dung Cập Nhật〓\n(I) Nhân Vật Mới\nVương Miện Băng Tái Sinh - Anastasya (Băng) (5★)◇ Gnosis: Băng\n◇ Vũ khí: Cung\n◇ Nữ Hoàng của toàn Snezhnaya, người mà Fatui luôn trung thành, Ma Thần Băng thề chống lại Thiên Lý.\n\nAnastasya là một nhân vật Nguyên Tố Băng có thể đồng thời giúp đội ngũ kích hoạt phản ứng Tinh-Siêu Dẫn/Tinh-Khuếch Tán, đồng thời có thể linh hoạt lựa chọn phương thức tấn công trong sân hoặc ngoài sân.\n\nHầu Cận Băng Cung - Danica (Lôi) (5★)◇ Chốt Tinh Tú: Lôi\n◇ Vũ khí: Trọng Kiếm\n◇ Hầu gái trưởng của Cung Điện Zapolyarny, hành sự cẩn thận, chiến lực mạnh mẽ.\n\nDanica là nhân vật Nguyên Tố Lôi chuyên hỗ trợ đồng đội, có thể khiến đồng đội kích hoạt phản ứng Tinh-Siêu Dẫn.\n\n(II) Trang Bị Mới\nVũ Khí Giới Hạn\n\nCung - Ngày Bạc (5★)Khi người trang bị thi triển Kỹ Năng Nguyên Tố hoặc Kỹ Năng Nộ, nhận hiệu ứng \"Di Lễ Vương Miện Nhạt Màu\": Tăng Tấn Công và Sát Thương Bạo Kích của phản ứng Tinh Tú Lấp Lánh. Trong thời gian hiệu ứng duy trì, khi người trang bị kích hoạt phản ứng Tinh Tú Lấp Lánh hoặc gây sát thương phản ứng Tinh Tú Lấp Lánh, thời gian duy trì hiệu ứng sẽ được gia hạn, đồng thời hồi phục Năng Lượng Nguyên Tố cho người trang bị.\nNgười trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên.\n\nTrọng Kiếm - Thủy Triều Mùa Xuân (5★)Người trang bị tăng Tấn Công. Khi đòn đánh thuộc Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận hiệu quả \"Chuẩn Mực Hầu Cận\": Tăng sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả sẽ được cường hóa: Tăng thêm Tấn Công của người trang bị và sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra.\nNgười trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên.\n\n◆ Vũ khí giới hạn có thể nhận được thông qua Cầu Nguyện, vui lòng theo dõi thông báo sự kiện chính thức để biết thêm chi tiết.\n\nVũ Khí Sự Kiện\n\nTrọng Kiếm - Nanh Sư Tử Rực Lửa (4★)Sau khi người trang bị không ra trận một khoảng thời gian, nhận hiệu quả \"Hoán Sinh Tinh Hỏa\": Tăng Tấn Công. Khi người trang bị xuất trận trong chiến đấu sẽ gây sát thương phạm vi lên các kẻ địch ở gần.\nKhi người trang bị không ở ngoài trận quá một khoảng thời gian nhất định, hiệu ứng \"Hoán Sinh Tinh Hỏa\" sẽ bị xóa bỏ.\n\n◆ Trọng Kiếm - Nanh Sư Tử Rực Lửa và nguyên liệu tinh luyện của nó có thể nhận được trong sự kiện \"Bài Ca Của Gió Và Tên Của Hoa\".\n\nThánh Di Vật Mới\n\nBuổi Đầu Của Lịch Sử (4★ - 5★)◇ Bộ 2 món: Tấn Công tăng 18%.\n◇ Bộ 4 món: Khi người trang bị thi triển Kỹ Năng Nguyên Tố, Kỹ Năng Nộ hoặc thực hiện Tấn Công Thường, sẽ nhận được 1 \"Ánh Sao\", tối đa sở hữu 2. Khi có Ánh Sao, người trang bị sẽ nhận được \"Ánh Sáng Bất Diệt\": Sát Thương Nguyên Tố Băng gây ra tăng 20% Tỷ Lệ Bạo Kích, nếu sát thương đó là sát thương phản ứng Tinh Tú Lấp Lánh, Tỷ Lệ Bạo Kích tăng thêm 20%. Khi người trang bị trong trận, mỗi 3s sẽ xóa 1 Ánh Sao. Sau khi toàn bộ Ánh Sao đã tắt, sẽ xóa bỏ Ánh Sáng Bất Diệt.\n\nPhụng Trời Dẫn Ngọc (4★ - 5★)◇ Bộ 2 món: Tăng 20% Hiệu Quả Nạp Nguyên Tố.\n◇ Bộ 4 món: Sát thương Kỹ Năng Nguyên Tố và Kỹ Năng Nộ của người trang bị tăng 25%. Khi Đèn Tiêu bay lên lần nữa, có lẽ sẽ nhận được chúc phúc hoàn toàn mới...\n\nCách nhận: Khiêu chiến Bí Cảnh Chúc Phúc \"Vết Sẹo Bị Bóng Tối Ăn Mòn\" tại Novokitezhgrad, Snezhnaya.\n\n(III) Cốt Truyện Mới\nNhiệm Vụ Ma Thần\n\nChương 7 - Màn 7 \"Gửi Bình Minh Thuần Khiết\"Mở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm vụ:\n• Hạng mạo hiểm ≥18\n• Hoàn thành Nhiệm Vụ Ma Thần Chương 7 - Màn 6 \"Ngày Hôm Qua Gửi Từ Bờ Bên Kia\"\n◇ Nhiệm vụ này hỗ trợ sử dụng tính năng Chế Độ Chuyên Tâm\n\nChương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\"Mở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm vụ:\n• Hạng mạo hiểm ≥18\n• Hoàn thành Nhiệm Vụ Ma Thần Chương 7 - Màn 7 \"Gửi Bình Minh Thuần Khiết\"\n◇ Nhiệm vụ này hỗ trợ sử dụng tính năng Chế Độ Chuyên Tâm\n\n※ Nhà Lữ Hành có Hạng mạo hiểm ≥18 và đã hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\", dù chưa hoàn thành các chương tiền truyện của Nhiệm Vụ Ma Thần: Chương 7 (như Bài Ca Không Nguyệt - Màn 10), vẫn có thể dịch chuyển đến Snezhnaya qua điểm dịch chuyển tự động mở khóa và trực tiếp nhận Nhiệm Vụ Ma Thần: Chương 7 - Màn 1 \"Đất Nước Của Tuyết Không Được Thần Thương Yêu\".\n\nNhiệm Vụ Thế Giới\n\nTu Dưỡng Của Nữ Hầu Hoàng GiaMở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm …",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/08/7ac35f89e24e2f5618b5322ee6e1b4a6_646674003696989439_transformed.png"
-  },
-  {
-   "id": "gi-ann-22037",
-   "game": "gi",
-   "start": "2026-12-15T21:00:00+07:00",
-   "end": "2027-01-05T16:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/8d04e46a436647.webp",
-   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Nhân Vật (5 Sao)\n| Tăng Xác Suất Nhân Vật (4 Sao)\n|\nSau khi cập nhật phiên bản 7.3\n-\n2027/01/05 17:59\n| Vương Miện Băng Tái Sinh - Anastasya (Băng)\n| Chiến Khuyển Thần Tốc - Alyosha (Lôi)\n|\nSao Đêm Kỳ Ảo - Layla (Băng)\n|\nĐộ Ngọt Vô Hại\n- Sucrose (Phong)\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 5 sao giới hạn Vương Miện Băng Tái Sinh - Anastasya (Băng) sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 4 sao Chiến Khuyển Thần Tốc - Alyosha (Lôi), Sao Đêm Kỳ Ảo - Layla (Băng), Độ Ngọt Vô Hại - Sucrose (Phong) sẽ tăng mạnh!\n※ Trong các nhân vật ở trên, nhân vật giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n※ Lần cầu nguyện này là sự kiện Cầu Nguyện Nhân Vật, số lần đảm bảo của sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2 sẽ được tính chung, đồng thời được tích lũy trong sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n※ Trong thời gian mở Cầu Nguyện, sẽ mở sự kiện dùng thử nhân vật Thử Thân Thủ, Nhà Lữ Hành có thể sử dụng đội hình cố định có chứa nhân vật dùng thử để vượt ải chỉ định và thử nghiệm tính năng. Sau khi vượt qua thử thách sẽ nhận được phần thưởng tương ứng!\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Bình Minh Sau Đêm Dài",
-   "titleEn": "Darkest Night Turns to Dawn",
-   "featured": [
-    "Anastasya"
-   ],
-   "fourStar": [
-    "Alyosha",
-    "Layla",
-    "Sucrose"
-   ],
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg",
-   "portrait": "img/gi/4bac357b30b66a.webp"
-  },
-  {
-   "id": "gi-ann-22038",
-   "game": "gi",
-   "start": "2026-12-15T21:00:00+07:00",
-   "end": "2027-01-05T16:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/c7e5c195a8c11d.webp",
-   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Nhân Vật (5 Sao)\n| Tăng Xác Suất Nhân Vật (4 Sao)\n|\nSau khi cập nhật phiên bản 7.3\n-\n2027/01/05 17:59\n| Hầu Cận Băng Cung - Danica (Lôi)\n| Chiến Khuyển Thần Tốc - Alyosha (Lôi)\n|\nSao Đêm Kỳ Ảo - Layla (Băng)\n|\nĐộ Ngọt Vô Hại\n- Sucrose (Phong)\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 5 sao giới hạn Hầu Cận Băng Cung - Danica (Lôi) sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 4 sao Chiến Khuyển Thần Tốc - Alyosha (Lôi), Sao Đêm Kỳ Ảo - Layla (Băng), Độ Ngọt Vô Hại - Sucrose (Phong) sẽ tăng mạnh!\n※ Trong các nhân vật ở trên, nhân vật giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n※ Lần cầu nguyện này là sự kiện Cầu Nguyện Nhân Vật-2, số lần đảm bảo của sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2 sẽ được tính chung, đồng thời được tích lũy trong sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n※ Trong thời gian mở Cầu Nguyện, sẽ mở sự kiện dùng thử nhân vật Thử Thân Thủ, Nhà Lữ Hành có thể sử dụng đội hình cố định có chứa nhân vật dùng thử để vượt ải chỉ định và thử nghiệm tính năng. Sau khi vượt qua thử thách sẽ nhận được phần thưởng tương ứng!\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Lễ Nghi Dâng Sao",
-   "titleEn": "In the Pale Star's Service",
-   "featured": [
-    "Danica"
-   ],
-   "fourStar": [
-    "Alyosha",
-    "Layla",
-    "Sucrose"
-   ],
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8e614600df055290f8356bfc39ecd61a_4872811624330493793_transformed.jpg",
-   "portrait": "img/gi/eb162dd231ff8d.webp"
-  },
-  {
-   "id": "gi-ann-22043",
-   "game": "gi",
-   "start": "2026-12-15T21:00:00+07:00",
-   "end": "2027-01-05T16:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/f4c8050067b856.webp",
-   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận nhiều vũ khí và nhân vật trong sự kiện cầu nguyện \"Thân Hình Thần Đúc\" để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Vũ Khí (5 Sao)\n| Tăng Xác Suất Vũ Khí (4 Sao)\n|\nSau khi cập nhật phiên bản 7.3\n-\n2027/01/05 17:59\n| Cung - Ngày Bạc\n\nTrọng Kiếm - Thủy Triều Mùa Xuân\n| Cung - Giai Điệu Gió Thoảng\n|\nKiếm Đơn - Tiếng Hét Của Rồng\n|\nTrọng Kiếm - Vũ Tài\n|\nVũ Khí Cán Dài - Thương Tây Phong\n|\nPháp Khí - Mảnh Chương Tế Lễ\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận vũ khí 5 sao giới hạn Cung - Ngày Bạc, Trọng Kiếm - Thủy Triều Mùa Xuân sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận vũ khí 4 sao giới hạn Cung - Giai Điệu Gió Thoảng, vũ khí 4 sao Kiếm Đơn - Tiếng Hét Của Rồng, Trọng Kiếm - Vũ Tài, Vũ Khí Cán Dài - Thương Tây Phong, Pháp Khí - Mảnh Chương Tế Lễ sẽ tăng mạnh!\n● Trong thời gian sự kiện, có thể sử dụng Định Chuẩn Thần Đúc để tiến hành định chuẩn đối với vũ khí UP 5 sao kỳ này là Cung - Ngày Bạc hoặc Trọng Kiếm - Thủy Triều Mùa Xuân, các thông tin khác về \"Định Chuẩn Thần Đúc\" có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện để xem.\n※ Trong các vũ khí ở trên, vũ khí giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
-   "kind": "banner",
-   "bannerType": "weapon",
-   "title": "Thân Hình Thần Đúc",
-   "titleEn": "Epitome Invocation",
-   "featured": [],
-   "fourStar": [],
-   "weapon": "Ngày Bạc & Thủy Triều Mùa Xuân",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/076de6bb31bf170b6cc119466f623a89_242021472982806498_transformed.jpg"
-  },
-  {
-   "id": "gi-ann-22040",
-   "game": "gi",
-   "start": "2026-12-15T21:00:00+07:00",
-   "end": "2027-01-26T17:00:00+07:00",
-   "src": "official",
-   "img": "img/gi/ab78878002e9dd.webp",
-   "notice": "Khi Nhà Lữ Hành đạt hạng mạo hiểm và đáp ứng các điều kiện cần trước tương ứng, sẽ tự động nhận Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\".\nHoàn thành \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\" có thể nhận được phần thưởng nhiệm vụ đặc biệt: \"Món Quà Nhỏ Dành Cho Danica\", công thức \"Bánh Cuộn Giòn Quả Mọng\".\n※ Dùng \"Món Quà Nhỏ Dành Cho Danica\", có thể đổi kiểu phụ kiện tóc khác cho Danica.\n\n〓Thời Gian Mở Nhiệm Vụ〓\nMở vĩnh viễn sau khi cập nhật phiên bản 7.3\n※ Hoàn thành toàn bộ nhiệm vụ Tu Dưỡng Của Nữ Hầu Hoàng Gia cần 6 ngày, Nhà Lữ Hành hãy sắp xếp thời gian hợp lý.\n\n〓Điều Kiện Cần Trước Của Nhiệm Vụ〓\nHạng mạo hiểm ≥18\nHoàn thành Nhiệm Vụ Ma Thần: Chương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\"\nMở khóa Nơi Tụ Họp: Cục Vận Tải Đường Sắt Hoàng Gia và nâng cấp Nơi Tụ Họp lên cấp 2",
-   "approxStart": true,
-   "kind": "event",
-   "title": "Tu Dưỡng Của Nữ Hầu Hoàng Gia",
-   "fullTitle": "Giới Thiệu Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\"",
-   "titleEn": "Palace Maid's Discipline",
-   "free": false,
-   "reward": "A Small Gift for Danica, Berry Crumble Roll",
-   "summary": "Nhiệm vụ thế giới “Tu Dưỡng Của Nữ Hầu Hoàng Gia” tự động được nhận khi đạt Hạng Mạo Hiểm 18 trở lên và hoàn thành các điều kiện tiên quyết, gồm Nhiệm Vụ Ma Thần Chương 7 - Màn 8 và mở khóa Nơi Tụ Họp Cục Vận Tải Đường Sắt Hoàng Gia nâng lên cấp 2. Hoàn thành nhiệm vụ nhận được “Món Quà Nhỏ Dành Cho Danica”, chứa công thức “Bánh Cuộn Giòn Quả Mọng”. Món quà này cũng có thể dùng để đổi kiểu phụ kiện tóc khác cho Danica.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/51064be73d6781d9df9fb47f49a16609_9040920431975001183_transformed.jpg"
-  },
-  {
-   "id": "gi-ann-22041",
-   "game": "gi",
-   "start": "2026-12-15T21:00:00+07:00",
-   "end": "2026-12-30T22:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/ceb1a357bc0a37.webp",
-   "notice": "Túi Hỗ Trợ Mạo Hiểm kỳ 54 đã được bày bán hạn giờ trong cửa hàng!\n\n〓Túi Giáo Trình Hỗ Trợ Mạo Hiểm〓\nThời gian mở bán: Sau khi cập nhật phiên bản 7.3 - 2026/12/30 23:59\nĐiều kiện mua: Hạng mạo hiểm ≥25\nTúi quà gồm: Quà Chia Sẻ Mỹ Đức ×25, Mora ×150.000\nGiá ưu đãi: Giảm giá hạn giờ 10%, giá sau giảm là 680 Đá Sáng Thế, chỉ có thể mua 3 lần trong thời gian mở bán.\n※ Quà Chia Sẻ Mỹ Đức: Sau khi dùng, có thể chọn bất kỳ 1 loại trong số tất cả nguyên liệu bồi dưỡng thiên phú 3 sao của phiên bản hiện tại.\n\n〓Túi Khoáng Sản Trợ Lực Mạo Hiểm〓\nThời gian mở bán: Sau khi cập nhật phiên bản 7.3 - 2026/12/30 23:59\nĐiều kiện mua: Hạng mạo hiểm ≥25\nTúi quà gồm: Ma Khoáng Tinh Đúc ×100, Mora ×100.000\nGiá ưu đãi: Giảm giá hạn giờ 10%, giá sau giảm là 680 Đá Sáng Thế, chỉ có thể mua 5 lần trong thời gian mở bán.",
-   "kind": "event",
-   "title": "Túi Hỗ Trợ Mạo Hiểm",
-   "fullTitle": "Bán \"Túi Hỗ Trợ Mạo Hiểm\" Hạn Giờ Kỳ 54",
-   "titleEn": "Adventurer's Booster Bundles",
-   "free": false,
-   "summary": "Túi Hỗ Trợ Mạo Hiểm kỳ 54 được bày bán có thời hạn trong cửa hàng, yêu cầu Hạng Mạo Hiểm 25 trở lên. Túi Giáo Trình Hỗ Trợ Mạo Hiểm gồm 25 Quà Chia Sẻ Mỹ Đức và 150.000 Mora, còn Túi Khoáng Sản Trợ Lực Mạo Hiểm gồm 100 Ma Khoáng Tinh Đúc và 100.000 Mora. Cả hai túi đều được giảm giá 10% còn 680 Đá Sáng Thế, với giới hạn mua 3 lần cho túi giáo trình và 5 lần cho túi khoáng sản.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/7f04da7f1b3bc1556146c54fa4efe489_1712293710350777372_transformed.jpg"
-  },
-  {
-   "id": "gi-ann-22042",
-   "game": "gi",
-   "start": "2026-12-15T21:00:00+07:00",
-   "end": "2027-01-25T02:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/0929ae02b4de49.webp",
-   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận được những phần thưởng phong phú trong Nhật Ký Hành Trình, mở khoá \"Nhật Ký Hành Trình Trân Châu\" hoặc \"Bài Ca Trân Châu\" để nhận Mối Duyên Vương Vấn và vũ khí 4 sao chỉ định! Trực tiếp mua Bài Ca Trân Châu để nhận được danh thiếp đặc biệt \"Nhật Ký Hành Trình - Để Lại\", bản vẽ đồ trang trí đặc biệt của Nhật Ký Hành Trình \"Món Quà Của Sự Mở Màn\", Bụi Khai Sáng.\n\n〓Thời Gian Sự Kiện〓\nSau khi cập nhật phiên bản 7.3 - 2027/01/25 03:59\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥20\n\n〓Giới Thiệu Sự Kiện〓\n● Sau khi mở mỗi kỳ sự kiện Nhật Ký Hành Trình, Nhật Ký Hành Trình Trái Đất cũng sẽ mặc định mở khóa. Nhà Lữ Hành còn có thể nhận thêm thưởng bằng cách mở khóa Nhật Ký Hành Trình Trân Châu hoặc Bài Ca Trân Châu. Mua trực tiếp Bài Ca Trân Châu để nhận ưu đãi.\n※ Nhà Lữ Hành đã mở khóa Nhật Ký Hành Trình Trân Châu, nếu cần có thể bổ sung phần giá chênh lệch để mua Bài Ca Hành Trình là có thể mở khoá Bài Ca Trân Châu.\n※ 2027/01/25 02:59 sẽ đóng giao dịch mua Nhật Ký Hành Trình Trân Châu, Bài Ca Trân Châu và Bài Ca Hành Trình trong Nhật Ký Hành Trình lần này. Nhà Lữ Hành vẫn có thể hoàn thành nhiệm vụ Nhật Ký Hành Trình và nhận phần thưởng sau khi giao dịch mua đã đóng. Nhà Lữ Hành vui lòng chú ý thời gian mua và mở của Nhật Ký Hành Trình.\n● Sau khi mở khoá Nhật Ký Hành Trình Trân Châu hoặc Bài Ca Trân Châu, có thể nhận được hiệu quả phúc lợi tương tự Sử Ký, khi mua Sử Ký tương ứng trong Thiên Tinh Kỳ Vực sẽ được hưởng ưu đãi. Tương tự, nếu Nhà Lữ Hành đã mở khoá Sử Ký Vượt Muôn Cõi hoặc Sử Thi Vượt Muôn Cõi, có thể nhận được hiệu quả phúc lợi tương tự Nhật Ký Hành Trình, khi mua Nhật Ký Hành Trình tương ứng ở Teyvat sẽ được hưởng ưu đãi. Có thể xem chi tiết tại nút Phúc Lợi trong giao diện mua Nhật Ký Hành Trình hoặc Sử Ký. Hiệu quả phúc lợi kỳ này chỉ có hiệu lực một lần.\n● Thời gian bắt đầu và kết thúc của mỗi kỳ Nhật Ký Hành Trình và Sử Ký là giống nhau, Nhà Lữ Hành vui lòng chú ý thời gian và kịp thời nhận thưởng.",
-   "kind": "event",
-   "title": "Nhật Ký Hành Trình Để Lại",
-   "fullTitle": "Giới Thiệu Sự Kiện \"Nhật Ký Hành Trình Để Lại\"",
-   "titleEn": "Bequeathed Bounty",
-   "free": false,
-   "summary": "Nhật Ký Hành Trình là sự kiện nhận thưởng theo tiến độ nhiệm vụ, yêu cầu hạng mạo hiểm từ 20 trở lên. Nhà Lữ Hành có thể mở khoá Nhật Ký Hành Trình Trân Châu hoặc Bài Ca Trân Châu để nhận thêm thưởng, còn mua trực tiếp Bài Ca Trân Châu sẽ có thêm ưu đãi. Phần thưởng gồm Mối Duyên Vương Vấn, vũ khí 4 sao chỉ định, danh thiếp đặc biệt, bản vẽ đồ trang trí và Bụi Khai Sáng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/747d35cb631a9992a467792729317724_7376063538330464480_transformed.jpg"
-  },
-  {
-   "id": "gi-ann-20661",
-   "game": "gi",
-   "start": "2026-12-15T21:00:00+07:00",
-   "end": "2027-01-26T17:00:00+07:00",
-   "src": "official",
-   "img": "img/gi/e73dd60c7761ea.webp",
-   "notice": "〓Thưởng Sự Kiện〓\n\n〓Thời Gian Sự Kiện〓\nMở xuyên suốt trong thời gian phiên bản 7.3\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥32\nVà hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\"\nHoàn thành Nhiệm Vụ Thế Giới \"Chiến Trường Xúc Xắc, Mèo Và Thẻ Bài\"\n\n〓Giới Thiệu Sự Kiện〓\n● Sau khi mở sự kiện, Nhà Lữ Hành có thể đến chỗ \"Tiểu Hoàng Tử\" trong Quán Rượu Đuôi Mèo để chọn ải và khiêu chiến.\n● Sự kiện lần này bao gồm 4 ải, một số ải sẽ có điều kiện thắng hoặc thua chỉ định khác nhau. Mỗi ải còn có quy tắc đặc biệt liên quan mật thiết đến điều kiện thắng hoặc thua.\n● Nhà Lữ Hành cần tận dụng triệt để quy tắc đặc biệt, né tránh các điều kiện thua để hoàn thành khiêu chiến.\n● Sau khi hoàn thành ải khiêu chiến, Nhà Lữ Hành sẽ nhận được phần thưởng của ải tương ứng.",
-   "approxStart": true,
-   "kind": "event",
-   "title": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện",
-   "fullTitle": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Trận Chiến Khéo Léo",
-   "titleEn": "Genius Invokation TCG",
-   "free": false,
-   "summary": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện là sự kiện khiêu chiến gồm 4 ải, mỗi ải có điều kiện thắng thua và quy tắc đặc biệt riêng. Nhà Lữ Hành cần hoàn thành các nhiệm vụ điều kiện, sau đó đến chỗ \"Tiểu Hoàng Tử\" trong Quán Rượu Đuôi Mèo để chọn ải, tận dụng quy tắc và tránh điều kiện thua. Hoàn thành mỗi ải sẽ nhận được phần thưởng tương ứng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/ef1122dd2ecbb781ac43a4b0965ef182_7095363590189262107.jpg"
-  },
-  {
-   "id": "gi-ann-21971",
-   "game": "gi",
-   "start": "2026-12-15T21:00:00+07:00",
-   "end": "2027-01-26T13:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/87faef2fb6c19b.webp",
-   "notice": "Sau khi cập nhật phiên bản, khu vực Snezhnaya mới sẽ được mở khóa: Novokitezhgrad, Đỉnh Sải Cánh.\nHoàn thành nhiệm vụ thám hiểm tương ứng trong thời gian quy định sẽ nhận được phần thưởng thêm: Nguyên Thạch ×400.\n\n〓Thời Hạn Nhận Thưởng〓\nSau khi cập nhật phiên bản 7.2 - 2027/01/26 14:59",
-   "approxStart": true,
-   "kind": "event",
-   "title": "Nơi Tinh Thạch Mọc Lên Như Rừng",
-   "fullTitle": "Nơi Tinh Thạch Mọc Lên Như Rừng: Hoàn thành nhiệm vụ thám hiểm trong thời gian quy định để nhận thêm phần thưởng Nguyên Thạch ×400",
-   "titleEn": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
-   "free": true,
-   "reward": "Primogem ×400",
-   "summary": "Nơi Tinh Thạch Mọc Lên Như Rừng mở khóa khu vực mới ở Snezhnaya gồm Novokitezhgrad và Đỉnh Sải Cánh sau khi cập nhật phiên bản. Hoàn thành nhiệm vụ thám hiểm tương ứng trong thời gian quy định sẽ nhận thêm 400 Nguyên Thạch. Phần thưởng có thời hạn nhận riêng của sự kiện.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/008c8ca4b90e6f8baa25f7fc94ef8bc3_526505639887133842_transformed.png"
   },
   {
    "id": "gi-ann-22076",
@@ -239,6 +77,170 @@
    "recur": "Reset ngày 16 hằng tháng, 04:00 giờ server",
    "every": 31,
    "src": "rule"
+  },
+  {
+   "id": "gi-v7.3",
+   "game": "gi",
+   "kind": "patch",
+   "title": "Phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\"",
+   "titleEn": "The World She Loves",
+   "start": "2026-12-16T05:00:00+07:00",
+   "end": "2027-01-27T05:00:00+07:00",
+   "src": "official",
+   "img": "img/gi/465d13854af75b.webp",
+   "version": "7.3",
+   "notice": "Nhà Lữ Hành thân mến:\nDưới đây là nội dung cập nhật và đền bù của phiên bản 7.3 \"Thế Giới Mà Cô Ấy Yêu Thương\".\n\n〓Nội Dung Đền Bù〓\nĐền bù đóng server cập nhật: Nguyên Thạch ×300 (Đóng server bảo trì mỗi giờ đền bù 60 Nguyên Thạch)\nĐền bù sửa lỗi: Nguyên Thạch ×300 (Vui lòng tham khảo thư đền bù tương ứng để xem các mục đền bù)\n\n〓Phạm Vi Đền Bù〓\nĐền bù đóng server cập nhật: Nhà Lữ Hành đạt hạng mạo hiểm từ cấp 5 trở lên trước 2026/12/16 06:00.\nThời gian nhận đến trước khi kết thúc phiên bản 7.3.\n\nĐền bù sửa lỗi: Nhà Lữ Hành đạt hạng mạo hiểm từ cấp 5 trở lên trước 2026/12/16 06:00.\nNhà Lữ Hành vui lòng online nhận thư trước 2026/12/19 06:00.\n\nTrong vòng 5 giờ sau khi hoàn thành bảo trì, tổ chế tác sẽ gửi bồi thường đến Nhà Lữ Hành qua thư trong game. Thư có thời hạn 30 ngày, hãy kịp thời nhận nhé.\n\n〓Thời Gian Cập Nhật〓\nBắt đầu từ 2026/12/16 06:00, dự kiến hoàn thành sau 5 tiếng.\n\n〓Cách Cập Nhật Client〓\nPC: Sau khi đóng game, mở lại trình khởi chạy, nhấn cập nhật.\niOS: Vào App Store, nhấn cập nhật.\nAndroid: Sau khi vào trò chơi, hoàn thành cập nhật theo thông báo trong game.\nPlayStation®: Mở giao diện Hệ Thống - Chọn Genshin Impact - Nhấn nút OPTIONS trên tay cầm - Chọn Xác Nhận Cập Nhật (Check for Update).\nXbox Series X|S: Mở giao diện chính của hệ thống - Chọn \"Trò Chơi & Ứng Dụng Của Tôi\" - Chọn \"Quản Lý\" - Tìm Genshin Impact ở trang \"Cập Nhật\" và xác nhận cập nhật.\n\nNếu gặp bất kỳ vấn đề nào về cài đặt, hãy liên hệ CSKH, chúng tôi sẽ giúp bạn giải quyết.\n\n〓Nội Dung Cập Nhật〓\n(I) Nhân Vật Mới\nVương Miện Băng Tái Sinh - Anastasya (Băng) (5★)◇ Gnosis: Băng\n◇ Vũ khí: Cung\n◇ Nữ Hoàng của toàn Snezhnaya, người mà Fatui luôn trung thành, Ma Thần Băng thề chống lại Thiên Lý.\n\nAnastasya là một nhân vật Nguyên Tố Băng có thể đồng thời giúp đội ngũ kích hoạt phản ứng Tinh-Siêu Dẫn/Tinh-Khuếch Tán, đồng thời có thể linh hoạt lựa chọn phương thức tấn công trong sân hoặc ngoài sân.\n\nHầu Cận Băng Cung - Danica (Lôi) (5★)◇ Chốt Tinh Tú: Lôi\n◇ Vũ khí: Trọng Kiếm\n◇ Hầu gái trưởng của Cung Điện Zapolyarny, hành sự cẩn thận, chiến lực mạnh mẽ.\n\nDanica là nhân vật Nguyên Tố Lôi chuyên hỗ trợ đồng đội, có thể khiến đồng đội kích hoạt phản ứng Tinh-Siêu Dẫn.\n\n(II) Trang Bị Mới\nVũ Khí Giới Hạn\n\nCung - Ngày Bạc (5★)Khi người trang bị thi triển Kỹ Năng Nguyên Tố hoặc Kỹ Năng Nộ, nhận hiệu ứng \"Di Lễ Vương Miện Nhạt Màu\": Tăng Tấn Công và Sát Thương Bạo Kích của phản ứng Tinh Tú Lấp Lánh. Trong thời gian hiệu ứng duy trì, khi người trang bị kích hoạt phản ứng Tinh Tú Lấp Lánh hoặc gây sát thương phản ứng Tinh Tú Lấp Lánh, thời gian duy trì hiệu ứng sẽ được gia hạn, đồng thời hồi phục Năng Lượng Nguyên Tố cho người trang bị.\nNgười trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên.\n\nTrọng Kiếm - Thủy Triều Mùa Xuân (5★)Người trang bị tăng Tấn Công. Khi đòn đánh thuộc Nguyên Tố Lôi của người trang bị đánh trúng kẻ địch, sẽ nhận hiệu quả \"Chuẩn Mực Hầu Cận\": Tăng sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra. Trong thời gian duy trì hiệu quả, khi người trang bị kích hoạt phản ứng Tinh-Siêu Dẫn hoặc đòn tấn công được xem là gây sát thương phản ứng Tinh-Siêu Dẫn đánh trúng kẻ địch, hiệu quả sẽ được cường hóa: Tăng thêm Tấn Công của người trang bị và sát thương phản ứng Tinh-Siêu Dẫn do nhân vật ra trận hiện tại trong đội gây ra.\nNgười trang bị không ra trận cũng có thể kích hoạt hiệu quả nêu trên.\n\n◆ Vũ khí giới hạn có thể nhận được thông qua Cầu Nguyện, vui lòng theo dõi thông báo sự kiện chính thức để biết thêm chi tiết.\n\nVũ Khí Sự Kiện\n\nTrọng Kiếm - Nanh Sư Tử Rực Lửa (4★)Sau khi người trang bị không ra trận một khoảng thời gian, nhận hiệu quả \"Hoán Sinh Tinh Hỏa\": Tăng Tấn Công. Khi người trang bị xuất trận trong chiến đấu sẽ gây sát thương phạm vi lên các kẻ địch ở gần.\nKhi người trang bị không ở ngoài trận quá một khoảng thời gian nhất định, hiệu ứng \"Hoán Sinh Tinh Hỏa\" sẽ bị xóa bỏ.\n\n◆ Trọng Kiếm - Nanh Sư Tử Rực Lửa và nguyên liệu tinh luyện của nó có thể nhận được trong sự kiện \"Bài Ca Của Gió Và Tên Của Hoa\".\n\nThánh Di Vật Mới\n\nBuổi Đầu Của Lịch Sử (4★ - 5★)◇ Bộ 2 món: Tấn Công tăng 18%.\n◇ Bộ 4 món: Khi người trang bị thi triển Kỹ Năng Nguyên Tố, Kỹ Năng Nộ hoặc thực hiện Tấn Công Thường, sẽ nhận được 1 \"Ánh Sao\", tối đa sở hữu 2. Khi có Ánh Sao, người trang bị sẽ nhận được \"Ánh Sáng Bất Diệt\": Sát Thương Nguyên Tố Băng gây ra tăng 20% Tỷ Lệ Bạo Kích, nếu sát thương đó là sát thương phản ứng Tinh Tú Lấp Lánh, Tỷ Lệ Bạo Kích tăng thêm 20%. Khi người trang bị trong trận, mỗi 3s sẽ xóa 1 Ánh Sao. Sau khi toàn bộ Ánh Sao đã tắt, sẽ xóa bỏ Ánh Sáng Bất Diệt.\n\nPhụng Trời Dẫn Ngọc (4★ - 5★)◇ Bộ 2 món: Tăng 20% Hiệu Quả Nạp Nguyên Tố.\n◇ Bộ 4 món: Sát thương Kỹ Năng Nguyên Tố và Kỹ Năng Nộ của người trang bị tăng 25%. Khi Đèn Tiêu bay lên lần nữa, có lẽ sẽ nhận được chúc phúc hoàn toàn mới...\n\nCách nhận: Khiêu chiến Bí Cảnh Chúc Phúc \"Vết Sẹo Bị Bóng Tối Ăn Mòn\" tại Novokitezhgrad, Snezhnaya.\n\n(III) Cốt Truyện Mới\nNhiệm Vụ Ma Thần\n\nChương 7 - Màn 7 \"Gửi Bình Minh Thuần Khiết\"Mở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm vụ:\n• Hạng mạo hiểm ≥18\n• Hoàn thành Nhiệm Vụ Ma Thần Chương 7 - Màn 6 \"Ngày Hôm Qua Gửi Từ Bờ Bên Kia\"\n◇ Nhiệm vụ này hỗ trợ sử dụng tính năng Chế Độ Chuyên Tâm\n\nChương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\"Mở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm vụ:\n• Hạng mạo hiểm ≥18\n• Hoàn thành Nhiệm Vụ Ma Thần Chương 7 - Màn 7 \"Gửi Bình Minh Thuần Khiết\"\n◇ Nhiệm vụ này hỗ trợ sử dụng tính năng Chế Độ Chuyên Tâm\n\n※ Nhà Lữ Hành có Hạng mạo hiểm ≥18 và đã hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\", dù chưa hoàn thành các chương tiền truyện của Nhiệm Vụ Ma Thần: Chương 7 (như Bài Ca Không Nguyệt - Màn 10), vẫn có thể dịch chuyển đến Snezhnaya qua điểm dịch chuyển tự động mở khóa và trực tiếp nhận Nhiệm Vụ Ma Thần: Chương 7 - Màn 1 \"Đất Nước Của Tuyết Không Được Thần Thương Yêu\".\n\nNhiệm Vụ Thế Giới\n\nTu Dưỡng Của Nữ Hầu Hoàng GiaMở vĩnh viễn sau khi cập nhật phiên bản 7.3\n\n◆ Điều kiện mở nhiệm …",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/08/7ac35f89e24e2f5618b5322ee6e1b4a6_646674003696989439_transformed.png"
+  },
+  {
+   "id": "gi-ann-22037",
+   "game": "gi",
+   "start": "2026-12-16T10:00:00+07:00",
+   "end": "2027-01-05T16:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/8d04e46a436647.webp",
+   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Nhân Vật (5 Sao)\n| Tăng Xác Suất Nhân Vật (4 Sao)\n|\nSau khi cập nhật phiên bản 7.3\n-\n2027/01/05 17:59\n| Vương Miện Băng Tái Sinh - Anastasya (Băng)\n| Chiến Khuyển Thần Tốc - Alyosha (Lôi)\n|\nSao Đêm Kỳ Ảo - Layla (Băng)\n|\nĐộ Ngọt Vô Hại\n- Sucrose (Phong)\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 5 sao giới hạn Vương Miện Băng Tái Sinh - Anastasya (Băng) sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 4 sao Chiến Khuyển Thần Tốc - Alyosha (Lôi), Sao Đêm Kỳ Ảo - Layla (Băng), Độ Ngọt Vô Hại - Sucrose (Phong) sẽ tăng mạnh!\n※ Trong các nhân vật ở trên, nhân vật giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n※ Lần cầu nguyện này là sự kiện Cầu Nguyện Nhân Vật, số lần đảm bảo của sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2 sẽ được tính chung, đồng thời được tích lũy trong sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n※ Trong thời gian mở Cầu Nguyện, sẽ mở sự kiện dùng thử nhân vật Thử Thân Thủ, Nhà Lữ Hành có thể sử dụng đội hình cố định có chứa nhân vật dùng thử để vượt ải chỉ định và thử nghiệm tính năng. Sau khi vượt qua thử thách sẽ nhận được phần thưởng tương ứng!\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Bình Minh Sau Đêm Dài",
+   "titleEn": "Darkest Night Turns to Dawn",
+   "featured": [
+    "Anastasya"
+   ],
+   "fourStar": [
+    "Alyosha",
+    "Layla",
+    "Sucrose"
+   ],
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg",
+   "portrait": "img/gi/4bac357b30b66a.webp"
+  },
+  {
+   "id": "gi-ann-22038",
+   "game": "gi",
+   "start": "2026-12-16T10:00:00+07:00",
+   "end": "2027-01-05T16:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/c7e5c195a8c11d.webp",
+   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Nhân Vật (5 Sao)\n| Tăng Xác Suất Nhân Vật (4 Sao)\n|\nSau khi cập nhật phiên bản 7.3\n-\n2027/01/05 17:59\n| Hầu Cận Băng Cung - Danica (Lôi)\n| Chiến Khuyển Thần Tốc - Alyosha (Lôi)\n|\nSao Đêm Kỳ Ảo - Layla (Băng)\n|\nĐộ Ngọt Vô Hại\n- Sucrose (Phong)\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 5 sao giới hạn Hầu Cận Băng Cung - Danica (Lôi) sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 4 sao Chiến Khuyển Thần Tốc - Alyosha (Lôi), Sao Đêm Kỳ Ảo - Layla (Băng), Độ Ngọt Vô Hại - Sucrose (Phong) sẽ tăng mạnh!\n※ Trong các nhân vật ở trên, nhân vật giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n※ Lần cầu nguyện này là sự kiện Cầu Nguyện Nhân Vật-2, số lần đảm bảo của sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2 sẽ được tính chung, đồng thời được tích lũy trong sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n※ Trong thời gian mở Cầu Nguyện, sẽ mở sự kiện dùng thử nhân vật Thử Thân Thủ, Nhà Lữ Hành có thể sử dụng đội hình cố định có chứa nhân vật dùng thử để vượt ải chỉ định và thử nghiệm tính năng. Sau khi vượt qua thử thách sẽ nhận được phần thưởng tương ứng!\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Lễ Nghi Dâng Sao",
+   "titleEn": "In the Pale Star's Service",
+   "featured": [
+    "Danica"
+   ],
+   "fourStar": [
+    "Alyosha",
+    "Layla",
+    "Sucrose"
+   ],
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8e614600df055290f8356bfc39ecd61a_4872811624330493793_transformed.jpg",
+   "portrait": "img/gi/eb162dd231ff8d.webp"
+  },
+  {
+   "id": "gi-ann-22043",
+   "game": "gi",
+   "start": "2026-12-16T10:00:00+07:00",
+   "end": "2027-01-05T16:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/f4c8050067b856.webp",
+   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận nhiều vũ khí và nhân vật trong sự kiện cầu nguyện \"Thân Hình Thần Đúc\" để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Vũ Khí (5 Sao)\n| Tăng Xác Suất Vũ Khí (4 Sao)\n|\nSau khi cập nhật phiên bản 7.3\n-\n2027/01/05 17:59\n| Cung - Ngày Bạc\n\nTrọng Kiếm - Thủy Triều Mùa Xuân\n| Cung - Giai Điệu Gió Thoảng\n|\nKiếm Đơn - Tiếng Hét Của Rồng\n|\nTrọng Kiếm - Vũ Tài\n|\nVũ Khí Cán Dài - Thương Tây Phong\n|\nPháp Khí - Mảnh Chương Tế Lễ\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận vũ khí 5 sao giới hạn Cung - Ngày Bạc, Trọng Kiếm - Thủy Triều Mùa Xuân sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận vũ khí 4 sao giới hạn Cung - Giai Điệu Gió Thoảng, vũ khí 4 sao Kiếm Đơn - Tiếng Hét Của Rồng, Trọng Kiếm - Vũ Tài, Vũ Khí Cán Dài - Thương Tây Phong, Pháp Khí - Mảnh Chương Tế Lễ sẽ tăng mạnh!\n● Trong thời gian sự kiện, có thể sử dụng Định Chuẩn Thần Đúc để tiến hành định chuẩn đối với vũ khí UP 5 sao kỳ này là Cung - Ngày Bạc hoặc Trọng Kiếm - Thủy Triều Mùa Xuân, các thông tin khác về \"Định Chuẩn Thần Đúc\" có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện để xem.\n※ Trong các vũ khí ở trên, vũ khí giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Thân Hình Thần Đúc",
+   "titleEn": "Epitome Invocation",
+   "featured": [],
+   "fourStar": [],
+   "weapon": "Ngày Bạc & Thủy Triều Mùa Xuân",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/076de6bb31bf170b6cc119466f623a89_242021472982806498_transformed.jpg"
+  },
+  {
+   "id": "gi-ann-22040",
+   "game": "gi",
+   "start": "2026-12-16T10:00:00+07:00",
+   "end": "2027-01-27T06:00:00+07:00",
+   "src": "official",
+   "img": "img/gi/ab78878002e9dd.webp",
+   "notice": "Khi Nhà Lữ Hành đạt hạng mạo hiểm và đáp ứng các điều kiện cần trước tương ứng, sẽ tự động nhận Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\".\nHoàn thành \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\" có thể nhận được phần thưởng nhiệm vụ đặc biệt: \"Món Quà Nhỏ Dành Cho Danica\", công thức \"Bánh Cuộn Giòn Quả Mọng\".\n※ Dùng \"Món Quà Nhỏ Dành Cho Danica\", có thể đổi kiểu phụ kiện tóc khác cho Danica.\n\n〓Thời Gian Mở Nhiệm Vụ〓\nMở vĩnh viễn sau khi cập nhật phiên bản 7.3\n※ Hoàn thành toàn bộ nhiệm vụ Tu Dưỡng Của Nữ Hầu Hoàng Gia cần 6 ngày, Nhà Lữ Hành hãy sắp xếp thời gian hợp lý.\n\n〓Điều Kiện Cần Trước Của Nhiệm Vụ〓\nHạng mạo hiểm ≥18\nHoàn thành Nhiệm Vụ Ma Thần: Chương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\"\nMở khóa Nơi Tụ Họp: Cục Vận Tải Đường Sắt Hoàng Gia và nâng cấp Nơi Tụ Họp lên cấp 2",
+   "approxStart": true,
+   "kind": "event",
+   "title": "Tu Dưỡng Của Nữ Hầu Hoàng Gia",
+   "fullTitle": "Giới Thiệu Nhiệm Vụ Thế Giới \"Tu Dưỡng Của Nữ Hầu Hoàng Gia\"",
+   "titleEn": "Palace Maid's Discipline",
+   "free": false,
+   "reward": "A Small Gift for Danica, Berry Crumble Roll",
+   "summary": "Nhiệm vụ thế giới “Tu Dưỡng Của Nữ Hầu Hoàng Gia” tự động được nhận khi đạt Hạng Mạo Hiểm 18 trở lên và hoàn thành các điều kiện tiên quyết, gồm Nhiệm Vụ Ma Thần Chương 7 - Màn 8 và mở khóa Nơi Tụ Họp Cục Vận Tải Đường Sắt Hoàng Gia nâng lên cấp 2. Hoàn thành nhiệm vụ nhận được “Món Quà Nhỏ Dành Cho Danica”, chứa công thức “Bánh Cuộn Giòn Quả Mọng”. Món quà này cũng có thể dùng để đổi kiểu phụ kiện tóc khác cho Danica.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/51064be73d6781d9df9fb47f49a16609_9040920431975001183_transformed.jpg"
+  },
+  {
+   "id": "gi-ann-22041",
+   "game": "gi",
+   "start": "2026-12-16T10:00:00+07:00",
+   "end": "2026-12-30T22:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/ceb1a357bc0a37.webp",
+   "notice": "Túi Hỗ Trợ Mạo Hiểm kỳ 54 đã được bày bán hạn giờ trong cửa hàng!\n\n〓Túi Giáo Trình Hỗ Trợ Mạo Hiểm〓\nThời gian mở bán: Sau khi cập nhật phiên bản 7.3 - 2026/12/30 23:59\nĐiều kiện mua: Hạng mạo hiểm ≥25\nTúi quà gồm: Quà Chia Sẻ Mỹ Đức ×25, Mora ×150.000\nGiá ưu đãi: Giảm giá hạn giờ 10%, giá sau giảm là 680 Đá Sáng Thế, chỉ có thể mua 3 lần trong thời gian mở bán.\n※ Quà Chia Sẻ Mỹ Đức: Sau khi dùng, có thể chọn bất kỳ 1 loại trong số tất cả nguyên liệu bồi dưỡng thiên phú 3 sao của phiên bản hiện tại.\n\n〓Túi Khoáng Sản Trợ Lực Mạo Hiểm〓\nThời gian mở bán: Sau khi cập nhật phiên bản 7.3 - 2026/12/30 23:59\nĐiều kiện mua: Hạng mạo hiểm ≥25\nTúi quà gồm: Ma Khoáng Tinh Đúc ×100, Mora ×100.000\nGiá ưu đãi: Giảm giá hạn giờ 10%, giá sau giảm là 680 Đá Sáng Thế, chỉ có thể mua 5 lần trong thời gian mở bán.",
+   "kind": "event",
+   "title": "Túi Hỗ Trợ Mạo Hiểm",
+   "fullTitle": "Bán \"Túi Hỗ Trợ Mạo Hiểm\" Hạn Giờ Kỳ 54",
+   "titleEn": "Adventurer's Booster Bundles",
+   "free": false,
+   "paid": true,
+   "summary": "Túi Hỗ Trợ Mạo Hiểm kỳ 54 được bày bán có thời hạn trong cửa hàng, yêu cầu Hạng Mạo Hiểm 25 trở lên. Túi Giáo Trình Hỗ Trợ Mạo Hiểm gồm 25 Quà Chia Sẻ Mỹ Đức và 150.000 Mora, còn Túi Khoáng Sản Trợ Lực Mạo Hiểm gồm 100 Ma Khoáng Tinh Đúc và 100.000 Mora. Cả hai túi đều được giảm giá 10% còn 680 Đá Sáng Thế, với giới hạn mua 3 lần cho túi giáo trình và 5 lần cho túi khoáng sản.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/7f04da7f1b3bc1556146c54fa4efe489_1712293710350777372_transformed.jpg"
+  },
+  {
+   "id": "gi-ann-22042",
+   "game": "gi",
+   "start": "2026-12-16T10:00:00+07:00",
+   "end": "2027-01-25T02:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/0929ae02b4de49.webp",
+   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận được những phần thưởng phong phú trong Nhật Ký Hành Trình, mở khoá \"Nhật Ký Hành Trình Trân Châu\" hoặc \"Bài Ca Trân Châu\" để nhận Mối Duyên Vương Vấn và vũ khí 4 sao chỉ định! Trực tiếp mua Bài Ca Trân Châu để nhận được danh thiếp đặc biệt \"Nhật Ký Hành Trình - Để Lại\", bản vẽ đồ trang trí đặc biệt của Nhật Ký Hành Trình \"Món Quà Của Sự Mở Màn\", Bụi Khai Sáng.\n\n〓Thời Gian Sự Kiện〓\nSau khi cập nhật phiên bản 7.3 - 2027/01/25 03:59\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥20\n\n〓Giới Thiệu Sự Kiện〓\n● Sau khi mở mỗi kỳ sự kiện Nhật Ký Hành Trình, Nhật Ký Hành Trình Trái Đất cũng sẽ mặc định mở khóa. Nhà Lữ Hành còn có thể nhận thêm thưởng bằng cách mở khóa Nhật Ký Hành Trình Trân Châu hoặc Bài Ca Trân Châu. Mua trực tiếp Bài Ca Trân Châu để nhận ưu đãi.\n※ Nhà Lữ Hành đã mở khóa Nhật Ký Hành Trình Trân Châu, nếu cần có thể bổ sung phần giá chênh lệch để mua Bài Ca Hành Trình là có thể mở khoá Bài Ca Trân Châu.\n※ 2027/01/25 02:59 sẽ đóng giao dịch mua Nhật Ký Hành Trình Trân Châu, Bài Ca Trân Châu và Bài Ca Hành Trình trong Nhật Ký Hành Trình lần này. Nhà Lữ Hành vẫn có thể hoàn thành nhiệm vụ Nhật Ký Hành Trình và nhận phần thưởng sau khi giao dịch mua đã đóng. Nhà Lữ Hành vui lòng chú ý thời gian mua và mở của Nhật Ký Hành Trình.\n● Sau khi mở khoá Nhật Ký Hành Trình Trân Châu hoặc Bài Ca Trân Châu, có thể nhận được hiệu quả phúc lợi tương tự Sử Ký, khi mua Sử Ký tương ứng trong Thiên Tinh Kỳ Vực sẽ được hưởng ưu đãi. Tương tự, nếu Nhà Lữ Hành đã mở khoá Sử Ký Vượt Muôn Cõi hoặc Sử Thi Vượt Muôn Cõi, có thể nhận được hiệu quả phúc lợi tương tự Nhật Ký Hành Trình, khi mua Nhật Ký Hành Trình tương ứng ở Teyvat sẽ được hưởng ưu đãi. Có thể xem chi tiết tại nút Phúc Lợi trong giao diện mua Nhật Ký Hành Trình hoặc Sử Ký. Hiệu quả phúc lợi kỳ này chỉ có hiệu lực một lần.\n● Thời gian bắt đầu và kết thúc của mỗi kỳ Nhật Ký Hành Trình và Sử Ký là giống nhau, Nhà Lữ Hành vui lòng chú ý thời gian và kịp thời nhận thưởng.",
+   "kind": "event",
+   "title": "Nhật Ký Hành Trình Để Lại",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Nhật Ký Hành Trình Để Lại\"",
+   "titleEn": "Bequeathed Bounty",
+   "free": false,
+   "paid": true,
+   "summary": "Nhật Ký Hành Trình là sự kiện nhận thưởng theo tiến độ nhiệm vụ, yêu cầu hạng mạo hiểm từ 20 trở lên. Nhà Lữ Hành có thể mở khoá Nhật Ký Hành Trình Trân Châu hoặc Bài Ca Trân Châu để nhận thêm thưởng, còn mua trực tiếp Bài Ca Trân Châu sẽ có thêm ưu đãi. Phần thưởng gồm Mối Duyên Vương Vấn, vũ khí 4 sao chỉ định, danh thiếp đặc biệt, bản vẽ đồ trang trí và Bụi Khai Sáng.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/747d35cb631a9992a467792729317724_7376063538330464480_transformed.jpg"
+  },
+  {
+   "id": "gi-ann-20661",
+   "game": "gi",
+   "start": "2026-12-16T10:00:00+07:00",
+   "end": "2027-01-27T06:00:00+07:00",
+   "src": "official",
+   "img": "img/gi/e73dd60c7761ea.webp",
+   "notice": "〓Thưởng Sự Kiện〓\n\n〓Thời Gian Sự Kiện〓\nMở xuyên suốt trong thời gian phiên bản 7.3\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥32\nVà hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\"\nHoàn thành Nhiệm Vụ Thế Giới \"Chiến Trường Xúc Xắc, Mèo Và Thẻ Bài\"\n\n〓Giới Thiệu Sự Kiện〓\n● Sau khi mở sự kiện, Nhà Lữ Hành có thể đến chỗ \"Tiểu Hoàng Tử\" trong Quán Rượu Đuôi Mèo để chọn ải và khiêu chiến.\n● Sự kiện lần này bao gồm 4 ải, một số ải sẽ có điều kiện thắng hoặc thua chỉ định khác nhau. Mỗi ải còn có quy tắc đặc biệt liên quan mật thiết đến điều kiện thắng hoặc thua.\n● Nhà Lữ Hành cần tận dụng triệt để quy tắc đặc biệt, né tránh các điều kiện thua để hoàn thành khiêu chiến.\n● Sau khi hoàn thành ải khiêu chiến, Nhà Lữ Hành sẽ nhận được phần thưởng của ải tương ứng.",
+   "approxStart": true,
+   "kind": "event",
+   "title": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện",
+   "fullTitle": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện: Trận Chiến Khéo Léo",
+   "titleEn": "Genius Invokation TCG",
+   "free": false,
+   "summary": "Thất Thánh Triệu Hồi - Nghiên Cứu Tập Luyện là sự kiện khiêu chiến gồm 4 ải, mỗi ải có điều kiện thắng thua và quy tắc đặc biệt riêng. Nhà Lữ Hành cần hoàn thành các nhiệm vụ điều kiện, sau đó đến chỗ \"Tiểu Hoàng Tử\" trong Quán Rượu Đuôi Mèo để chọn ải, tận dụng quy tắc và tránh điều kiện thua. Hoàn thành mỗi ải sẽ nhận được phần thưởng tương ứng.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/ef1122dd2ecbb781ac43a4b0965ef182_7095363590189262107.jpg"
+  },
+  {
+   "id": "gi-ann-21971",
+   "game": "gi",
+   "start": "2026-12-16T10:00:00+07:00",
+   "end": "2027-01-26T13:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/87faef2fb6c19b.webp",
+   "notice": "Sau khi cập nhật phiên bản, khu vực Snezhnaya mới sẽ được mở khóa: Novokitezhgrad, Đỉnh Sải Cánh.\nHoàn thành nhiệm vụ thám hiểm tương ứng trong thời gian quy định sẽ nhận được phần thưởng thêm: Nguyên Thạch ×400.\n\n〓Thời Hạn Nhận Thưởng〓\nSau khi cập nhật phiên bản 7.2 - 2027/01/26 14:59",
+   "approxStart": true,
+   "kind": "event",
+   "title": "Nơi Tinh Thạch Mọc Lên Như Rừng",
+   "fullTitle": "Nơi Tinh Thạch Mọc Lên Như Rừng: Hoàn thành nhiệm vụ thám hiểm trong thời gian quy định để nhận thêm phần thưởng Nguyên Thạch ×400",
+   "titleEn": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
+   "free": true,
+   "reward": "Primogem ×400",
+   "summary": "Nơi Tinh Thạch Mọc Lên Như Rừng mở khóa khu vực mới ở Snezhnaya gồm Novokitezhgrad và Đỉnh Sải Cánh sau khi cập nhật phiên bản. Hoàn thành nhiệm vụ thám hiểm tương ứng trong thời gian quy định sẽ nhận thêm 400 Nguyên Thạch. Phần thưởng có thời hạn nhận riêng của sự kiện.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/008c8ca4b90e6f8baa25f7fc94ef8bc3_526505639887133842_transformed.png"
   },
   {
    "id": "gi-ann-22044",
@@ -365,8 +367,8 @@
    "game": "gi",
    "kind": "livestream",
    "title": "Livestream 7.4",
-   "start": "2027-01-14T19:00:00+07:00",
-   "end": "2027-01-14T21:00:00+07:00",
+   "start": "2027-01-15T19:00:00+07:00",
+   "end": "2027-01-15T21:00:00+07:00",
    "predicted": true,
    "src": "rule",
    "note": "Dự đoán: thường 12 ngày trước phiên bản"
@@ -390,8 +392,8 @@
    "game": "gi",
    "kind": "patch",
    "title": "Phiên bản 7.4",
-   "start": "2027-01-26T16:00:00+07:00",
-   "end": "2027-03-09T16:00:00+07:00",
+   "start": "2027-01-27T05:00:00+07:00",
+   "end": "2027-03-10T05:00:00+07:00",
    "predicted": true,
    "src": "rule",
    "note": "Dự đoán theo chu kỳ 42 ngày"
@@ -486,24 +488,6 @@
    "src": "wiki"
   },
   {
-   "id": "hsr-ann-1502",
-   "game": "hsr",
-   "start": "2026-12-23T08:00:00+07:00",
-   "end": "2026-12-27T15:59:00+07:00",
-   "src": "official",
-   "img": "img/hsr/3ecc09b6634ae4.webp",
-   "url": "https://act.hoyoverse.com/puzzle/hkrpg/pz_bsByyGSlD7/index.html",
-   "approxStart": true,
-   "kind": "event",
-   "title": "Sự Kiện Điểm Danh Liên Kết Tài Khoản",
-   "fullTitle": "Nhắc nhở \"Sự Kiện Điểm Danh Liên Kết Tài Khoản\" Discord",
-   "titleEn": "Discord \"Account Linking Check-In Event\" Reminder",
-   "free": true,
-   "reward": "Stellar Jade ×30",
-   "summary": "Sự kiện điểm danh dành cho người chơi đã liên kết tài khoản Discord, kèm nhiều mã đổi thưởng mới cùng phiên bản 4.8. Để tham gia, cần hoàn thành liên kết tài khoản và tham gia server Discord chính thức. Lần đầu hoàn thành liên kết tài khoản còn nhận thêm 30 Ngọc Ánh Sao.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/253feb2d849ac000fc3d11e94f2d72d5_8727977627010528389_transformed.png"
-  },
-  {
    "id": "hsr-ann-1491",
    "game": "hsr",
    "start": "2026-12-23T10:00:00+07:00",
@@ -515,8 +499,8 @@
    "title": "Vinh Dự Vô Danh",
    "fullTitle": "Cập Nhật \"Vinh Dự Vô Danh\" Phiên Bản 4.8",
    "titleEn": "Version 4.8 \"Nameless Honor\" Update",
-   "free": true,
-   "reward": "Stellar Jade ×680, Stellar Jade ×200, Oneiric Shard ×750",
+   "free": false,
+   "paid": true,
    "summary": "Vinh Dự Vô Danh là sự kiện tăng cấp Vinh Dự Vô Danh bằng EXP nhận từ nhiệm vụ tuần, yêu cầu Cấp Khai Phá ≥12 và hoàn thành nhiệm vụ khai phá Jarilo-VI. Phần thưởng chính gồm Vé Tinh Cầu, Bụi Nhựa Tự Tạo, Dấu Chân Vận Mệnh, Ngọc Ánh Sao, Nón Ánh Sáng 4 Sao tự chọn và nguyên liệu Vận Mệnh. Mở khóa Vinh Quang hoặc Huân Chương Khách Vô Danh (mua bằng Huân Chương Vinh Dự) còn nhận thêm Ngọc Ánh Sao, avatar và các vật phẩm khác.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/cf17016cbf01ffe89febad9d717af831_6340899484750403841_transformed.png"
   },
@@ -542,7 +526,8 @@
    "warpVer": "4.8",
    "warpPhase": "I",
    "pair": "hsr-ann-1433-p0",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/dfff3812a803cc128bfa9d05bffe5bb0_8806544558599933800.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/dfff3812a803cc128bfa9d05bffe5bb0_8806544558599933800.png",
+   "portrait": "img/hsr/31766dee5233b8.webp"
   },
   {
    "id": "hsr-ann-1433-no-shifts-on-rainy-days",
@@ -589,7 +574,8 @@
    "warpVer": "4.8",
    "warpPhase": "I",
    "pair": "hsr-ann-1433-p2",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/dfff3812a803cc128bfa9d05bffe5bb0_8806544558599933800.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/dfff3812a803cc128bfa9d05bffe5bb0_8806544558599933800.png",
+   "portrait": "img/hsr/cdf6777123352b.webp"
   },
   {
    "id": "hsr-ann-1433-shine-bright-like-her",
@@ -636,7 +622,8 @@
    "warpVer": "4.8",
    "warpPhase": "I",
    "pair": "hsr-ann-1433-p4",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/dfff3812a803cc128bfa9d05bffe5bb0_8806544558599933800.png"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/dfff3812a803cc128bfa9d05bffe5bb0_8806544558599933800.png",
+   "portrait": "img/hsr/c5c86d68f48d7d.webp"
   },
   {
    "id": "hsr-ann-1433-rise-and-sing",
@@ -675,13 +662,32 @@
    "titleEn": "Planarcadia Reverie",
    "free": false,
    "reward": "Awesome Jawsome",
+   "summary": "Sự kiện hợp tác \"Giao Hưởng Thiên Đường 'Um Ne'!\" thuộc Khai Phá Tiếp Diễn \"Ký Sự Du Mộng Planarcadia\", yêu cầu Cấp Khai Phá từ 3 trở lên. Người chơi nhận ủy thác của Astra Yao, chỉ huy các Bangboo chống lại Bụi Linh mất kiểm soát và tìm lại những người bạn đi lạc; hoàn thành Treo Thưởng Mối Nguy để nhận Thời Trang Khai Phá - Phụ kiện đầu \"Cá Mập Sát Khí\" cùng các phần thưởng khác.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/cd91ef52b1a1393e1008d7fd3eeeca21_7490802478827723855_transformed.png"
+  },
+  {
+   "id": "hsr-ann-1502",
+   "game": "hsr",
+   "start": "2026-12-23T15:00:00+07:00",
+   "end": "2026-12-27T22:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/3ecc09b6634ae4.webp",
+   "url": "https://act.hoyoverse.com/puzzle/hkrpg/pz_bsByyGSlD7/index.html",
+   "approxStart": true,
+   "kind": "event",
+   "title": "Sự Kiện Điểm Danh Liên Kết Tài Khoản",
+   "fullTitle": "Nhắc nhở \"Sự Kiện Điểm Danh Liên Kết Tài Khoản\" Discord",
+   "titleEn": "Discord \"Account Linking Check-In Event\" Reminder",
+   "free": true,
+   "reward": "Stellar Jade ×30",
+   "summary": "Sự kiện điểm danh dành cho người chơi đã liên kết tài khoản Discord, kèm nhiều mã đổi thưởng mới cùng phiên bản 4.8. Để tham gia, cần hoàn thành liên kết tài khoản và tham gia server Discord chính thức. Lần đầu hoàn thành liên kết tài khoản còn nhận thêm 30 Ngọc Ánh Sao.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/253feb2d849ac000fc3d11e94f2d72d5_8727977627010528389_transformed.png"
   },
   {
    "id": "hsr-ann-1505",
    "game": "hsr",
-   "start": "2026-12-24T06:00:00+07:00",
-   "end": "2026-12-31T15:59:00+07:00",
+   "start": "2026-12-24T13:00:00+07:00",
+   "end": "2026-12-31T22:59:00+07:00",
    "src": "official",
    "img": "img/hsr/05f70440ba8785.webp",
    "notice": "Xin chào Nhà Khai Phá:\nAlbum âm nhạc sự kiện mới của Honkai: Star Rail \"Astral Theater 4\" hiện đã chính thức ra mắt!\nAlbum bao gồm 31 bản nhạc gốc do đội ngũ âm nhạc HOYO-MiX sáng tác dành riêng cho Honkai: Star Rail.\nHoan nghênh các Nhà Khai Phá cùng thưởng thức.\n\nNhấn Để Đến Nghe",
@@ -832,17 +838,6 @@
    "summary": "Vòng chung kết Giải đấu IJL Mùa thu 2026 cho phép dùng miễn phí có thời hạn một số nhân vật, dựa trên việc họ xuất hiện trong các trận đấu vòng thường của giải. Danh sách đầy đủ nhân vật được xem trên trang sự kiện trong game.",
    "titleEn": "2026 IJL Fall Tournament Finals",
    "titleBy": "haiku"
-  },
-  {
-   "id": "idv-off-character-day-melly-plinius-20261221",
-   "game": "idv",
-   "kind": "event",
-   "title": "Character Day (Melly Plinius)",
-   "start": "2026-12-21T23:00:00+07:00",
-   "end": "2026-12-22T22:59:00+07:00",
-   "src": "official",
-   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
-   "summary": "Sự kiện Character Day dành cho Melly Plinius (Entomologist, \"Queen Bee\"). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; ai đã nhận phần thưởng năm trước có thể nhận phần thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng cũ có thể đổi tại Cửa hàng sự kiện."
   },
   {
    "id": "idv-off-lucky-dice-20261224",
@@ -1027,17 +1022,18 @@
    "note": "Ngày theo trang cộng đồng gameta.gg, chưa rõ giờ cụ thể."
   },
   {
-   "end": "2027-01-05T00:00:00+07:00",
+   "end": "2027-02-22T02:59:00+07:00",
    "game": "pp",
    "id": "pp-launch",
    "kind": "patch",
-   "note": "Ngày kết thúc mùa ước tính theo banner trang phục",
+   "note": "Ngày kết thúc mùa ước tính theo các sự kiện chính thức của mùa",
    "start": "2026-12-04T00:00:00+07:00",
    "title": "Ra mắt toàn cầu – Mùa 1 Season of Snowfall",
    "url": "https://planet.hoyoverse.com/en-us/news?detail=167464",
    "src": "official",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/f87fe7383018ff9a79c0d2ab88d4e9d5_795071315924082881.jpg",
-   "img": "img/pp/9dab7303efb489.webp"
+   "img": "img/pp/9dab7303efb489.webp",
+   "approxEnd": true
   },
   {
    "id": "pp-cal-x-bestiesmadetomatchformateamof3foraguaran",
@@ -1413,7 +1409,8 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6027",
    "img": "img/ww/b199e64449b6ef.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/i39eflvq869gt2o9zw-1797650360955.jpg"
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/i39eflvq869gt2o9zw-1797650360955.jpg",
+   "portrait": "img/ww/6ef35090c20914.webp"
   },
   {
    "id": "ww-ann-6027-nightmare-s-desire",
@@ -1454,7 +1451,8 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6027",
    "img": "img/ww/1c22f763aad08c.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/sitlq9izmnb3sl7vuv-1797650491938.jpg"
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/sitlq9izmnb3sl7vuv-1797650491938.jpg",
+   "portrait": "img/ww/bc47bd543cfff6.webp"
   },
   {
    "id": "ww-ann-6027-everbright-polestar",
@@ -1495,7 +1493,8 @@
    "src": "official",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6027",
    "img": "img/ww/33e84b831fa416.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/a3qvk4figj4znkdec6-1797650685642.jpg"
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/a3qvk4figj4znkdec6-1797650685642.jpg",
+   "portrait": "img/ww/101356e72cf29d.webp"
   },
   {
    "id": "ww-ann-6027-starfield-calibrator",
@@ -1779,8 +1778,8 @@
   {
    "id": "zzz-ann-1363",
    "game": "zzz",
-   "start": "2026-12-06T22:00:00+07:00",
-   "end": "2027-01-03T13:59:00+07:00",
+   "start": "2026-12-07T11:00:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/39543f84e797da.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/09 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Cuppa Moment, cùng ba vị Sunbringer mời những người bạn ở Roscaelifer tổ chức tiệc trà tâm sự, giao lưu, từ đó giúp thấu hiểu nhau hơn.\n• Sự kiện gồm 5 sự kiện ủy thác \"Mục Tiêu Là Người Chủ Trì Tiệc Trà!\", \"Tiệc Trà Của Dracaene\", \"Tiệc Trà Của Eldreda\", \"Tiệc Trà Của Lindverne\" và \"Tiệc Trà Của Các Sunbringer\". Sau khi hoàn thành sự kiện ủy thác phía trước và đến thời gian chỉ định sẽ có thể mở khóa sự kiện tiếp theo.\n• Hoàn thành ủy thác sự kiện, sẽ nhận được danh thiếp độc quyền sự kiện \"Người Chủ Trì Tiệc Trà\", Film Màu và các loại nguyên liệu bồi dưỡng.",
@@ -1795,23 +1794,9 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/f0d8fb83778a2ccb2a45339054edbfaa_1599264808364830798_transformed.png"
   },
   {
-   "id": "zzz-endgame-shiyu",
-   "game": "zzz",
-   "kind": "endgame",
-   "title": "Bảo Vệ Trụ Shiyu",
-   "titleEn": "Shiyu Defense",
-   "start": "2026-12-11T03:00:00+07:00",
-   "end": "2026-12-25T02:59:00+07:00",
-   "reward": "Tối đa 780 Polychrome",
-   "recur": "Đổi kỳ khoảng mỗi 2 tuần, 04:00 giờ server (theo trang kỳ trên wiki)",
-   "every": 14,
-   "src": "wiki",
-   "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense%2FCritical_Node%2F2026-12-11"
-  },
-  {
    "id": "zzz-ann-1364",
    "game": "zzz",
-   "start": "2026-12-13T22:00:00+07:00",
+   "start": "2026-12-14T11:00:00+07:00",
    "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/eb1f59e6631244.webp",
@@ -1843,7 +1828,7 @@
   {
    "id": "zzz-ann-1369",
    "game": "zzz",
-   "start": "2026-12-20T22:00:00+07:00",
+   "start": "2026-12-21T11:00:00+07:00",
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/bb1c16c183ddda.webp",
@@ -1861,7 +1846,7 @@
   {
    "id": "zzz-ann-1362",
    "game": "zzz",
-   "start": "2026-12-20T22:15:00+07:00",
+   "start": "2026-12-21T11:15:00+07:00",
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/097ded93fa5d6f.webp",
@@ -1879,7 +1864,7 @@
   {
    "id": "zzz-ann-1365",
    "game": "zzz",
-   "start": "2026-12-20T22:30:00+07:00",
+   "start": "2026-12-21T11:30:00+07:00",
    "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/6ddf879edc7c7f.webp",
@@ -1893,6 +1878,19 @@
    "reward": "Polychrome, Boopon",
    "summary": "Đại Chiến Sóng Âm Cực Đại là minigame chơi theo nhịp nhạc tại Fantasy Resort, nơi người chơi trò chuyện với Bangboo, điều khiển thiết bị âm thanh và bắt đầu Thời Khắc Âm Nhạc. Có 5 bài hát được mở khóa lần lượt, mỗi bài có chế độ Dễ và Khó, yêu cầu hoàn thành màn trình diễn theo nhịp. Điều kiện là Cấp Inter-Knot ≥20 và đã hoàn thành chính tuyến Chương 1 - Giữa Giờ; phần thưởng gồm Film Màu, Boopon và nguyên liệu bồi dưỡng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/d8d74a0e6c383778216f76e40b3e209f_8870879531431395054_transformed.png"
+  },
+  {
+   "id": "zzz-endgame-shiyu",
+   "game": "zzz",
+   "kind": "endgame",
+   "title": "Bảo Vệ Trụ Shiyu",
+   "titleEn": "Shiyu Defense",
+   "start": "2026-12-25T03:00:00+07:00",
+   "end": "2027-01-08T02:59:00+07:00",
+   "reward": "Tối đa 780 Polychrome",
+   "recur": "Đổi kỳ khoảng mỗi 2 tuần, 04:00 giờ server (theo trang kỳ trên wiki)",
+   "every": 14,
+   "src": "wiki"
   },
   {
    "end": "2027-01-12T02:59:00+07:00",
@@ -1998,6 +1996,20 @@
  "codes": [
   {
    "game": "zzz",
+   "code": "SUNBRINGERBANGBOO34",
+   "reward": "Polychrome ×50",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-12-19",
+   "src": "wiki",
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "from": [
+    "wiki"
+   ],
+   "addedAt": "2026-12-25T06:50:34.750Z"
+  },
+  {
+   "game": "zzz",
    "code": "RETURN2ZZZ",
    "reward": "Polychrome ×60, Denny ×6,666",
    "expires": null,
@@ -2005,6 +2017,10 @@
    "found": "2026-12-04",
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:08:14.521Z"
   },
   {
@@ -2016,6 +2032,10 @@
    "found": "2026-11-21",
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:08:14.521Z"
   },
   {
@@ -2027,6 +2047,10 @@
    "found": "2026-11-21",
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:08:14.521Z"
   },
   {
@@ -2038,6 +2062,10 @@
    "found": "2026-11-21",
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:08:14.521Z"
   },
   {
@@ -2049,6 +2077,10 @@
    "found": "2026-11-20",
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:08:14.521Z"
   },
   {
@@ -2060,6 +2092,10 @@
    "found": "2026-11-20",
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:08:14.521Z"
   },
   {
@@ -2071,6 +2107,9 @@
    "found": null,
    "src": "community",
    "url": "https://zenless.hoyoverse.com/redemption",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2082,6 +2121,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2093,6 +2135,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2104,6 +2149,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2115,6 +2163,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2126,6 +2177,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2137,6 +2191,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2148,6 +2205,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2159,6 +2219,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2170,6 +2233,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2181,6 +2247,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2192,6 +2261,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2203,6 +2275,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2214,6 +2289,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-07T20:57:56+07:00"
   },
   {
@@ -2225,6 +2303,9 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-11T15:32:32.714Z"
   },
   {
@@ -2236,7 +2317,24 @@
    "found": null,
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-24T07:06:35.275Z"
+  },
+  {
+   "game": "pp",
+   "code": "QB6TGE3Q4R4V",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "from": [
+    "hoyo-codes"
+   ],
+   "addedAt": "2026-12-25T06:50:34.750Z"
   },
   {
    "game": "hsr",
@@ -2247,7 +2345,24 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-24T07:06:35.275Z"
+  },
+  {
+   "game": "hsr",
+   "code": "5A5VAMGNBAV3",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
+   "addedAt": "2026-12-25T06:50:34.750Z"
   },
   {
    "game": "hsr",
@@ -2258,6 +2373,9 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-08T12:01:44.580Z"
   },
   {
@@ -2269,6 +2387,9 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-08T12:01:44.580Z"
   },
   {
@@ -2280,6 +2401,9 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-08T12:01:44.580Z"
   },
   {
@@ -2291,6 +2415,9 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-23T09:06:39.586Z"
   },
   {
@@ -2302,6 +2429,9 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-23T09:06:39.586Z"
   },
   {
@@ -2313,6 +2443,9 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-08T12:01:44.580Z"
   },
   {
@@ -2324,6 +2457,9 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-23T09:06:39.586Z"
   },
   {
@@ -2335,6 +2471,9 @@
    "found": null,
    "src": "community",
    "url": "https://hsr.hoyoverse.com/gift",
+   "from": [
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-08T12:01:44.580Z"
   },
   {
@@ -2346,6 +2485,10 @@
    "found": "2026-12-16",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-17T04:51:07+07:00"
   },
   {
@@ -2357,6 +2500,10 @@
    "found": "2026-12-16",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-16T13:39:49+07:00"
   },
   {
@@ -2368,6 +2515,10 @@
    "found": "2026-12-16",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-16T13:39:49+07:00"
   },
   {
@@ -2379,6 +2530,10 @@
    "found": "2026-12-09",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-11T05:45:32.683Z"
   },
   {
@@ -2390,6 +2545,9 @@
    "found": "2026-12-09",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki"
+   ],
    "addedAt": "2026-12-11T05:45:32.683Z"
   },
   {
@@ -2401,6 +2559,9 @@
    "found": "2026-12-09",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki"
+   ],
    "addedAt": "2026-12-12T11:52:38.931Z"
   },
   {
@@ -2412,6 +2573,9 @@
    "found": "2026-12-09",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki"
+   ],
    "addedAt": "2026-12-14T09:59:54.544Z"
   },
   {
@@ -2423,6 +2587,9 @@
    "found": "2026-12-09",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki"
+   ],
    "addedAt": "2026-12-17T02:27:27.463Z"
   },
   {
@@ -2434,6 +2601,10 @@
    "found": "2026-12-04",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:05:39.750Z"
   },
   {
@@ -2445,6 +2616,10 @@
    "found": "2026-12-04",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:05:39.750Z"
   },
   {
@@ -2456,6 +2631,10 @@
    "found": "2026-11-08",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:05:39.750Z"
   },
   {
@@ -2467,10 +2646,114 @@
    "found": "2026-10-23",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
    "addedAt": "2026-12-06T15:05:39.750Z"
+  },
+  {
+   "game": "gi",
+   "code": "IVYY41SS212I",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "from": [
+    "hoyo-codes"
+   ],
+   "addedAt": "2026-12-25T06:50:34.750Z"
   }
  ],
  "upcoming": [
+  {
+   "id": "gi-up-pingmo",
+   "game": "gi",
+   "name": "Pingmo",
+   "status": "official",
+   "src": "official",
+   "sourceName": "nanoka",
+   "sources": [
+    "nanoka",
+    "Genshin Impact Wiki"
+   ],
+   "url": "https://genshin-impact.fandom.com/wiki/Pingmo",
+   "when": "Đã công bố chính thức",
+   "note": "Công bố qua bài \"Lang Thang Trần Thế, Sao Trời Ngân Ca\"",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "rarity": "5★",
+   "element": "Hydro",
+   "weapon": "Polearm",
+   "portraitV": 4,
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/420b1863dc9cabecf86e573f14915d02_4274484130284038804.jpg",
+   "imgFile": "OfficialCard",
+   "aliases": [
+    "Madame Ping"
+   ],
+   "npcBefore": true,
+   "confirmedPlayable": true,
+   "wiki": "https://genshin-impact.fandom.com/wiki/Pingmo",
+   "img": "img/gi/00438266c95906.webp",
+   "face": "img/gi/dea72718d8da0e.webp",
+   "announcedAt": "2026-12-22T11:03:00+07:00",
+   "date": "2027-01-27T05:00:00+07:00",
+   "dateApprox": true
+  },
+  {
+   "id": "gi-up-qingping",
+   "game": "gi",
+   "name": "Qingping",
+   "status": "official",
+   "src": "official",
+   "sourceName": "nanoka",
+   "sources": [
+    "nanoka",
+    "Genshin Impact Wiki"
+   ],
+   "url": "https://genshin-impact.fandom.com/wiki/Qingping",
+   "when": "Đã công bố chính thức",
+   "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "rarity": "4★",
+   "element": "Cryo",
+   "weapon": "Catalyst",
+   "portraitV": 4,
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/fb93abe8529e847f02279cf258d9e77a_1236386684472637293.jpg",
+   "imgFile": "OfficialCard",
+   "confirmedPlayable": true,
+   "wiki": "https://genshin-impact.fandom.com/wiki/Qingping",
+   "img": "img/gi/16b00512485950.webp",
+   "face": "img/gi/d9549ff441d34c.webp",
+   "announcedAt": "2026-12-22T17:03:00+07:00",
+   "date": "2027-01-27T05:00:00+07:00",
+   "dateApprox": true
+  },
+  {
+   "id": "gi-up-dainsleif",
+   "game": "gi",
+   "name": "Dainsleif",
+   "status": "beta",
+   "src": "wiki",
+   "sourceName": "Genshin Impact Wiki",
+   "sources": [
+    "Genshin Impact Wiki"
+   ],
+   "url": "https://genshin-impact.fandom.com/wiki/Dainsleif",
+   "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
+   "when": "Sắp ra mắt",
+   "firstSeen": "2026-12-17T19:32:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "portraitV": 4,
+   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
+   "referer": "https://genshin-impact.fandom.com/",
+   "imgFile": "File:Character Dainsleif Card.png",
+   "img": "img/gi/d7c994f4b13795.webp",
+   "face": "img/gi/caffca440c1621.webp"
+  },
   {
    "id": "hsr-up-berta-iii",
    "game": "hsr",
@@ -2486,16 +2769,17 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Berta III\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:45:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "version": "5.0",
-   "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/ad/Innominate_Negative_Berta_III.png/revision/latest/scale-to-width-down/900?cb=20261211133907",
-   "imgFile": "File:Innominate Negative Berta III.png",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
+   "imgFile": "ArticleCard",
    "portraitV": 4,
-   "referer": "https://honkai-star-rail.fandom.com/",
-   "wiki": "https://honkai-star-rail.fandom.com/wiki/Berta_III",
-   "img": "img/hsr/102dece1b18c21.webp",
-   "face": "img/hsr/e074f38494a6e3.webp",
-   "via": "title"
+   "via": "title",
+   "announcedAt": "2026-12-11T19:45:00+07:00",
+   "img": "img/hsr/589b9124b0537d.webp",
+   "face": "img/hsr/72d6f892321e22.webp",
+   "date": "2027-03-15T05:00:00+07:00",
+   "dateApprox": true
   },
   {
    "id": "hsr-up-firefly-afterflare",
@@ -2515,7 +2799,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T11:00:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Character_Firefly_%E2%80%A2_Afterflare_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191306",
    "imgFile": "File:Character Firefly • Afterflare Splash Art.png",
@@ -2532,7 +2816,10 @@
     "Firefly SP"
    ],
    "element": "Fire",
-   "rarity": "5★"
+   "rarity": "5★",
+   "announcedAt": "2026-12-12T11:00:00+07:00",
+   "date": "2027-03-15T05:00:00+07:00",
+   "dateApprox": true
   },
   {
    "id": "hsr-up-hearthlorn",
@@ -2552,7 +2839,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:40:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Character_Hearthlorn_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191223",
    "imgFile": "File:Character Hearthlorn Splash Art.png",
@@ -2564,7 +2851,10 @@
    "via": "title",
    "element": "Physical",
    "path": "Harmony",
-   "rarity": "5★"
+   "rarity": "5★",
+   "announcedAt": "2026-12-11T19:40:00+07:00",
+   "date": "2027-03-15T05:00:00+07:00",
+   "dateApprox": true
   },
   {
    "id": "hsr-up-obsidian",
@@ -2581,16 +2871,17 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Obsidian\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:50:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "version": "5.0",
-   "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5c/Innominate_Negative_Obsidian.png/revision/latest/scale-to-width-down/900?cb=20261211133657",
-   "imgFile": "File:Innominate Negative Obsidian.png",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
+   "imgFile": "ArticleCard",
    "portraitV": 4,
-   "referer": "https://honkai-star-rail.fandom.com/",
-   "wiki": "https://honkai-star-rail.fandom.com/wiki/Obsidian",
-   "img": "img/hsr/eb49b422de8d25.webp",
-   "face": "img/hsr/ff4f96d9ec7bf3.webp",
-   "via": "title"
+   "via": "title",
+   "announcedAt": "2026-12-11T19:50:00+07:00",
+   "img": "img/hsr/8a0a15294fc31f.webp",
+   "face": "img/hsr/6abe5606e56728.webp",
+   "date": "2027-03-15T05:00:00+07:00",
+   "dateApprox": true
   },
   {
    "id": "hsr-up-terminus",
@@ -2607,16 +2898,17 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Terminus\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:35:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "version": "5.0",
-   "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/07/Aeon_Terminus.png/revision/latest/scale-to-width-down/900?cb=20261211132650",
-   "imgFile": "File:Aeon Terminus.png",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
+   "imgFile": "ArticleCard",
    "portraitV": 4,
-   "referer": "https://honkai-star-rail.fandom.com/",
-   "wiki": "https://honkai-star-rail.fandom.com/wiki/Terminus",
-   "img": "img/hsr/27c46947f4b05a.webp",
-   "face": "img/hsr/dc91773f751d56.webp",
-   "via": "title"
+   "via": "title",
+   "announcedAt": "2026-12-11T19:35:00+07:00",
+   "img": "img/hsr/e1ce8f9eb33188.webp",
+   "face": "img/hsr/dc793c634196d6.webp",
+   "date": "2027-03-15T05:00:00+07:00",
+   "dateApprox": true
   },
   {
    "id": "hsr-up-trailblazer-finality",
@@ -2633,16 +2925,17 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T13:00:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "version": "5.0",
-   "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/NPC_The_Other_Trailblazer_%28F%29.png/revision/latest?cb=20261122181140",
-   "imgFile": "File:NPC The Other Trailblazer (F).png",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/af2c94c666a8bd9b64330cb5e6184092_753698064202350325.png",
+   "imgFile": "ArticleCard",
    "portraitV": 4,
-   "referer": "https://honkai-star-rail.fandom.com/",
-   "wiki": "https://honkai-star-rail.fandom.com/wiki/The_Other_Trailblazer",
-   "img": "img/hsr/c97526c4c36f5e.webp",
-   "face": "img/hsr/0f74ed518c9fe9.webp",
-   "via": "title"
+   "via": "title",
+   "announcedAt": "2026-12-12T13:00:00+07:00",
+   "img": "img/hsr/fbd4a24da054e7.webp",
+   "face": "img/hsr/af89c0e8f4e92b.webp",
+   "date": "2027-03-15T05:00:00+07:00",
+   "dateApprox": true
   },
   {
    "id": "hsr-up-xuan-quan",
@@ -2660,19 +2953,20 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Xuan Quan\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:55:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "version": "5.0",
-   "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/f4/Innominate_Negative_Xuan_Quan.png/revision/latest/scale-to-width-down/900?cb=20261211133554",
-   "imgFile": "File:Innominate Negative Xuan Quan.png",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
+   "imgFile": "ArticleCard",
    "portraitV": 4,
-   "referer": "https://honkai-star-rail.fandom.com/",
-   "wiki": "https://honkai-star-rail.fandom.com/wiki/Xuan_Quan",
-   "img": "img/hsr/0c68a67f4ffc34.webp",
-   "face": "img/hsr/9fdc1f491ef53c.webp",
    "via": "title",
    "ids": [
     "hsr-up-xuanquan"
-   ]
+   ],
+   "announcedAt": "2026-12-11T19:55:00+07:00",
+   "img": "img/hsr/371b57e8690052.webp",
+   "face": "img/hsr/ab691f8afadd2c.webp",
+   "date": "2027-03-15T05:00:00+07:00",
+   "dateApprox": true
   },
   {
    "game": "ww",
@@ -2691,7 +2985,7 @@
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki",
@@ -2722,7 +3016,7 @@
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -2748,7 +3042,7 @@
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -2774,7 +3068,7 @@
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -2800,7 +3094,7 @@
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -2809,6 +3103,30 @@
    "ids": [
     "ww-up-i-ya"
    ]
+  },
+  {
+   "id": "ww-up-polemos",
+   "game": "ww",
+   "name": "Polemos",
+   "status": "official",
+   "src": "official",
+   "via": "ai",
+   "sourceName": "Kuro Games",
+   "sources": [
+    "Kuro Games"
+   ],
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6070",
+   "when": "Đã công bố chính thức",
+   "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Polemos\"",
+   "confirmedPlayable": false,
+   "firstSeen": "2026-12-22T15:25:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
+   "announcedAt": "2026-12-22T15:25:00+07:00",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg",
+   "imgFile": "ArticleCard",
+   "portraitV": 4,
+   "img": "img/ww/5de4e2ccfa594d.webp",
+   "face": "img/ww/52daa823214551.webp"
   },
   {
    "game": "ww",
@@ -2826,7 +3144,7 @@
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -2853,7 +3171,7 @@
    "note": "Banner đã công bố trên thông báo chính thức.",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
@@ -2879,7 +3197,7 @@
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
    "face": "img/zzz/17aad1f8cdc1a9.webp",
    "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
@@ -2892,8 +3210,8 @@
    "via": "title",
    "confirmedPlayable": true,
    "ids": [
-    "zzz-up-cecilia",
-    "zzz-up-cecilia-lorei"
+    "zzz-up-cecilia-lorei",
+    "zzz-up-cecilia"
    ]
   },
   {
@@ -2913,7 +3231,7 @@
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
    "face": "img/zzz/d5f053c8446de7.webp",
    "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-24T14:22:00+07:00",
+   "updatedAt": "2026-12-25T13:50:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
@@ -2928,7 +3246,8 @@
    "ids": [
     "zzz-up-hugie",
     "zzz-up-hugie-hermond"
-   ]
+   ],
+   "announcedAt": "2026-11-28T10:00:00+07:00"
   },
   {
    "game": "zzz",
@@ -2937,7 +3256,7 @@
    "status": "leak",
    "when": "Bản 3.6",
    "id": "zzz-up-6",
-   "date": null,
+   "date": "2027-02-24T05:00:00+07:00",
    "src": "community",
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7a/Agent_Nicole_Demara_Portrait.png/revision/latest/scale-to-width-down/900?cb=20240707011646",
    "referer": "https://zenless-zone-zero.fandom.com/",
@@ -2947,91 +3266,8 @@
    "imgFile": "File:Agent Nicole Demara Portrait.png",
    "face": "img/zzz/eaa9f52095216f.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-17T19:32:00+07:00"
-  },
-  {
-   "id": "gi-up-pingmo",
-   "game": "gi",
-   "name": "Pingmo",
-   "status": "official",
-   "src": "official",
-   "sourceName": "HoYoLAB",
-   "sources": [
-    "nanoka",
-    "Genshin Impact Wiki",
-    "HoYoLAB"
-   ],
-   "url": "https://www.hoyolab.com/article/47903316",
-   "when": "Đã công bố chính thức",
-   "note": "Công bố qua bài \"Lang Thang Trần Thế, Sao Trời Ngân Ca\"",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:41:00+07:00",
-   "rarity": "5★",
-   "element": "Hydro",
-   "weapon": "Polearm",
-   "portraitV": 4,
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/420b1863dc9cabecf86e573f14915d02_4274484130284038804.jpg",
-   "imgFile": "OfficialCard",
-   "aliases": [
-    "Madame Ping"
-   ],
-   "npcBefore": true,
-   "via": "text",
-   "confirmedPlayable": true,
-   "wiki": "https://genshin-impact.fandom.com/wiki/Pingmo",
-   "img": "img/gi/00438266c95906.webp",
-   "face": "img/gi/dea72718d8da0e.webp"
-  },
-  {
-   "id": "gi-up-qingping",
-   "game": "gi",
-   "name": "Qingping",
-   "status": "official",
-   "src": "official",
-   "sourceName": "HoYoLAB",
-   "sources": [
-    "nanoka",
-    "HoYoLAB",
-    "Genshin Impact Wiki"
-   ],
-   "url": "https://www.hoyolab.com/article/47905815",
-   "when": "Đã công bố chính thức",
-   "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:41:00+07:00",
-   "rarity": "4★",
-   "element": "Cryo",
-   "weapon": "Catalyst",
-   "portraitV": 4,
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/fb93abe8529e847f02279cf258d9e77a_1236386684472637293.jpg",
-   "imgFile": "OfficialCard",
-   "via": "text",
-   "confirmedPlayable": true,
-   "wiki": "https://genshin-impact.fandom.com/wiki/Qingping",
-   "img": "img/gi/16b00512485950.webp",
-   "face": "img/gi/d9549ff441d34c.webp"
-  },
-  {
-   "id": "gi-up-dainsleif",
-   "game": "gi",
-   "name": "Dainsleif",
-   "status": "beta",
-   "src": "wiki",
-   "sourceName": "Genshin Impact Wiki",
-   "sources": [
-    "Genshin Impact Wiki"
-   ],
-   "url": "https://genshin-impact.fandom.com/wiki/Dainsleif",
-   "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
-   "when": "Sắp ra mắt",
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-24T14:41:00+07:00",
-   "portraitV": 4,
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
-   "referer": "https://genshin-impact.fandom.com/",
-   "imgFile": "File:Character Dainsleif Card.png",
-   "img": "img/gi/d7c994f4b13795.webp",
-   "face": "img/gi/caffca440c1621.webp"
+   "updatedAt": "2026-12-17T19:32:00+07:00",
+   "dateApprox": true
   }
  ],
  "floating": [

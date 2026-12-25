@@ -1828,5 +1828,76 @@
  "news:ww-kuro-6037": {
   "text": "Nội dung phiên bản 4.0 'Homebound, Into Twilight, Scars and All' của Wuthering Waves, gồm bảo trì từ 04:00 đến 11:00 ngày 22/12/2026 (UTC+8) kèm bồi thường 300 Astrite và 2 Crystal Solvent. Bản cập nhật cũng ra mắt Resonator 5 sao Anna và Lucielle, và có thư đặc biệt với phần thưởng cho người đạt Cấp Liên Minh 2.",
   "at": "2026-12-24T07:22:46.981Z"
+ },
+ "sum:hsr-ann-1441:8803a9d7db": "Sự kiện hợp tác \"Giao Hưởng Thiên Đường 'Um Ne'!\" thuộc Khai Phá Tiếp Diễn \"Ký Sự Du Mộng Planarcadia\", yêu cầu Cấp Khai Phá từ 3 trở lên. Người chơi nhận ủy thác của Astra Yao, chỉ huy các Bangboo chống lại Bụi Linh mất kiểm soát và tìm lại những người bạn đi lạc; hoàn thành Treo Thưởng Mối Nguy để nhận Thời Trang Khai Phá - Phụ kiện đầu \"Cá Mập Sát Khí\" cùng các phần thưởng khác.",
+ "news:zzz-post-47938925": {
+  "text": "Livestream đặc biệt mừng phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" của Zenless Zone Zero bắt đầu lúc 19:30 ngày 30/12 (UTC+8), với sự xuất hiện của nữ ca sĩ nổi tiếng sau thời gian dài vắng bóng, phóng viên hậu trường của Ridu Times và mã quà tặng độc quyền phát trong chương trình.",
+  "at": "2026-12-25T06:50:34.750Z"
+ },
+ "news:pp-post-47938646": {
+  "text": "Starmigo Market trong \"Hội Chợ Bạn Sao\" được cập nhật với tab Cửa Hàng Glenn trong Trợ Lý Chợ và Bảng Cửa Hàng, cho phép tra cứu hàng hóa tại Glenn's Goods trên hành tinh của người khác, lọc theo loại hoặc tìm theo tên. Bài cũng nhắc bật quyền truy cập Mã Sao để chia sẻ.",
+  "at": "2026-12-25T06:50:34.750Z"
+ },
+ "news:hsr-post-47933869": {
+  "text": "Bài đăng mang tính cảm xúc trong chuỗi \"Chụp Ảnh Hành Trình Sao\", mời một người bạn cũ lên sân khấu hy vọng và tiếng cười. Bài không nêu thông tin cụ thể về sự kiện hay phần thưởng.",
+  "at": "2026-12-25T06:50:34.750Z"
+ },
+ "news:pp-post-47931136": {
+  "text": "Thông báo xử lý vi phạm từ 16 đến 23/12/2026 với 230 người chơi bị phạt do dùng script, công cụ hỗ trợ bên thứ ba và các hành vi khác (khóa tài khoản, cấm chat, thu hồi lợi ích bất chính). Bài nhắc người chơi không dùng phần mềm hỗ trợ, không chia sẻ tài khoản và cảnh giác lừa đảo.",
+  "at": "2026-12-25T06:50:34.750Z"
+ },
+ "news:zzz-post-47930226": {
+  "text": "Bài đăng hậu trường mùa cuối năm dạng truyện ngắn minh họa, kể về các nhân vật nghỉ ngơi, trao quà và thưởng thức bánh kẹo trong kỳ nghỉ lễ. Bài kèm ghi chú tác giả minh họa là Daniel Deng.",
+  "at": "2026-12-25T06:50:34.750Z"
+ },
+ "news:hsr-post-47929156": {
+  "text": "Sự kiện thưởng trên Reddit cho cộng đồng Honkai: Star Rail × Zenless Zone Zero: người chơi đăng tranh vẽ, meme hoặc thảo luận về bản hợp tác lên subreddit để có cơ hội nhận thẻ quà tặng trị giá tối đa 50 USD.",
+  "at": "2026-12-25T06:50:34.750Z"
+ },
+ "news:ww-kuro-6070": {
+  "text": "Giới thiệu kẻ địch \"Polemos\" trong mục Post-Lament Anthropocene, là tập hợp tần số còn sót lại của những người đã chết trong Cuộc Chiến Cộng Hưởng, được lắp ráp thành hình dạng từ vũ khí lạnh.",
+  "at": "2026-12-25T06:50:34.750Z"
+ },
+ "offchar:ww:ww-kuro-6070": {
+  "at": "2026-12-25T06:50:34.750Z",
+  "names": [
+   "Polemos"
+  ],
+  "playable": false
+ },
+ "tg:StarRailLeaks:14940": {
+  "at": "2026-12-25T06:50:34.750Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14943": {
+  "at": "2026-12-25T06:50:34.750Z",
+  "entries": [
+   {
+    "name": "Firefly",
+    "confidence": "low",
+    "postId": "14943",
+    "version": "5.0"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14944": {
+  "at": "2026-12-25T06:50:34.750Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14946": {
+  "at": "2026-12-25T06:50:34.750Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14948": {
+  "at": "2026-12-25T06:50:34.750Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14950": {
+  "at": "2026-12-25T06:50:34.750Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14953": {
+  "at": "2026-12-25T06:50:34.750Z",
+  "entries": []
  }
 }

@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-24T14:41:00+07:00",
+ "updatedAt": "2026-12-25T13:50:00+07:00",
  "items": [
+  {
+   "id": "zzz-post-47938925",
+   "game": "zzz",
+   "tag": "update",
+   "title": "Thông Báo Chương Trình Livestream Đặc Biệt Zenless Zone Zero Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\"",
+   "summary": "Livestream đặc biệt mừng phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" của Zenless Zone Zero bắt đầu lúc 19:30 ngày 30/12 (UTC+8), với sự xuất hiện của nữ ca sĩ nổi tiếng sau thời gian dài vắng bóng, phóng viên hậu trường của Ridu Times và mã quà tặng độc quyền phát trong chương trình.",
+   "url": "https://www.hoyolab.com/article/47938925",
+   "img": "img/zzz/faf263010256d0.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/cce5e2c673f06cfb69343c90d941c6bb_5055275067944288767.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-25T11:00:00+07:00"
+  },
+  {
+   "id": "pp-post-47938646",
+   "game": "pp",
+   "tag": "news",
+   "title": "Cập Nhật \"Hội Chợ Bạn Sao\": Tính Năng Tra Cứu Cửa Tiệm Chính Thức Ra Mắt!",
+   "summary": "Starmigo Market trong \"Hội Chợ Bạn Sao\" được cập nhật với tab Cửa Hàng Glenn trong Trợ Lý Chợ và Bảng Cửa Hàng, cho phép tra cứu hàng hóa tại Glenn's Goods trên hành tinh của người khác, lọc theo loại hoặc tìm theo tên. Bài cũng nhắc bật quyền truy cập Mã Sao để chia sẻ.",
+   "url": "https://www.hoyolab.com/article/47938646",
+   "img": "img/pp/9e57cd5d305b86.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/101b358e4491c0c37c13c2fced1037f9_7229933182404589550.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-25T10:30:00+07:00"
+  },
+  {
+   "id": "hsr-post-47933869",
+   "game": "hsr",
+   "tag": "news",
+   "title": "Chụp Ảnh Hành Trình Sao | \"Hãy nhận lời mời lên sân khấu của tôi.\"",
+   "summary": "Bài đăng mang tính cảm xúc trong chuỗi \"Chụp Ảnh Hành Trình Sao\", mời một người bạn cũ lên sân khấu hy vọng và tiếng cười. Bài không nêu thông tin cụ thể về sự kiện hay phần thưởng.",
+   "url": "https://www.hoyolab.com/article/47933869",
+   "img": "img/hsr/f27841534c5bce.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/3a1f4a6b71f88bf9caba1ac05e71103b_8954229763107080294.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-24T23:00:00+07:00"
+  },
+  {
+   "id": "pp-post-47931136",
+   "game": "pp",
+   "tag": "news",
+   "title": "Thông Báo Xử Lý Vi Phạm",
+   "summary": "Thông báo xử lý vi phạm từ 16 đến 23/12/2026 với 230 người chơi bị phạt do dùng script, công cụ hỗ trợ bên thứ ba và các hành vi khác (khóa tài khoản, cấm chat, thu hồi lợi ích bất chính). Bài nhắc người chơi không dùng phần mềm hỗ trợ, không chia sẻ tài khoản và cảnh giác lừa đảo.",
+   "url": "https://www.hoyolab.com/article/47931136",
+   "img": "img/pp/ea8d6df3862379.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/720b10d5642409f90289347c4641daa7_1241575953308873740.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-24T18:35:00+07:00"
+  },
+  {
+   "id": "zzz-post-47930226",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Cuối Năm Cận Kề | Ngoài Ánh Đèn Sân Khấu",
+   "summary": "Bài đăng hậu trường mùa cuối năm dạng truyện ngắn minh họa, kể về các nhân vật nghỉ ngơi, trao quà và thưởng thức bánh kẹo trong kỳ nghỉ lễ. Bài kèm ghi chú tác giả minh họa là Daniel Deng.",
+   "url": "https://www.hoyolab.com/article/47930226",
+   "img": "img/zzz/9512d6f71c4bd5.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/0/b279655030259c8710835ad3886d870a_123922488544130220.jpeg",
+   "source": "HoYoLAB",
+   "date": "2026-12-24T17:00:00+07:00"
+  },
+  {
+   "id": "hsr-post-47929156",
+   "game": "hsr",
+   "tag": "news",
+   "title": "[Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event!",
+   "summary": "Sự kiện thưởng trên Reddit cho cộng đồng Honkai: Star Rail × Zenless Zone Zero: người chơi đăng tranh vẽ, meme hoặc thảo luận về bản hợp tác lên subreddit để có cơ hội nhận thẻ quà tặng trị giá tối đa 50 USD.",
+   "url": "https://www.hoyolab.com/article/47929156",
+   "img": "img/hsr/9473bbdc586524.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/21/3e1286c4e2398874bf0c2b4080f498f9_6476015781092971938.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-24T15:00:00+07:00"
+  },
   {
    "id": "hsr-post-47928233",
    "game": "hsr",
@@ -184,7 +256,7 @@
   {
    "id": "gi-post-47905815",
    "game": "gi",
-   "tag": "character",
+   "tag": "news",
    "title": "Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu",
    "summary": "Bài viết kể về Qingping, kỳ thủ cờ vây từng đạt hạng nhất khi còn rất trẻ nhưng sau một chuỗi thất bại đã đánh mất phong độ. Cô nay chú tâm vào \"Vong Ưu Thư\" và các ván đấu của cô được Hầu Chương và Giới Hồ bình luận.",
    "url": "https://www.hoyolab.com/article/47905815",
@@ -192,6 +264,18 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/485cee2d3be93e0daf8c5d2ab831932b_940173832355298385.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-22T17:03:00+07:00"
+  },
+  {
+   "id": "ww-kuro-6070",
+   "game": "ww",
+   "tag": "character",
+   "title": "Post-Lament Anthropocene: Enemies—Polemos",
+   "summary": "Giới thiệu kẻ địch \"Polemos\" trong mục Post-Lament Anthropocene, là tập hợp tần số còn sót lại của những người đã chết trong Cuộc Chiến Cộng Hưởng, được lắp ráp thành hình dạng từ vũ khí lạnh.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6070",
+   "img": "img/ww/5de4e2ccfa594d.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-22T15:25:00+07:00"
   },
   {
    "id": "ww-kuro-6069",
@@ -220,7 +304,7 @@
   {
    "id": "gi-post-47903316",
    "game": "gi",
-   "tag": "character",
+   "tag": "news",
    "title": "Lang Thang Trần Thế, Sao Trời Ngân Ca",
    "summary": "Câu chuyện về Bình Mộng (Pingmo), một Streetward Rambler, người được trẻ em trong khu phố quý mến và thường dùng câu \"Madame Ping said so herself!\" để kết thúc tranh cãi. Bà từ chối nhận Mora từ phụ huynh, họ thường đáp lại bằng trà hoặc bánh.",
    "url": "https://www.hoyolab.com/article/47903316",
@@ -302,18 +386,6 @@
    "date": "2026-12-21T11:15:00+07:00"
   },
   {
-   "id": "zzz-post-47893013",
-   "game": "zzz",
-   "tag": "event",
-   "title": "Giới Thiệu Sự Kiện \"Um Ne\" Trên Trời Rơi Xuống",
-   "summary": "Sự kiện “'En-Nah' Into Your Lap” diễn ra cùng thời gian và điều kiện như sự kiện “Hẹn Ước Trên Đường Sao”, cho phép đăng nhập đủ 7 ngày để nhận 10 Boopon.",
-   "url": "https://www.hoyolab.com/article/47893013",
-   "img": "img/zzz/406534478c059a.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/bf36f0daebad43613548d33ba78cec21_1888708424054827242.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-21T11:00:00+07:00"
-  },
-  {
    "id": "gi-post-47893012",
    "game": "gi",
    "tag": "news",
@@ -322,6 +394,18 @@
    "url": "https://www.hoyolab.com/article/47893012",
    "img": "img/gi/b587cc5e05a928.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/6f9df0129c86401d4d357fd2cc162ef0_7662180304618275614.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-21T11:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47893013",
+   "game": "zzz",
+   "tag": "event",
+   "title": "Giới Thiệu Sự Kiện \"Um Ne\" Trên Trời Rơi Xuống",
+   "summary": "Sự kiện “'En-Nah' Into Your Lap” diễn ra cùng thời gian và điều kiện như sự kiện “Hẹn Ước Trên Đường Sao”, cho phép đăng nhập đủ 7 ngày để nhận 10 Boopon.",
+   "url": "https://www.hoyolab.com/article/47893013",
+   "img": "img/zzz/406534478c059a.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/bf36f0daebad43613548d33ba78cec21_1888708424054827242.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-21T11:00:00+07:00"
   },
@@ -464,8 +548,8 @@
    "title": "Wuthering Waves Update Content | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Planned for Release on December 22nd (UTC+8)",
    "summary": "",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6015",
-   "img": "img/ww/c3728ad0b67caf.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797523200000/ik6xpl09wz4qrz5acd-1797603637763.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-18T20:26:00+07:00"
   },
@@ -554,11 +638,11 @@
    "date": "2026-12-17T07:00:00+07:00"
   },
   {
-   "id": "idv-off-character-day-melly-plinius-20261221",
+   "id": "idv-off-2026-ijl-fall-tournament-finals-20261217",
    "game": "idv",
    "tag": "event",
-   "title": "Character Day (Melly Plinius)",
-   "summary": "Ngày kỷ niệm nhân vật Melly Plinius (Entomologist, \"Queen Bee\") diễn ra vào 22/12. Hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; phần thưởng năm trước có thể đổi tại Cửa hàng sự kiện.",
+   "title": "2026 IJL Fall Tournament Finals",
+   "summary": "Vòng chung kết IJL Fall Tournament 2026 (17/12/2026 – 13/1/2027) cho phép dùng miễn phí có thời hạn một số nhân vật, dựa trên các nhân vật đã xuất hiện ở vòng đấu thường. Danh sách đầy đủ có trong trang sự kiện trong game.",
    "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
    "img": "",
    "imgSrc": "",
@@ -566,11 +650,11 @@
    "date": "2026-12-17T07:00:00+07:00"
   },
   {
-   "id": "idv-off-2026-ijl-fall-tournament-finals-20261217",
+   "id": "idv-off-character-day-melly-plinius-20261221",
    "game": "idv",
    "tag": "event",
-   "title": "2026 IJL Fall Tournament Finals",
-   "summary": "Vòng chung kết IJL Fall Tournament 2026 (17/12/2026 – 13/1/2027) cho phép dùng miễn phí có thời hạn một số nhân vật, dựa trên các nhân vật đã xuất hiện ở vòng đấu thường. Danh sách đầy đủ có trong trang sự kiện trong game.",
+   "title": "Character Day (Melly Plinius)",
+   "summary": "Ngày kỷ niệm nhân vật Melly Plinius (Entomologist, \"Queen Bee\") diễn ra vào 22/12. Hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; phần thưởng năm trước có thể đổi tại Cửa hàng sự kiện.",
    "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
    "img": "",
    "imgSrc": "",
@@ -626,18 +710,6 @@
    "date": "2026-12-16T20:43:00+07:00"
   },
   {
-   "id": "pp-post-47822801",
-   "game": "pp",
-   "tag": "news",
-   "title": "Thông Báo Xử Lý Vi Phạm",
-   "summary": "Thông báo xử lý vi phạm từ 4/12 đến 15/12/2026: 460 tài khoản bị phạt vì gian lận, dùng script, khai thác trái phép và đăng nội dung cấm. Bài cũng nhắc người chơi bảo mật tài khoản, không dùng công cụ hỗ trợ và cảnh giác với giao dịch, nạp tiền không chính thức.",
-   "url": "https://www.hoyolab.com/article/47822801",
-   "img": "img/pp/f45a7368f4d07a.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/720b10d5642409f90289347c4641daa7_2181590803588065029.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-16T18:00:00+07:00"
-  },
-  {
    "id": "gi-post-47821413",
    "game": "gi",
    "tag": "update",
@@ -648,78 +720,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/14903e59947951b1635eb67d66e1f2aa_1130719953487764881.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-16T17:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5958",
-   "game": "ww",
-   "tag": "character",
-   "title": "Resonator Review | Fury-Type Arsenal—Rebecca",
-   "summary": "Bài đánh giá Resonator Rebecca thuộc nhóm Fury-Type (Arsenal), sử dụng súng shotgun và có lối chiến đấu như một quả cầu lửa.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5958",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-16T15:11:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5957",
-   "game": "ww",
-   "tag": "character",
-   "title": "Resonator Review | Xeno-Domain Hacking—Lucy",
-   "summary": "Bài đánh giá Resonator Lucy thuộc nhóm Xeno-Domain Hacking, một Edgerunner đến từ Night City và là Netrunner của nhóm, mang nợ nần và giữ khoảng cách với mọi người.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5957",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-16T14:51:00+07:00"
-  },
-  {
-   "id": "ww-kuro-5956",
-   "game": "ww",
-   "tag": "news",
-   "title": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!",
-   "summary": "Thông báo chu kỳ thử thách mới \"Nightmare's End\" cho chế độ \"Endstate Matrix\" sau bản cập nhật 4.0, kèm theo thay đổi quy tắc và phần thưởng.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/5956",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-16T14:33:00+07:00"
-  },
-  {
-   "id": "pp-post-47812011",
-   "game": "pp",
-   "tag": "news",
-   "title": "[Sự Kiện Có Thưởng] 🎄 Lời Chào Lễ Hội Quà Tinh Tú: Tự làm thiệp mừng độc quyền, mở khóa mã đổi lễ hội",
-   "summary": "Sự kiện có thưởng 'Lời Chào Lễ Hội Quà Tinh Tú' cho phép người chơi tự viết thiệp mừng gửi bạn bè, hàng xóm hoặc chính mình. Việc hoàn thành thiệp sẽ mở khóa mã đổi quà lễ hội.",
-   "url": "https://www.hoyolab.com/article/47812011",
-   "img": "img/pp/4dbe52b1606342.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/ecf852f61d0b9b24c4be75db5fcbe268_6668164476949295773.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-16T11:19:00+07:00"
-  },
-  {
-   "id": "gi-post-47811503",
-   "game": "gi",
-   "tag": "news",
-   "title": "For a New World Never Forsaken by Gods",
-   "summary": "Chương VII của nhiệm vụ Archon, gồm 'To a Dawn Unstained' và 'The World She Loves', đã có mặt trong game. Bài viết mang thông điệp về việc thoát khỏi lời nguyền để đón một bình minh không hoen ố.",
-   "url": "https://www.hoyolab.com/article/47811503",
-   "img": "img/gi/f1fbb9ab217531.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/72a7f0c7755617492eb285d6d7b5e1cb_411514864294297581.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-16T11:05:00+07:00"
-  },
-  {
-   "id": "gi-post-47811355",
-   "game": "gi",
-   "tag": "news",
-   "title": "Sự Kiện \"Tìm Hiểu Nguyên Tắc Khác Biệt\": Thử Thách Đối Chiếu",
-   "summary": "Sự kiện 'Tìm Hiểu Nguyên Tắc Khác Biệt: Thử Thách Đối Chiếu' diễn ra từ 18/12/2026 đến 28/12/2026. Người chơi cần đạt Hạng Phiêu Lưu 20 và hoàn thành nhiệm vụ Archon Prologue Hồi III, đồng thời nên hoàn thành Chương VII Hồi VIII và nhiệm vụ thế giới trước để có trải nghiệm tốt nhất.",
-   "url": "https://www.hoyolab.com/article/47811355",
-   "img": "img/gi/3d27fc9fcd3fa6.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/5c4ab96e3746eb02c2774dd456fabe58_8542141783682904953.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-16T11:00:00+07:00"
   }
  ]
 }
