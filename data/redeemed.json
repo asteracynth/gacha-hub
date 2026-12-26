@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T04:59:14+07:00",
+ "updatedAt": "2026-12-26T14:24:19+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -381,6 +381,12 @@
    "code": "SUNBRINGERBANGBOO34",
    "status": "region_locked",
    "at": "2026-12-25T13:55:03+07:00"
+  },
+  "pp:9ANAGW395R5Z": {
+   "game": "pp",
+   "code": "9ANAGW395R5Z",
+   "status": "claimed",
+   "at": "2026-12-26T14:24:19+07:00"
   }
  },
  "discoveredCodes": [
@@ -559,6 +565,17 @@
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
    "addedAt": "2026-12-25T13:54:45+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "9ANAGW395R5Z",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2026-12-26T14:24:08+07:00"
   },
   {
    "game": "gi",
