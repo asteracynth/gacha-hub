@@ -2000,5 +2000,114 @@
  "tg:StarRailLeaks:14974": {
   "at": "2026-12-26T16:20:57.237Z",
   "entries": []
+ },
+ "news:zzz-post-47962195": {
+  "text": "Bài đăng chia sẻ chuỗi hình ảnh đếm ngược cuối năm của khu vực SEA (Malaysia), còn 5 ngày đến năm mới, kèm mã quà tặng SEASUNBRINGER và lời cảm ơn tác giả tác phẩm @ArtofMiin.",
+  "at": "2026-12-27T16:57:36.392Z"
+ },
+ "news:gi-post-47961980": {
+  "text": "Thông báo sự kiện \"Winter Funfair Frolic\" sẽ mở vào ngày 28/12. Người chơi hoàn thành nhiệm vụ Mùa Đông Ấm Áp để nhận động tác \"Angry Stomp\", biểu cảm bong bóng mùa đông, Geode Nhân Bản, Pha Lê Lăng Kính và các phần thưởng khác.",
+  "at": "2026-12-27T16:57:36.392Z"
+ },
+ "news:zzz-post-47961979": {
+  "text": "Bài đăng hình ảnh hiển thị nhân vật Kafka, kèm câu thoại tự hỏi câu chuyện của thế giới này sẽ diễn biến thế nào.",
+  "at": "2026-12-27T16:57:36.392Z"
+ },
+ "news:gi-post-47959592": {
+  "text": "Chi tiết sự kiện \"Dạo Chơi Công Viên Đông Ấm\" diễn ra từ 12:00 ngày 28/12/2026 đến 03:59 ngày 15/01/2027, với nhiệm vụ hoàn thành đến 11/01/2027. Người chơi tích lũy \"Thông Tin Viễn Chinh\" từ nhiệm vụ để đổi Geode Nhân Bản, Pha Lê Lăng Kính, động tác và biểu cảm, yêu cầu đã thức tỉnh Manekin Thế Giới Kỳ Diệu.",
+  "at": "2026-12-27T16:57:36.392Z"
+ },
+ "news:zzz-post-47959591": {
+  "text": "Bài đăng hình ảnh \"Random Play | Holographic Trial\" với nhân vật Kafka, kèm các câu thoại \"Caught in the net.\" và \"...No escape for you.\"",
+  "at": "2026-12-27T16:57:36.392Z"
+ },
+ "news:ww-kuro-6071": {
+  "text": "Bài giới thiệu kẻ thù Satoris trong chủ đề \"Post-Lament Anthropocene\", mô tả là Goldrunner mạnh nhất, người chọn gánh vác tất cả.",
+  "at": "2026-12-27T16:57:36.392Z"
+ },
+ "offchar:zzz:zzz-post-47962195": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "names": [],
+  "playable": null
+ },
+ "offchar:ww:ww-kuro-6071": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "names": [
+   "Satoris"
+  ],
+  "playable": false
+ },
+ "tg:StarRailLeaks:14975": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14977": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14978": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14980": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14981": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14982": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14984": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14985": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": [
+   {
+    "name": "Firefly SP",
+    "confidence": "low",
+    "postId": "14985"
+   },
+   {
+    "name": "Pearl",
+    "confidence": "low",
+    "postId": "14985"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14987": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14988": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14989": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14990": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:14991": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": [
+   {
+    "name": "Kafka SP",
+    "confidence": "high",
+    "postId": "14991"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:14992": {
+  "at": "2026-12-27T16:57:36.392Z",
+  "entries": []
  }
 }

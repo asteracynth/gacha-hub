@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-26T23:20:00+07:00",
+ "updatedAt": "2026-12-27T23:57:00+07:00",
  "items": [
+  {
+   "id": "zzz-post-47962195",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Chuỗi Hình Ảnh Đếm Ngược Cuối Năm SEA: Malaysia",
+   "summary": "Bài đăng chia sẻ chuỗi hình ảnh đếm ngược cuối năm của khu vực SEA (Malaysia), còn 5 ngày đến năm mới, kèm mã quà tặng SEASUNBRINGER và lời cảm ơn tác giả tác phẩm @ArtofMiin.",
+   "url": "https://www.hoyolab.com/article/47962195",
+   "img": "img/zzz/31898a53f194c7.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/9d1891aa4733d188147d141c456c6ffd_5036411853224430752.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-27T17:30:00+07:00"
+  },
+  {
+   "id": "gi-post-47961980",
+   "game": "gi",
+   "tag": "news",
+   "title": "\"Winter Funfair Frolic\" Is Coming Soon!",
+   "summary": "Thông báo sự kiện \"Winter Funfair Frolic\" sẽ mở vào ngày 28/12. Người chơi hoàn thành nhiệm vụ Mùa Đông Ấm Áp để nhận động tác \"Angry Stomp\", biểu cảm bong bóng mùa đông, Geode Nhân Bản, Pha Lê Lăng Kính và các phần thưởng khác.",
+   "url": "https://www.hoyolab.com/article/47961980",
+   "img": "img/gi/dde3ee118e16e7.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/ac91d9d6859d1203af780011c8d9d782_4076892111565900621.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-27T17:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47961979",
+   "game": "zzz",
+   "tag": "character",
+   "title": "For Display Only | Kafka",
+   "summary": "Bài đăng hình ảnh hiển thị nhân vật Kafka, kèm câu thoại tự hỏi câu chuyện của thế giới này sẽ diễn biến thế nào.",
+   "url": "https://www.hoyolab.com/article/47961979",
+   "img": "img/zzz/afddce9a7b2691.webp",
+   "imgSrc": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136412339606638592_captions.0000000.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-27T17:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47959592",
+   "game": "gi",
+   "tag": "news",
+   "title": "Dạo Chơi Công Viên Đông Ấm: Hoàn Thành Nhiệm Vụ Mở Khóa Quà Tặng Giới Hạn Mùa Đông",
+   "summary": "Chi tiết sự kiện \"Dạo Chơi Công Viên Đông Ấm\" diễn ra từ 12:00 ngày 28/12/2026 đến 03:59 ngày 15/01/2027, với nhiệm vụ hoàn thành đến 11/01/2027. Người chơi tích lũy \"Thông Tin Viễn Chinh\" từ nhiệm vụ để đổi Geode Nhân Bản, Pha Lê Lăng Kính, động tác và biểu cảm, yêu cầu đã thức tỉnh Manekin Thế Giới Kỳ Diệu.",
+   "url": "https://www.hoyolab.com/article/47959592",
+   "img": "img/gi/d2e16a98ed0de4.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/00e8be7ff5db5dfb9de844eb3bb22f03_16288834179042438.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-27T11:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47959591",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Random Play | Holographic Trial - Kafka",
+   "summary": "Bài đăng hình ảnh \"Random Play | Holographic Trial\" với nhân vật Kafka, kèm các câu thoại \"Caught in the net.\" và \"...No escape for you.\"",
+   "url": "https://www.hoyolab.com/article/47959591",
+   "img": "img/zzz/5906cfe145eb25.webp",
+   "imgSrc": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136409316170190848_captions.0000000.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-27T11:00:00+07:00"
+  },
   {
    "id": "zzz-post-47950272",
    "game": "zzz",
@@ -62,18 +122,6 @@
    "date": "2026-12-26T10:00:00+07:00"
   },
   {
-   "id": "zzz-ann-281",
-   "game": "zzz",
-   "tag": "update",
-   "title": "Thông Báo Chương Trình Livestream Đặc Biệt Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\"",
-   "summary": "Livestream đặc biệt Phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" sẽ phát sóng lúc 19:30 ngày 30/12 (UTC+8) để kỷ niệm Ngày Khánh Thành, với sự trở lại của một nữ ca sĩ và các bản tin độc quyền từ phóng viên hậu trường. Chương trình cũng sẽ phát mã đổi thưởng giới hạn trong thời gian livestream.",
-   "url": "https://zenless.hoyoverse.com/en-us/news",
-   "img": "img/zzz/ee19563cd6792f.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/5e4810f84d46c43ba002e67eb20d5c9c_2746389371605390190_transformed.png",
-   "source": "Thông báo game",
-   "date": "2026-12-25T23:00:00+07:00"
-  },
-  {
    "id": "zzz-post-47942553",
    "game": "zzz",
    "tag": "news",
@@ -95,6 +143,18 @@
    "img": "img/zzz/0696ac68bd11e0.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/1f425e3c986971d29908843895d5cfa8_2219111299212084621.jpg",
    "source": "HoYoLAB",
+   "date": "2026-12-25T17:00:00+07:00"
+  },
+  {
+   "id": "zzz-ann-281",
+   "game": "zzz",
+   "tag": "update",
+   "title": "Thông Báo Chương Trình Livestream Đặc Biệt Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\"",
+   "summary": "Livestream đặc biệt Phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" sẽ phát sóng lúc 19:30 ngày 30/12 (UTC+8) để kỷ niệm Ngày Khánh Thành, với sự trở lại của một nữ ca sĩ và các bản tin độc quyền từ phóng viên hậu trường. Chương trình cũng sẽ phát mã đổi thưởng giới hạn trong thời gian livestream.",
+   "url": "https://zenless.hoyoverse.com/en-us/news",
+   "img": "img/zzz/ee19563cd6792f.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/5e4810f84d46c43ba002e67eb20d5c9c_2746389371605390190_transformed.png",
+   "source": "Thông báo game",
    "date": "2026-12-25T17:00:00+07:00"
   },
   {
@@ -360,6 +420,18 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/485cee2d3be93e0daf8c5d2ab831932b_940173832355298385.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-22T17:03:00+07:00"
+  },
+  {
+   "id": "ww-kuro-6071",
+   "game": "ww",
+   "tag": "character",
+   "title": "Post-Lament Anthropocene: Enemies—Satoris",
+   "summary": "Bài giới thiệu kẻ thù Satoris trong chủ đề \"Post-Lament Anthropocene\", mô tả là Goldrunner mạnh nhất, người chọn gánh vác tất cả.",
+   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6071",
+   "img": "img/ww/a9927167c4aec5.webp",
+   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797955200000/92skje3yxkc9md148h-1798006446708.jpg",
+   "source": "Kuro Games",
+   "date": "2026-12-22T15:30:00+07:00"
   },
   {
    "id": "ww-kuro-6070",
@@ -632,8 +704,8 @@
    "title": "Resonator Review | Guiding Starlance—Aemeath",
    "summary": "Bài đánh giá Resonator Aemeath (Guiding Starlance): từng là Exostrider Synchronist của Rabelle College, nay là một bóng ma kỹ thuật số hát khẽ giữa các vì sao.",
    "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6025",
-   "img": "img/ww/c5863360ac15e3.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/no09ricbwiynktlrxl-1797646195492.jpg",
+   "img": "",
+   "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-18T23:14:00+07:00"
   },
@@ -648,78 +720,6 @@
    "imgSrc": "",
    "source": "Kuro Games",
    "date": "2026-12-18T20:26:00+07:00"
-  },
-  {
-   "id": "tft-riot-en-us-news-esports-5-questions-with-the-convergence-fest-win",
-   "game": "tft",
-   "tag": "news",
-   "title": "5 Questions with the Convergence Fest Winners!",
-   "summary": "Phỏng vấn ngắn với hai người chiến thắng Convergence Fest, ASC A Turtle (Riftbound) và ZETA summertimer (Teamfight Tactics), chia sẻ suy nghĩ sau chiến thắng.",
-   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/esports/5-questions-with-the-convergence-fest-winners",
-   "img": "img/tft/10d9c88bf7cc0e.webp",
-   "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/79c0eb347500c3dd8cc7ce7cf606f76c03054a06-1920x1080.jpg?accountingTag=TFT",
-   "source": "Riot Games",
-   "date": "2026-12-18T01:00:00+07:00"
-  },
-  {
-   "id": "tft-riot-en-us-news-esports-tft-pro-circuit-prismatic-tour-everything",
-   "game": "tft",
-   "tag": "news",
-   "title": "TFT Pro Circuit - Prismatic Tour: Everything You Need to Know",
-   "summary": "Tổng hợp thông tin về TFT Pro Circuit - Prismatic Tour, gồm ngày diễn ra, thể thức, tổng giải thưởng và các chi tiết khác.",
-   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/esports/tft-pro-circuit-prismatic-tour-everything-you-need-to-know",
-   "img": "img/tft/d60ea3c03dfd92.webp",
-   "imgSrc": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7591890c86af3b514e951f44505a05b64514f236-1920x1080.jpg?accountingTag=TFT",
-   "source": "Riot Games",
-   "date": "2026-12-17T23:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47838673",
-   "game": "hsr",
-   "tag": "media",
-   "title": "Honkai: Star Rail Tiến Đến Trời Sao - \"Astra Yao: Là Astra, Với Âm Vang Astra\"",
-   "summary": "Giới thiệu nhân vật Astra Yao, mở đầu bằng truyền thuyết về 'âm nhạc tinh tú' được tạo ra vào ngày cuối cùng của vũ trụ. Bài viết lưu ý chỉ số trong bản demo chiến đấu chỉ mang tính tham khảo, còn bản phát hành chính thức là bản cuối cùng.",
-   "url": "https://www.hoyolab.com/article/47838673",
-   "img": "img/hsr/1619a50263e06b.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/17/0/3563bfce4e8eaa579ce74ba4ddc2df1e_7613345963952524302.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-17T11:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47838044",
-   "game": "hsr",
-   "tag": "character",
-   "title": "Giới Thiệu Nhân Vật | Astra Yao",
-   "summary": "Bài xem trước nhân vật Astra Yao (Harmony: Quantum) và nón ánh sáng 'Shine Bright Like Her (Harmony)'.",
-   "url": "https://www.hoyolab.com/article/47838044",
-   "img": "img/hsr/d7003c6da825f5.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/348d1654dbb08861d14210035de9864c_3669410372469628111.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-17T10:00:00+07:00"
-  },
-  {
-   "id": "idv-off-magical-christmas-adventure-20261217",
-   "game": "idv",
-   "tag": "event",
-   "title": "Magical Christmas Adventure",
-   "summary": "Sự kiện Magical Christmas Adventure (17/12/2026 – 6/1/2027) thưởng khi hoàn thành điểm danh hằng ngày, các chương truyện và thu thập Wish Fruit. Phần thưởng gồm một trong hai Trang phục Giáng sinh hạng B, Ảnh chân dung, Khung ảnh và Graffiti sự kiện.",
-   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
-   "img": "",
-   "imgSrc": "",
-   "source": "Identity V (chính thức)",
-   "date": "2026-12-17T07:00:00+07:00"
-  },
-  {
-   "id": "idv-off-yuletide-nocturne-public-map-20261217",
-   "game": "idv",
-   "tag": "event",
-   "title": "“Yuletide Nocturne” Public Map",
-   "summary": "Bản đồ công cộng \"Yuletide Nocturne\" đã mở (17/12/2026 – 28/1/2027). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng như nội thất Singing Cactus (hạng A), Reindeer Balloon (hạng B), Graffiti Wish Magic, điểm thân mật và mảnh ghép.",
-   "url": "https://idv.163.com/en/news/announcement/20261217/35288_1323143.html",
-   "img": "",
-   "imgSrc": "",
-   "source": "Identity V (chính thức)",
-   "date": "2026-12-17T07:00:00+07:00"
   }
  ]
 }
