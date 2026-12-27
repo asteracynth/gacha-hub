@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T03:58:41+07:00",
+ "updatedAt": "2026-12-28T00:00:27+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -387,6 +387,12 @@
    "code": "9ANAGW395R5Z",
    "status": "claimed",
    "at": "2026-12-26T14:24:19+07:00"
+  },
+  "zzz:SEASUNBRINGER": {
+   "game": "zzz",
+   "code": "SEASUNBRINGER",
+   "status": "claimed",
+   "at": "2026-12-28T00:00:27+07:00"
   }
  },
  "discoveredCodes": [
@@ -675,6 +681,17 @@
    "src": "community",
    "url": "https://genshin.hoyoverse.com/en/gift",
    "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "zzz",
+   "code": "SEASUNBRINGER",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "addedAt": "2026-12-28T00:00:23+07:00"
   },
   {
    "game": "zzz",
