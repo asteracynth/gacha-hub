@@ -136,49 +136,49 @@
  ],
  "suggestions": [
   {
-   "name": "Graveyard Keeper",
-   "appid": 599140,
-   "why": "Quản lý nghĩa trang u ám với pixel art chi tiết, nhịp làm việc chậm và không khí lạnh lẽo.",
-   "price": "65.000₫",
-   "discount": 75,
-   "url": "https://store.steampowered.com/app/599140",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/07a4abf278d3029bec1bf7dcff9b2852bdde5250/header.jpg?t=1796125337",
+   "name": "Coral Island",
+   "appid": 1158160,
+   "why": "Nông trại pixel art tỉ mỉ, nhịp chơi thư giãn, có nhiều khu vực và sự kiện theo mùa.",
+   "price": "231.000₫",
+   "discount": 40,
+   "url": "https://store.steampowered.com/app/1158160",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/header.jpg?t=1796663532",
    "game": "steam",
-   "img": "img/steam/ecff66ea266f77.webp"
+   "img": "img/steam/b18fdc7669d292.webp"
   },
   {
-   "name": "Cozy Grove",
-   "appid": 1458100,
-   "why": "Xây dựng trại linh hồn bên rừng yên tĩnh, pixel art mềm mại với chút bí ẩn về cái chết và ký ức.",
-   "price": "71.500₫",
-   "discount": 65,
-   "url": "https://store.steampowered.com/app/1458100",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458100/header.jpg?t=1784219383",
+   "name": "Ooblets",
+   "appid": 593150,
+   "why": "Nông trại và nuôi dưỡng sinh vật dễ thương trong thế giới pixel art nhiều màu sắc, nhịp độ nhẹ nhàng.",
+   "price": "231.000₫",
+   "discount": 40,
+   "url": "https://store.steampowered.com/app/593150",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/593150/header.jpg?t=1696517972",
    "game": "steam",
-   "img": "img/steam/194d172ae6ac33.webp"
+   "img": "img/steam/471cc406bc238a.webp"
   },
   {
-   "name": "Sun Haven",
-   "appid": 1432860,
-   "why": "Nông trại pixel art nhiều lớp với canh tác, chăn nuôi và khám phá thế giới huyền bí.",
-   "price": "83.500₫",
-   "discount": 74,
-   "url": "https://store.steampowered.com/app/1432860",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/header.jpg?t=1741982676",
+   "name": "Fields of Mistria",
+   "appid": 2142790,
+   "why": "Game nông trại pixel art chi tiết, có yếu tố phép thuật và cộng đồng thị trấn ấm áp.",
+   "price": "153.500₫",
+   "discount": 20,
+   "url": "https://store.steampowered.com/app/2142790",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/f65314989c7779a45a674bcc950092eed32c0b0f/header.jpg?t=1797637383",
    "game": "steam",
-   "img": "img/steam/6e6b084aa953ee.webp"
+   "img": "img/steam/256f261b8ad712.webp"
   },
   {
-   "name": "Cult of the Lamb",
-   "appid": 1313140,
-   "why": "Vận hành giáo phái và trang trại dưới tông màu tối, kết hợp nhịp quản lý nhẹ với không khí kỳ dị.",
-   "price": "160.000₫",
-   "discount": 60,
-   "url": "https://store.steampowered.com/app/1313140",
-   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg?t=1786554901",
+   "name": "Eastward",
+   "appid": 977880,
+   "why": "Pixel art giàu chi tiết với không khí bí ẩn, hậu tận thế và nhiều khung cảnh yên tĩnh để khám phá.",
+   "price": "160.500₫",
+   "discount": 50,
+   "url": "https://store.steampowered.com/app/977880",
+   "imgSrc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/977880/header.jpg?t=1782290198",
    "game": "steam",
-   "img": "img/steam/1d53dc6cb62213.webp"
+   "img": "img/steam/0acd9483009c70.webp"
   }
  ],
- "updatedAt": "2026-12-27T23:57:00+07:00"
+ "updatedAt": "2026-12-29T03:48:00+07:00"
 }

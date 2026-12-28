@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T23:57:00+07:00",
+ "updatedAt": "2026-12-29T03:48:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -243,23 +243,6 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/008c8ca4b90e6f8baa25f7fc94ef8bc3_526505639887133842_transformed.png"
   },
   {
-   "id": "gi-ann-22044",
-   "game": "gi",
-   "start": "2026-12-18T09:00:00+07:00",
-   "end": "2026-12-28T02:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/6ce579da76c084.webp",
-   "notice": "〓Thưởng Sự Kiện〓\n\n〓Thời Gian Sự Kiện〓\n2026/12/18 10:00 - 2026/12/28 03:59\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥20\nVà hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\"\n※ Hoàn thành Nhiệm Vụ Ma Thần: Chương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\", Nhiệm Vụ Thế Giới \"'Đối Chiếu Hình Ảnh' Sớm Đã Thất Bại...\" sẽ có trải nghiệm tốt hơn.\n\n〓Giới Thiệu Sự Kiện〓\n● Trong sự kiện, Nhà Lữ Hành cần sử dụng máy chụp ảnh đặc biệt để xem hình ảnh lập thể, thông qua việc xoay, thu phóng góc nhìn, đồng thời quan sát \"Cảnh Ban Đầu\" và \"Cảnh Khác Biệt\", tìm kiếm những điểm khác biệt giữa chúng.\n● Tìm được 7 điểm khác biệt trong ải được xem là hoàn thành thử thách đối chiếu, có thể nhận phần thưởng tương ứng.\n● Sau khi mở sự kiện, 5 ngày đầu mỗi ngày sẽ mở khóa 1 ải mới, tổng cộng có 5 ải.",
-   "kind": "event",
-   "title": "Tìm Hiểu Nguyên Tắc Khác Biệt",
-   "fullTitle": "Sự Kiện \"Tìm Hiểu Nguyên Tắc Khác Biệt\": Thử Thách Đối Chiếu",
-   "titleEn": "A Study in Divergence",
-   "free": true,
-   "reward": "Primogem ×420",
-   "summary": "Sự kiện web Tìm Hiểu Nguyên Tắc Khác Biệt yêu cầu hạng mạo hiểm ≥20 và đã hoàn thành nhiệm vụ Ma Thần: Mở Đầu - Màn 3. Người chơi dùng máy chụp ảnh đặc biệt để xoay, phóng to hình ảnh lập thể, rồi tìm 7 điểm khác biệt giữa “Cảnh Ban Đầu” và “Cảnh Khác Biệt” trong mỗi ải. Sự kiện gồm 5 ải mở lần lượt, mỗi ải hoàn thành sẽ nhận phần thưởng tương ứng, tuy nhiên bài không nêu cụ thể loại thưởng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/5c4ab96e3746eb02c2774dd456fabe58_4583381303300188297_transformed.jpg"
-  },
-  {
    "id": "gi-ann-21168",
    "game": "gi",
    "start": "2026-12-23T09:00:00+07:00",
@@ -399,18 +382,6 @@
    "note": "Dự đoán theo chu kỳ 42 ngày"
   },
   {
-   "id": "hsr-endgame-as",
-   "game": "hsr",
-   "kind": "endgame",
-   "title": "Ảo Ảnh Tận Thế",
-   "titleEn": "Apocalyptic Shadow",
-   "start": "2026-11-16T03:00:00+07:00",
-   "end": "2026-12-28T02:59:00+07:00",
-   "recur": "Đổi kỳ khoảng mỗi 6 tuần, lịch theo wiki cộng đồng",
-   "every": 42,
-   "src": "wiki"
-  },
-  {
    "id": "hsr-endgame-pf",
    "game": "hsr",
    "kind": "endgame",
@@ -486,6 +457,22 @@
    "recur": "Đổi kỳ khoảng mỗi 6 tuần, lịch theo wiki cộng đồng",
    "every": 42,
    "src": "wiki"
+  },
+  {
+   "id": "hsr-ann-1452",
+   "game": "hsr",
+   "start": "2026-12-23T09:00:00+07:00",
+   "end": "2027-01-01T22:59:00+07:00",
+   "src": "official",
+   "img": "img/hsr/2ef95817951fc8.webp",
+   "url": "https://act.hoyoverse.com/puzzle/hkrpg/pz_wbYXJb453x/index.html?sign_type=2&authkey_ver=1&auth_appid=e202610291488&tab=featured",
+   "kind": "event",
+   "title": "Hướng Dẫn Chiến Lược Đội Tàu Astral",
+   "fullTitle": "Cập nhật trang web \"Hướng Dẫn Chiến Lược Đội Tàu Astral\", sự kiện thu thập chiến lược phiên bản 4.8 đang diễn ra sôi nổi",
+   "titleEn": "Astral Express Strategy Guide",
+   "free": true,
+   "reward": "Stellar Jade ×6000, Stellar Jade ×3000, Stellar Jade ×1000",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/20f998577e2aea901362ab473aacd0ee_6717217081720894369.jpg"
   },
   {
    "id": "hsr-ann-1491",
@@ -668,8 +655,8 @@
   {
    "id": "hsr-ann-1505",
    "game": "hsr",
-   "start": "2026-12-24T13:00:00+07:00",
-   "end": "2026-12-31T22:59:00+07:00",
+   "start": "2026-12-25T02:00:00+07:00",
+   "end": "2027-01-01T11:59:00+07:00",
    "src": "official",
    "img": "img/hsr/05f70440ba8785.webp",
    "notice": "Xin chào Nhà Khai Phá:\nAlbum âm nhạc sự kiện mới của Honkai: Star Rail \"Astral Theater 4\" hiện đã chính thức ra mắt!\nAlbum bao gồm 31 bản nhạc gốc do đội ngũ âm nhạc HOYO-MiX sáng tác dành riêng cho Honkai: Star Rail.\nHoan nghênh các Nhà Khai Phá cùng thưởng thức.\n\nNhấn Để Đến Nghe",
@@ -681,6 +668,18 @@
    "free": false,
    "summary": "Album nhạc sự kiện mới 'Astral Theater 4' của Honkai: Star Rail, gồm 31 bản nhạc gốc do đội ngũ HOYO-MiX sáng tác riêng cho game. Người chơi có thể nghe album qua liên kết trong thông báo. Thông báo không nêu điều kiện tham gia hay phần thưởng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/17/ee03998229ddc71b4ebb51a0662824a0_9083049432565281993_transformed.jpg"
+  },
+  {
+   "id": "hsr-endgame-as",
+   "game": "hsr",
+   "kind": "endgame",
+   "title": "Ảo Ảnh Tận Thế",
+   "titleEn": "Apocalyptic Shadow",
+   "start": "2026-12-28T03:00:00+07:00",
+   "end": "2027-02-08T02:59:00+07:00",
+   "recur": "Đổi kỳ khoảng mỗi 6 tuần, lịch theo wiki cộng đồng",
+   "every": 42,
+   "src": "wiki"
   },
   {
    "id": "hsr-sum-4.8-aventurinewaveflair",
@@ -751,19 +750,6 @@
    "src": "wiki",
    "url": "https://id5.fandom.com/wiki/Season_45",
    "img": "img/idv/6a8678bd21c001.webp"
-  },
-  {
-   "end": "2026-12-26T22:59:00+07:00",
-   "game": "idv",
-   "id": "idv-snow-child",
-   "kind": "event",
-   "note": "Bắt đầu sau bảo trì 26/11 (giờ bắt đầu ước tính), hết 23:59 UTC+8",
-   "reward": "Trang phục hạng A khi hoàn thành sự kiện",
-   "start": "2026-11-26T11:00:00+07:00",
-   "title": "Sự kiện crossover Snow Child",
-   "url": "https://www.identityvgame.com/en/news/announcement/20261126/35288_1320959.html",
-   "free": true,
-   "src": "official"
   },
   {
    "reward": "one of two B-rarity Christmas Costumes, Event Portrait, Event Portrait Frame",
@@ -1084,7 +1070,7 @@
    "id": "pp-cal-x-jingleitsstarrysurpriseday",
    "game": "pp",
    "kind": "event",
-   "title": "Leng Keng! Lễ Hội Quà Tinh Tú!",
+   "title": "Jingle! It's Starry Surprise Day!",
    "titleEn": "Jingle! It's Starry Surprise Day!",
    "start": "2026-12-16T09:00:00+07:00",
    "end": "2026-12-28T02:59:00+07:00",
@@ -1092,9 +1078,7 @@
    "url": "https://www.hoyolab.com/article/47753609",
    "rewardBy": "sonnet",
    "summary": "Đây là lễ hội ngắn ngày trong mùa Snowfall. Người chơi tham gia trong thời gian diễn ra lễ hội.",
-   "approxStart": true,
-   "reward": "Mũ Diễu Hành Quà Tinh Tú, Áo Diễu Hành Quà Tinh Tú, Quần Diễu Hành Quà Tinh Tú, Giày Diễu Hành Quà Tinh Tú, Râu Kem Diễu Hành Quà Tinh Tú và 17 món khác",
-   "free": true
+   "approxStart": true
   },
   {
    "id": "pp-cal-x-newyearfireworks",
@@ -1981,17 +1965,18 @@
  "codes": [
   {
    "game": "zzz",
-   "code": "SUNBRINGERBANGBOO34",
-   "reward": "Polychrome ×50",
+   "code": "SEASUNBRINGER",
+   "reward": "W-Engine Energy Module ×1, Denny ×20,000",
    "expires": null,
    "expiresNote": "Chưa rõ hạn",
-   "found": "2026-12-19",
+   "found": "2026-12-27",
    "src": "wiki",
    "url": "https://zenless-zone-zero.fandom.com/wiki/Redemption_Code",
    "from": [
-    "wiki"
+    "wiki",
+    "hoyo-codes"
    ],
-   "addedAt": "2026-12-25T06:50:34.750Z"
+   "addedAt": "2026-12-27T16:57:36.392Z"
   },
   {
    "game": "zzz",
@@ -2082,20 +2067,6 @@
     "hoyo-codes"
    ],
    "addedAt": "2026-12-06T15:08:14.521Z"
-  },
-  {
-   "game": "zzz",
-   "code": "SEASUNBRINGER",
-   "reward": "",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://zenless.hoyoverse.com/redemption",
-   "from": [
-    "hoyo-codes"
-   ],
-   "addedAt": "2026-12-27T16:57:36.392Z"
   },
   {
    "game": "zzz",
@@ -2491,6 +2462,21 @@
   },
   {
    "game": "gi",
+   "code": "HAPPYNEWYEAR",
+   "reward": "Mora ×20000, Grace of Everwinter ×1, Hero's Wit ×3, Order of the Morning ×1, Hoarfrost Soup ×1, Iridescent Aria ×1, \"Energy-Replenishing Meal\" ×1",
+   "expires": "2027-01-10T23:59:00+00:00",
+   "expiresNote": "Hạn theo wiki (giờ UTC)",
+   "found": "2026-12-27",
+   "src": "wiki",
+   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
+   "addedAt": "2026-12-28T20:48:40.753Z"
+  },
+  {
+   "game": "gi",
    "code": "ULBBS93Q1I7R",
    "reward": "Mora ×10000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5",
    "expires": null,
@@ -2508,8 +2494,8 @@
    "game": "gi",
    "code": "TSARITSASCALLTOARMS",
    "reward": "Primogem ×40, Mora ×20000, Hero's Wit ×3",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
+   "expires": "2027-01-15T23:59:00+00:00",
+   "expiresNote": "Hạn theo wiki (giờ UTC)",
    "found": "2026-12-16",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
@@ -2696,7 +2682,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Lang Thang Trần Thế, Sao Trời Ngân Ca\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "rarity": "5★",
    "element": "Hydro",
    "weapon": "Polearm",
@@ -2730,7 +2716,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "rarity": "4★",
    "element": "Cryo",
    "weapon": "Catalyst",
@@ -2759,7 +2745,7 @@
    "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
    "when": "Sắp ra mắt",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
    "referer": "https://genshin-impact.fandom.com/",
@@ -2782,7 +2768,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Berta III\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:45:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
    "imgFile": "ArticleCard",
@@ -2812,7 +2798,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T11:00:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Character_Firefly_%E2%80%A2_Afterflare_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191306",
    "imgFile": "File:Character Firefly • Afterflare Splash Art.png",
@@ -2852,7 +2838,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:40:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Character_Hearthlorn_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191223",
    "imgFile": "File:Character Hearthlorn Splash Art.png",
@@ -2884,7 +2870,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Obsidian\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:50:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
    "imgFile": "ArticleCard",
@@ -2911,7 +2897,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Terminus\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:35:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
    "imgFile": "ArticleCard",
@@ -2938,7 +2924,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T13:00:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/af2c94c666a8bd9b64330cb5e6184092_753698064202350325.png",
    "imgFile": "ArticleCard",
@@ -2966,7 +2952,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Xuan Quan\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:55:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
    "imgFile": "ArticleCard",
@@ -2995,7 +2981,7 @@
    "when": "Tin leak chưa xác nhận",
    "note": "Theo bài leak trên StarRailLeaks (Telegram) (chưa xác nhận).",
    "firstSeen": "2026-12-27T21:57:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/95/Character_Kafka_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20230809042240",
    "referer": "https://honkai-star-rail.fandom.com/",
@@ -3021,7 +3007,7 @@
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki",
@@ -3052,7 +3038,7 @@
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3078,7 +3064,7 @@
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3104,7 +3090,7 @@
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3130,7 +3116,7 @@
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3156,7 +3142,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Polemos\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:25:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "announcedAt": "2026-12-22T15:25:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg",
    "imgFile": "ArticleCard",
@@ -3180,7 +3166,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Satoris\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:30:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "announcedAt": "2026-12-22T15:30:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797955200000/92skje3yxkc9md148h-1798006446708.jpg",
    "imgFile": "ArticleCard",
@@ -3204,7 +3190,7 @@
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3232,7 +3218,7 @@
    "note": "Banner đã công bố trên thông báo chính thức.",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
@@ -3260,7 +3246,7 @@
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
    "face": "img/zzz/17aad1f8cdc1a9.webp",
    "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
@@ -3294,7 +3280,7 @@
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
    "face": "img/zzz/d5f053c8446de7.webp",
    "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-27T23:57:00+07:00",
+   "updatedAt": "2026-12-29T03:48:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",

@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-27T23:57:00+07:00",
+ "updatedAt": "2026-12-29T03:48:00+07:00",
  "items": [
+  {
+   "id": "zzz-post-47972081",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Chuỗi Hình Ảnh Đếm Ngược Cuối Năm SEA: Việt Nam",
+   "summary": "Bài đăng đếm ngược còn 4 ngày đến năm mới trong chuỗi hình ảnh cuối năm khu vực SEA (Việt Nam), kèm tác phẩm của một họa sĩ và mã quà SEASUNBRINGER.",
+   "url": "https://www.hoyolab.com/article/47972081",
+   "img": "img/zzz/a0c7c255dfe1b1.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/791879ae0bfe9bee6e3244acdea822c0_9222063956105245867.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-28T17:30:00+07:00"
+  },
+  {
+   "id": "zzz-post-47971839",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Requiem Araneae W-Engine Showcase Video",
+   "summary": "Video giới thiệu W-Engine Requiem Araneae. Sự kiện Signal Search từ 01/01/2027 đến 21/01/2027 (giờ server) tăng tỷ lệ nhận vũ khí S-Rank giới hạn Requiem Araneae (Anomaly). Các hiệu ứng vẫn đang phát triển và có thể thay đổi ở bản chính thức.",
+   "url": "https://www.hoyolab.com/article/47971839",
+   "img": "img/zzz/eb2d3732dcc44e.webp",
+   "imgSrc": "https://vod-static.hoyolab.com/4/2026-12-28/transcoded/142136414357199310848_captions.0000000.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-28T17:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-47969531",
+   "game": "zzz",
+   "tag": "character",
+   "title": "Giới Thiệu Cơ Chế Người Đại Diện: Kafka",
+   "summary": "Giới thiệu cơ chế chiến đấu của Người đại diện Kafka, với thông tin chiến đấu đã được ghi vào cơ sở dữ liệu và đang chờ xem xét.",
+   "url": "https://www.hoyolab.com/article/47969531",
+   "img": "img/zzz/64d2d94a2bf7c2.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/9b7ae44d5f4c8d1e94aff3f30306fee6_4589385863129810693.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-28T11:30:00+07:00"
+  },
+  {
+   "id": "zzz-post-47969320",
+   "game": "zzz",
+   "tag": "media",
+   "title": "Giới Thiệu Nhân Vật Kafka - Manh Mối Tơ Nhện | Zenless Zone Zero",
+   "summary": "Video giới thiệu nhân vật Kafka với chủ đề \"Manh Mối Tơ Nhện\", được đăng trên YouTube.",
+   "url": "https://www.hoyolab.com/article/47969320",
+   "img": "img/zzz/3918cbfcce1bf3.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/6422099915c6e62c5f8ccb1c05c8744e_318752849187443456.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-28T11:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-22052",
+   "game": "gi",
+   "tag": "news",
+   "title": "Dạo Chơi Công Viên Đông Ấm: Hoàn Thành Nhiệm Vụ Mở Khóa Quà Tặng Giới Hạn Mùa Đông",
+   "summary": "Sự kiện \"Dạo Chơi Công Viên Đông Ấm\" diễn ra từ 28/12/2026 đến 15/01/2027, cho phép tích lũy Kinh Nghiệm Du Ngoạn để nhận thưởng như Tinh Thể Tái Hiện, Pha Lê Kỳ Diệu, động tác và biểu cảm. Điều kiện tham gia là đã đánh thức Người Mẫu Thiên Tinh Kỳ Vực, và nhiệm vụ hoàn thành đến 11/01/2027.",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/2f9770f9ec73ec.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/00e8be7ff5db5dfb9de844eb3bb22f03_5950261197783560383_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-28T11:00:00+07:00"
+  },
   {
    "id": "zzz-post-47962195",
    "game": "zzz",
@@ -36,18 +96,6 @@
    "imgSrc": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136412339606638592_captions.0000000.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-27T17:00:00+07:00"
-  },
-  {
-   "id": "gi-post-47959592",
-   "game": "gi",
-   "tag": "news",
-   "title": "Dạo Chơi Công Viên Đông Ấm: Hoàn Thành Nhiệm Vụ Mở Khóa Quà Tặng Giới Hạn Mùa Đông",
-   "summary": "Chi tiết sự kiện \"Dạo Chơi Công Viên Đông Ấm\" diễn ra từ 12:00 ngày 28/12/2026 đến 03:59 ngày 15/01/2027, với nhiệm vụ hoàn thành đến 11/01/2027. Người chơi tích lũy \"Thông Tin Viễn Chinh\" từ nhiệm vụ để đổi Geode Nhân Bản, Pha Lê Lăng Kính, động tác và biểu cảm, yêu cầu đã thức tỉnh Manekin Thế Giới Kỳ Diệu.",
-   "url": "https://www.hoyolab.com/article/47959592",
-   "img": "img/gi/d2e16a98ed0de4.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/00e8be7ff5db5dfb9de844eb3bb22f03_16288834179042438.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-27T11:00:00+07:00"
   },
   {
    "id": "zzz-post-47959591",
@@ -182,6 +230,18 @@
    "date": "2026-12-25T10:30:00+07:00"
   },
   {
+   "id": "hsr-ann-1505",
+   "game": "hsr",
+   "tag": "news",
+   "title": "OST Âm Nhạc Sự Kiện \"Astral Theater 4\" Chính Thức Ra Mắt",
+   "summary": "Album nhạc sự kiện \"Astral Theater 4\" đã ra mắt, gồm 31 bản nhạc gốc do đội HOYO-MiX sáng tác cho Honkai: Star Rail.",
+   "url": "https://hsr.hoyoverse.com/en-us/news",
+   "img": "img/hsr/0bdd1bf7f4710a.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/17/ee03998229ddc71b4ebb51a0662824a0_9083049432565281993_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-25T02:00:00+07:00"
+  },
+  {
    "id": "hsr-post-47933869",
    "game": "hsr",
    "tag": "news",
@@ -230,18 +290,6 @@
    "date": "2026-12-24T15:00:00+07:00"
   },
   {
-   "id": "hsr-post-47928233",
-   "game": "hsr",
-   "tag": "news",
-   "title": "OST Âm Nhạc Sự Kiện \"Astral Theater 4\" Chính Thức Ra Mắt",
-   "summary": "Album nhạc sự kiện Honkai: Star Rail \"Astral Theater Vol. 4\" đã phát hành, gồm 31 bản nhạc gốc do đội HOYO-MiX thực hiện.",
-   "url": "https://www.hoyolab.com/article/47928233",
-   "img": "img/hsr/bfd5407dc42e27.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/77f14886557551e9a3061a4b820b43e7_8113025741550263571.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-24T13:00:00+07:00"
-  },
-  {
    "id": "hsr-post-47927320",
    "game": "hsr",
    "tag": "news",
@@ -288,6 +336,18 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/0adf10b74fa86d19199edf01eda7b390_8121707573791701368.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-24T10:00:00+07:00"
+  },
+  {
+   "id": "hsr-ann-1498",
+   "game": "hsr",
+   "tag": "update",
+   "title": "Hướng Dẫn Cập Nhật Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\"",
+   "summary": "Hướng dẫn cập nhật phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\", bắt đầu từ 23/12/2026 và dự kiến mất khoảng 5 giờ. Người chơi cấp Khai Phá từ 4 trở lên được đền bù 300 Ngọc Ánh Sao, và nhiệm vụ cốt truyện mới Planarcadia yêu cầu cấp từ 21 trở lên.",
+   "url": "https://hsr.hoyoverse.com/en-us/news",
+   "img": "img/hsr/d3d33975875ff9.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/50dffd0b595acb6666ab6d333abdb2c1_4430756436904382029_transformed.png",
+   "source": "Thông báo game",
+   "date": "2026-12-23T19:00:00+07:00"
   },
   {
    "id": "zzz-post-47918093",
@@ -398,18 +458,6 @@
    "date": "2026-12-23T07:00:00+07:00"
   },
   {
-   "id": "hsr-post-47911800",
-   "game": "hsr",
-   "tag": "update",
-   "title": "Hướng Dẫn Cập Nhật Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\"",
-   "summary": "Hướng dẫn cập nhật phiên bản 4.8 'Lữ Khách Đến Từ Cuộn Phim', với sự trở lại của bóng ma Finality và một lữ khách từ vũ trụ khác đang chờ đón người chơi ở sâu trong dị thường.",
-   "url": "https://www.hoyolab.com/article/47911800",
-   "img": "img/hsr/652ada6f7a56bd.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/b706028d56aaadff77f91a89643e2eec_2779295246422603868.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-23T06:00:00+07:00"
-  },
-  {
    "id": "gi-post-47905815",
    "game": "gi",
    "tag": "news",
@@ -498,12 +546,24 @@
    "game": "hsr",
    "tag": "event",
    "title": "Chi Tiết Sự Kiện \"Ký Sự Du Mộng Planarcadia\"",
-   "summary": "Giới Thiệu Khai Phá Tiếp Diễn \"Ký Sự Du Mộng Planarcadia\" Một kỳ nghỉ vốn dĩ nhàn nhã, lại chạm trán một cuộc khủng hoảng không ngờ tới: Bụi Linh càn quét thiên đường vui vẻ, các lữ khách phương xa…",
+   "summary": "Chi tiết sự kiện \"Ký Sự Du Mộng Planarcadia\" và sự kiện hợp tác \"Giao Hưởng Thiên Đường 'Um Ne'!\", trong đó người chơi cấp từ 3 trở lên chỉ huy Bangboo chống lại Bụi Linh để nhận thưởng như phụ kiện đầu \"Cá Mập Sát Khí\". Sự kiện có thời hạn đến 03:59 ngày 01/02/2027 sau khi cập nhật 4.8.",
    "url": "https://hsr.hoyoverse.com/en-us/news",
    "img": "img/hsr/fc2ee24d71ffb5.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/cd91ef52b1a1393e1008d7fd3eeeca21_7490802478827723855_transformed.png",
    "source": "Thông báo game",
    "date": "2026-12-22T11:00:00+07:00"
+  },
+  {
+   "id": "hsr-ann-1495",
+   "game": "hsr",
+   "tag": "news",
+   "title": "Hướng Dẫn Nhiệm Vụ \"Lữ Khách Đến Từ Cuộn Phim\"",
+   "summary": "Ảo ảnh Tuyệt Diệt một lần nữa quay trở lại, sự đe dọa của vận mệnh bám theo như hình với bóng. Sâu trong dị tượng, lữ khách từ một vũ trụ khác đang mong chờ sự xuất hiện của bạn...",
+   "url": "https://hsr.hoyoverse.com/en-us/news",
+   "img": "img/hsr/b25599eab66e10.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/1188dec8b7602077dfeb8e3bec01a02d_411390455947517713_transformed.png",
+   "source": "Thông báo game",
+   "date": "2026-12-21T23:00:00+07:00"
   },
   {
    "id": "ww-kuro-6055",
@@ -576,18 +636,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/bf36f0daebad43613548d33ba78cec21_1888708424054827242.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-21T11:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47892678",
-   "game": "hsr",
-   "tag": "news",
-   "title": "Hướng Dẫn Nhiệm Vụ \"Lữ Khách Đến Từ Cuộn Phim\"",
-   "summary": "Nhiệm vụ “Lữ Khách Đến Từ Cuộn Phim” được mở vĩnh viễn sau bản cập nhật 4.8 ngày 23/12/2026, yêu cầu Trailblaze Level từ 21 trở lên. Phiên bản 4.8 cho phép trải nghiệm trước qua chức năng Finality's Vision, và nên hoàn thành nhiệm vụ “Planarcadia” trước.",
-   "url": "https://www.hoyolab.com/article/47892678",
-   "img": "img/hsr/977071503056a0.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/080b1a19c88bdf2f1b8bbd60556d6232_4313006357616069422.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-21T10:00:00+07:00"
   },
   {
    "id": "ww-kuro-6037",
@@ -672,54 +720,6 @@
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/i39eflvq869gt2o9zw-1797650360955.jpg",
    "source": "Kuro Games",
    "date": "2026-12-19T10:30:00+07:00"
-  },
-  {
-   "id": "ww-kuro-6026",
-   "game": "ww",
-   "tag": "character",
-   "title": "Resonator Review | Astral Mapping—Mornye",
-   "summary": "Mục đánh giá Resonator Mornye, kỹ sư của Spacetrek Collective Research Institute và giáo sư khoa Exostrider Engineering tại Học viện Startorch. Đôi chân giả của nhân vật đưa từng bước tiến gần hơn tới những vì sao trong mơ.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6026",
-   "img": "img/ww/9ca56cee0f63fd.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/3gq77lqbjm2t9r0f21-1797650037632.jpg",
-   "source": "Kuro Games",
-   "date": "2026-12-19T10:15:00+07:00"
-  },
-  {
-   "id": "hsr-post-47867192",
-   "game": "hsr",
-   "tag": "update",
-   "title": "Xem Nhanh Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\"",
-   "summary": "Bài xem nhanh phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" của Honkai: Star Rail, giới thiệu các sự kiện mới sắp diễn ra.",
-   "url": "https://www.hoyolab.com/article/47867192",
-   "img": "img/hsr/542369474b39a6.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/9c7db384a1d31b7542750423826e9457_6151273480171487397.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-19T10:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-6025",
-   "game": "ww",
-   "tag": "character",
-   "title": "Resonator Review | Guiding Starlance—Aemeath",
-   "summary": "Bài đánh giá Resonator Aemeath (Guiding Starlance): từng là Exostrider Synchronist của Rabelle College, nay là một bóng ma kỹ thuật số hát khẽ giữa các vì sao.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6025",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-18T23:14:00+07:00"
-  },
-  {
-   "id": "ww-kuro-6015",
-   "game": "ww",
-   "tag": "update",
-   "title": "Wuthering Waves Update Content | Version 4.0 \"Homebound, Into Twilight, Scars and All\" Planned for Release on December 22nd (UTC+8)",
-   "summary": "",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6015",
-   "img": "",
-   "imgSrc": "",
-   "source": "Kuro Games",
-   "date": "2026-12-18T20:26:00+07:00"
   }
  ]
 }
