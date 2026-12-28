@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T04:29:02+07:00",
+ "updatedAt": "2026-12-28T15:20:55+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -393,6 +393,12 @@
    "code": "SEASUNBRINGER",
    "status": "claimed",
    "at": "2026-12-28T00:00:27+07:00"
+  },
+  "gi:HAPPYNEWYEAR": {
+   "game": "gi",
+   "code": "HAPPYNEWYEAR",
+   "status": "claimed",
+   "at": "2026-12-28T15:20:55+07:00"
   }
  },
  "discoveredCodes": [
@@ -585,6 +591,17 @@
   },
   {
    "game": "gi",
+   "code": "HAPPYNEWYEAR",
+   "reward": "Mora ×20000, Grace of Everwinter ×1, Hero's Wit ×3, Order of the Morning ×1, Hoarfrost Soup ×1, Iridescent Aria ×1, \"Energy-Replenishing Meal\" ×1",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://genshin.hoyoverse.com/en/gift",
+   "addedAt": "2026-12-28T15:20:44+07:00"
+  },
+  {
+   "game": "gi",
    "code": "AMONGSNEZHNAYA",
    "reward": "Mora ×20000, Hero's Wit ×3, Rimecurrant Ice Cream, Mint Jelly",
    "expires": null,
@@ -685,7 +702,7 @@
   {
    "game": "zzz",
    "code": "SEASUNBRINGER",
-   "reward": "",
+   "reward": "W-Engine Energy Module ×1, Denny ×20,000",
    "expires": null,
    "expiresNote": "Kiểm tra tự động (hoyo-codes)",
    "found": null,
