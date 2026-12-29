@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:27:28+07:00",
+ "updatedAt": "2026-12-30T03:52:17+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -674,30 +674,8 @@
   },
   {
    "game": "gi",
-   "code": "PJ2KEBRAYSRM",
-   "reward": "Primogem ×60, Adventurer's Experience ×5",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://genshin.hoyoverse.com/en/gift",
-   "addedAt": "2026-12-17T19:38:44+07:00"
-  },
-  {
-   "game": "gi",
    "code": "ANASTASYA",
    "reward": "Mora ×20000, Hero's Wit ×2, Mystic Enhancement Ore ×2",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://genshin.hoyoverse.com/en/gift",
-   "addedAt": "2026-12-17T19:38:44+07:00"
-  },
-  {
-   "game": "gi",
-   "code": "QYJWFB784MFL",
-   "reward": "Primogem ×60, Adventurer's Experience ×5",
    "expires": null,
    "expiresNote": "Kiểm tra tự động (hoyo-codes)",
    "found": null,
