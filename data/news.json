@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-29T03:48:00+07:00",
+ "updatedAt": "2026-12-30T00:57:00+07:00",
  "items": [
+  {
+   "id": "zzz-post-47982496",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Hãy cùng trò chuyện ở đây đến lúc đóng cửa nhé~",
+   "summary": "Bài viết mời người chơi tiếp tục trò chuyện trong khu vực này cho đến khi đóng cửa, đồng thời cảm ơn tác giả ArtsJeze vì tác phẩm nghệ thuật và kèm theo một mã đổi thưởng.",
+   "url": "https://www.hoyolab.com/article/47982496",
+   "img": "img/zzz/7a3d24c773b19b.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/60c989682842b39a6b4e468363a2651c_2391323986340414815.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-29T17:30:00+07:00"
+  },
+  {
+   "id": "gi-post-47982213",
+   "game": "gi",
+   "tag": "media",
+   "title": "[Genshin Impact] Hoạt Cảnh - Ngựa Sừng Ngụy Tạo",
+   "summary": "Sau khi Ngựa Sừng bị đánh bại, các Khe Nứt Thú Dữ trên chiến trường lần lượt đóng lại. Bài viết mô tả đây vừa là “trừng phạt” của Thiên Lý, vừa là “món quà” Vàng.",
+   "url": "https://www.hoyolab.com/article/47982213",
+   "img": "img/gi/82a581a5bcef7f.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/11e267ff38a26e8b0c4c72d0c9920580_4279601751846351186.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-29T17:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47979429",
+   "game": "gi",
+   "tag": "news",
+   "title": "Một trận tuyết nữa, sắp rơi xuống rồi...",
+   "summary": "",
+   "url": "https://www.hoyolab.com/article/47979429",
+   "img": "img/gi/47d45a1b4f00e2.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/269b03378e2e11c6196105618905b1b8_1891371201805993368.png",
+   "source": "HoYoLAB",
+   "date": "2026-12-29T11:05:00+07:00"
+  },
+  {
+   "id": "gi-post-47979385",
+   "game": "gi",
+   "tag": "news",
+   "title": "Sự Kiện Bài Ca Của Gió Và Tên Của Hoa: Tham Gia Để Nhận Vũ Khí Đặc Biệt Của Sự Kiện \"Trọng Kiếm - Nanh Sư Tử Rực Lửa\"",
+   "summary": "〓Event Rewards〓 〓Event Duration〓 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapter VII: Act VIII…",
+   "url": "https://www.hoyolab.com/article/47979385",
+   "img": "img/gi/683fd75411723b.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/c58909654cafe70558cfc055d4318d11_3439820224978352870.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-29T11:00:00+07:00"
+  },
+  {
+   "id": "gi-post-47979384",
+   "game": "gi",
+   "tag": "media",
+   "title": "[Genshin Impact] MV Hoạt Cảnh Anastasya - And the Snow Falls",
+   "summary": "Bài viết giới thiệu MV hoạt cảnh Anastasya “And the Snow Falls”, một EP đặc biệt do đội HOYO-MiX sản xuất, Yang Li sáng tác và polnalyubvi thể hiện giọng hát. MV do FLiiiP Design thực hiện.",
+   "url": "https://www.hoyolab.com/article/47979384",
+   "img": "img/gi/b22d34247f2719.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/7b4ca0ee4e4fb08da2ad88419c1ea559_2697572662250913181.jpg",
+   "source": "HoYoLAB",
+   "date": "2026-12-29T11:00:00+07:00"
+  },
   {
    "id": "zzz-post-47972081",
    "game": "zzz",
@@ -558,7 +618,7 @@
    "game": "hsr",
    "tag": "news",
    "title": "Hướng Dẫn Nhiệm Vụ \"Lữ Khách Đến Từ Cuộn Phim\"",
-   "summary": "Ảo ảnh Tuyệt Diệt một lần nữa quay trở lại, sự đe dọa của vận mệnh bám theo như hình với bóng. Sâu trong dị tượng, lữ khách từ một vũ trụ khác đang mong chờ sự xuất hiện của bạn...",
+   "summary": "Hướng dẫn nhiệm vụ “Lữ Khách Đến Từ Cuộn Phim” mở vĩnh viễn sau bản cập nhật 4.8, yêu cầu Cấp Khai Phá từ 21 trở lên, và có thể trải nghiệm trước qua “Tầm Nhìn Tuyệt Diệt” trong phiên bản 4.8. Bài viết khuyên người chơi nên hoàn thành nhiệm vụ Khai Phá “Planarcadia” trước.",
    "url": "https://hsr.hoyoverse.com/en-us/news",
    "img": "img/hsr/b25599eab66e10.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/1188dec8b7602077dfeb8e3bec01a02d_411390455947517713_transformed.png",
@@ -660,66 +720,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
    "source": "HoYoLAB",
    "date": "2026-12-20T11:00:00+07:00"
-  },
-  {
-   "id": "gi-post-47881218",
-   "game": "gi",
-   "tag": "news",
-   "title": "\"This love... all along, it was mine.\" | The Tsaritsa's Recollection",
-   "summary": "Bài viết về câu chuyện The Tsaritsa's Recollection với trích dẫn \"Tình yêu này... suốt bấy lâu nay, là của ta.\" Nội dung suy ngẫm rằng nói về tình yêu thì dễ, nhưng thực hành tình yêu luôn khó hơn nhiều so với tưởng tượng.",
-   "url": "https://www.hoyolab.com/article/47881218",
-   "img": "img/gi/a7815c55af3402.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-20T11:00:00+07:00"
-  },
-  {
-   "id": "zzz-post-47871431",
-   "game": "zzz",
-   "tag": "news",
-   "title": "🎁Zenless Zone Zero × Honkai: Star Rail - Khung Hình Thú Vị",
-   "summary": "Sự kiện Zenless Zone Zero × Honkai: Star Rail \"Khung Hình Thú Vị\" kéo dài từ 19–26/12, người chơi chia sẻ ảnh GIF trong phần bình luận để nhận quà. Giải thưởng gồm 60 suất bộ sưu tập crossover (móc acrylic, charm nhân vật).",
-   "url": "https://www.hoyolab.com/article/47871431",
-   "img": "img/zzz/2ed4f5094152bd.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/fff86f84e278c3a786debbdd96a1c68b_8209862052389518894.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-19T17:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47867689",
-   "game": "hsr",
-   "tag": "news",
-   "title": "Tích Lũy Vẻ Đẹp Planarcadia (99/100)",
-   "summary": "Bài đăng hằng ngày \"Tích Lũy Vẻ Đẹp Planarcadia\" (ngày 99/100), mời người chơi cùng khám phá và cảm nhận vẻ đẹp của Planarcadia.",
-   "url": "https://www.hoyolab.com/article/47867689",
-   "img": "img/hsr/d30d529b7ff072.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/6876b7cc4486e2d668878598895dde39_3238231792584284868.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-19T11:00:00+07:00"
-  },
-  {
-   "id": "zzz-post-47867688",
-   "game": "zzz",
-   "tag": "media",
-   "title": "EP Astra Yao - Tim Đập 100.000 Lần | Zenless Zone Zero",
-   "summary": "Video âm nhạc EP \"Astra Yao - Tim Đập 100.000 Lần\" của Zenless Zone Zero, với phần lời nói về tình yêu và sự xa cách.",
-   "url": "https://www.hoyolab.com/article/47867688",
-   "img": "img/zzz/fe5c01520dd1d4.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/19/c0c70ad6f248fa1741d2837acbdbc66a_1358872778765609982.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-19T11:00:00+07:00"
-  },
-  {
-   "id": "ww-kuro-6027",
-   "game": "ww",
-   "tag": "event",
-   "title": "[Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ]",
-   "summary": "Banner triệu hồi Resonator “Night Drowned in Crimson” (bản 4.0, kết thúc 14/01/2027) tăng tỉ lệ rơi Anna (5 sao) cùng Chixia, Mortefi và Lumi (4 sao), kèm banner vũ khí “Nightmare's Desire” tăng tỉ lệ vũ khí 5 sao và các vũ khí 4 sao. Điều kiện tham gia là đạt Union Level 5 hoặc hoàn thành các mốc tương ứng trong game.",
-   "url": "https://wutheringwaves.kurogame.com/en/main/news/detail/6027",
-   "img": "img/ww/b22a3f66143747.webp",
-   "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/i39eflvq869gt2o9zw-1797650360955.jpg",
-   "source": "Kuro Games",
-   "date": "2026-12-19T10:30:00+07:00"
   }
  ]
 }

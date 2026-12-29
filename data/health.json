@@ -1,28 +1,28 @@
 {
- "updatedAt": "2026-12-28T20:48:40.753Z",
+ "updatedAt": "2026-12-29T17:57:54.785Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-28T20:48:40.753Z",
-   "lastRun": "2026-12-28T20:48:40.753Z",
+   "lastOk": "2026-12-29T17:57:54.785Z",
+   "lastRun": "2026-12-29T17:57:54.785Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 34 thông báo, 13 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 1",
-    "Wiki (code): 13 code còn hiệu lực trên wiki",
-    "HoYo Codes: 10 code còn hiệu lực (hoyo-codes)"
+    "HoYoLAB: 120 bài, đọc mới 5",
+    "Wiki (code): 14 code còn hiệu lực trên wiki",
+    "HoYo Codes: 9 code còn hiệu lực (hoyo-codes)"
    ]
   },
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-28T20:48:40.753Z",
-   "lastRun": "2026-12-28T20:48:40.753Z",
+   "lastOk": "2026-12-29T17:57:54.785Z",
+   "lastRun": "2026-12-29T17:57:54.785Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 24 thông báo, 19 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 9",
+    "Thông báo trong game: 24 thông báo, 19 mục lịch, bù lệch 7 giờ",
+    "HoYoLAB: 120 bài, đọc mới 6",
     "Wiki (code): 7 code còn hiệu lực trên wiki",
     "HoYo Codes: 8 code còn hiệu lực (hoyo-codes)"
    ]
@@ -30,8 +30,8 @@
   "pp": {
    "source": "HoYoLAB + HoYo Codes + gameta.gg",
    "status": "ok",
-   "lastOk": "2026-12-28T20:48:40.753Z",
-   "lastRun": "2026-12-28T20:48:40.753Z",
+   "lastOk": "2026-12-29T17:57:54.785Z",
+   "lastRun": "2026-12-29T17:57:54.785Z",
    "note": "",
    "detail": [
     "HoYoLAB: 99 bài, đọc mới 8",
@@ -42,8 +42,8 @@
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-28T20:48:40.753Z",
-   "lastRun": "2026-12-28T20:48:40.753Z",
+   "lastOk": "2026-12-29T17:57:54.785Z",
+   "lastRun": "2026-12-29T17:57:54.785Z",
    "note": "",
    "detail": [
     "Kuro Games: 757 bài, 6 banner, 6 sự kiện, 1 trang event"
@@ -52,18 +52,18 @@
   "idv": {
    "source": "Identity V (chính thức + wiki)",
    "status": "ok",
-   "lastOk": "2026-12-28T20:48:40.753Z",
-   "lastRun": "2026-12-28T20:48:40.753Z",
+   "lastOk": "2026-12-29T17:57:54.785Z",
+   "lastRun": "2026-12-29T17:57:54.785Z",
    "note": "",
    "detail": [
-    "Identity V (chính thức + wiki): 2 mùa, 7 event (7 từ trang chính thức, 4 bài), 7 bài tin"
+    "Identity V (chính thức + wiki): 2 mùa, 6 event (6 từ trang chính thức, 4 bài), 6 bài tin"
    ]
   },
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-28T20:48:40.753Z",
-   "lastRun": "2026-12-28T20:48:40.753Z",
+   "lastOk": "2026-12-29T17:57:54.785Z",
+   "lastRun": "2026-12-29T17:57:54.785Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -72,11 +72,11 @@
   "hsr": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-28T20:48:40.753Z",
-   "lastRun": "2026-12-28T20:48:40.753Z",
+   "lastOk": "2026-12-29T17:57:54.785Z",
+   "lastRun": "2026-12-29T17:57:54.785Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 16 thông báo, 12 mục lịch, bù lệch 13 giờ",
+    "Thông báo trong game: 16 thông báo, 12 mục lịch",
     "HoYoLAB: 120 bài, đọc mới 1",
     "Wiki (code): 0 code còn hiệu lực trên wiki",
     "HoYo Codes: 10 code còn hiệu lực (hoyo-codes)"
@@ -85,7 +85,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-28T20:48:40.753Z",
+  "lastRun": "2026-12-29T17:57:54.785Z",
   "note": ""
  },
  "ai": {
@@ -97,34 +97,34 @@
    "A Brief on the Version 4.8 Special Program: 8 banner, thêm 2 (đã đọc trước đó)"
   ],
   "failed": [],
-  "summaries": "39 event có tóm tắt, mới 0 (Sonnet 0), lỗi 1, chờ 0",
-  "newsSummaries": "59 tin có tóm tắt, mới 8, lỗi 0, chờ 1",
-  "lastRun": "2026-12-28T20:48:40.753Z",
-  "titles": "29 event có tiêu đề Việt, mới 0, lỗi 0, chờ 0"
+  "summaries": "38 event có tóm tắt, mới 0 (Sonnet 0), lỗi 2, chờ 0",
+  "newsSummaries": "58 tin có tóm tắt, mới 4, lỗi 1, chờ 0",
+  "lastRun": "2026-12-29T17:57:54.785Z",
+  "titles": "28 event có tiêu đề Việt, mới 0, lỗi 0, chờ 0"
  },
  "leaks": {
   "status": "ok",
-  "lastRun": "2026-12-28T20:48:40.753Z",
+  "lastRun": "2026-12-29T17:57:54.785Z",
   "note": "",
   "sources": {
    "wiki": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-28T20:48:40.753Z",
+    "lastRun": "2026-12-29T17:57:54.785Z",
     "count": 14,
     "note": ""
    },
    "nanoka": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-28T20:48:40.753Z",
+    "lastRun": "2026-12-29T17:57:54.785Z",
     "count": 8,
     "note": "8 beta (4/4 game)"
    },
    "telegram": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-28T20:48:40.753Z",
+    "lastRun": "2026-12-29T17:57:54.785Z",
     "count": 2,
     "aiCalls": 1,
     "note": "2 leak (1/1 kênh, 1 lượt AI)"

@@ -2192,5 +2192,46 @@
  "tg:StarRailLeaks:15003": {
   "at": "2026-12-28T20:48:40.753Z",
   "entries": []
+ },
+ "news:zzz-post-47982496": {
+  "text": "Bài viết mời người chơi tiếp tục trò chuyện trong khu vực này cho đến khi đóng cửa, đồng thời cảm ơn tác giả ArtsJeze vì tác phẩm nghệ thuật và kèm theo một mã đổi thưởng.",
+  "at": "2026-12-29T17:57:54.785Z"
+ },
+ "news:gi-post-47982213": {
+  "text": "Sau khi Ngựa Sừng bị đánh bại, các Khe Nứt Thú Dữ trên chiến trường lần lượt đóng lại. Bài viết mô tả đây vừa là “trừng phạt” của Thiên Lý, vừa là “món quà” Vàng.",
+  "at": "2026-12-29T17:57:54.785Z"
+ },
+ "news:gi-post-47979384": {
+  "text": "Bài viết giới thiệu MV hoạt cảnh Anastasya “And the Snow Falls”, một EP đặc biệt do đội HOYO-MiX sản xuất, Yang Li sáng tác và polnalyubvi thể hiện giọng hát. MV do FLiiiP Design thực hiện.",
+  "at": "2026-12-29T17:57:54.785Z"
+ },
+ "news:hsr-ann-1495": {
+  "text": "Hướng dẫn nhiệm vụ “Lữ Khách Đến Từ Cuộn Phim” mở vĩnh viễn sau bản cập nhật 4.8, yêu cầu Cấp Khai Phá từ 21 trở lên, và có thể trải nghiệm trước qua “Tầm Nhìn Tuyệt Diệt” trong phiên bản 4.8. Bài viết khuyên người chơi nên hoàn thành nhiệm vụ Khai Phá “Planarcadia” trước.",
+  "at": "2026-12-29T17:57:54.785Z"
+ },
+ "tg:StarRailLeaks:15009": {
+  "at": "2026-12-29T17:57:54.785Z",
+  "entries": [
+   {
+    "name": "Firefly • Afterflare",
+    "confidence": "low",
+    "postId": "15009",
+    "version": "4.8"
+   },
+   {
+    "name": "Hearthlorn",
+    "confidence": "low",
+    "postId": "15009",
+    "version": "4.8"
+   }
+  ]
+ },
+ "tg:StarRailLeaks:15010": {
+  "at": "2026-12-29T17:57:54.785Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:15011": {
+  "at": "2026-12-29T17:57:54.785Z",
+  "entries": []
  }
 }

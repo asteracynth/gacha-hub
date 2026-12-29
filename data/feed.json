@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T03:48:00+07:00",
+ "updatedAt": "2026-12-30T00:57:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -47,23 +47,6 @@
    "free": false,
    "summary": "Trạm Kỷ Niệm Teyvat là sổ tay kỷ niệm ghi lại câu chuyện và trải nghiệm của đội ngũ phát triển qua các chặng đường đã qua. Hiện thư viện đã mở chương Nhà Lữ Hành và Paimon, các chương tiếp theo sẽ lần lượt mở miễn phí. Nhà Lữ Hành có hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật trong game để tham gia. Bài viết không nêu phần thưởng.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/76d0f22cdbdba3f48b1020cb2e59f6dc_8645878979330067693_transformed.jpg"
-  },
-  {
-   "id": "gi-ann-22076",
-   "game": "gi",
-   "start": "2026-12-15T23:00:00+07:00",
-   "end": "2026-12-29T22:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/ab0bb16a4ef3f3.webp",
-   "url": "https://act.hoyoverse.com/ys/event/e20261216invite-1ng2vj/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261216snezhnaya&authkey_ver=1",
-   "kind": "event",
-   "title": "Băng Giá Sắp Tan",
-   "fullTitle": "Sự Kiện Web \"Băng Giá Sắp Tan\" Đã Mở, Tham Gia Chắc Chắn Nhận Nguyên Thạch Và Các Phần Thưởng Khác!",
-   "titleEn": "Web Event \"Winter Nears Its End\" Now Online: Take Part to Obtain Primogems and Other Rewards",
-   "free": true,
-   "reward": "Primogem ×20",
-   "summary": "Sự kiện web Băng Giá Sắp Tan yêu cầu hạng mạo hiểm ≥1, đăng nhập bằng Thẻ Thông Hành HoYoverse và liên kết nhân vật Genshin Impact. Hoàn thành nhiệm vụ trong các mục Chuẩn Bị Trước Chiến Đấu, Vận Động Chiến Đấu và Nhiệm Vụ Đặc Biệt (chỉ dành cho người chơi đăng ký mới hoặc trở về) để nhận Nguyên Thạch và Phiếu Tiếp Tế. Phiếu Tiếp Tế được dùng để quay thưởng nhận nhiều phần quà.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/4e9ffa77457668487bedf6ed01362510_1354855672372873494_transformed.jpg"
   },
   {
    "id": "gi-endgame-abyss",
@@ -274,20 +257,21 @@
    "titleBy": "haiku"
   },
   {
-   "id": "gi-cal-7.3-thewindsrefraintheflowersname",
+   "id": "gi-ann-22045",
    "game": "gi",
-   "kind": "event",
-   "title": "Điệp Khúc Của Gió, Tên Của Hoa",
-   "titleEn": "The Wind's Refrain, the Flower's Name",
-   "start": "2026-12-31T09:00:00+07:00",
+   "start": "2026-12-29T11:00:00+07:00",
    "end": "2027-01-18T02:59:00+07:00",
    "src": "official",
-   "url": "https://www.hoyolab.com/article/47665080",
-   "rewardBy": "sonnet",
+   "img": "img/gi/5aadfa1348eb6d.webp",
+   "notice": "〓Thưởng Sự Kiện〓\n\n〓Thời Gian Sự Kiện〓\nNội Dung Sự Kiện\n| Thời Gian Mở\n| Thời Gian Kết Thúc\n|\nGiai Đoạn Sự Kiện\n| Giai Đoạn 1\n| 2026/12/31 10:00\n| 2027/01/18 03:59\n|\nGiai Đoạn 2\n| 2027/01/02 04:00\n|\nGiai Đoạn 3\n| 2027/01/04 04:00\n|\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥20\nHoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\"\n※ Trải nghiệm tốt hơn sau khi hoàn thành Nhiệm Vụ Ma Thần: Chương 7 - Màn 8 \"Thế Giới Mà Cô Ấy Yêu Thương\" và Sự Kiện Đồng Hành - Noelle \"Con Đường Tập Luyện Kỵ Sĩ\".\n\n〓Giới Thiệu Sự Kiện〓\n● Trong thời gian sự kiện, sẽ mở ba cách chơi: Xe Vút Bay Cực Hạn, Thợ Săn Ma Nữ Chân Chính và Siêu Chiến Đội Hào Hùng.\n● Trong cách chơi Xe Vút Bay Cực Hạn, Nhà Lữ Hành cần lái chiếc xe nhỏ đặc biệt, thực hiện các động tác đặc kỹ, hoàn thành thử thách và giành điểm số cao hơn.\n● Trong cách chơi Thợ Săn Ma Nữ Chân Chính, các Nhà Lữ Hành cần cùng nhau tham gia, trong bối cảnh không ai biết danh tính của nhau, lần lượt đóng vai 1 Ma Nữ và 3 Dân Thường, hoàn thành các nhiệm vụ được chỉ định trong những tình huống khác nhau, đồng thời quan sát và suy luận để tìm ra Ma Nữ có nhiệm vụ khác biệt với số đông, sau đó bỏ phiếu loại người đó ra.\n● Trong cách chơi Siêu Chiến Đội Hào Hùng, Nhà Lữ Hành cần thành lập hai đội, cố gắng xuyên phá thật nhiều HP của kẻ địch mạnh, hoàn thành các mục tiêu khiêu chiến. Đồng thời, Nhà Lữ Hành cũng có thể hỗ trợ các Nhà Lữ Hành khác khiêu chiến thông qua danh sách bạn bè hỗ trợ hoặc mã mời.\n● Hoàn thành các mục tiêu khiêu chiến, có thể nhận được Không Khí Lễ Hội. Tích lũy nâng cao Không Khí Lễ Hội đến giá trị chỉ định, có thể nhận được Trọng Kiếm - Nanh Sư Tử Rực Lửa, Nguyên Thạch, Vương Miện Trí Thức, nguyên liệu tinh luyện vũ khí đặc biệt của sự kiện và các phần thưởng khác.",
    "approxStart": true,
-   "reward": "Primogem ×920",
+   "kind": "event",
+   "title": "Trọng Kiếm - Nanh Sư Tử Rực Lửa",
+   "fullTitle": "Sự Kiện Bài Ca Của Gió Và Tên Của Hoa: Tham Gia Để Nhận Vũ Khí Đặc Biệt Của Sự Kiện \"Trọng Kiếm - Nanh Sư Tử Rực Lửa\"",
+   "titleEn": "The Wind's Refrain, the Flower's Name",
    "free": true,
-   "titleBy": "haiku"
+   "reward": "Primogem ×920",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/c58909654cafe70558cfc055d4318d11_3732292904936845829_transformed.jpg"
   },
   {
    "bannerType": "character",
@@ -655,8 +639,8 @@
   {
    "id": "hsr-ann-1505",
    "game": "hsr",
-   "start": "2026-12-25T02:00:00+07:00",
-   "end": "2027-01-01T11:59:00+07:00",
+   "start": "2026-12-24T06:00:00+07:00",
+   "end": "2026-12-31T15:59:00+07:00",
    "src": "official",
    "img": "img/hsr/05f70440ba8785.webp",
    "notice": "Xin chào Nhà Khai Phá:\nAlbum âm nhạc sự kiện mới của Honkai: Star Rail \"Astral Theater 4\" hiện đã chính thức ra mắt!\nAlbum bao gồm 31 bản nhạc gốc do đội ngũ âm nhạc HOYO-MiX sáng tác dành riêng cho Honkai: Star Rail.\nHoan nghênh các Nhà Khai Phá cùng thưởng thức.\n\nNhấn Để Đến Nghe",
@@ -832,17 +816,6 @@
    "summary": "'House of Wonders' là sự kiện theo chủ đề đầu năm mới, kể về hành trình tìm kiếm câu trả lời về tình bạn và sự trưởng thành tại Mushroom House. Thông báo không nêu cách tham gia hay phần thưởng cụ thể.",
    "titleEn": "\"House of Wonders\"",
    "titleBy": "haiku"
-  },
-  {
-   "id": "idv-off-character-day-kevin-ayuso-20261226",
-   "game": "idv",
-   "kind": "event",
-   "title": "Character Day (Kevin Ayuso)",
-   "start": "2026-12-26T23:00:00+07:00",
-   "end": "2026-12-27T22:59:00+07:00",
-   "src": "official",
-   "url": "https://idv.163.com/en/news/announcement/20261223/35288_1323798.html",
-   "summary": "Sự kiện Character Day mừng sinh nhật nhân vật Kevin Ayuso (Cowboy). Người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng Character Day độc quyền; người đã nhận thưởng năm trước có thể nhận thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay. Phần thưởng của các năm trước có thể đổi tại Cửa Hàng Sự Kiện."
   },
   {
    "id": "idv-s46",
@@ -1748,7 +1721,7 @@
    "id": "zzz-ann-1364",
    "game": "zzz",
    "start": "2026-12-14T11:00:00+07:00",
-   "end": "2027-01-04T02:59:00+07:00",
+   "end": "2027-01-04T09:59:00+07:00",
    "src": "official",
    "img": "img/zzz/eb1f59e6631244.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/16 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến chỗ Nữ Sinh Lên Kế Hoạch Sự Kiện tại Học Viện Aurelia để tham gia sự kiện.\n• Trong thời gian sự kiện, tại chỗ Nữ Sinh Lên Kế Hoạch Sự Kiện có thể xem tổng cộng 14 Lời Nhắn Chân Thành. Người Kết Nối mỗi ngày đăng nhập game sẽ xem được ngay 1 lời nhắn, lần đầu tiêu hao Điện Lượng mỗi ngày sẽ nhận được 1 Thiệp Tâm Ý, tiêu hao 1 Thiệp Tâm Ý có thể xem thêm 1 Lời Nhắn Chân Thành.\n• Khi xem Lời Nhắn Chân Thành và huy hiệu avatar tương ứng, có thể nhận được Món Quà Tâm Ý tương ứng. Mỗi lời nhắn khác nhau sẽ đi kèm một Món Quà Tâm Ý khác nhau. Nội dung chi tiết của quà tặng có thể xem ở góc dưới bên trái giao diện sự kiện.\n• Xem Lời Nhắn Chân Thành, sẽ nhận được Film Màu, Boopon và các loại thưởng nguyên liệu bồi dưỡng.",
@@ -1780,7 +1753,7 @@
    "id": "zzz-ann-1369",
    "game": "zzz",
    "start": "2026-12-21T11:00:00+07:00",
-   "end": "2027-01-12T02:59:00+07:00",
+   "end": "2027-01-12T09:59:00+07:00",
    "src": "official",
    "img": "img/zzz/bb1c16c183ddda.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥5, hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối đồng thời mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\nTrong thời gian sự kiện \"Um Ne\" Trên Trời Rơi Xuống, tích lũy đăng nhập 7 ngày sẽ nhận được Boopon ×10!",
@@ -1798,7 +1771,7 @@
    "id": "zzz-ann-1362",
    "game": "zzz",
    "start": "2026-12-21T11:15:00+07:00",
-   "end": "2027-01-12T02:59:00+07:00",
+   "end": "2027-01-12T09:59:00+07:00",
    "src": "official",
    "img": "img/zzz/097ded93fa5d6f.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥5, hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối đồng thời mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện \"Hẹn Ước Trên Đường Sao\", tích lũy đăng nhập 7 ngày sẽ nhận được Film Màu ×240, phụ kiện Người Kết Nối \"Pom-Pom Bò Bò\" và nhiều phần thưởng khác!",
@@ -1816,7 +1789,7 @@
    "id": "zzz-ann-1365",
    "game": "zzz",
    "start": "2026-12-21T11:30:00+07:00",
-   "end": "2027-01-12T02:59:00+07:00",
+   "end": "2027-01-12T09:59:00+07:00",
    "src": "official",
    "img": "img/zzz/6ddf879edc7c7f.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Fantasy Resort để trò chuyện với các Bangboo, điều khiển thiết bị âm thanh và bắt đầu Thời Khắc Âm Nhạc Bangboo!\n• Trong thời gian sự kiện, mỗi ngày sẽ lần lượt mở khóa các bài hát khác nhau, tổng cộng có 5 bài hát. Mỗi bài hát có hai chế độ \"Dễ\" và \"Khó\", Người Kết Nối cần hoàn thành màn trình diễn theo nhịp điệu nhạc.\n• Hoàn thành sự kiện, sẽ nhận được Film Màu, Boopon và các loại nguyên liệu bồi dưỡng khác.",
@@ -2462,6 +2435,21 @@
   },
   {
    "game": "gi",
+   "code": "TSARITSA",
+   "reward": "Primogem ×30, Mora ×20000, Hero's Wit ×2",
+   "expires": null,
+   "expiresNote": "Chưa rõ hạn",
+   "found": "2026-12-29",
+   "src": "wiki",
+   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki",
+    "hoyo-codes"
+   ],
+   "addedAt": "2026-12-29T17:57:54.785Z"
+  },
+  {
+   "game": "gi",
    "code": "HAPPYNEWYEAR",
    "reward": "Mora ×20000, Grace of Everwinter ×1, Hero's Wit ×3, Order of the Morning ×1, Hoarfrost Soup ×1, Iridescent Aria ×1, \"Energy-Replenishing Meal\" ×1",
    "expires": "2027-01-10T23:59:00+00:00",
@@ -2631,8 +2619,7 @@
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "from": [
-    "wiki",
-    "hoyo-codes"
+    "wiki"
    ],
    "addedAt": "2026-12-06T15:05:39.750Z"
   },
@@ -2646,8 +2633,7 @@
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "from": [
-    "wiki",
-    "hoyo-codes"
+    "wiki"
    ],
    "addedAt": "2026-12-06T15:05:39.750Z"
   },
@@ -2682,7 +2668,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Lang Thang Trần Thế, Sao Trời Ngân Ca\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "rarity": "5★",
    "element": "Hydro",
    "weapon": "Polearm",
@@ -2716,7 +2702,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "rarity": "4★",
    "element": "Cryo",
    "weapon": "Catalyst",
@@ -2745,7 +2731,7 @@
    "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
    "when": "Sắp ra mắt",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
    "referer": "https://genshin-impact.fandom.com/",
@@ -2768,7 +2754,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Berta III\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:45:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
    "imgFile": "ArticleCard",
@@ -2798,7 +2784,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T11:00:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Character_Firefly_%E2%80%A2_Afterflare_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191306",
    "imgFile": "File:Character Firefly • Afterflare Splash Art.png",
@@ -2838,7 +2824,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:40:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Character_Hearthlorn_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191223",
    "imgFile": "File:Character Hearthlorn Splash Art.png",
@@ -2870,7 +2856,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Obsidian\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:50:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
    "imgFile": "ArticleCard",
@@ -2897,7 +2883,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Terminus\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:35:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
    "imgFile": "ArticleCard",
@@ -2924,7 +2910,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T13:00:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/af2c94c666a8bd9b64330cb5e6184092_753698064202350325.png",
    "imgFile": "ArticleCard",
@@ -2952,7 +2938,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Xuan Quan\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:55:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
    "imgFile": "ArticleCard",
@@ -3007,7 +2993,7 @@
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki",
@@ -3038,7 +3024,7 @@
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3064,7 +3050,7 @@
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3090,7 +3076,7 @@
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3116,7 +3102,7 @@
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3142,7 +3128,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Polemos\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:25:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "announcedAt": "2026-12-22T15:25:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg",
    "imgFile": "ArticleCard",
@@ -3166,7 +3152,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Satoris\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:30:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "announcedAt": "2026-12-22T15:30:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797955200000/92skje3yxkc9md148h-1798006446708.jpg",
    "imgFile": "ArticleCard",
@@ -3190,7 +3176,7 @@
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3218,7 +3204,7 @@
    "note": "Banner đã công bố trên thông báo chính thức.",
    "confirmedPlayable": true,
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
@@ -3246,7 +3232,7 @@
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
    "face": "img/zzz/17aad1f8cdc1a9.webp",
    "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
@@ -3280,7 +3266,7 @@
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
    "face": "img/zzz/d5f053c8446de7.webp",
    "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-29T03:48:00+07:00",
+   "updatedAt": "2026-12-30T00:57:00+07:00",
    "sourceName": "HoYoLAB",
    "sources": [
     "Zenless Zone Zero Wiki",
