@@ -2233,5 +2233,116 @@
  "tg:StarRailLeaks:15011": {
   "at": "2026-12-29T17:57:54.785Z",
   "entries": []
+ },
+ "ban:5aac187fc33a06b5": {
+  "ok": true,
+  "by": "haiku",
+  "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program | Intel Report",
+  "at": "2026-12-30T17:40:05.621Z",
+  "banners": [
+   {
+    "featured": "CECILIA",
+    "type": "character",
+    "phase": 1,
+    "start": "2027-01-13T10:00:00+07:00",
+    "end": "2027-02-03T10:59:00+07:00"
+   },
+   {
+    "featured": "TÂM HẢI DI CHÂU",
+    "type": "weapon",
+    "phase": 1,
+    "start": "2027-01-13T10:00:00+07:00",
+    "end": "2027-02-03T10:59:00+07:00"
+   },
+   {
+    "featured": "VIVIAN",
+    "type": "character",
+    "phase": 1,
+    "start": "2027-01-13T10:00:00+07:00",
+    "end": "2027-02-03T10:59:00+07:00"
+   },
+   {
+    "featured": "PHI ĐIỂU TINH MỘNG",
+    "type": "weapon",
+    "phase": 1,
+    "start": "2027-01-13T10:00:00+07:00",
+    "end": "2027-02-03T10:59:00+07:00"
+   },
+   {
+    "featured": "HUGIE",
+    "type": "character",
+    "phase": 2,
+    "start": "2027-02-03T11:00:00+07:00",
+    "end": "2027-02-23T13:59:00+07:00"
+   },
+   {
+    "featured": "VŨ HẠ TÀNG PHONG",
+    "type": "weapon",
+    "phase": 2,
+    "start": "2027-02-03T11:00:00+07:00",
+    "end": "2027-02-23T13:59:00+07:00"
+   },
+   {
+    "featured": "REMIELLE",
+    "type": "character",
+    "phase": 2,
+    "start": "2027-02-03T11:00:00+07:00",
+    "end": "2027-02-23T13:59:00+07:00"
+   },
+   {
+    "featured": "KHÚC CA ĐÔI CÁNH TÁI SINH",
+    "type": "weapon",
+    "phase": 2,
+    "start": "2027-02-03T11:00:00+07:00",
+    "end": "2027-02-23T13:59:00+07:00"
+   }
+  ],
+  "tries": [
+   {
+    "model": "haiku-1",
+    "problems": []
+   },
+   {
+    "model": "haiku-2",
+    "problems": []
+   }
+  ]
+ },
+ "sum:gi-ann-22096:4bbc154157": "Album nhạc gốc “And the Snow Falls” của Genshin Impact đã ra mắt, do đội ngũ HOYO-MiX sáng tác và ca sĩ polnalyubvi trình bày. Album có thể nghe trên Spotify và Apple Music. Bài không nêu phần thưởng.",
+ "sum:gi-ann-22045:f687cabeb7": "Sự kiện “Trọng Kiếm - Nanh Sư Tử Rực Lửa” gồm ba cách chơi: Xe Vút Bay Cực Hạn, Thợ Săn Ma Nữ Chân Chính và Siêu Chiến Đội Hào Hùng. Người chơi cần đạt Hạng mạo hiểm 20 trở lên và hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3. Hoàn thành mục tiêu khiêu chiến để nhận Không Khí Lễ Hội, tích lũy đến mốc chỉ định sẽ nhận Trọng Kiếm Nanh Sư Tử Rực Lửa, Nguyên Thạch, Vương Miện Trí Thức và nguyên liệu tinh luyện vũ khí đặc biệt.",
+ "sum:hsr-ann-1452:53ddc699bd": "Cuộc thi chia sẻ chiến lược về Đội Tàu Astral, yêu cầu đăng bài có hashtag chỉ định trên X, Instagram, YouTube hoặc HoYoLAB, hoặc trên mạng xã hội khác kèm phiếu khảo sát gửi bài. Giải thưởng gồm 6000 Ngọc Ánh Sao cho 8 người (Giải Hướng Dẫn Star Rail), 3000 Ngọc Ánh Sao cho 12 người (Giải Bậc Thầy Chiến Lược), 1000 Ngọc Ánh Sao cho 20 người (Giải Ánh Sáng Khám Phá) và Túi Quà Lưu Niệm Honkai: Star Rail cho 10 người (Giải May Mắn).",
+ "sum:zzz-ann-1387:60c234b9a1": "Sự kiện “Bất Ngờ Đang Gửi Đến” dành cho người chơi đạt cấp Inter-Knot 5 trở lên, đã hoàn thành Chương Mở Đầu “Nhà Thỏ Và Người Kết Nối” và mở khóa tính năng Sự Kiện. Tích lũy đăng nhập đủ 7 ngày trong thời gian sự kiện sẽ nhận Film Màu ×1600.",
+ "sum:zzz-ann-1388:5aa53897b2": "Sự kiện “Tách! Săn Tin Hot!” dành cho Người Kết Nối cấp Inter-Knot 20 trở lên, đã hoàn thành chính tuyến Chương 1 - Giữa Giờ và ủy thác trước đó; sau đó đến Ngõ Sáu tìm Sheila để tham gia. Sự kiện có 6 ải theo chủ đề, mỗi ngày mở một ải mới, và kỹ năng “Cảm Hứng Lóe Lên” giúp nhận buff Bộ Lọc, làm mới thời gian hiệu lực và tăng vĩnh viễn chỉ số buff. Hoàn thành chuỗi sự kiện nhận Thiết Bị Chỉnh Âm, Film Màu, Boopon và các phần thưởng khác.",
+ "news:zzz-post-47993116": {
+  "text": "Chương trình livestream đặc biệt phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" giới thiệu Agent mới Cecilia và Hugie sắp ra mắt, cùng outfit mới, phần thưởng Polychrome, cốt truyện và gameplay sự kiện mới. Mã đổi quà của chương trình hết hạn lúc 23:59:59 ngày 1/1 (UTC+8).",
+  "at": "2026-12-30T17:40:05.621Z"
+ },
+ "news:zzz-post-47992943": {
+  "text": "Video thế giới quan \"Kế hoạch tái thiết cố đô\" do Ghost viết, giới thiệu các nhân vật nổi bật gồm Ghost và 7 nhân vật đã xuất hiện trong loạt video trước. Nội dung có đề cập đến các sự cố bất khả kháng, bao gồm Youkai.",
+  "at": "2026-12-30T17:40:05.621Z"
+ },
+ "news:zzz-post-47992805": {
+  "text": "Video phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" mở đầu câu chuyện kỷ niệm hoàn thành Roscaelifer.",
+  "at": "2026-12-30T17:40:05.621Z"
+ },
+ "news:zzz-post-47991755": {
+  "text": "Thông báo còn 1 giờ nữa đến chương trình livestream đặc biệt phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\", kèm đường dẫn xem trên YouTube, Twitch và TikTok.",
+  "at": "2026-12-30T17:40:05.621Z"
+ },
+ "news:gi-post-47991615": {
+  "text": "Thông tin sự kiện \"The Wind's Refrain, the Flower's Name\" tại Natlan, bắt đầu lúc 10:00 ngày 31/12/2026 (giờ server). Người chơi hoàn thành mục tiêu thử thách để nhận vũ khí độc quyền \"Blazing Lionfang (Claymore)\", Primogem, Crown of Insight và phần thưởng khác.",
+  "at": "2026-12-30T17:40:05.621Z"
+ },
+ "news:gi-post-47991534": {
+  "text": "Hoạt cảnh \"Gửi Bình Minh Thuần Khiết\" kể về việc Tsaritsa đánh đổi tất cả để đóng băng Hallowing trong chốc lát. Nỗi đau của bà, một nỗi đau mang tên tình yêu, tan theo những bông tuyết.",
+  "at": "2026-12-30T17:40:05.621Z"
+ },
+ "tg:StarRailLeaks:15013": {
+  "at": "2026-12-30T17:40:05.621Z",
+  "entries": []
+ },
+ "tg:StarRailLeaks:15014": {
+  "at": "2026-12-30T17:40:05.621Z",
+  "entries": []
  }
 }

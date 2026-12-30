@@ -81,6 +81,10 @@
    "45941011",
    "45941004",
    "45858067",
+   "47991615",
+   "47991534",
+   "47989464",
+   "47989075",
    "47982213",
    "47979384",
    "47979385",
@@ -114,13 +118,12 @@
    "47788145",
    "47757006",
    "47756018",
-   "47754103",
-   "47743976",
-   "47733884",
-   "47725768",
-   "47724744"
+   "47754103"
   ],
   "zzz": [
+   "47989280",
+   "47989186",
+   "47989076",
    "47893246",
    "47893134",
    "47893013",
@@ -158,9 +161,7 @@
    "47131668",
    "47130875",
    "47055658",
-   "47034890",
-   "46913357",
-   "46864094",
+   "47989475",
    "47927319",
    "47918093",
    "47871431",
@@ -200,7 +201,11 @@
    "45490823",
    "45489552",
    "45443736",
-   "45353991",
+   "47993426",
+   "47993116",
+   "47992943",
+   "47992805",
+   "47991755",
    "47982496",
    "47979509",
    "47972081",
@@ -235,14 +240,10 @@
    "47629830",
    "47629675",
    "47629507",
-   "47629217",
-   "47628931",
-   "47621105",
-   "47620815",
-   "47620291",
-   "47620104"
+   "47629217"
   ],
   "pp": [
+   "47992003",
    "47938646",
    "47931136",
    "47822801",
@@ -282,7 +283,6 @@
    "46746329",
    "46746276",
    "46746277",
-   "46633482",
    "47812011",
    "47654979",
    "47654556",
@@ -302,6 +302,7 @@
    "41904334",
    "41427456",
    "41341254",
+   "47991532",
    "47949713",
    "47884341",
    "47837430",
@@ -340,8 +341,7 @@
    "47247395",
    "47171459",
    "46825533",
-   "46757922",
-   "46757921"
+   "46757922"
   ],
   "hsr": [
    "47911800",
@@ -471,7 +471,7 @@
   "Stardew Valley": 413150,
   "Graveyard Keeper 2": 4358690
  },
- "lastRun": "2026-12-29T17:57:54.785Z",
+ "lastRun": "2026-12-30T17:40:05.621Z",
  "articles": 686,
  "portraits": {
   "hsr:lc:Upon the First Echo of 'Aha'": {
@@ -687,19 +687,55 @@
    "file": "File:Character Aventurine • Waveflair Splash Art.png",
    "page": "https://honkai-star-rail.fandom.com/wiki/Aventurine_%E2%80%A2_Waveflair",
    "referer": "https://honkai-star-rail.fandom.com/"
+  },
+  "zzz:Requiem Araneae": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/f3/W-Engine_Requiem_Araneae.png/revision/latest?cb=20261215105059",
+   "file": "File:W-Engine Requiem Araneae.png",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Requiem_Araneae",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Practiced Perfection": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/8/86/W-Engine_Practiced_Perfection.png/revision/latest?cb=20250807075942",
+   "file": "File:W-Engine Practiced Perfection.png",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Practiced_Perfection",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Cecilia": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest?cb=20261128053013",
+   "file": "File:Agent Cecilia Lorei Portrait.png",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Cecilia_Lorei",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Vivian": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/f5/Agent_Vivian_Banshee_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250423003356",
+   "file": "File:Agent Vivian Banshee Portrait.png",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Vivian_Banshee",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Hugie": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest?cb=20261128052449",
+   "file": "File:Agent Hugie Hermond Portrait.png",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Hugie_Hermond",
+   "referer": "https://zenless-zone-zero.fandom.com/"
+  },
+  "zzz:Remielle": {
+   "src": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b1/Agent_Remielle_Dan_Portrait.png/revision/latest/scale-to-width-down/900?cb=20260729034304",
+   "file": "File:Agent Remielle Dan Portrait.png",
+   "page": "https://zenless-zone-zero.fandom.com/wiki/Remielle_Dan",
+   "referer": "https://zenless-zone-zero.fandom.com/"
   }
  },
  "portraitsV": 4,
  "suggestAt": "2026-12-28T20:48:40.753Z",
  "lastGameRun": {
-  "gi": "2026-12-29T17:57:54.785Z",
-  "zzz": "2026-12-29T17:57:54.785Z",
-  "hsr": "2026-12-29T17:57:54.785Z",
-  "pp": "2026-12-29T17:57:54.785Z",
-  "ww": "2026-12-29T17:57:54.785Z",
-  "tft": "2026-12-29T17:57:54.785Z",
-  "idv": "2026-12-29T17:57:54.785Z",
-  "steam": "2026-12-29T17:57:54.785Z"
+  "gi": "2026-12-30T17:40:05.621Z",
+  "zzz": "2026-12-30T17:40:05.621Z",
+  "hsr": "2026-12-30T17:40:05.621Z",
+  "pp": "2026-12-30T17:40:05.621Z",
+  "ww": "2026-12-30T17:40:05.621Z",
+  "tft": "2026-12-30T17:40:05.621Z",
+  "idv": "2026-12-30T17:40:05.621Z",
+  "steam": "2026-12-30T17:40:05.621Z"
  },
  "telegramSeen": {
   "StarRailLeaks": [
@@ -791,7 +827,9 @@
    "15003",
    "15009",
    "15010",
-   "15011"
+   "15011",
+   "15013",
+   "15014"
   ]
  },
  "aliasLookup": {
@@ -1151,6 +1189,8 @@
   "zzz": [
    "sunbringer",
    "robin",
+   "kafka",
+   "alice",
    "anby",
    "nekomata",
    "nicole",
@@ -1189,7 +1229,6 @@
    "yixuan",
    "soldier0anby",
    "jufufu",
-   "alice",
    "yuzuha",
    "panyinhu",
    "yeshunguang",
@@ -1216,13 +1255,13 @@
   ]
  },
  "lastScheduledRun": {
-  "gi": "2026-12-29T17:57:54.785Z",
-  "zzz": "2026-12-29T17:57:54.785Z",
-  "hsr": "2026-12-29T17:57:54.785Z",
-  "pp": "2026-12-29T17:57:54.785Z",
-  "ww": "2026-12-29T17:57:54.785Z",
-  "tft": "2026-12-29T17:57:54.785Z",
-  "idv": "2026-12-29T17:57:54.785Z",
-  "steam": "2026-12-29T17:57:54.785Z"
+  "gi": "2026-12-30T17:40:05.621Z",
+  "zzz": "2026-12-30T17:40:05.621Z",
+  "hsr": "2026-12-30T17:40:05.621Z",
+  "pp": "2026-12-30T17:40:05.621Z",
+  "ww": "2026-12-30T17:40:05.621Z",
+  "tft": "2026-12-30T17:40:05.621Z",
+  "idv": "2026-12-30T17:40:05.621Z",
+  "steam": "2026-12-30T17:40:05.621Z"
  }
 }

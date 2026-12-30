@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T00:57:00+07:00",
+ "updatedAt": "2026-12-31T00:40:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -157,23 +157,6 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/51064be73d6781d9df9fb47f49a16609_9040920431975001183_transformed.jpg"
   },
   {
-   "id": "gi-ann-22041",
-   "game": "gi",
-   "start": "2026-12-16T10:00:00+07:00",
-   "end": "2026-12-30T22:59:00+07:00",
-   "src": "official",
-   "img": "img/gi/ceb1a357bc0a37.webp",
-   "notice": "Túi Hỗ Trợ Mạo Hiểm kỳ 54 đã được bày bán hạn giờ trong cửa hàng!\n\n〓Túi Giáo Trình Hỗ Trợ Mạo Hiểm〓\nThời gian mở bán: Sau khi cập nhật phiên bản 7.3 - 2026/12/30 23:59\nĐiều kiện mua: Hạng mạo hiểm ≥25\nTúi quà gồm: Quà Chia Sẻ Mỹ Đức ×25, Mora ×150.000\nGiá ưu đãi: Giảm giá hạn giờ 10%, giá sau giảm là 680 Đá Sáng Thế, chỉ có thể mua 3 lần trong thời gian mở bán.\n※ Quà Chia Sẻ Mỹ Đức: Sau khi dùng, có thể chọn bất kỳ 1 loại trong số tất cả nguyên liệu bồi dưỡng thiên phú 3 sao của phiên bản hiện tại.\n\n〓Túi Khoáng Sản Trợ Lực Mạo Hiểm〓\nThời gian mở bán: Sau khi cập nhật phiên bản 7.3 - 2026/12/30 23:59\nĐiều kiện mua: Hạng mạo hiểm ≥25\nTúi quà gồm: Ma Khoáng Tinh Đúc ×100, Mora ×100.000\nGiá ưu đãi: Giảm giá hạn giờ 10%, giá sau giảm là 680 Đá Sáng Thế, chỉ có thể mua 5 lần trong thời gian mở bán.",
-   "kind": "event",
-   "title": "Túi Hỗ Trợ Mạo Hiểm",
-   "fullTitle": "Bán \"Túi Hỗ Trợ Mạo Hiểm\" Hạn Giờ Kỳ 54",
-   "titleEn": "Adventurer's Booster Bundles",
-   "free": false,
-   "paid": true,
-   "summary": "Túi Hỗ Trợ Mạo Hiểm kỳ 54 được bày bán có thời hạn trong cửa hàng, yêu cầu Hạng Mạo Hiểm 25 trở lên. Túi Giáo Trình Hỗ Trợ Mạo Hiểm gồm 25 Quà Chia Sẻ Mỹ Đức và 150.000 Mora, còn Túi Khoáng Sản Trợ Lực Mạo Hiểm gồm 100 Ma Khoáng Tinh Đúc và 100.000 Mora. Cả hai túi đều được giảm giá 10% còn 680 Đá Sáng Thế, với giới hạn mua 3 lần cho túi giáo trình và 5 lần cho túi khoáng sản.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/7f04da7f1b3bc1556146c54fa4efe489_1712293710350777372_transformed.jpg"
-  },
-  {
    "id": "gi-ann-22042",
    "game": "gi",
    "start": "2026-12-16T10:00:00+07:00",
@@ -271,7 +254,25 @@
    "titleEn": "The Wind's Refrain, the Flower's Name",
    "free": true,
    "reward": "Primogem ×920",
+   "summary": "Sự kiện “Trọng Kiếm - Nanh Sư Tử Rực Lửa” gồm ba cách chơi: Xe Vút Bay Cực Hạn, Thợ Săn Ma Nữ Chân Chính và Siêu Chiến Đội Hào Hùng. Người chơi cần đạt Hạng mạo hiểm 20 trở lên và hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3. Hoàn thành mục tiêu khiêu chiến để nhận Không Khí Lễ Hội, tích lũy đến mốc chỉ định sẽ nhận Trọng Kiếm Nanh Sư Tử Rực Lửa, Nguyên Thạch, Vương Miện Trí Thức và nguyên liệu tinh luyện vũ khí đặc biệt.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/c58909654cafe70558cfc055d4318d11_3732292904936845829_transformed.jpg"
+  },
+  {
+   "id": "gi-ann-22096",
+   "game": "gi",
+   "start": "2026-12-30T12:00:00+07:00",
+   "end": "2027-01-05T22:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/8f9f7ad8e691c2.webp",
+   "notice": "Nhà Lữ Hành thân mến:\nAlbum nhạc gốc Genshin Impact \"And the Snow Falls\" đã chính thức ra mắt. Album này do đội ngũ âm nhạc HOYO-MiX sáng tác, do ca sĩ polnalyubvi trình bày.\n\nHoan nghênh Nhà Lữ Hành tới các nền tảng sau để nghe \"And the Snow Falls\".\nNghe trên Spotify:\nNhấn để nghe \"And the Snow Falls\"\nNghe trên Apple Music:\nNhấn để nghe \"And the Snow Falls\"",
+   "approxStart": true,
+   "kind": "event",
+   "title": "And the Snow Falls",
+   "fullTitle": "Album Nhạc Gốc Genshin Impact \"And the Snow Falls\" Chính Thức Ra Mắt",
+   "titleEn": "Genshin Impact \"And the Snow Falls\" EP Album Now Available",
+   "free": false,
+   "summary": "Album nhạc gốc “And the Snow Falls” của Genshin Impact đã ra mắt, do đội ngũ HOYO-MiX sáng tác và ca sĩ polnalyubvi trình bày. Album có thể nghe trên Spotify và Apple Music. Bài không nêu phần thưởng.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/3b22dadcd29b5d0b4f19503b3bd0d3ee_2290769966691672795_transformed.jpg"
   },
   {
    "bannerType": "character",
@@ -388,23 +389,6 @@
    "url": "https://www.hoyolab.com/article/47713469"
   },
   {
-   "id": "hsr-ann-1446",
-   "game": "hsr",
-   "start": "2026-12-11T19:20:00+07:00",
-   "end": "2026-12-30T03:00:00+07:00",
-   "src": "official",
-   "img": "img/hsr/5e31bfd9e07292.webp",
-   "url": "https://act.hoyoverse.com/puzzle/hkrpg/e20261204version_958882571e/index.html?game_biz=hkrpg_global&mode=fullscreen&win_mode=fullscreen&sign_type=2&auth_appid=rpg_version_page_480&authkey_ver=1&activity_id=X0DIHLL8ra",
-   "approxStart": true,
-   "kind": "event",
-   "title": "Lữ Khách Đến Từ Cuộn Phim",
-   "fullTitle": "Trang Triển Lãm Chủ Đề Phiên Bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" Đã Ra Mắt",
-   "titleEn": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page",
-   "free": false,
-   "summary": "Trang Triển Lãm Chủ Đề phiên bản 4.8 \"Lữ Khách Đến Từ Cuộn Phim\" đã ra mắt, xoay quanh ảo ảnh tuyệt diệt quay trở lại và một lữ khách từ vũ trụ khác. Người chơi truy cập trang triển lãm chủ đề và chia sẻ trang để nhận 20.000 Điểm Tín Dụng. Phần thưởng này áp dụng cho lần chia sẻ trang đầu tiên.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/330b5030c8da2d1d3aa36c67bfdf1d40_9218409513074474512.png"
-  },
-  {
    "id": "hsr-endgame-moc",
    "game": "hsr",
    "kind": "endgame",
@@ -456,6 +440,7 @@
    "titleEn": "Astral Express Strategy Guide",
    "free": true,
    "reward": "Stellar Jade ×6000, Stellar Jade ×3000, Stellar Jade ×1000",
+   "summary": "Cuộc thi chia sẻ chiến lược về Đội Tàu Astral, yêu cầu đăng bài có hashtag chỉ định trên X, Instagram, YouTube hoặc HoYoLAB, hoặc trên mạng xã hội khác kèm phiếu khảo sát gửi bài. Giải thưởng gồm 6000 Ngọc Ánh Sao cho 8 người (Giải Hướng Dẫn Star Rail), 3000 Ngọc Ánh Sao cho 12 người (Giải Bậc Thầy Chiến Lược), 1000 Ngọc Ánh Sao cho 20 người (Giải Ánh Sáng Khám Phá) và Túi Quà Lưu Niệm Honkai: Star Rail cho 10 người (Giải May Mắn).",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/20f998577e2aea901362ab473aacd0ee_6717217081720894369.jpg"
   },
   {
@@ -639,8 +624,8 @@
   {
    "id": "hsr-ann-1505",
    "game": "hsr",
-   "start": "2026-12-24T06:00:00+07:00",
-   "end": "2026-12-31T15:59:00+07:00",
+   "start": "2026-12-24T13:00:00+07:00",
+   "end": "2026-12-31T22:59:00+07:00",
    "src": "official",
    "img": "img/hsr/05f70440ba8785.webp",
    "notice": "Xin chào Nhà Khai Phá:\nAlbum âm nhạc sự kiện mới của Honkai: Star Rail \"Astral Theater 4\" hiện đã chính thức ra mắt!\nAlbum bao gồm 31 bản nhạc gốc do đội ngũ âm nhạc HOYO-MiX sáng tác dành riêng cho Honkai: Star Rail.\nHoan nghênh các Nhà Khai Phá cùng thưởng thức.\n\nNhấn Để Đến Nghe",
@@ -1054,19 +1039,18 @@
    "approxStart": true
   },
   {
-   "id": "pp-cal-x-newyearfireworks",
+   "id": "pp-post-47991532",
    "game": "pp",
-   "kind": "event",
-   "title": "Pháo Hoa Năm Mới",
-   "titleEn": "New Year Fireworks",
-   "start": "2026-12-31T09:00:00+07:00",
-   "end": "2027-01-04T02:59:00+07:00",
+   "start": "2026-12-31T05:00:00+07:00",
+   "end": "2027-01-04T04:59:00+07:00",
    "src": "official",
-   "url": "https://www.hoyolab.com/article/47753609",
-   "rewardBy": "sonnet",
+   "url": "https://www.hoyolab.com/article/47991532",
+   "img": "img/pp/7beedbfb6030eb.webp",
+   "kind": "event",
+   "titleEn": "\"New Year Fireworks\" Event Details",
+   "title": "Pháo Hoa Đón Năm Mới",
    "summary": "Đây là lễ hội pháo hoa đón năm mới. Người chơi tham gia trong thời gian diễn ra lễ hội.",
-   "approxStart": true,
-   "titleBy": "haiku"
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/30/c549cb5bfc8f7a5d8282f477ed1a2373_3470290185419411176.jpg"
   },
   {
    "id": "pp-cal-x-newoutfitswildbloompromenadewildbloomsau",
@@ -1596,6 +1580,79 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/1d738e1059aa20f8cd3073af79d445af_2666924516189922233_transformed.png"
   },
   {
+   "id": "zzz-ann-280-final-act-s-nocturne",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Dạ Khúc Hướng Về Hồi Kết",
+   "titleEn": "Final Act's Nocturne",
+   "featured": [
+    "Kafka"
+   ],
+   "start": "2026-12-02T10:00:00+07:00",
+   "end": "2027-01-21T02:59:00+07:00",
+   "src": "official",
+   "img": "img/zzz/ff9c68504efac2.webp",
+   "notice": "Người Kết Nối thân mến,\nSự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Dạ Khúc Hướng Về Hồi Kết\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Kafka (Điện - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Di Ca Thoát Xác\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Di Ca Thoát Xác (Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Phương Thảo Ước Thệ\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Alice (Vật Lý - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thập Phương Rèn Tinh Tú\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Thập Phương Rèn Tinh Tú (Dị Thường) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại kênh Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n.\n• Thời Gian Sự Kiện:\nThời gian Casting Sân Khấu - Kafka: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nThời gian Casting Sân Khấu - Alice: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Kafka (Điện - Dị Thường) và Alice (Vật Lý - Dị Thường) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/024f0959470592df94105b176551e6a6_7322844129303718120.jpg",
+   "portrait": "img/zzz/d5ddce1513a05a.webp"
+  },
+  {
+   "id": "zzz-ann-280-requiem-araneae",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Di Ca Thoát Xác",
+   "titleEn": "Requiem Araneae",
+   "featured": [],
+   "weapon": "Requiem Araneae",
+   "start": "2026-12-02T10:00:00+07:00",
+   "end": "2027-01-21T02:59:00+07:00",
+   "src": "official",
+   "img": "img/zzz/59635f8e9c333c.webp",
+   "notice": "Người Kết Nối thân mến,\nSự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Dạ Khúc Hướng Về Hồi Kết\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Kafka (Điện - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Di Ca Thoát Xác\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Di Ca Thoát Xác (Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Phương Thảo Ước Thệ\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Alice (Vật Lý - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thập Phương Rèn Tinh Tú\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Thập Phương Rèn Tinh Tú (Dị Thường) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại kênh Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n.\n• Thời Gian Sự Kiện:\nThời gian Casting Sân Khấu - Kafka: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nThời gian Casting Sân Khấu - Alice: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Kafka (Điện - Dị Thường) và Alice (Vật Lý - Dị Thường) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/bbe19760b8acd2ad9918bfc766f6a307_2306190716871732770.jpg",
+   "portrait": "img/zzz/3de557aed84b70.webp"
+  },
+  {
+   "id": "zzz-ann-280-sworn-to-noble-courage",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Phương Thảo Ước Thệ",
+   "titleEn": "Sworn to Noble Courage",
+   "featured": [
+    "Alice"
+   ],
+   "start": "2026-12-02T10:00:00+07:00",
+   "end": "2027-01-21T02:59:00+07:00",
+   "src": "official",
+   "img": "img/zzz/4b656284d13fda.webp",
+   "notice": "Người Kết Nối thân mến,\nSự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Dạ Khúc Hướng Về Hồi Kết\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Kafka (Điện - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Di Ca Thoát Xác\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Di Ca Thoát Xác (Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Phương Thảo Ước Thệ\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Alice (Vật Lý - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thập Phương Rèn Tinh Tú\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Thập Phương Rèn Tinh Tú (Dị Thường) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại kênh Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n.\n• Thời Gian Sự Kiện:\nThời gian Casting Sân Khấu - Kafka: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nThời gian Casting Sân Khấu - Alice: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Kafka (Điện - Dị Thường) và Alice (Vật Lý - Dị Thường) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/71a2bdef2e805540a6c79ce3d1ca010d_5438895062346034779.jpg",
+   "portrait": "img/zzz/5e1bf3bff0d3ab.webp"
+  },
+  {
+   "id": "zzz-ann-280-practiced-perfection",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Thập Phương Rèn Tinh Tú",
+   "titleEn": "Practiced Perfection",
+   "featured": [],
+   "weapon": "Practiced Perfection",
+   "start": "2026-12-02T10:00:00+07:00",
+   "end": "2027-01-21T02:59:00+07:00",
+   "src": "official",
+   "img": "img/zzz/1e1efaead1cdba.webp",
+   "notice": "Người Kết Nối thân mến,\nSự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Dạ Khúc Hướng Về Hồi Kết\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Kafka (Điện - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Di Ca Thoát Xác\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Di Ca Thoát Xác (Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Phương Thảo Ước Thệ\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Alice (Vật Lý - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thập Phương Rèn Tinh Tú\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Thập Phương Rèn Tinh Tú (Dị Thường) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại kênh Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n.\n• Thời Gian Sự Kiện:\nThời gian Casting Sân Khấu - Kafka: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nThời gian Casting Sân Khấu - Alice: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Kafka (Điện - Dị Thường) và Alice (Vật Lý - Dị Thường) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/4464acc8b739f6da4e89e73f80d53cd8_7644161443053428135.jpg",
+   "portrait": "img/zzz/4f0fd9489d4f22.webp"
+  },
+  {
    "id": "zzz-ann-266-burning-night-into-day",
    "game": "zzz",
    "kind": "banner",
@@ -1627,7 +1684,6 @@
    "src": "official",
    "img": "img/zzz/01c9718563ac77.webp",
    "notice": "Người Kết Nối thân mến,\nThời gian sự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server), bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Thiêu Đêm Thành Ngày\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Sunbringer (Hỏa Nguyên - Ngự Kích) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Ảo Diệm Mộng Hỏa\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn \"Ảo Diệm Mộng Hỏa (Ngự Kích)\" sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thanh Âm Rực Rỡ\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Robin (Ether - Thủ Hộ) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Tinh Vận Lưu Quang\"\n\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Tinh Vận Lưu Quang (Thủ Hộ) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại Thiêu Đêm Thành Ngày và Thanh Âm Rực Rỡ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Ảo Diệm Mộng Hỏa, Tinh Vận Lưu Quang sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n• Thời Gian Sự Kiện: Sau khi cập nhật phiên bản 3.4 - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Sunbringer (Hỏa Nguyên - Ngự Kích) và Robin (Ether - Thủ Hộ) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
-   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/607e8c3b0d49ba5e9e7bae1661bd3fc8_6911245449064073075_transformed.png",
    "portrait": "img/zzz/ae163629201ad0.webp"
   },
@@ -1721,7 +1777,7 @@
    "id": "zzz-ann-1364",
    "game": "zzz",
    "start": "2026-12-14T11:00:00+07:00",
-   "end": "2027-01-04T09:59:00+07:00",
+   "end": "2027-01-04T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/eb1f59e6631244.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/16 10:00 (giờ server) - 2027/01/04 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến chỗ Nữ Sinh Lên Kế Hoạch Sự Kiện tại Học Viện Aurelia để tham gia sự kiện.\n• Trong thời gian sự kiện, tại chỗ Nữ Sinh Lên Kế Hoạch Sự Kiện có thể xem tổng cộng 14 Lời Nhắn Chân Thành. Người Kết Nối mỗi ngày đăng nhập game sẽ xem được ngay 1 lời nhắn, lần đầu tiêu hao Điện Lượng mỗi ngày sẽ nhận được 1 Thiệp Tâm Ý, tiêu hao 1 Thiệp Tâm Ý có thể xem thêm 1 Lời Nhắn Chân Thành.\n• Khi xem Lời Nhắn Chân Thành và huy hiệu avatar tương ứng, có thể nhận được Món Quà Tâm Ý tương ứng. Mỗi lời nhắn khác nhau sẽ đi kèm một Món Quà Tâm Ý khác nhau. Nội dung chi tiết của quà tặng có thể xem ở góc dưới bên trái giao diện sự kiện.\n• Xem Lời Nhắn Chân Thành, sẽ nhận được Film Màu, Boopon và các loại thưởng nguyên liệu bồi dưỡng.",
@@ -1753,7 +1809,7 @@
    "id": "zzz-ann-1369",
    "game": "zzz",
    "start": "2026-12-21T11:00:00+07:00",
-   "end": "2027-01-12T09:59:00+07:00",
+   "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/bb1c16c183ddda.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥5, hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối đồng thời mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\nTrong thời gian sự kiện \"Um Ne\" Trên Trời Rơi Xuống, tích lũy đăng nhập 7 ngày sẽ nhận được Boopon ×10!",
@@ -1771,7 +1827,7 @@
    "id": "zzz-ann-1362",
    "game": "zzz",
    "start": "2026-12-21T11:15:00+07:00",
-   "end": "2027-01-12T09:59:00+07:00",
+   "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/097ded93fa5d6f.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥5, hoàn thành Chương Mở Đầu - Nhà Thỏ Và Người Kết Nối đồng thời mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện \"Hẹn Ước Trên Đường Sao\", tích lũy đăng nhập 7 ngày sẽ nhận được Film Màu ×240, phụ kiện Người Kết Nối \"Pom-Pom Bò Bò\" và nhiều phần thưởng khác!",
@@ -1789,7 +1845,7 @@
    "id": "zzz-ann-1365",
    "game": "zzz",
    "start": "2026-12-21T11:30:00+07:00",
-   "end": "2027-01-12T09:59:00+07:00",
+   "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
    "img": "img/zzz/6ddf879edc7c7f.webp",
    "notice": "Thời Gian Sự Kiện\n2026/12/23 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, Người Kết Nối có thể đến Fantasy Resort để trò chuyện với các Bangboo, điều khiển thiết bị âm thanh và bắt đầu Thời Khắc Âm Nhạc Bangboo!\n• Trong thời gian sự kiện, mỗi ngày sẽ lần lượt mở khóa các bài hát khác nhau, tổng cộng có 5 bài hát. Mỗi bài hát có hai chế độ \"Dễ\" và \"Khó\", Người Kết Nối cần hoàn thành màn trình diễn theo nhịp điệu nhạc.\n• Hoàn thành sự kiện, sẽ nhận được Film Màu, Boopon và các loại nguyên liệu bồi dưỡng khác.",
@@ -1818,99 +1874,40 @@
    "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense%2FCritical_Node%2F2026-12-25"
   },
   {
-   "id": "zzz-ann-281",
+   "id": "zzz-ann-1387",
    "game": "zzz",
-   "start": "2026-12-25T17:00:00+07:00",
-   "end": "2026-12-30T18:30:00+07:00",
+   "start": "2026-12-30T11:15:00+07:00",
+   "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
-   "img": "img/zzz/f0ece4cfad6b07.webp",
-   "notice": "Người Kết Nối thân mến\nChương Trình Livestream Đặc Biệt Zenless Zone Zero Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\" sẽ chính thức lên sóng vào lúc 19:30 30/12 (UTC+8)!\n\nBình minh của Roscaelifer lại đến, nhân dịp chào mừng Ngày Kỷ Niệm Khánh Thành, nữ ca sĩ đã vắng bóng bấy lâu nay nay trở lại cất tiếng hát~!\nGiữa đại lễ hoành tráng, Thời Báo Ridu lại liên tục tung ra những bản tin giật gân!?\nCác phóng viên hậu trường cũng sẽ có mặt tại trường quay của kỳ này, mang đến cho mọi người thêm nhiều tin độc quyền!\n\nTrong thời gian livestream chương trình cũng sẽ phát mã đổi thưởng giới hạn, Người Kết Nối nhớ đón xem đúng giờ, đừng bỏ lỡ nhé~\nĐến đăng ký trước",
+   "img": "img/zzz/8f191c562a96d7.webp",
+   "notice": "Thời Gian Sự Kiện\n2027/01/01 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥5, hoàn thành Chương Mở Đầu \"Nhà Thỏ Và Người Kết Nối\" và mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n\nGiới Thiệu Sự Kiện\n• Trong thời gian sự kiện, tích lũy đăng nhập 7 ngày sẽ nhận được Film Màu ×1600!",
    "approxStart": true,
    "kind": "event",
-   "title": "Trong Thời Đại Của Chúng Ta",
-   "fullTitle": "Thông Báo Chương Trình Livestream Đặc Biệt Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\"",
-   "titleEn": "Version 3.5 \"In Our Times\" Special Program Announcement",
-   "free": false,
-   "summary": "Chương trình livestream đặc biệt cho Zenless Zone Zero phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\", có sự trở lại của nữ ca sĩ nhân dịp Ngày Kỷ Niệm Khánh Thành, các bản tin từ Thời Báo Ridu và phóng viên hậu trường. Người chơi tham gia bằng cách xem livestream và có thể đăng ký trước. Phần thưởng chính là mã đổi thưởng giới hạn được phát trong thời gian livestream.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/5e4810f84d46c43ba002e67eb20d5c9c_2746389371605390190_transformed.png"
-  },
-  {
-   "end": "2027-01-12T02:59:00+07:00",
-   "game": "zzz",
-   "id": "zzz-3.4-ev-surprises",
-   "kind": "event",
+   "title": "Bất Ngờ Đang Gửi Đến",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Bất Ngờ Đang Gửi Đến\"",
+   "titleEn": "Surprises Are on the Way",
+   "free": true,
+   "reward": "Polychrome ×1600",
    "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
-   "reward": "1.600 Polychrome",
-   "src": "community",
-   "start": "2027-01-01T09:00:00+07:00",
-   "title": "Surprises Are on the Way (đăng nhập 7 ngày)",
-   "free": true
+   "summary": "Sự kiện “Bất Ngờ Đang Gửi Đến” dành cho người chơi đạt cấp Inter-Knot 5 trở lên, đã hoàn thành Chương Mở Đầu “Nhà Thỏ Và Người Kết Nối” và mở khóa tính năng Sự Kiện. Tích lũy đăng nhập đủ 7 ngày trong thời gian sự kiện sẽ nhận Film Màu ×1600.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/08a75862443256ab941893d83e60d607_3814512229974608538_transformed.jpg"
   },
   {
-   "id": "zzz-sum-3.4-kafka",
+   "id": "zzz-ann-1388",
    "game": "zzz",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Dạ Khúc Hướng Về Hồi Kết",
-   "featured": [
-    "Kafka"
-   ],
-   "start": "2027-01-01T11:00:00+07:00",
-   "end": "2027-01-21T13:59:00+07:00",
+   "start": "2026-12-30T11:30:00+07:00",
+   "end": "2027-01-12T02:59:00+07:00",
    "src": "official",
-   "url": "https://www.hoyolab.com/article/47507255",
-   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "img": "img/zzz/b280ca87d71674.webp",
-   "portrait": "img/zzz/d5ddce1513a05a.webp"
-  },
-  {
-   "id": "zzz-sum-3.4-dicathoatxac",
-   "game": "zzz",
-   "kind": "banner",
-   "bannerType": "weapon",
-   "title": "Di Ca Thoát Xác",
-   "featured": [],
-   "weapon": "Di Ca Thoát Xác",
-   "start": "2027-01-01T11:00:00+07:00",
-   "end": "2027-01-21T13:59:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47507255",
-   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game"
-  },
-  {
-   "id": "zzz-sum-3.4-alice",
-   "game": "zzz",
-   "kind": "banner",
-   "bannerType": "character",
-   "title": "Alice",
-   "featured": [
-    "Alice"
-   ],
-   "start": "2027-01-01T11:00:00+07:00",
-   "end": "2027-01-12T13:59:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47507255",
-   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250716175906",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "img": "img/zzz/628593c2f91975.webp",
-   "portrait": "img/zzz/5e1bf3bff0d3ab.webp"
-  },
-  {
-   "id": "zzz-sum-3.4-thapphuongrentinhtu",
-   "game": "zzz",
-   "kind": "banner",
-   "bannerType": "weapon",
-   "title": "Thập Phương Rèn Tinh Tú",
-   "featured": [],
-   "weapon": "Thập Phương Rèn Tinh Tú",
-   "start": "2027-01-01T11:00:00+07:00",
-   "end": "2027-01-12T13:59:00+07:00",
-   "src": "official",
-   "url": "https://www.hoyolab.com/article/47507255",
-   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game"
+   "img": "img/zzz/2f6378e92a8de6.webp",
+   "notice": "Thời Gian Sự Kiện\n2027/01/01 10:00 (giờ server) - 2027/01/12 03:59 (giờ server)\n\nThưởng Sự Kiện\n\nĐiều Kiện Tham Gia\nCấp Inter-Knot ≥20, sau khi hoàn thành chính tuyến Chương 1 - Giữa Giờ sẽ có thể tham gia.\n\nGiới Thiệu Cách Chơi\n• Trong thời gian sự kiện, sau khi hoàn thành ủy thác trước đó, Người Kết Nối có thể đến Ngõ Sáu tìm Sheila, tham gia sự kiện chiến đấu hoàn toàn mới.\n• Trong thời gian sự kiện, sẽ mở 6 ải sự kiện theo chủ đề.\n• Trong tất cả ải sự kiện, Người Kết Nối có thể sử dụng kỹ năng \"Cảm Hứng Lóe Lên\" vào thời điểm thích hợp để nhận hiệu quả Buff Bộ Lọc riêng của ải. Mỗi lần sử dụng thành công kỹ năng \"Cảm Hứng Lóe Lên\" sẽ làm mới thời gian hiệu lực của hiệu quả buff và vĩnh viễn tăng chỉ số của hiệu quả buff.\n• Trong thời gian sự kiện, mỗi ngày sẽ mở 1 ải sự kiện mới. Sau khi hoàn thành mỗi ải sự kiện, sẽ mở chế độ \"Tập Trung Chụp Ảnh\" của ải tương ứng, trong chế độ \"Tập Trung Chụp Ảnh\" sẽ không có giới hạn mục tiêu khiêu chiến.\n• Hoàn thành nội dung của chuỗi sự kiện, sẽ nhận được Thiết Bị Chỉnh Âm, Film Màu, Boopon và các phần thưởng khác.",
+   "approxStart": true,
+   "kind": "event",
+   "title": "Tách! Săn Tin Hot!",
+   "fullTitle": "Giới Thiệu Sự Kiện \"Tách! Săn Tin Hot!\"",
+   "titleEn": "Snap! Tracking Hot Topics!",
+   "free": false,
+   "summary": "Sự kiện “Tách! Săn Tin Hot!” dành cho Người Kết Nối cấp Inter-Knot 20 trở lên, đã hoàn thành chính tuyến Chương 1 - Giữa Giờ và ủy thác trước đó; sau đó đến Ngõ Sáu tìm Sheila để tham gia. Sự kiện có 6 ải theo chủ đề, mỗi ngày mở một ải mới, và kỹ năng “Cảm Hứng Lóe Lên” giúp nhận buff Bộ Lọc, làm mới thời gian hiệu lực và tăng vĩnh viễn chỉ số buff. Hoàn thành chuỗi sự kiện nhận Thiết Bị Chỉnh Âm, Film Màu, Boopon và các phần thưởng khác.",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/c2fafa00fd5261a78729f3fee03f9893_4247920279632855372_transformed.jpg"
   },
   {
    "id": "zzz-live-3.5",
@@ -1933,6 +1930,138 @@
    "predicted": true,
    "src": "rule",
    "note": "Dự đoán theo chu kỳ 42 ngày"
+  },
+  {
+   "id": "zzz-sum-3.5-cecilia",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Cecilia",
+   "featured": [
+    "Cecilia"
+   ],
+   "start": "2027-01-13T10:00:00+07:00",
+   "end": "2027-02-03T10:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47993116",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest?cb=20261128053013",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "img": "img/zzz/225d4442b612e7.webp",
+   "portrait": "img/zzz/17aad1f8cdc1a9.webp"
+  },
+  {
+   "id": "zzz-sum-3.5-tamhaidichau",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Tâm Hải Di Châu",
+   "featured": [],
+   "weapon": "Tâm Hải Di Châu",
+   "start": "2027-01-13T10:00:00+07:00",
+   "end": "2027-02-03T10:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47993116",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game"
+  },
+  {
+   "id": "zzz-sum-3.5-vivian",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Vivian",
+   "featured": [
+    "Vivian"
+   ],
+   "start": "2027-01-13T10:00:00+07:00",
+   "end": "2027-02-03T10:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47993116",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/f5/Agent_Vivian_Banshee_Portrait.png/revision/latest/scale-to-width-down/900?cb=20250423003356",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "img": "img/zzz/c61dd1e0048c2c.webp",
+   "portrait": "img/zzz/1cedfc90d764c2.webp"
+  },
+  {
+   "id": "zzz-sum-3.5-phidieutinhmong",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Phi Điểu Tinh Mộng",
+   "featured": [],
+   "weapon": "Phi Điểu Tinh Mộng",
+   "start": "2027-01-13T10:00:00+07:00",
+   "end": "2027-02-03T10:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47993116",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game"
+  },
+  {
+   "id": "zzz-sum-3.5-hugie",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Hugie",
+   "featured": [
+    "Hugie"
+   ],
+   "start": "2027-02-03T11:00:00+07:00",
+   "end": "2027-02-23T13:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47993116",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest?cb=20261128052449",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "img": "img/zzz/79181aae5997d8.webp",
+   "portrait": "img/zzz/d5f053c8446de7.webp"
+  },
+  {
+   "id": "zzz-sum-3.5-vuhatangphong",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Vũ Hạ Tàng Phong",
+   "featured": [],
+   "weapon": "Vũ Hạ Tàng Phong",
+   "start": "2027-02-03T11:00:00+07:00",
+   "end": "2027-02-23T13:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47993116",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game"
+  },
+  {
+   "id": "zzz-sum-3.5-remielle",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Remielle",
+   "featured": [
+    "Remielle"
+   ],
+   "start": "2027-02-03T11:00:00+07:00",
+   "end": "2027-02-23T13:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47993116",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b1/Agent_Remielle_Dan_Portrait.png/revision/latest/scale-to-width-down/900?cb=20260729034304",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "img": "img/zzz/e1b8b56a9cd0f8.webp",
+   "portrait": "img/zzz/db636acd55b3c3.webp"
+  },
+  {
+   "id": "zzz-sum-3.5-khuccadoicanhtaisinh",
+   "game": "zzz",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Khúc Ca Đôi Cánh Tái Sinh",
+   "featured": [],
+   "weapon": "Khúc Ca Đôi Cánh Tái Sinh",
+   "start": "2027-02-03T11:00:00+07:00",
+   "end": "2027-02-23T13:59:00+07:00",
+   "src": "official",
+   "url": "https://www.hoyolab.com/article/47993116",
+   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game"
   }
  ],
  "codes": [
@@ -2040,6 +2169,20 @@
     "hoyo-codes"
    ],
    "addedAt": "2026-12-06T15:08:14.521Z"
+  },
+  {
+   "game": "zzz",
+   "code": "WITHCECILIA",
+   "reward": "Polychrome ×300, Senior Investigator Log ×2, W-Engine Energy Module ×3, Denny ×30,000",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://zenless.hoyoverse.com/redemption",
+   "from": [
+    "hoyo-codes"
+   ],
+   "addedAt": "2026-12-30T17:40:05.621Z"
   },
   {
    "game": "zzz",
@@ -2437,8 +2580,8 @@
    "game": "gi",
    "code": "TSARITSA",
    "reward": "Primogem ×30, Mora ×20000, Hero's Wit ×2",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
+   "expires": "2027-01-30T23:59:00+00:00",
+   "expiresNote": "Hạn theo wiki (giờ UTC)",
    "found": "2026-12-29",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
@@ -2518,8 +2661,7 @@
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "from": [
-    "wiki",
-    "hoyo-codes"
+    "wiki"
    ],
    "addedAt": "2026-12-11T05:45:32.683Z"
   },
@@ -2598,8 +2740,8 @@
    "game": "gi",
    "code": "BDDXLL2RKD9S",
    "reward": "Primogem ×60, Adventurer's Experience ×5",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
+   "expires": "2027-02-12T23:59:00+00:00",
+   "expiresNote": "Hạn theo wiki (giờ UTC)",
    "found": "2026-12-04",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
@@ -2611,31 +2753,17 @@
   },
   {
    "game": "gi",
-   "code": "QYJWFB784MFL",
+   "code": "YSUQJBOHAYII",
    "reward": "Primogem ×60, Adventurer's Experience ×5",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-11-08",
+   "expires": "2027-02-12T23:59:00+00:00",
+   "expiresNote": "Hạn theo wiki (giờ UTC)",
+   "found": "2026-12-04",
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "from": [
     "wiki"
    ],
-   "addedAt": "2026-12-06T15:05:39.750Z"
-  },
-  {
-   "game": "gi",
-   "code": "PJ2KEBRAYSRM",
-   "reward": "Primogem ×60, Adventurer's Experience ×5",
-   "expires": null,
-   "expiresNote": "Chưa rõ hạn",
-   "found": "2026-10-23",
-   "src": "wiki",
-   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
-   "from": [
-    "wiki"
-   ],
-   "addedAt": "2026-12-06T15:05:39.750Z"
+   "addedAt": "2026-12-30T17:40:05.621Z"
   },
   {
    "game": "gi",
@@ -2668,7 +2796,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Lang Thang Trần Thế, Sao Trời Ngân Ca\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "rarity": "5★",
    "element": "Hydro",
    "weapon": "Polearm",
@@ -2702,7 +2830,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "rarity": "4★",
    "element": "Cryo",
    "weapon": "Catalyst",
@@ -2731,7 +2859,7 @@
    "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
    "when": "Sắp ra mắt",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
    "referer": "https://genshin-impact.fandom.com/",
@@ -2754,7 +2882,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Berta III\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:45:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
    "imgFile": "ArticleCard",
@@ -2784,7 +2912,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T11:00:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Character_Firefly_%E2%80%A2_Afterflare_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191306",
    "imgFile": "File:Character Firefly • Afterflare Splash Art.png",
@@ -2824,7 +2952,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:40:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Character_Hearthlorn_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191223",
    "imgFile": "File:Character Hearthlorn Splash Art.png",
@@ -2856,7 +2984,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Obsidian\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:50:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
    "imgFile": "ArticleCard",
@@ -2883,7 +3011,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Terminus\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:35:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
    "imgFile": "ArticleCard",
@@ -2910,7 +3038,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T13:00:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/af2c94c666a8bd9b64330cb5e6184092_753698064202350325.png",
    "imgFile": "ArticleCard",
@@ -2938,7 +3066,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Xuan Quan\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:55:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
    "imgFile": "ArticleCard",
@@ -2993,7 +3121,7 @@
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki",
@@ -3024,7 +3152,7 @@
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3050,7 +3178,7 @@
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3076,7 +3204,7 @@
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3102,7 +3230,7 @@
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3128,7 +3256,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Polemos\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:25:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "announcedAt": "2026-12-22T15:25:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg",
    "imgFile": "ArticleCard",
@@ -3152,7 +3280,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Satoris\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:30:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "announcedAt": "2026-12-22T15:30:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797955200000/92skje3yxkc9md148h-1798006446708.jpg",
    "imgFile": "ArticleCard",
@@ -3176,7 +3304,7 @@
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3187,42 +3315,13 @@
    ]
   },
   {
-   "id": "zzz-up-kafka",
-   "game": "zzz",
-   "name": "Kafka",
-   "status": "official",
-   "src": "official",
-   "sourceName": "Thông báo banner chính thức",
-   "sources": [
-    "Thông báo banner chính thức",
-    "Zenless Zone Zero Wiki",
-    "HoYoLAB"
-   ],
-   "url": "https://www.hoyolab.com/article/47507255",
-   "date": "2027-01-01T11:00:00+07:00",
-   "when": "Banner sắp mở, từ 01/01",
-   "note": "Banner đã công bố trên thông báo chính thức.",
-   "confirmedPlayable": true,
-   "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Kafka",
-   "portraitV": 4,
-   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest/scale-to-width-down/900?cb=20261202063910",
-   "referer": "https://zenless-zone-zero.fandom.com/",
-   "imgFile": "File:Agent Kafka Portrait.png",
-   "img": "img/zzz/160ec987dc7139.webp",
-   "face": "img/zzz/d5ddce1513a05a.webp",
-   "via": "title",
-   "announcedAt": "2026-12-26T11:30:00+07:00"
-  },
-  {
    "game": "zzz",
    "name": "Cecilia Lorei",
-   "note": "Công bố qua bài \"Agent Record | Cecilia\"",
+   "note": "Banner đã công bố trên thông báo chính thức.",
    "status": "official",
-   "when": "Bản 3.5 (dự kiến 13/01/2027)",
+   "when": "Banner sắp mở, từ 13/01",
    "id": "zzz-up-4",
-   "date": "2027-01-13T11:00:00+07:00",
+   "date": "2027-01-13T10:00:00+07:00",
    "src": "official",
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest?cb=20261128053013",
    "referer": "https://zenless-zone-zero.fandom.com/",
@@ -3232,31 +3331,32 @@
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
    "face": "img/zzz/17aad1f8cdc1a9.webp",
    "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
-   "sourceName": "HoYoLAB",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "sourceName": "Thông báo banner chính thức",
    "sources": [
     "Zenless Zone Zero Wiki",
     "nanoka",
-    "HoYoLAB"
+    "HoYoLAB",
+    "Thông báo banner chính thức"
    ],
-   "url": "https://www.hoyolab.com/article/47586020",
+   "url": "https://www.hoyolab.com/article/47993116",
    "rarity": "S-Rank",
    "version": "3.5",
    "via": "title",
    "confirmedPlayable": true,
    "ids": [
-    "zzz-up-cecilia-lorei",
-    "zzz-up-cecilia"
+    "zzz-up-cecilia",
+    "zzz-up-cecilia-lorei"
    ]
   },
   {
    "game": "zzz",
    "name": "Hugie Hermond",
-   "note": "Công bố qua bài \"Agent Record | Hugie\"",
+   "note": "Banner đã công bố trên thông báo chính thức.",
    "status": "official",
-   "when": "Bản 3.5 (dự kiến 13/01/2027)",
+   "when": "Banner sắp mở, từ 03/02",
    "id": "zzz-up-5",
-   "date": "2027-01-13T11:00:00+07:00",
+   "date": "2027-02-03T11:00:00+07:00",
    "src": "official",
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest?cb=20261128052449",
    "referer": "https://zenless-zone-zero.fandom.com/",
@@ -3266,21 +3366,22 @@
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
    "face": "img/zzz/d5f053c8446de7.webp",
    "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-30T00:57:00+07:00",
-   "sourceName": "HoYoLAB",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "sourceName": "Thông báo banner chính thức",
    "sources": [
     "Zenless Zone Zero Wiki",
     "nanoka",
-    "HoYoLAB"
+    "HoYoLAB",
+    "Thông báo banner chính thức"
    ],
-   "url": "https://www.hoyolab.com/article/47586428",
+   "url": "https://www.hoyolab.com/article/47993116",
    "rarity": "S-Rank",
    "version": "3.5",
    "via": "title",
    "confirmedPlayable": true,
    "ids": [
-    "zzz-up-hugie-hermond",
-    "zzz-up-hugie"
+    "zzz-up-hugie",
+    "zzz-up-hugie-hermond"
    ],
    "announcedAt": "2026-11-28T10:00:00+07:00"
   },
@@ -3303,6 +3404,28 @@
    "updatedAt": "2026-12-17T19:32:00+07:00",
    "date": "2027-02-24T05:00:00+07:00",
    "dateApprox": true
+  },
+  {
+   "id": "zzz-up-munie-hermond",
+   "game": "zzz",
+   "name": "Munie Hermond",
+   "status": "beta",
+   "src": "wiki",
+   "sourceName": "Zenless Zone Zero Wiki",
+   "sources": [
+    "Zenless Zone Zero Wiki"
+   ],
+   "url": "https://zenless-zone-zero.fandom.com/wiki/Munie_Hermond",
+   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Munie_Hermond",
+   "when": "Sắp ra mắt",
+   "firstSeen": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "portraitV": 4,
+   "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/0/01/NPC_Munie_Hermond.png/revision/latest?cb=20261230135308",
+   "referer": "https://zenless-zone-zero.fandom.com/",
+   "imgFile": "File:NPC Munie Hermond.png",
+   "img": "img/zzz/ecbc1b551d9709.webp",
+   "face": "img/zzz/13adbece7b3d51.webp"
   }
  ],
  "floating": [
