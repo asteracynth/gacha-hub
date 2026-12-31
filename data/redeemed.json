@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T00:56:38+07:00",
+ "updatedAt": "2027-01-01T03:36:38+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -423,6 +423,12 @@
    "code": "GENSHIN2026RADIO",
    "status": "expired",
    "at": "2027-01-01T00:56:38+07:00"
+  },
+  "pp:PTPL2027GIFT": {
+   "game": "pp",
+   "code": "PTPL2027GIFT",
+   "status": "claimed",
+   "at": "2027-01-01T03:36:38+07:00"
   }
  },
  "discoveredCodes": [
@@ -579,6 +585,17 @@
    "src": "community",
    "url": "https://planet.hoyoverse.com/en-us/redeem",
    "addedAt": "2026-12-17T19:38:44+07:00"
+  },
+  {
+   "game": "pp",
+   "code": "PTPL2027GIFT",
+   "reward": "",
+   "expires": null,
+   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
+   "found": null,
+   "src": "community",
+   "url": "https://planet.hoyoverse.com/en-us/redeem",
+   "addedAt": "2027-01-01T03:36:27+07:00"
   },
   {
    "game": "pp",
