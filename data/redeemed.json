@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T05:48:59+07:00",
+ "updatedAt": "2027-01-01T00:56:38+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -417,6 +417,12 @@
    "code": "YSUQJBOHAYII",
    "status": "already_claimed",
    "at": "2026-12-31T00:44:09+07:00"
+  },
+  "gi:GENSHIN2026RADIO": {
+   "game": "gi",
+   "code": "GENSHIN2026RADIO",
+   "status": "expired",
+   "at": "2027-01-01T00:56:38+07:00"
   }
  },
  "discoveredCodes": [
@@ -576,28 +582,6 @@
   },
   {
    "game": "pp",
-   "code": "PEPXMAS1225",
-   "reward": "",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://planet.hoyoverse.com/en-us/redeem",
-   "addedAt": "2026-12-24T14:11:04+07:00"
-  },
-  {
-   "game": "pp",
-   "code": "QB6TGE3Q4R4V",
-   "reward": "",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://planet.hoyoverse.com/en-us/redeem",
-   "addedAt": "2026-12-25T13:54:45+07:00"
-  },
-  {
-   "game": "pp",
    "code": "9ANAGW395R5Z",
    "reward": "",
    "expires": null,
@@ -628,17 +612,6 @@
    "src": "community",
    "url": "https://genshin.hoyoverse.com/en/gift",
    "addedAt": "2026-12-29T15:27:17+07:00"
-  },
-  {
-   "game": "gi",
-   "code": "AMONGSNEZHNAYA",
-   "reward": "Mora ×20000, Hero's Wit ×3, Rimecurrant Ice Cream, Mint Jelly",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://genshin.hoyoverse.com/en/gift",
-   "addedAt": "2026-12-17T19:38:44+07:00"
   },
   {
    "game": "gi",
