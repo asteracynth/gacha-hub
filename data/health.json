@@ -1,28 +1,28 @@
 {
- "updatedAt": "2026-12-30T17:40:05.621Z",
+ "updatedAt": "2026-12-31T17:53:21.149Z",
  "games": {
   "gi": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-30T17:40:05.621Z",
-   "lastRun": "2026-12-30T17:40:05.621Z",
+   "lastOk": "2026-12-31T17:53:21.149Z",
+   "lastRun": "2026-12-31T17:53:21.149Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 34 thông báo, 13 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 6",
-    "Wiki (code): 13 code còn hiệu lực trên wiki",
-    "HoYo Codes: 8 code còn hiệu lực (hoyo-codes)"
+    "Thông báo trong game: 38 thông báo, 17 mục lịch",
+    "HoYoLAB: 120 bài, đọc mới 7",
+    "Wiki (code): 14 code còn hiệu lực trên wiki",
+    "HoYo Codes: 7 code còn hiệu lực (hoyo-codes)"
    ]
   },
   "zzz": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-30T17:40:05.621Z",
-   "lastRun": "2026-12-30T17:40:05.621Z",
+   "lastOk": "2026-12-31T17:53:21.149Z",
+   "lastRun": "2026-12-31T17:53:21.149Z",
    "note": "",
    "detail": [
     "Thông báo trong game: 27 thông báo, 22 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 12",
+    "HoYoLAB: 120 bài, đọc mới 6",
     "Wiki (code): 7 code còn hiệu lực trên wiki",
     "HoYo Codes: 9 code còn hiệu lực (hoyo-codes)"
    ]
@@ -30,20 +30,20 @@
   "pp": {
    "source": "HoYoLAB + HoYo Codes + gameta.gg",
    "status": "ok",
-   "lastOk": "2026-12-30T17:40:05.621Z",
-   "lastRun": "2026-12-30T17:40:05.621Z",
+   "lastOk": "2026-12-31T17:53:21.149Z",
+   "lastRun": "2026-12-31T17:53:21.149Z",
    "note": "",
    "detail": [
     "HoYoLAB: 99 bài, đọc mới 10",
-    "HoYo Codes: 17 code còn hiệu lực (hoyo-codes)",
+    "HoYo Codes: 15 code còn hiệu lực (hoyo-codes)",
     "gameta.gg: 3 sự kiện có ngày, 2 chưa có ngày hoặc không hạn"
    ]
   },
   "ww": {
    "source": "Kuro Games",
    "status": "ok",
-   "lastOk": "2026-12-30T17:40:05.621Z",
-   "lastRun": "2026-12-30T17:40:05.621Z",
+   "lastOk": "2026-12-31T17:53:21.149Z",
+   "lastRun": "2026-12-31T17:53:21.149Z",
    "note": "",
    "detail": [
     "Kuro Games: 757 bài, 6 banner, 6 sự kiện, 1 trang event"
@@ -52,18 +52,18 @@
   "idv": {
    "source": "Identity V (chính thức + wiki)",
    "status": "ok",
-   "lastOk": "2026-12-30T17:40:05.621Z",
-   "lastRun": "2026-12-30T17:40:05.621Z",
+   "lastOk": "2026-12-31T17:53:21.149Z",
+   "lastRun": "2026-12-31T17:53:21.149Z",
    "note": "",
    "detail": [
-    "Identity V (chính thức + wiki): 2 mùa, 6 event (6 từ trang chính thức, 4 bài), 6 bài tin"
+    "Identity V (chính thức + wiki): 2 mùa, 8 event (8 từ trang chính thức, 4 bài), 8 bài tin"
    ]
   },
   "tft": {
    "source": "Riot Games",
    "status": "ok",
-   "lastOk": "2026-12-30T17:40:05.621Z",
-   "lastRun": "2026-12-30T17:40:05.621Z",
+   "lastOk": "2026-12-31T17:53:21.149Z",
+   "lastRun": "2026-12-31T17:53:21.149Z",
    "note": "",
    "detail": [
     "Riot Games: 4 patch notes, lịch 24 patch"
@@ -72,12 +72,12 @@
   "hsr": {
    "source": "Thông báo trong game + HoYoLAB + Wiki (code) + HoYo Codes",
    "status": "ok",
-   "lastOk": "2026-12-30T17:40:05.621Z",
-   "lastRun": "2026-12-30T17:40:05.621Z",
+   "lastOk": "2026-12-31T17:53:21.149Z",
+   "lastRun": "2026-12-31T17:53:21.149Z",
    "note": "",
    "detail": [
-    "Thông báo trong game: 15 thông báo, 11 mục lịch",
-    "HoYoLAB: 120 bài, đọc mới 0",
+    "Thông báo trong game: 14 thông báo, 10 mục lịch",
+    "HoYoLAB: 120 bài, đọc mới 1",
     "Wiki (code): 0 code còn hiệu lực trên wiki",
     "HoYo Codes: 10 code còn hiệu lực (hoyo-codes)"
    ]
@@ -85,7 +85,7 @@
  },
  "steam": {
   "status": "ok",
-  "lastRun": "2026-12-30T17:40:05.621Z",
+  "lastRun": "2026-12-31T17:53:21.149Z",
   "note": ""
  },
  "ai": {
@@ -93,38 +93,38 @@
   "done": [
    "✨ The Petit Planet Season of Snowfall event calendar is here!: 21 event, thêm 4, điền quà 0 (đã đọc trước đó)",
    "Upcoming Events in Wuthering Waves Version 3.8: 4 event, thêm 4, điền quà 0 (đã đọc trước đó)",
-   "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program | Intel Report: 8 banner, thêm 8 (haiku)",
+   "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program | Intel Report: 8 banner, thêm 8 (đã đọc trước đó)",
    "A Brief on the Version 4.8 Special Program: 8 banner, thêm 2 (đã đọc trước đó)"
   ],
   "failed": [],
-  "summaries": "40 event có tóm tắt, mới 5 (Sonnet 0), lỗi 1, chờ 0",
-  "newsSummaries": "48 tin có tóm tắt, mới 6, lỗi 2, chờ 9",
-  "lastRun": "2026-12-30T17:40:05.621Z",
-  "titles": "27 event có tiêu đề Việt, mới 0, lỗi 0, chờ 0"
+  "summaries": "41 event có tóm tắt, mới 2 (Sonnet 0), lỗi 2, chờ 0",
+  "newsSummaries": "40 tin có tóm tắt, mới 8, lỗi 0, chờ 19",
+  "lastRun": "2026-12-31T17:53:21.149Z",
+  "titles": "29 event có tiêu đề Việt, mới 2, lỗi 0, chờ 0"
  },
  "leaks": {
   "status": "ok",
-  "lastRun": "2026-12-30T17:40:05.621Z",
+  "lastRun": "2026-12-31T17:53:21.149Z",
   "note": "",
   "sources": {
    "wiki": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-30T17:40:05.621Z",
+    "lastRun": "2026-12-31T17:53:21.149Z",
     "count": 14,
     "note": ""
    },
    "nanoka": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-30T17:40:05.621Z",
+    "lastRun": "2026-12-31T17:53:21.149Z",
     "count": 8,
     "note": "8 beta (4/4 game)"
    },
    "telegram": {
     "enabled": true,
     "status": "ok",
-    "lastRun": "2026-12-30T17:40:05.621Z",
+    "lastRun": "2026-12-31T17:53:21.149Z",
     "count": 2,
     "aiCalls": 1,
     "note": "2 leak (1/1 kênh, 1 lượt AI)"

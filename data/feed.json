@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T00:40:00+07:00",
+ "updatedAt": "2027-01-01T00:53:00+07:00",
  "items": [
   {
    "id": "gi-ann-21892",
@@ -275,44 +275,82 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/3b22dadcd29b5d0b4f19503b3bd0d3ee_2290769966691672795_transformed.jpg"
   },
   {
-   "bannerType": "character",
+   "id": "gi-ann-21368",
+   "game": "gi",
+   "start": "2027-01-02T09:00:00+07:00",
+   "end": "2027-01-18T02:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/492fa96238f13d.webp",
+   "notice": "〓Thưởng Sự Kiện〓\n\n〓Quy Tắc Đặc Biệt〓\n● Trong \"Chế Độ Nhiệt Huyết: Chiến Lược Tự Động\", Nhà Lữ Hành cần ngẫu nhiên lựa chọn Thẻ Nhân Vật và hỗ trợ mạnh để liên tục tiến hành nhiều ván đấu.\n● Trong \"Chiến Lược Tự Động\", Thẻ Nhân Vật có thuộc tính Tấn Công. Tấn Công của nhân vật càng cao, sát thương tạo ra càng cao.\n● Trong \"Chiến Lược Tự Động\", Thẻ Nhân Vật có cấp và hạng. Chọn nhân vật tương ứng nhiều lần để tăng cấp nhân vật. Sau khi tăng cấp nhân vật, sẽ tăng Tấn Công và HP Tối Đa. Khi nhân vật đạt cấp nhất định sẽ có thể đột phá hạng, và nhận thưởng hạng hoặc cường hóa kỹ năng.\n● Trước khi bắt đầu chiến đấu, Nhà Lữ Hành có thể đánh ra Thẻ Sự Kiện hoặc Thẻ Trang Bị để liên tục cường hóa nhân vật hoặc điều chỉnh vị trí nhân vật.\n● Sau khi bắt đầu chiến đấu, nhân vật hai bên sẽ tự động chiến đấu theo thứ tự từ trái qua phải.\n● Trong \"Chiến Lược Tự Động\", phản ứng nguyên tố và hiệu quả các loại thẻ bài sẽ có sự điều chỉnh; Chiến Lược Tự Động có thuộc tính Tinh Thông Nguyên Tố đặc biệt, tăng Tinh Thông Nguyên Tố sẽ cường hóa hiệu quả phản ứng nguyên tố.\n● Cơ chế và quy tắc đặc biệt trong \"Chiến Lược Tự Động\" có thể xem trong sách quy tắc.\n\n〓Thời Gian Sự Kiện〓\n2027/01/02 10:00 - 2027/01/18 03:59\n\n〓Điều Kiện Tham Gia〓\nHạng mạo hiểm ≥32\nVà hoàn thành Nhiệm Vụ Ma Thần: Mở Đầu - Màn 3 \"Bài Ca Về Rồng Và Tự Do\"\nHoàn thành Nhiệm Vụ Thế Giới \"Chiến Trường Xúc Xắc, Mèo Và Thẻ Bài\"\n\n〓Giới Thiệu Sự Kiện〓\n● Sau khi mở sự kiện, Nhà Lữ Hành có thể đến Bảng Mời của Quán Rượu Đuôi Mèo để tham gia quyết đấu Thất Thánh Triệu Hồi với quy tắc đặc biệt trong \"Chế Độ Nhiệt Huyết\".",
+   "kind": "event",
+   "title": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết",
+   "fullTitle": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết: Chiến Lược Tự Động",
+   "titleEn": "Genius Invokation TCG",
+   "free": false,
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2025/10/10/63fc2466da02e041d2424b7f47a9116c_1325225156867091427_transformed.jpg"
+  },
+  {
+   "id": "gi-ann-22047",
+   "game": "gi",
+   "start": "2027-01-05T17:00:00+07:00",
    "end": "2027-01-26T13:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/40cf879fcbad54.webp",
+   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Nhân Vật (5 Sao)\n| Tăng Xác Suất Nhân Vật (4 Sao)\n|\n2027/01/05 18:00\n-\n2027/01/26 14:59\n| Huyên Náo Trong Tim - Nicole (Hỏa)\n| Giấc Mơ Trẻ Thơ - Prune (Phong)\n|\nNgười Bảo Vệ Phương Xa - Thoma (Hỏa)\n|\nĐóa Hoa Chưa Vinh Danh - Noelle (Nham)\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 5 sao giới hạn Huyên Náo Trong Tim - Nicole (Hỏa) sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 4 sao Giấc Mơ Trẻ Thơ - Prune (Phong), Người Bảo Vệ Phương Xa - Thoma (Hỏa), Đóa Hoa Chưa Vinh Danh - Noelle (Nham) sẽ tăng mạnh!\n※ Trong các nhân vật ở trên, nhân vật giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n※ Lần cầu nguyện này là sự kiện Cầu Nguyện Nhân Vật, số lần đảm bảo của sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2 sẽ được tính chung, đồng thời được tích lũy trong sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n※ Trong thời gian mở Cầu Nguyện, sẽ mở sự kiện dùng thử nhân vật Thử Thân Thủ, Nhà Lữ Hành có thể sử dụng đội hình cố định có chứa nhân vật dùng thử để vượt ải chỉ định và thử nghiệm tính năng. Sau khi vượt qua thử thách sẽ nhận được phần thưởng tương ứng!\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Khúc Mặc Tưởng Rực Trời",
+   "titleEn": "Angel's Reverie",
    "featured": [
     "Nicole"
    ],
-   "game": "gi",
-   "id": "gi-7.3-p2-nicole",
-   "kind": "banner",
-   "note": "Công bố trong livestream 7.3. Ngày tính theo quy luật 21 ngày",
-   "phase": 2,
-   "predicted": true,
-   "src": "community",
-   "start": "2027-01-05T17:00:00+07:00",
-   "title": "Banner 7.3 phase 2 (chạy lại)",
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Character_Nicole_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260520033047",
-   "referer": "https://genshin-impact.fandom.com/",
-   "img": "img/gi/074d8baf634e01.webp",
+   "fourStar": [
+    "Prune",
+    "Thoma",
+    "Noelle"
+   ],
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/71a4d4e58e3f86f7ceda9dd7971d2811_8235551343473049592_transformed.jpg",
    "portrait": "img/gi/0c6badbd07bd6d.webp"
   },
   {
-   "bannerType": "character",
+   "id": "gi-ann-22046",
+   "game": "gi",
+   "start": "2027-01-05T17:00:00+07:00",
    "end": "2027-01-26T13:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/9d3cfb9d026b40.webp",
+   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Nhân Vật (5 Sao)\n| Tăng Xác Suất Nhân Vật (4 Sao)\n|\n2027/01/05 18:00\n-\n2027/01/26 14:59\n| Kỵ Sĩ Bắc Phong - Varka (Phong)\n| Giấc Mơ Trẻ Thơ - Prune (Phong)\n|\nNgười Bảo Vệ Phương Xa - Thoma (Hỏa)\n|\nĐóa Hoa Chưa Vinh Danh - Noelle (Nham)\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 5 sao giới hạn Kỵ Sĩ Bắc Phong - Varka (Phong) sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận nhân vật 4 sao Giấc Mơ Trẻ Thơ - Prune (Phong), Người Bảo Vệ Phương Xa - Thoma (Hỏa), Đóa Hoa Chưa Vinh Danh - Noelle (Nham) sẽ tăng mạnh!\n※ Trong các nhân vật ở trên, nhân vật giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n※ Lần cầu nguyện này là sự kiện Cầu Nguyện Nhân Vật-2, số lần đảm bảo của sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2 sẽ được tính chung, đồng thời được tích lũy trong sự kiện Cầu Nguyện Nhân Vật và Cầu Nguyện Nhân Vật-2, được tính độc lập với các sự kiện cầu nguyện khác và không ảnh hưởng lẫn nhau.\n※ Trong thời gian mở Cầu Nguyện, sẽ mở sự kiện dùng thử nhân vật Thử Thân Thủ, Nhà Lữ Hành có thể sử dụng đội hình cố định có chứa nhân vật dùng thử để vượt ải chỉ định và thử nghiệm tính năng. Sau khi vượt qua thử thách sẽ nhận được phần thưởng tương ứng!\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
+   "kind": "banner",
+   "bannerType": "character",
+   "title": "Gió Bắc Khải Hoàn",
+   "titleEn": "The Northerly Wind's Song of Triumph",
    "featured": [
     "Varka"
    ],
-   "game": "gi",
-   "id": "gi-7.3-p2-varka",
-   "kind": "banner",
-   "note": "Công bố trong livestream 7.3. Ngày tính theo quy luật 21 ngày",
-   "phase": 2,
-   "predicted": true,
-   "src": "community",
-   "start": "2027-01-05T17:00:00+07:00",
-   "title": "Banner 7.3 phase 2 (chạy lại)",
-   "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/3/3e/Character_Varka_Full_Wish.png/revision/latest/scale-to-width-down/900?cb=20260923150148",
-   "referer": "https://genshin-impact.fandom.com/",
-   "img": "img/gi/857e057f36cbd3.webp",
+   "fourStar": [
+    "Prune",
+    "Thoma",
+    "Noelle"
+   ],
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/e37ba28c2aa905fd220ff5e623fd804c_6820769607010946554_transformed.jpg",
    "portrait": "img/gi/1cd749b8190857.webp"
+  },
+  {
+   "id": "gi-ann-22048",
+   "game": "gi",
+   "start": "2027-01-05T17:00:00+07:00",
+   "end": "2027-01-26T13:59:00+07:00",
+   "src": "official",
+   "img": "img/gi/0732beefd5282b.webp",
+   "notice": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận nhiều vũ khí và nhân vật trong sự kiện cầu nguyện \"Thân Hình Thần Đúc\" để tăng khả năng chiến đấu của đội!\n\n〓Giới Thiệu Cầu Nguyện〓\nThời Gian Cầu Nguyện\n| Tăng Xác Suất Vũ Khí (5 Sao)\n| Tăng Xác Suất Vũ Khí (4 Sao)\n|\n2027/01/05 18:00\n-\n2027/01/26 14:59\n| Pháp Khí - Trần Quang Thất Dụ\n\nTrọng Kiếm - Chiến Hùng Ca Của Sói\n| Kiếm Đơn - Tia Sáng Nơi Hẻm Tối\n|\nPháp Khí - Rượu Và Thơ Nơi Hẻm Tối\n|\nCung - Thợ Săn Hẻm Tối\n|\nTrọng Kiếm - Đại Kiếm Tây Phong\n|\nVũ Khí Cán Dài - Tai Ương Của Rồng\n|\n\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận vũ khí 5 sao giới hạn Pháp Khí - Trần Quang Thất Dụ, Trọng Kiếm - Chiến Hùng Ca Của Sói sẽ tăng mạnh!\n● Trong thời gian sự kiện, tỷ lệ cầu nguyện nhận vũ khí 4 sao giới hạn Kiếm Đơn - Tia Sáng Nơi Hẻm Tối, Pháp Khí - Rượu Và Thơ Nơi Hẻm Tối, Cung - Thợ Săn Hẻm Tối, vũ khí 4 sao Trọng Kiếm - Đại Kiếm Tây Phong, Vũ Khí Cán Dài - Tai Ương Của Rồng sẽ tăng mạnh!\n● Trong thời gian sự kiện, có thể sử dụng Định Chuẩn Thần Đúc để tiến hành định chuẩn đối với vũ khí UP 5 sao kỳ này là Pháp Khí - Trần Quang Thất Dụ hoặc Trọng Kiếm - Chiến Hùng Ca Của Sói, các thông tin khác về \"Định Chuẩn Thần Đúc\" có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.\n※ Trong các vũ khí ở trên, vũ khí giới hạn sẽ không vào Cầu Nguyện Thường \"Du Hành Thế Gian\".\n\n※ Các thông tin khác về sự kiện Cầu Nguyện có thể nhấn nút \"Chi Tiết\" góc dưới bên trái giao diện cầu nguyện để xem.",
+   "kind": "banner",
+   "bannerType": "weapon",
+   "title": "Thân Hình Thần Đúc",
+   "titleEn": "Epitome Invocation",
+   "featured": [],
+   "fourStar": [],
+   "weapon": "Trần Quang Thất Dụ & Chiến Hùng Ca Của Sói",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/d0e2035075c54dbc6ef3c57e1257f74d_4796456101236493389_transformed.jpg"
   },
   {
    "id": "gi-cal-7.3-strategicplanninginsightfulinquiry",
@@ -622,23 +660,6 @@
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/cd91ef52b1a1393e1008d7fd3eeeca21_7490802478827723855_transformed.png"
   },
   {
-   "id": "hsr-ann-1505",
-   "game": "hsr",
-   "start": "2026-12-24T13:00:00+07:00",
-   "end": "2026-12-31T22:59:00+07:00",
-   "src": "official",
-   "img": "img/hsr/05f70440ba8785.webp",
-   "notice": "Xin chào Nhà Khai Phá:\nAlbum âm nhạc sự kiện mới của Honkai: Star Rail \"Astral Theater 4\" hiện đã chính thức ra mắt!\nAlbum bao gồm 31 bản nhạc gốc do đội ngũ âm nhạc HOYO-MiX sáng tác dành riêng cho Honkai: Star Rail.\nHoan nghênh các Nhà Khai Phá cùng thưởng thức.\n\nNhấn Để Đến Nghe",
-   "approxStart": true,
-   "kind": "event",
-   "title": "Astral Theater 4",
-   "fullTitle": "OST Âm Nhạc Sự Kiện \"Astral Theater 4\" Chính Thức Ra Mắt",
-   "titleEn": "Astral Theater Vol. 4 Event Music OST Officially Released",
-   "free": false,
-   "summary": "Album nhạc sự kiện mới 'Astral Theater 4' của Honkai: Star Rail, gồm 31 bản nhạc gốc do đội ngũ HOYO-MiX sáng tác riêng cho game. Người chơi có thể nghe album qua liên kết trong thông báo. Thông báo không nêu điều kiện tham gia hay phần thưởng.",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/17/ee03998229ddc71b4ebb51a0662824a0_9083049432565281993_transformed.jpg"
-  },
-  {
    "id": "hsr-endgame-as",
    "game": "hsr",
    "kind": "endgame",
@@ -800,6 +821,32 @@
    "url": "https://idv.163.com/en/news/announcement/20261223/35288_1323798.html",
    "summary": "'House of Wonders' là sự kiện theo chủ đề đầu năm mới, kể về hành trình tìm kiếm câu trả lời về tình bạn và sự trưởng thành tại Mushroom House. Thông báo không nêu cách tham gia hay phần thưởng cụ thể.",
    "titleEn": "\"House of Wonders\"",
+   "titleBy": "haiku"
+  },
+  {
+   "id": "idv-off-character-day-violetta-20270101",
+   "game": "idv",
+   "kind": "event",
+   "title": "Ngày Nhân Vật (Violetta)",
+   "start": "2027-01-01T23:00:00+07:00",
+   "end": "2027-01-02T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261231/35288_1324685.html",
+   "summary": "Sự kiện Character Day của Violetta (Soul Weaver) gồm các nhiệm vụ sự kiện nhằm nhận phần thưởng Character Day độc quyền. Người đã nhận phần thưởng lần trước có thể nhận phần thưởng lần này sau khi hoàn thành nhiệm vụ sự kiện. Phần thưởng đã nhận trước đó có thể đổi tại Cửa Hàng Sự Kiện.",
+   "titleEn": "Character Day (Violetta)",
+   "titleBy": "haiku"
+  },
+  {
+   "id": "idv-off-character-day-patricia-dorval-20270102",
+   "game": "idv",
+   "kind": "event",
+   "title": "Ngày Nhân Vật (Patricia Dorval)",
+   "start": "2027-01-02T23:00:00+07:00",
+   "end": "2027-01-03T22:59:00+07:00",
+   "src": "official",
+   "url": "https://idv.163.com/en/news/announcement/20261231/35288_1324685.html",
+   "summary": "Sự kiện Character Day của Patricia Dorval (Enchantress) gồm các nhiệm vụ sự kiện nhằm nhận phần thưởng Character Day độc quyền. Người đã nhận phần thưởng lần trước có thể nhận phần thưởng lần này sau khi hoàn thành nhiệm vụ sự kiện. Phần thưởng đã nhận trước đó có thể đổi tại Cửa Hàng Sự Kiện.",
+   "titleEn": "Character Day (Patricia Dorval)",
    "titleBy": "haiku"
   },
   {
@@ -1594,7 +1641,6 @@
    "src": "official",
    "img": "img/zzz/ff9c68504efac2.webp",
    "notice": "Người Kết Nối thân mến,\nSự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Dạ Khúc Hướng Về Hồi Kết\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Kafka (Điện - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Di Ca Thoát Xác\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Di Ca Thoát Xác (Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Phương Thảo Ước Thệ\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Alice (Vật Lý - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thập Phương Rèn Tinh Tú\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Thập Phương Rèn Tinh Tú (Dị Thường) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại kênh Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n.\n• Thời Gian Sự Kiện:\nThời gian Casting Sân Khấu - Kafka: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nThời gian Casting Sân Khấu - Alice: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Kafka (Điện - Dị Thường) và Alice (Vật Lý - Dị Thường) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
-   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/024f0959470592df94105b176551e6a6_7322844129303718120.jpg",
    "portrait": "img/zzz/d5ddce1513a05a.webp"
   },
@@ -1631,7 +1677,6 @@
    "src": "official",
    "img": "img/zzz/4b656284d13fda.webp",
    "notice": "Người Kết Nối thân mến,\nSự kiện Chỉnh Kênh Người Đại Diện và W-Engine kỳ này bao gồm các nội dung sau:\n\nSự Kiện Chỉnh Kênh \"Dạ Khúc Hướng Về Hồi Kết\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Kafka (Điện - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Di Ca Thoát Xác\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Di Ca Thoát Xác (Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Phương Thảo Ước Thệ\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được Người Đại Diện Cấp S giới hạn Alice (Vật Lý - Dị Thường) sẽ tăng mạnh!\n\nSự Kiện Chỉnh Kênh \"Thập Phương Rèn Tinh Tú\"\n\nThời Gian Sự Kiện: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\nTrong thời gian sự kiện, tỷ lệ Chỉnh Kênh nhận được W-Engine Cấp S giới hạn Thập Phương Rèn Tinh Tú (Dị Thường) sẽ tăng mạnh!\n\n※ Trong các tín hiệu trên, Người Đại Diện và W-Engine Cấp S giới hạn đều sẽ không vào Kênh Thường Trực \"Dàn Sao Nổi Bật\".\n※ Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ thuộc Kênh Độc Quyền, số lần đảm bảo mức tối thiểu khi Chỉnh Kênh tại kênh Dạ Khúc Hướng Về Hồi Kết, Phương Thảo Ước Thệ sẽ được tích lũy trong Kênh Độc Quyền. Số lần đảm bảo khi chỉnh kênh của Kênh Độc Quyền sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú thuộc Kênh W-Engine, số lần đảm bảo Chỉnh Kênh trong kênh Di Ca Thoát Xác và Thập Phương Rèn Tinh Tú sẽ luôn tích lũy trong Kênh W-Engine. Số lần đảm bảo khi chỉnh kênh của Kênh W-Engine sẽ được tính độc lập với các kênh khác, và không ảnh hưởng lẫn nhau.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Tùy Chỉnh Tín Hiệu S\" cho phép Người Kết Nối tùy chỉnh 6 Người Đại Diện/W-Engine Cấp S làm Người Đại Diện/W-Engine tùy chỉnh, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp S không phải giới hạn kỳ này trong Kênh Độc Quyền. Nếu tín hiệu Cấp S nhận được khi Chỉnh Kênh không phải Người Đại Diện/W-Engine Cấp S giới hạn kỳ này, thì chắc chắn sẽ nhận được 1 trong 6 Người Đại Diện/W-Engine Cấp S tùy chỉnh.\n※ Trong Kênh Độc Quyền và Kênh W-Engine, tính năng \"Up Xác Suất A\" cho phép Người Kết Nối tùy chỉnh 2 Người Đại Diện/W-Engine Cấp A làm Người Đại Diện/W-Engine Cấp A up xác suất kỳ này, và kế thừa dữ liệu cùng cơ chế xác suất của Người Đại Diện/W-Engine Cấp A up xác suất trước đó. Nếu Người Kết Nối không tùy chỉnh, Người Đại Diện/W-Engine Cấp A mặc định của Kênh Độc Quyền và Kênh W-Engine kỳ này sẽ trở thành Người Đại Diện/W-Engine Cấp A up xác suất kỳ này.\n※ Để biết thêm thông tin Chỉnh Kênh, vui lòng nhấn vào Chi Tiết góc dưới bên trái giao diện Chỉnh Kênh để xem.\n\nSự Kiện \"Casting Sân Khấu - Ải Chơi Thử\"\n• Điều Kiện Tham Gia: Cấp Inter-Knot ≥8, trong Chương Mở Đầu - Giữa Giờ mở khóa tính năng Sự Kiện sẽ có thể tham gia.\n.\n• Thời Gian Sự Kiện:\nThời gian Casting Sân Khấu - Kafka: 2027/01/01 12:00 (giờ server) - 2027/01/21 14:59 (giờ server)\nThời gian Casting Sân Khấu - Alice: 2027/01/01 12:00 (giờ server) - 2027/01/12 14:59 (giờ server)\n• Nội dung sự kiện: Có thể dùng thử Người Đại Diện Kafka (Điện - Dị Thường) và Alice (Vật Lý - Dị Thường) để trải nghiệm ải, sau khi hoàn thành khiêu chiến ải lần đầu, sẽ nhận được phần thưởng tại giao diện tổng kết ải.",
-   "note": "Theo bài tổng quan livestream chính thức; giờ chính xác chờ thông báo banner trong game",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/71a2bdef2e805540a6c79ce3d1ca010d_5438895062346034779.jpg",
    "portrait": "img/zzz/5e1bf3bff0d3ab.webp"
   },
@@ -1888,7 +1933,6 @@
    "titleEn": "Surprises Are on the Way",
    "free": true,
    "reward": "Polychrome ×1600",
-   "note": "Giờ server Asia (UTC+8) đổi sang VN. Giờ bắt đầu một số sự kiện ước tính",
    "summary": "Sự kiện “Bất Ngờ Đang Gửi Đến” dành cho người chơi đạt cấp Inter-Knot 5 trở lên, đã hoàn thành Chương Mở Đầu “Nhà Thỏ Và Người Kết Nối” và mở khóa tính năng Sự Kiện. Tích lũy đăng nhập đủ 7 ngày trong thời gian sự kiện sẽ nhận Film Màu ×1600.",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/08a75862443256ab941893d83e60d607_3814512229974608538_transformed.jpg"
   },
@@ -2396,34 +2440,6 @@
   },
   {
    "game": "pp",
-   "code": "PEPXMAS1225",
-   "reward": "",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://planet.hoyoverse.com/en-us/redeem",
-   "from": [
-    "hoyo-codes"
-   ],
-   "addedAt": "2026-12-24T07:06:35.275Z"
-  },
-  {
-   "game": "pp",
-   "code": "QB6TGE3Q4R4V",
-   "reward": "",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://planet.hoyoverse.com/en-us/redeem",
-   "from": [
-    "hoyo-codes"
-   ],
-   "addedAt": "2026-12-25T06:50:34.750Z"
-  },
-  {
-   "game": "pp",
    "code": "9ANAGW395R5Z",
    "reward": "",
    "expires": null,
@@ -2578,6 +2594,20 @@
   },
   {
    "game": "gi",
+   "code": "GENSHIN2026RADIO",
+   "reward": "Primogem ×30, Hero's Wit ×3, Mystic Enhancement Ore ×3",
+   "expires": "2026-12-31T23:59:00+00:00",
+   "expiresNote": "Hạn theo wiki (giờ UTC)",
+   "found": "2026-12-31",
+   "src": "wiki",
+   "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
+   "from": [
+    "wiki"
+   ],
+   "addedAt": "2026-12-31T17:53:21.149Z"
+  },
+  {
+   "game": "gi",
    "code": "TSARITSA",
    "reward": "Primogem ×30, Mora ×20000, Hero's Wit ×2",
    "expires": "2027-01-30T23:59:00+00:00",
@@ -2646,8 +2676,7 @@
    "src": "wiki",
    "url": "https://genshin-impact.fandom.com/wiki/Promotional_Code",
    "from": [
-    "wiki",
-    "hoyo-codes"
+    "wiki"
    ],
    "addedAt": "2026-12-16T13:39:49+07:00"
   },
@@ -2796,7 +2825,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Lang Thang Trần Thế, Sao Trời Ngân Ca\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "rarity": "5★",
    "element": "Hydro",
    "weapon": "Polearm",
@@ -2830,7 +2859,7 @@
    "when": "Đã công bố chính thức",
    "note": "Công bố qua bài \"Tâm Trí Thanh Nhàn, Nước Cờ Vong Ưu\"",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "rarity": "4★",
    "element": "Cryo",
    "weapon": "Catalyst",
@@ -2859,7 +2888,7 @@
    "wiki": "https://genshin-impact.fandom.com/wiki/Dainsleif",
    "when": "Sắp ra mắt",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Dainsleif_Card.png/revision/latest?cb=20260725020702",
    "referer": "https://genshin-impact.fandom.com/",
@@ -2882,7 +2911,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Berta III\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:45:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
    "imgFile": "ArticleCard",
@@ -2912,7 +2941,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Firefly - Afterflare\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T11:00:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Character_Firefly_%E2%80%A2_Afterflare_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191306",
    "imgFile": "File:Character Firefly • Afterflare Splash Art.png",
@@ -2952,7 +2981,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Hearthlorn\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:40:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "version": "5.0",
    "imgSrc": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/5d/Character_Hearthlorn_Splash_Art.png/revision/latest/scale-to-width-down/900?cb=20261213191223",
    "imgFile": "File:Character Hearthlorn Splash Art.png",
@@ -2984,7 +3013,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Obsidian\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:50:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
    "imgFile": "ArticleCard",
@@ -3011,7 +3040,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Terminus\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:35:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
    "imgFile": "ArticleCard",
@@ -3038,7 +3067,7 @@
    "note": "Công bố qua bài \"Ảo Tưởng Vũ Trụ Vô Danh | Nhà Khai Phá - Tuyệt Diệt\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-12T13:00:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/af2c94c666a8bd9b64330cb5e6184092_753698064202350325.png",
    "imgFile": "ArticleCard",
@@ -3066,7 +3095,7 @@
    "note": "Công bố qua bài \"Phim Âm Bản Vô Danh | Xuan Quan\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-11T19:55:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "version": "5.0",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
    "imgFile": "ArticleCard",
@@ -3121,7 +3150,7 @@
    "imgFile": "File:Lucielle Card.jpg",
    "face": "img/ww/e823e1e5974276.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki",
@@ -3152,7 +3181,7 @@
    "imgFile": "File:April Card.jpg",
    "face": "img/ww/ab363671f5c039.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3178,7 +3207,7 @@
    "imgFile": "File:Cairn Card.jpg",
    "face": "img/ww/a0850e4a70ae00.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3204,7 +3233,7 @@
    "imgFile": "File:Gordia Card.jpg",
    "face": "img/ww/e57ffae8be4370.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3230,7 +3259,7 @@
    "imgFile": "File:I.YA Card.jpg",
    "face": "img/ww/882934660386fa.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3256,7 +3285,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Polemos\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:25:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "announcedAt": "2026-12-22T15:25:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg",
    "imgFile": "ArticleCard",
@@ -3280,7 +3309,7 @@
    "note": "Công bố qua bài \"Post-Lament Anthropocene: Enemies—Satoris\"",
    "confirmedPlayable": false,
    "firstSeen": "2026-12-22T15:30:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "announcedAt": "2026-12-22T15:30:00+07:00",
    "imgSrc": "https://hw-media-cdn-mingchao.kurogame.com/object/1797955200000/92skje3yxkc9md148h-1798006446708.jpg",
    "imgFile": "ArticleCard",
@@ -3304,7 +3333,7 @@
    "imgFile": "File:Simulsys Card.jpg",
    "face": "img/ww/1bb7fa469c22b2.webp",
    "firstSeen": "2026-12-17T19:32:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "sourceName": "Wuthering Waves Wiki",
    "sources": [
     "Wuthering Waves Wiki"
@@ -3331,23 +3360,22 @@
    "imgFile": "File:Agent Cecilia Lorei Portrait.png",
    "face": "img/zzz/17aad1f8cdc1a9.webp",
    "firstSeen": "2026-11-28T09:00:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "sourceName": "Thông báo banner chính thức",
    "sources": [
     "Zenless Zone Zero Wiki",
     "nanoka",
-    "HoYoLAB",
     "Thông báo banner chính thức"
    ],
    "url": "https://www.hoyolab.com/article/47993116",
    "rarity": "S-Rank",
    "version": "3.5",
-   "via": "title",
    "confirmedPlayable": true,
    "ids": [
     "zzz-up-cecilia",
     "zzz-up-cecilia-lorei"
-   ]
+   ],
+   "announcedAt": "2026-12-30T19:47:00+07:00"
   },
   {
    "game": "zzz",
@@ -3366,18 +3394,16 @@
    "imgFile": "File:Agent Hugie Hermond Portrait.png",
    "face": "img/zzz/d5f053c8446de7.webp",
    "firstSeen": "2026-11-28T10:00:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "sourceName": "Thông báo banner chính thức",
    "sources": [
     "Zenless Zone Zero Wiki",
     "nanoka",
-    "HoYoLAB",
     "Thông báo banner chính thức"
    ],
    "url": "https://www.hoyolab.com/article/47993116",
    "rarity": "S-Rank",
    "version": "3.5",
-   "via": "title",
    "confirmedPlayable": true,
    "ids": [
     "zzz-up-hugie",
@@ -3416,10 +3442,9 @@
     "Zenless Zone Zero Wiki"
    ],
    "url": "https://zenless-zone-zero.fandom.com/wiki/Munie_Hermond",
-   "wiki": "https://zenless-zone-zero.fandom.com/wiki/Munie_Hermond",
    "when": "Sắp ra mắt",
    "firstSeen": "2026-12-31T00:40:00+07:00",
-   "updatedAt": "2026-12-31T00:40:00+07:00",
+   "updatedAt": "2027-01-01T00:53:00+07:00",
    "portraitV": 4,
    "imgSrc": "https://static.wikia.nocookie.net/zenless-zone-zero/images/0/01/NPC_Munie_Hermond.png/revision/latest?cb=20261230135308",
    "referer": "https://zenless-zone-zero.fandom.com/",
