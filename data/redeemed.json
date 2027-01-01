@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:43:00+07:00",
+ "updatedAt": "2027-01-02T03:55:13+07:00",
  "cookieStatus": "ok",
  "daily": {
   "pp": {
@@ -695,17 +695,6 @@
    "src": "community",
    "url": "https://zenless.hoyoverse.com/redemption",
    "addedAt": "2026-12-28T00:00:23+07:00"
-  },
-  {
-   "game": "zzz",
-   "code": "WITHCECILIA",
-   "reward": "Polychrome ×300, Senior Investigator Log ×2, W-Engine Energy Module ×3, Denny ×30,000",
-   "expires": null,
-   "expiresNote": "Kiểm tra tự động (hoyo-codes)",
-   "found": null,
-   "src": "community",
-   "url": "https://zenless.hoyoverse.com/redemption",
-   "addedAt": "2026-12-30T23:26:12+07:00"
   },
   {
    "game": "zzz",
