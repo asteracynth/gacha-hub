@@ -1,6 +1,66 @@
 {
- "updatedAt": "2027-01-01T00:53:00+07:00",
+ "updatedAt": "2027-01-02T01:11:00+07:00",
  "items": [
+  {
+   "id": "zzz-post-48016931",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Trong chuyến xe chào đón năm mới này, bạn muốn đồng hành cùng ai đến chặng cuối?",
+   "summary": "Bài mời người chơi chia sẻ họ muốn đi cùng ai đến cuối hành trình năm mới trên chiếc xe jeepney còn trống chỗ, kèm mã đổi thưởng và lời cảm ơn tác giả tranh.",
+   "url": "https://www.hoyolab.com/article/48016931",
+   "img": "img/zzz/cf3dc74219719d.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/53a758e92e181b0fa467a7d2c688324a_6217892386336826945.png",
+   "source": "HoYoLAB",
+   "date": "2027-01-01T17:30:00+07:00"
+  },
+  {
+   "id": "gi-post-48016650",
+   "game": "gi",
+   "tag": "media",
+   "title": "[Genshin Impact] Hoạt Cảnh - Sinh Ra Từ Tình Yêu",
+   "summary": "Hoạt cảnh \"Sinh Ra Từ Tình Yêu\": Tsaritsa dùng quyền năng của Descender để hóa giải lời nguyền trói buộc Hilichurl, với mong muốn những đứa trẻ sinh ra từ tình yêu không còn phải chịu khổ đau của thế giới.",
+   "url": "https://www.hoyolab.com/article/48016650",
+   "img": "img/gi/ae9519b91c2b70.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/8aef32c92dfbf0aeb270d4dd2c21cc86_3985841692036406048.jpeg",
+   "source": "HoYoLAB",
+   "date": "2027-01-01T17:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-48012833",
+   "game": "zzz",
+   "tag": "update",
+   "title": "Ngày Dài Khép Lại | Tổng Quan Nội Dung Phiên Bản 3.4 (Kỳ 2)",
+   "summary": "Tổng quan nội dung Phiên bản 3.4 kỳ 2, mở kênh giới hạn cho Agent S hạng S Kafka và Alice, W-Engine Requiem Araneae và Practiced Perfection, cùng sự kiện điểm danh \"Surprises Are on the Way\" và sự kiện \"Snap! Tracking Hot Topics!\".",
+   "url": "https://www.hoyolab.com/article/48012833",
+   "img": "img/zzz/5080dfc07dd5ae.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/6735e799e9553cf8ac57f1bcc1fc3dde_5284388064300413831.png",
+   "source": "HoYoLAB",
+   "date": "2027-01-01T11:10:00+07:00"
+  },
+  {
+   "id": "gi-post-48012679",
+   "game": "gi",
+   "tag": "media",
+   "title": "[Genshin Impact] Hoạt Cảnh - Viết Tiếp Vận Mệnh",
+   "summary": "Hoạt cảnh \"Viết Tiếp Vận Mệnh\": nhân vật phá vỡ phong ấn thời không và chứng kiến một số phận khác, trong khi Tsaritsa trở lại để viết tiếp khúc ca phản kháng.",
+   "url": "https://www.hoyolab.com/article/48012679",
+   "img": "img/gi/7fd15a4e614b1d.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_6278660094422712651.jpeg",
+   "source": "HoYoLAB",
+   "date": "2027-01-01T11:00:00+07:00"
+  },
+  {
+   "id": "zzz-post-48012680",
+   "game": "zzz",
+   "tag": "news",
+   "title": "Bắt Đầu Từ Đầu | Điều Ước Mới Đang Ứng Nghiệm",
+   "summary": "Chương \"Bắt Đầu Từ Đầu | Điều Ước Mới Đang Ứng Nghiệm\" kể về buổi trò chuyện ngày đầu năm mới, khi các nhân vật bàn chuyện đánh giá hiệu suất và tổ chức tiệc trà thư giãn trước hành trình mới.",
+   "url": "https://www.hoyolab.com/article/48012680",
+   "img": "img/zzz/4017f2d9d39b5f.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/d1a96f00506fb418bb738111d5d0be28_11680421486937574.jpeg",
+   "source": "HoYoLAB",
+   "date": "2027-01-01T11:00:00+07:00"
+  },
   {
    "id": "hsr-post-48006264",
    "game": "hsr",
@@ -102,7 +162,7 @@
    "game": "gi",
    "tag": "event",
    "title": "Cầu Nguyện \"Khúc Mặc Tưởng Rực Trời\": UP Xác Suất Huyên Náo Trong Tim - Nicole (Hỏa)!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!",
+   "summary": "Thông báo cầu nguyện \"Khúc Mặc Tưởng Rực Trời\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ nhận Nicole (Hỏa) 5 sao giới hạn và các nhân vật 4 sao Prune, Thoma, Noelle; đồng thời mở thử dùng nhân vật Thử Thân Thủ.",
    "url": "https://genshin.hoyoverse.com/en/news",
    "img": "img/gi/d2b6874325faee.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/71a4d4e58e3f86f7ceda9dd7971d2811_8235551343473049592_transformed.jpg",
@@ -114,7 +174,7 @@
    "game": "gi",
    "tag": "event",
    "title": "Cầu Nguyện \"Gió Bắc Khải Hoàn\": UP Xác Suất Kỵ Sĩ Bắc Phong - Varka (Phong)!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận thêm vũ khí và nhân vật trong sự kiện cầu nguyện để tăng khả năng chiến đấu của đội!",
+   "summary": "Thông báo cầu nguyện \"Gió Bắc Khải Hoàn\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ nhận Varka (Phong) 5 sao giới hạn và các nhân vật 4 sao Prune, Thoma, Noelle.",
    "url": "https://genshin.hoyoverse.com/en/news",
    "img": "img/gi/6bcb5ccf5e1a03.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/e37ba28c2aa905fd220ff5e623fd804c_6820769607010946554_transformed.jpg",
@@ -126,7 +186,7 @@
    "game": "gi",
    "tag": "event",
    "title": "Cầu Nguyện \"Thân Hình Thần Đúc\": UP Xác Suất Pháp Khí - Trần Quang Thất Dụ, Trọng Kiếm - Chiến Hùng Ca Của Sói!",
-   "summary": "Trong thời gian sự kiện, Nhà Lữ Hành có thể nhận nhiều vũ khí và nhân vật trong sự kiện cầu nguyện \"Thân Hình Thần Đúc\" để tăng khả năng chiến đấu của đội!",
+   "summary": "Thông báo cầu nguyện \"Thân Hình Thần Đúc\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ vũ khí 5 sao Pháp Khí - Trần Quang Thất Dụ và Trọng Kiếm - Chiến Hùng Ca Của Sói cùng nhiều vũ khí 4 sao; có thể dùng Định Chuẩn Thần Đúc cho vũ khí 5 sao UP.",
    "url": "https://genshin.hoyoverse.com/en/news",
    "img": "img/gi/d4128c8b17875e.webp",
    "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/d0e2035075c54dbc6ef3c57e1257f74d_4796456101236493389_transformed.jpg",
@@ -660,66 +720,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/cce5e2c673f06cfb69343c90d941c6bb_5055275067944288767.png",
    "source": "HoYoLAB",
    "date": "2026-12-25T11:00:00+07:00"
-  },
-  {
-   "id": "pp-post-47938646",
-   "game": "pp",
-   "tag": "news",
-   "title": "Cập Nhật \"Hội Chợ Bạn Sao\": Tính Năng Tra Cứu Cửa Tiệm Chính Thức Ra Mắt!",
-   "summary": "Starmigo Market trong \"Hội Chợ Bạn Sao\" được cập nhật với tab Cửa Hàng Glenn trong Trợ Lý Chợ và Bảng Cửa Hàng, cho phép tra cứu hàng hóa tại Glenn's Goods trên hành tinh của người khác, lọc theo loại hoặc tìm theo tên. Bài cũng nhắc bật quyền truy cập Mã Sao để chia sẻ.",
-   "url": "https://www.hoyolab.com/article/47938646",
-   "img": "img/pp/9e57cd5d305b86.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/101b358e4491c0c37c13c2fced1037f9_7229933182404589550.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-25T10:30:00+07:00"
-  },
-  {
-   "id": "hsr-ann-1505",
-   "game": "hsr",
-   "tag": "news",
-   "title": "OST Âm Nhạc Sự Kiện \"Astral Theater 4\" Chính Thức Ra Mắt",
-   "summary": "Album nhạc sự kiện \"Astral Theater 4\" đã ra mắt, gồm 31 bản nhạc gốc do đội HOYO-MiX sáng tác cho Honkai: Star Rail.",
-   "url": "https://hsr.hoyoverse.com/en-us/news",
-   "img": "img/hsr/0bdd1bf7f4710a.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/17/ee03998229ddc71b4ebb51a0662824a0_9083049432565281993_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-25T02:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47933869",
-   "game": "hsr",
-   "tag": "news",
-   "title": "Chụp Ảnh Hành Trình Sao | \"Hãy nhận lời mời lên sân khấu của tôi.\"",
-   "summary": "Bài đăng mang tính cảm xúc trong chuỗi \"Chụp Ảnh Hành Trình Sao\", mời một người bạn cũ lên sân khấu hy vọng và tiếng cười. Bài không nêu thông tin cụ thể về sự kiện hay phần thưởng.",
-   "url": "https://www.hoyolab.com/article/47933869",
-   "img": "img/hsr/f27841534c5bce.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/3a1f4a6b71f88bf9caba1ac05e71103b_8954229763107080294.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-24T23:00:00+07:00"
-  },
-  {
-   "id": "zzz-post-47930226",
-   "game": "zzz",
-   "tag": "news",
-   "title": "Cuối Năm Cận Kề | Ngoài Ánh Đèn Sân Khấu",
-   "summary": "Bài đăng hậu trường mùa cuối năm dạng truyện ngắn minh họa, kể về các nhân vật nghỉ ngơi, trao quà và thưởng thức bánh kẹo trong kỳ nghỉ lễ. Bài kèm ghi chú tác giả minh họa là Daniel Deng.",
-   "url": "https://www.hoyolab.com/article/47930226",
-   "img": "img/zzz/9512d6f71c4bd5.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/0/b279655030259c8710835ad3886d870a_123922488544130220.jpeg",
-   "source": "HoYoLAB",
-   "date": "2026-12-24T17:00:00+07:00"
-  },
-  {
-   "id": "hsr-post-47929156",
-   "game": "hsr",
-   "tag": "news",
-   "title": "[Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event!",
-   "summary": "Sự kiện thưởng trên Reddit cho cộng đồng Honkai: Star Rail × Zenless Zone Zero: người chơi đăng tranh vẽ, meme hoặc thảo luận về bản hợp tác lên subreddit để có cơ hội nhận thẻ quà tặng trị giá tối đa 50 USD.",
-   "url": "https://www.hoyolab.com/article/47929156",
-   "img": "img/hsr/9473bbdc586524.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/21/3e1286c4e2398874bf0c2b4080f498f9_6476015781092971938.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-24T15:00:00+07:00"
   }
  ]
 }
