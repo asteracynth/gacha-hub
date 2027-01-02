@@ -1,6 +1,54 @@
 {
- "updatedAt": "2027-01-02T01:11:00+07:00",
+ "updatedAt": "2027-01-02T23:54:00+07:00",
  "items": [
+  {
+   "id": "gi-post-48028469",
+   "game": "gi",
+   "tag": "media",
+   "title": "[Genshin Impact] Hoạt Cảnh - Bắn Hạ Thần Linh Tại Đây",
+   "summary": "Hoạt cảnh Genshin Impact: “Mistilteinn” xuyên qua cả Ma Trận Điều Hành Siêu Việt Vĩnh Cửu lẫn Celestia chỉ trong một phát bắn, khép lại một số phận đang suy tàn.",
+   "url": "https://www.hoyolab.com/article/48028469",
+   "img": "img/gi/e72e45d945e05b.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/a55543525f108353d0412f4a65a721bd_8124319876744770322.jpeg",
+   "source": "HoYoLAB",
+   "date": "2027-01-02T17:00:00+07:00"
+  },
+  {
+   "id": "gi-post-48025897",
+   "game": "gi",
+   "tag": "news",
+   "title": "Cơ Thể Người Phàm, Cũng Thành Huyền Thoại - Ghi Chép Về Varka",
+   "summary": "Bài ghi chép về Varka, Hiệp sĩ Boreas, người trở về từ bão tuyết phương Bắc và tìm thấy lý do mới để cầm kiếm. Wish “The Northerly Wind's Song of Triumph” bắt đầu 05/01/2027 18:00 (giờ server), Varka (Anemo) được tăng mạnh tỉ lệ rơi.",
+   "url": "https://www.hoyolab.com/article/48025897",
+   "img": "img/gi/89d70afcf67087.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/2263978d89961184b1e180224ab0ceba_3783477577613090110.jpeg",
+   "source": "HoYoLAB",
+   "date": "2027-01-02T11:10:00+07:00"
+  },
+  {
+   "id": "gi-post-48025823",
+   "game": "gi",
+   "tag": "media",
+   "title": "[Genshin Impact] Hoạt Cảnh - Ma Trận Điều Hành Siêu Việt Vĩnh Cửu",
+   "summary": "Hệ thống phòng thủ cuối cùng của Thiên Đạo, Ma Trận Điều Hành Siêu Việt Vĩnh Cửu, đã được kích hoạt.",
+   "url": "https://www.hoyolab.com/article/48025823",
+   "img": "img/gi/1629eab79407d6.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/dc60479623ffbbb0bf82d2e1a8c10203_5496711718789877609.jpeg",
+   "source": "HoYoLAB",
+   "date": "2027-01-02T11:00:00+07:00"
+  },
+  {
+   "id": "pp-post-48025415",
+   "game": "pp",
+   "tag": "news",
+   "title": "Sự Kiện Có Thưởng: Tách một tiếng! Ghi lại khoảnh khắc đồng hành bên hàng xóm của bạn",
+   "summary": "Sự kiện có thưởng Petit Planet: chia sẻ ảnh chụp cùng hàng xóm (Neighbor) kèm mô tả ngắn, diễn ra đến 08/01 23:59 (UTC+8). 50 người được chọn ngẫu nhiên nhận 160 Lucasprouts, phát thưởng trước 31/01; người thắng cần nhập UID game và bật thông báo.",
+   "url": "https://www.hoyolab.com/article/48025415",
+   "img": "img/pp/93063bfe8652d9.webp",
+   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/57a9761ac1c40e0639bfec284a79b2c5_5371335743779755037.jpg",
+   "source": "HoYoLAB",
+   "date": "2027-01-02T10:00:00+07:00"
+  },
   {
    "id": "zzz-post-48016931",
    "game": "zzz",
@@ -158,47 +206,11 @@
    "date": "2026-12-31T15:00:00+07:00"
   },
   {
-   "id": "gi-ann-22047",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Khúc Mặc Tưởng Rực Trời\": UP Xác Suất Huyên Náo Trong Tim - Nicole (Hỏa)!",
-   "summary": "Thông báo cầu nguyện \"Khúc Mặc Tưởng Rực Trời\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ nhận Nicole (Hỏa) 5 sao giới hạn và các nhân vật 4 sao Prune, Thoma, Noelle; đồng thời mở thử dùng nhân vật Thử Thân Thủ.",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/d2b6874325faee.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/71a4d4e58e3f86f7ceda9dd7971d2811_8235551343473049592_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-31T15:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22046",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Gió Bắc Khải Hoàn\": UP Xác Suất Kỵ Sĩ Bắc Phong - Varka (Phong)!",
-   "summary": "Thông báo cầu nguyện \"Gió Bắc Khải Hoàn\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ nhận Varka (Phong) 5 sao giới hạn và các nhân vật 4 sao Prune, Thoma, Noelle.",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/6bcb5ccf5e1a03.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/e37ba28c2aa905fd220ff5e623fd804c_6820769607010946554_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-31T15:00:00+07:00"
-  },
-  {
-   "id": "gi-ann-22048",
-   "game": "gi",
-   "tag": "event",
-   "title": "Cầu Nguyện \"Thân Hình Thần Đúc\": UP Xác Suất Pháp Khí - Trần Quang Thất Dụ, Trọng Kiếm - Chiến Hùng Ca Của Sói!",
-   "summary": "Thông báo cầu nguyện \"Thân Hình Thần Đúc\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ vũ khí 5 sao Pháp Khí - Trần Quang Thất Dụ và Trọng Kiếm - Chiến Hùng Ca Của Sói cùng nhiều vũ khí 4 sao; có thể dùng Định Chuẩn Thần Đúc cho vũ khí 5 sao UP.",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/d4128c8b17875e.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/d0e2035075c54dbc6ef3c57e1257f74d_4796456101236493389_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-31T15:00:00+07:00"
-  },
-  {
    "id": "zzz-post-47999546",
    "game": "zzz",
    "tag": "news",
    "title": "Hậu Trường Quay Phim Tại Eridu",
-   "summary": "\"Shooting with a big star is such a rush, and kinda surreal too. I swear it's even made me hungrier.\" \"You've worked hard, Belle.",
+   "summary": "Hậu trường quay phim tại Eridu và crossover Zenless Zone Zero × Honkai: Star Rail đã mở, đăng nhập để nhận Agent hạng S Robin. Từ 01/01, Kafka (hạng S) tham gia Signal Search giới hạn với tỉ lệ nhận tăng.",
    "url": "https://www.hoyolab.com/article/47999546",
    "img": "img/zzz/c798786d935329.webp",
    "imgSrc": "https://vod-static.hoyolab.com/4/2026-12-31/transcoded/142137838550486929408_captions.0000000.jpg",
@@ -210,7 +222,7 @@
    "game": "gi",
    "tag": "news",
    "title": "Thất Thánh Triệu Hồi - Chế Độ Nhiệt Huyết: Chiến Lược Tự Động",
-   "summary": "〓Event Rewards〓 〓Special Rules〓 ● In Heated Battle Mode: Automatic Artistry, Travelers must randomly draw characters and powerful supporting forces to form lineups and do consecutive battles.",
+   "summary": "Sự kiện Thất Thánh Triệu Hồi chế độ Nhiệt Huyết: Chiến Lược Tự Động, trong đó người chơi rút ngẫu nhiên nhân vật và lực lượng hỗ trợ để đấu liên tiếp. Nhân vật có chỉ số ATK, cấp và hạng tăng qua thẻ trùng, trận đấu diễn ra tự động theo thứ tự từ trái sang phải, và Elemental Mastery được bổ sung làm chỉ số đặc biệt.",
    "url": "https://www.hoyolab.com/article/47999349",
    "img": "img/gi/0c11d232fbbb5d.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/63fc2466da02e041d2424b7f47a9116c_6424932337107995044.jpg",
@@ -222,7 +234,7 @@
    "game": "pp",
    "tag": "event",
    "title": "Giới Thiệu Sự Kiện \"Pháo Hoa Đón Năm Mới\"",
-   "summary": "In this edition, we're bringing you the details of \"New Year Fireworks,\" a limited-time event in Version 1.0. Let's take a look, Planet Tenders!",
+   "summary": "Giới thiệu sự kiện giới hạn “Pháo Hoa Đón Năm Mới” trong phiên bản 1.0 của Petit Planet.",
    "url": "https://www.hoyolab.com/article/47999348",
    "img": "img/pp/5e6d967398ea96.webp",
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/30/67afbb82487f52b43c1b37cc0d578067_2678195939430248631.jpg",
@@ -230,11 +242,47 @@
    "date": "2026-12-31T11:00:00+07:00"
   },
   {
+   "id": "gi-ann-22047",
+   "game": "gi",
+   "tag": "event",
+   "title": "Cầu Nguyện \"Khúc Mặc Tưởng Rực Trời\": UP Xác Suất Huyên Náo Trong Tim - Nicole (Hỏa)!",
+   "summary": "Thông báo cầu nguyện \"Khúc Mặc Tưởng Rực Trời\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ nhận Nicole (Hỏa) 5 sao giới hạn và các nhân vật 4 sao Prune, Thoma, Noelle; đồng thời mở thử dùng nhân vật Thử Thân Thủ.",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/d2b6874325faee.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/71a4d4e58e3f86f7ceda9dd7971d2811_8235551343473049592_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-31T08:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-22046",
+   "game": "gi",
+   "tag": "event",
+   "title": "Cầu Nguyện \"Gió Bắc Khải Hoàn\": UP Xác Suất Kỵ Sĩ Bắc Phong - Varka (Phong)!",
+   "summary": "Thông báo cầu nguyện \"Gió Bắc Khải Hoàn\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ nhận Varka (Phong) 5 sao giới hạn và các nhân vật 4 sao Prune, Thoma, Noelle.",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/6bcb5ccf5e1a03.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/e37ba28c2aa905fd220ff5e623fd804c_6820769607010946554_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-31T08:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-22048",
+   "game": "gi",
+   "tag": "event",
+   "title": "Cầu Nguyện \"Thân Hình Thần Đúc\": UP Xác Suất Pháp Khí - Trần Quang Thất Dụ, Trọng Kiếm - Chiến Hùng Ca Của Sói!",
+   "summary": "Thông báo cầu nguyện \"Thân Hình Thần Đúc\" (05/01/2027 18:00 – 26/01/2027 14:59), tăng tỷ lệ vũ khí 5 sao Pháp Khí - Trần Quang Thất Dụ và Trọng Kiếm - Chiến Hùng Ca Của Sói cùng nhiều vũ khí 4 sao; có thể dùng Định Chuẩn Thần Đúc cho vũ khí 5 sao UP.",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/d4128c8b17875e.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/d0e2035075c54dbc6ef3c57e1257f74d_4796456101236493389_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-31T08:00:00+07:00"
+  },
+  {
    "id": "idv-off-character-day-violetta-20270101",
    "game": "idv",
    "tag": "event",
    "title": "Character Day (Violetta)",
-   "summary": "Violetta's (Soul Weaver) Character Day (January 2) is here! Complete event tasks to get exclusive Character Day rewards!",
+   "summary": "Ngày nhân vật Violetta (Soul Weaver) 02/01 đã đến, người chơi hoàn thành nhiệm vụ sự kiện để nhận phần thưởng riêng. Người đã nhận thưởng năm trước có thể nhận thưởng năm sau sau khi hoàn thành nhiệm vụ năm nay; phần thưởng cũ đổi tại Event Shop. Sự kiện diễn ra 01/01–02/01/2027.",
    "url": "https://idv.163.com/en/news/announcement/20261231/35288_1324685.html",
    "img": "",
    "imgSrc": "",
@@ -386,18 +434,6 @@
    "date": "2026-12-30T12:00:00+07:00"
   },
   {
-   "id": "gi-ann-22096",
-   "game": "gi",
-   "tag": "news",
-   "title": "Album Nhạc Gốc Genshin Impact \"And the Snow Falls\" Chính Thức Ra Mắt",
-   "summary": "Nhà Lữ Hành thân mến: Album nhạc gốc Genshin Impact \"And the Snow Falls\" đã chính thức ra mắt. Album này do đội ngũ âm nhạc HOYO-MiX sáng tác, do ca sĩ polnalyubvi trình bày.",
-   "url": "https://genshin.hoyoverse.com/en/news",
-   "img": "img/gi/690096c35685c9.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/3b22dadcd29b5d0b4f19503b3bd0d3ee_2290769966691672795_transformed.jpg",
-   "source": "Thông báo game",
-   "date": "2026-12-30T12:00:00+07:00"
-  },
-  {
    "id": "zzz-post-47989280",
    "game": "zzz",
    "tag": "event",
@@ -444,6 +480,18 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/c3d3d2f62edaea15e44615333b615d68_4728529518354292451.png",
    "source": "HoYoLAB",
    "date": "2026-12-30T11:00:00+07:00"
+  },
+  {
+   "id": "gi-ann-22096",
+   "game": "gi",
+   "tag": "news",
+   "title": "Album Nhạc Gốc Genshin Impact \"And the Snow Falls\" Chính Thức Ra Mắt",
+   "summary": "Nhà Lữ Hành thân mến: Album nhạc gốc Genshin Impact \"And the Snow Falls\" đã chính thức ra mắt. Album này do đội ngũ âm nhạc HOYO-MiX sáng tác, do ca sĩ polnalyubvi trình bày.",
+   "url": "https://genshin.hoyoverse.com/en/news",
+   "img": "img/gi/690096c35685c9.webp",
+   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/3b22dadcd29b5d0b4f19503b3bd0d3ee_2290769966691672795_transformed.jpg",
+   "source": "Thông báo game",
+   "date": "2026-12-30T05:00:00+07:00"
   },
   {
    "id": "zzz-post-47982496",
@@ -672,54 +720,6 @@
    "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/21/91414da8dc3fb8baaa3c021c4292358c_5283054994779190058.png",
    "source": "HoYoLAB",
    "date": "2026-12-26T10:00:00+07:00"
-  },
-  {
-   "id": "zzz-post-47942553",
-   "game": "zzz",
-   "tag": "news",
-   "title": "Kênh Discord chính thức của Zenless Zone Zero đã cán mốc một triệu thành viên toàn cầu!",
-   "summary": "Kênh Discord chính thức của Zenless Zone Zero đã vượt mốc 1 triệu thành viên trên toàn cầu. Server hỗ trợ 9 ngôn ngữ, thường xuyên tổ chức sự kiện cộng đồng và có phần thưởng độc quyền trên nền tảng.",
-   "url": "https://www.hoyolab.com/article/47942553",
-   "img": "img/zzz/380e68118044bd.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/c009d688a804328ba09528def0bd682b_8997443797944219210.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-25T18:00:00+07:00"
-  },
-  {
-   "id": "zzz-post-47942054",
-   "game": "zzz",
-   "tag": "news",
-   "title": "Ngày Dài Khép Lại | Chia Sẻ Kho Video",
-   "summary": "Bộ hình nền từ Kho Video Phiên bản 3.4 đã có thể tải về và sử dụng. Bài viết kèm liên kết đến các hình nền khác.",
-   "url": "https://www.hoyolab.com/article/47942054",
-   "img": "img/zzz/0696ac68bd11e0.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/1f425e3c986971d29908843895d5cfa8_2219111299212084621.jpg",
-   "source": "HoYoLAB",
-   "date": "2026-12-25T17:00:00+07:00"
-  },
-  {
-   "id": "zzz-ann-281",
-   "game": "zzz",
-   "tag": "update",
-   "title": "Thông Báo Chương Trình Livestream Đặc Biệt Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\"",
-   "summary": "Livestream đặc biệt Phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" sẽ phát sóng lúc 19:30 ngày 30/12 (UTC+8) để kỷ niệm Ngày Khánh Thành, với sự trở lại của một nữ ca sĩ và các bản tin độc quyền từ phóng viên hậu trường. Chương trình cũng sẽ phát mã đổi thưởng giới hạn trong thời gian livestream.",
-   "url": "https://zenless.hoyoverse.com/en-us/news",
-   "img": "img/zzz/ee19563cd6792f.webp",
-   "imgSrc": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/5e4810f84d46c43ba002e67eb20d5c9c_2746389371605390190_transformed.png",
-   "source": "Thông báo game",
-   "date": "2026-12-25T17:00:00+07:00"
-  },
-  {
-   "id": "zzz-post-47938925",
-   "game": "zzz",
-   "tag": "update",
-   "title": "Thông Báo Chương Trình Livestream Đặc Biệt Zenless Zone Zero Phiên Bản 3.5 \"Trong Thời Đại Của Chúng Ta\"",
-   "summary": "Livestream đặc biệt mừng phiên bản 3.5 \"Trong Thời Đại Của Chúng Ta\" của Zenless Zone Zero bắt đầu lúc 19:30 ngày 30/12 (UTC+8), với sự xuất hiện của nữ ca sĩ nổi tiếng sau thời gian dài vắng bóng, phóng viên hậu trường của Ridu Times và mã quà tặng độc quyền phát trong chương trình.",
-   "url": "https://www.hoyolab.com/article/47938925",
-   "img": "img/zzz/faf263010256d0.webp",
-   "imgSrc": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/cce5e2c673f06cfb69343c90d941c6bb_5055275067944288767.png",
-   "source": "HoYoLAB",
-   "date": "2026-12-25T11:00:00+07:00"
   }
  ]
 }
